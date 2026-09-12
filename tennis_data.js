@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-23 01:30 UTC
+// Auto-generated 2026-12-23 12:03 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-23 01:30 UTC",
+  "UPDATED": "2026-12-23 12:03 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -58,7 +58,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 25.9,
       "prevListRank": 2,
-      "prevActiveScore": 90.9
+      "prevActiveScore": 96.9
     },
     {
       "id": "100644",
@@ -85,7 +85,7 @@ window.TENNIS_DATA = {
         "top10_wins": 58
       },
       "leyendaScore": 3.4,
-      "prevListRank": 3,
+      "prevListRank": 4,
       "prevActiveScore": 86.9
     },
     {
@@ -113,7 +113,7 @@ window.TENNIS_DATA = {
         "top10_wins": 228
       },
       "leyendaScore": 100.0,
-      "prevListRank": 4,
+      "prevListRank": 3,
       "prevActiveScore": 86.2
     },
     {
@@ -169,7 +169,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 0.0,
-      "prevListRank": 6,
+      "prevListRank": 7,
       "prevActiveScore": 79.6
     },
     {
@@ -197,7 +197,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 0.0,
-      "prevListRank": 7,
+      "prevListRank": 6,
       "prevActiveScore": 79.5
     },
     {
@@ -225,7 +225,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 8,
+      "prevListRank": 9,
       "prevActiveScore": 78.2
     },
     {
@@ -253,7 +253,7 @@ window.TENNIS_DATA = {
         "top10_wins": 52
       },
       "leyendaScore": 3.4,
-      "prevListRank": 9,
+      "prevListRank": 10,
       "prevActiveScore": 77.9
     },
     {
@@ -281,7 +281,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 0.0,
-      "prevListRank": 10,
+      "prevListRank": 8,
       "prevActiveScore": 76.8
     },
     {
@@ -309,7 +309,7 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 11,
+      "prevListRank": 13,
       "prevActiveScore": 75.2
     },
     {
@@ -365,7 +365,7 @@ window.TENNIS_DATA = {
         "top10_wins": 25
       },
       "leyendaScore": 0.0,
-      "prevListRank": 13,
+      "prevListRank": 11,
       "prevActiveScore": 74.9
     },
     {
@@ -393,7 +393,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 14,
+      "prevListRank": 16,
       "prevActiveScore": 74.7
     },
     {
@@ -421,7 +421,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 15,
+      "prevListRank": 14,
       "prevActiveScore": 74.4
     },
     {
@@ -449,7 +449,7 @@ window.TENNIS_DATA = {
         "top10_wins": 31
       },
       "leyendaScore": 0.0,
-      "prevListRank": 16,
+      "prevListRank": 15,
       "prevActiveScore": 74.3
     },
     {
@@ -477,7 +477,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 17,
+      "prevListRank": 18,
       "prevActiveScore": 74.2
     },
     {
@@ -505,7 +505,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 18,
+      "prevListRank": 17,
       "prevActiveScore": 72.9
     },
     {
@@ -561,7 +561,7 @@ window.TENNIS_DATA = {
         "top10_wins": 26
       },
       "leyendaScore": 0.0,
-      "prevListRank": 20,
+      "prevListRank": 21,
       "prevActiveScore": 72.7
     },
     {
@@ -589,7 +589,7 @@ window.TENNIS_DATA = {
         "top10_wins": 16
       },
       "leyendaScore": 0.0,
-      "prevListRank": 21,
+      "prevListRank": 23,
       "prevActiveScore": 72.6
     },
     {
@@ -617,7 +617,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 22,
+      "prevListRank": 20,
       "prevActiveScore": 72.5
     },
     {
@@ -645,7 +645,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 0.0,
-      "prevListRank": 23,
+      "prevListRank": 25,
       "prevActiveScore": 71.8
     },
     {
@@ -701,7 +701,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 25,
+      "prevListRank": 22,
       "prevActiveScore": 69.7
     },
     {
@@ -729,7 +729,7 @@ window.TENNIS_DATA = {
         "top10_wins": 16
       },
       "leyendaScore": 0.0,
-      "prevListRank": 26,
+      "prevListRank": 30,
       "prevActiveScore": 68.2
     },
     {
@@ -757,7 +757,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 27,
+      "prevListRank": 26,
       "prevActiveScore": 67.1
     },
     {
@@ -785,7 +785,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 28,
+      "prevListRank": 27,
       "prevActiveScore": 66.7
     },
     {
@@ -813,7 +813,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 0.0,
-      "prevListRank": 29,
+      "prevListRank": 28,
       "prevActiveScore": 65.5
     },
     {
@@ -841,7 +841,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 0.0,
-      "prevListRank": 30,
+      "prevListRank": 39,
       "prevActiveScore": 65.4
     },
     {
@@ -869,7 +869,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 31,
+      "prevListRank": 37,
       "prevActiveScore": 65.0
     },
     {
@@ -897,7 +897,7 @@ window.TENNIS_DATA = {
         "top10_wins": 37
       },
       "leyendaScore": 0.0,
-      "prevListRank": 32,
+      "prevListRank": 42,
       "prevActiveScore": 64.9
     },
     {
@@ -925,7 +925,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 33,
+      "prevListRank": 35,
       "prevActiveScore": 64.6
     },
     {
@@ -953,7 +953,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 34,
+      "prevListRank": 29,
       "prevActiveScore": 64.6
     },
     {
@@ -981,7 +981,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 35,
+      "prevListRank": 31,
       "prevActiveScore": 64.4
     },
     {
@@ -1009,7 +1009,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 36,
+      "prevListRank": 34,
       "prevActiveScore": 64.3
     },
     {
@@ -1039,8 +1039,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 37,
-      "prevActiveScore": 63.9
+      "prevListRank": 45,
+      "prevActiveScore": 69.9
     },
     {
       "id": "209260",
@@ -1067,7 +1067,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 38,
+      "prevListRank": 36,
       "prevActiveScore": 63.8
     },
     {
@@ -1095,7 +1095,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 39,
+      "prevListRank": 33,
       "prevActiveScore": 63.5
     },
     {
@@ -1123,7 +1123,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 40,
+      "prevListRank": 43,
       "prevActiveScore": 63.1
     },
     {
@@ -1151,7 +1151,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 41,
+      "prevListRank": 44,
       "prevActiveScore": 62.8
     },
     {
@@ -1179,7 +1179,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 42,
+      "prevListRank": 41,
       "prevActiveScore": 62.7
     },
     {
@@ -1207,7 +1207,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 43,
+      "prevListRank": 32,
       "prevActiveScore": 62.6
     },
     {
@@ -1235,7 +1235,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 44,
+      "prevListRank": 57,
       "prevActiveScore": 61.6
     },
     {
@@ -1263,7 +1263,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 45,
+      "prevListRank": 47,
       "prevActiveScore": 61.6
     },
     {
@@ -1291,7 +1291,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 46,
+      "prevListRank": 49,
       "prevActiveScore": 61.0
     },
     {
@@ -1319,7 +1319,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 47,
+      "prevListRank": 50,
       "prevActiveScore": 60.5
     },
     {
@@ -1347,7 +1347,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 48,
+      "prevListRank": 51,
       "prevActiveScore": 60.2
     },
     {
@@ -1375,7 +1375,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 49,
+      "prevListRank": 53,
       "prevActiveScore": 60.0
     },
     {
@@ -1403,7 +1403,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 50,
+      "prevListRank": 46,
       "prevActiveScore": 59.9
     },
     {
@@ -1431,7 +1431,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 51,
+      "prevListRank": 38,
       "prevActiveScore": 59.9
     },
     {
@@ -1459,7 +1459,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 52,
+      "prevListRank": 48,
       "prevActiveScore": 59.0
     },
     {
@@ -1487,7 +1487,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 53,
+      "prevListRank": 52,
       "prevActiveScore": 58.6
     },
     {
@@ -1543,7 +1543,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 55,
+      "prevListRank": 74,
       "prevActiveScore": 58.3
     },
     {
@@ -1599,7 +1599,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 57,
+      "prevListRank": 55,
       "prevActiveScore": 57.7
     },
     {
@@ -1627,7 +1627,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 58,
+      "prevListRank": 59,
       "prevActiveScore": 57.2
     },
     {
@@ -1655,7 +1655,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 59,
+      "prevListRank": 64,
       "prevActiveScore": 57.1
     },
     {
@@ -1683,7 +1683,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 60,
+      "prevListRank": 58,
       "prevActiveScore": 57.1
     },
     {
@@ -1711,7 +1711,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 61,
+      "prevListRank": 62,
       "prevActiveScore": 56.8
     },
     {
@@ -1739,7 +1739,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 62,
+      "prevListRank": 61,
       "prevActiveScore": 56.5
     },
     {
@@ -1767,7 +1767,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 63,
+      "prevListRank": 73,
       "prevActiveScore": 56.3
     },
     {
@@ -1795,7 +1795,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 64,
+      "prevListRank": 76,
       "prevActiveScore": 55.4
     },
     {
@@ -1823,7 +1823,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 65,
+      "prevListRank": 71,
       "prevActiveScore": 55.1
     },
     {
@@ -1851,7 +1851,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 66,
+      "prevListRank": 69,
       "prevActiveScore": 54.9
     },
     {
@@ -1879,7 +1879,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 67,
+      "prevListRank": 70,
       "prevActiveScore": 54.8
     },
     {
@@ -1907,7 +1907,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 68,
+      "prevListRank": 78,
       "prevActiveScore": 54.7
     },
     {
@@ -1935,7 +1935,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 69,
+      "prevListRank": 63,
       "prevActiveScore": 54.2
     },
     {
@@ -1963,7 +1963,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 70,
+      "prevListRank": 68,
       "prevActiveScore": 54.1
     },
     {
@@ -1991,7 +1991,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 71,
+      "prevListRank": 86,
       "prevActiveScore": 53.8
     },
     {
@@ -2047,7 +2047,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 73,
+      "prevListRank": 77,
       "prevActiveScore": 53.5
     },
     {
@@ -2075,7 +2075,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 74,
+      "prevListRank": 65,
       "prevActiveScore": 53.5
     },
     {
@@ -2103,7 +2103,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 75,
+      "prevListRank": 87,
       "prevActiveScore": 53.3
     },
     {
@@ -2131,7 +2131,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 3.4,
-      "prevListRank": 76,
+      "prevListRank": 67,
       "prevActiveScore": 53.2
     },
     {
@@ -2159,7 +2159,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 77,
+      "prevListRank": 80,
       "prevActiveScore": 53.0
     },
     {
@@ -2187,7 +2187,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 78,
+      "prevListRank": 82,
       "prevActiveScore": 52.6
     },
     {
@@ -2215,7 +2215,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 79,
+      "prevListRank": 60,
       "prevActiveScore": 52.5
     },
     {
@@ -2243,7 +2243,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 80,
+      "prevListRank": 84,
       "prevActiveScore": 52.5
     },
     {
@@ -2271,7 +2271,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 81,
+      "prevListRank": 75,
       "prevActiveScore": 52.4
     },
     {
@@ -2299,7 +2299,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 82,
+      "prevListRank": 89,
       "prevActiveScore": 52.4
     },
     {
@@ -2327,7 +2327,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 83,
+      "prevListRank": 85,
       "prevActiveScore": 52.4
     },
     {
@@ -2355,7 +2355,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 84,
+      "prevListRank": 110,
       "prevActiveScore": 52.1
     },
     {
@@ -2383,7 +2383,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 85,
+      "prevListRank": null,
       "prevActiveScore": 51.6
     },
     {
@@ -2411,7 +2411,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 86,
+      "prevListRank": 93,
       "prevActiveScore": 51.3
     },
     {
@@ -2439,7 +2439,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 87,
+      "prevListRank": 91,
       "prevActiveScore": 51.1
     },
     {
@@ -2467,7 +2467,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 88,
+      "prevListRank": 92,
       "prevActiveScore": 51.0
     },
     {
@@ -2495,7 +2495,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 89,
+      "prevListRank": 94,
       "prevActiveScore": 50.8
     },
     {
@@ -2523,7 +2523,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 90,
+      "prevListRank": null,
       "prevActiveScore": 50.8
     },
     {
@@ -2551,7 +2551,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 91,
+      "prevListRank": 83,
       "prevActiveScore": 50.7
     },
     {
@@ -2579,7 +2579,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 92,
+      "prevListRank": 79,
       "prevActiveScore": 50.6
     },
     {
@@ -2607,7 +2607,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 93,
+      "prevListRank": null,
       "prevActiveScore": 50.6
     },
     {
@@ -2635,7 +2635,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 94,
+      "prevListRank": 97,
       "prevActiveScore": 50.4
     },
     {
@@ -2663,7 +2663,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 95,
+      "prevListRank": 102,
       "prevActiveScore": 50.2
     },
     {
@@ -2691,7 +2691,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 96,
+      "prevListRank": 99,
       "prevActiveScore": 50.0
     },
     {
@@ -2719,7 +2719,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 97,
+      "prevListRank": 109,
       "prevActiveScore": 49.8
     },
     {
@@ -2747,7 +2747,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 98,
+      "prevListRank": 90,
       "prevActiveScore": 49.8
     },
     {
@@ -2775,7 +2775,7 @@ window.TENNIS_DATA = {
         "top10_wins": 9
       },
       "leyendaScore": 0.0,
-      "prevListRank": 99,
+      "prevListRank": 111,
       "prevActiveScore": 49.7
     },
     {
@@ -2833,8 +2833,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
-      "prevListRank": 101,
-      "prevActiveScore": 49.4
+      "prevListRank": 103,
+      "prevActiveScore": 52.8
     },
     {
       "id": "207686",
@@ -2861,7 +2861,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 102,
+      "prevListRank": 101,
       "prevActiveScore": 49.2
     },
     {
@@ -2889,7 +2889,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 103,
+      "prevListRank": 114,
       "prevActiveScore": 49.0
     },
     {
@@ -2917,7 +2917,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 104,
+      "prevListRank": 98,
       "prevActiveScore": 49.0
     },
     {
@@ -2945,7 +2945,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 105,
+      "prevListRank": 106,
       "prevActiveScore": 48.7
     },
     {
@@ -2975,8 +2975,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 106,
-      "prevActiveScore": 48.7
+      "prevListRank": 88,
+      "prevActiveScore": 62.1
     },
     {
       "id": "126128",
@@ -3003,7 +3003,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 107,
+      "prevListRank": 116,
       "prevActiveScore": 48.6
     },
     {
@@ -3059,7 +3059,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 109,
+      "prevListRank": null,
       "prevActiveScore": 47.5
     },
     {
@@ -3089,8 +3089,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
-      "prevListRank": 110,
-      "prevActiveScore": 47.4
+      "prevListRank": 107,
+      "prevActiveScore": 50.8
     },
     {
       "id": "207681",
@@ -3117,7 +3117,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 111,
+      "prevListRank": 112,
       "prevActiveScore": 47.0
     },
     {
@@ -3145,7 +3145,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 112,
+      "prevListRank": 113,
       "prevActiveScore": 46.6
     },
     {
@@ -3175,8 +3175,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 113,
-      "prevActiveScore": 46.3
+      "prevListRank": 118,
+      "prevActiveScore": 59.7
     },
     {
       "id": "208021",
@@ -3203,7 +3203,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 114,
+      "prevListRank": 122,
       "prevActiveScore": 46.3
     },
     {
@@ -3231,7 +3231,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 115,
+      "prevListRank": 121,
       "prevActiveScore": 45.9
     },
     {
@@ -3259,7 +3259,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 116,
+      "prevListRank": 120,
       "prevActiveScore": 45.8
     },
     {
@@ -3287,7 +3287,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 117,
+      "prevListRank": 124,
       "prevActiveScore": 45.6
     },
     {
@@ -3315,7 +3315,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 118,
+      "prevListRank": 117,
       "prevActiveScore": 45.5
     },
     {
@@ -3343,7 +3343,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 119,
+      "prevListRank": 115,
       "prevActiveScore": 45.1
     },
     {
@@ -3371,7 +3371,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 120,
+      "prevListRank": 123,
       "prevActiveScore": 44.5
     },
     {
@@ -3399,7 +3399,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 121,
+      "prevListRank": 119,
       "prevActiveScore": 44.0
     },
     {
@@ -3427,7 +3427,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 122,
+      "prevListRank": null,
       "prevActiveScore": 42.3
     },
     {
@@ -3455,7 +3455,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 123,
+      "prevListRank": 127,
       "prevActiveScore": 42.3
     },
     {
@@ -3485,8 +3485,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 124,
-      "prevActiveScore": 42.0
+      "prevListRank": 129,
+      "prevActiveScore": 52.0
     },
     {
       "id": "124116",
@@ -3513,7 +3513,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 125,
+      "prevListRank": 133,
       "prevActiveScore": 40.6
     },
     {
@@ -3541,7 +3541,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 126,
+      "prevListRank": 128,
       "prevActiveScore": 39.3
     },
     {
@@ -3569,7 +3569,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 127,
+      "prevListRank": 134,
       "prevActiveScore": 38.9
     },
     {
@@ -3597,7 +3597,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 128,
+      "prevListRank": 135,
       "prevActiveScore": 38.8
     },
     {
@@ -3627,8 +3627,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 129,
-      "prevActiveScore": 38.8
+      "prevListRank": null,
+      "prevActiveScore": 53.8
     },
     {
       "id": "210748",
@@ -3655,7 +3655,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 130,
+      "prevListRank": null,
       "prevActiveScore": 38.6
     },
     {
@@ -3685,8 +3685,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 131,
-      "prevActiveScore": 37.9
+      "prevListRank": 136,
+      "prevActiveScore": 52.9
     },
     {
       "id": "208852",
@@ -3715,8 +3715,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 132,
-      "prevActiveScore": 37.5
+      "prevListRank": 138,
+      "prevActiveScore": 47.5
     },
     {
       "id": "202261",
@@ -3745,8 +3745,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 133,
-      "prevActiveScore": 37.2
+      "prevListRank": 139,
+      "prevActiveScore": 43.2
     },
     {
       "id": "205734",
@@ -3775,8 +3775,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 15,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 134,
-      "prevActiveScore": 36.8
+      "prevListRank": null,
+      "prevActiveScore": 51.8
     },
     {
       "id": "207352",
@@ -3805,8 +3805,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 135,
-      "prevActiveScore": 35.0
+      "prevListRank": 149,
+      "prevActiveScore": 50.0
     },
     {
       "id": "200436",
@@ -3835,8 +3835,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 136,
-      "prevActiveScore": 35.0
+      "prevListRank": 148,
+      "prevActiveScore": 50.0
     },
     {
       "id": "206889",
@@ -3865,8 +3865,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 67,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 137,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "123828",
@@ -3895,8 +3895,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 138,
-      "prevActiveScore": 35.0
+      "prevListRank": 141,
+      "prevActiveScore": 45.0
     },
     {
       "id": "208013",
@@ -3925,8 +3925,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 139,
-      "prevActiveScore": 35.0
+      "prevListRank": 143,
+      "prevActiveScore": 50.0
     },
     {
       "id": "124079",
@@ -3955,8 +3955,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 140,
-      "prevActiveScore": 35.0
+      "prevListRank": 142,
+      "prevActiveScore": 41.0
     },
     {
       "id": "127339",
@@ -3985,8 +3985,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 53,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 141,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "208859",
@@ -4015,8 +4015,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 13,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 142,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "200647",
@@ -4045,8 +4045,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 143,
-      "prevActiveScore": 35.0
+      "prevListRank": 145,
+      "prevActiveScore": 50.0
     },
     {
       "id": "200711",
@@ -4075,8 +4075,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 45,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 144,
-      "prevActiveScore": 35.0
+      "prevListRank": 146,
+      "prevActiveScore": 50.0
     },
     {
       "id": "209262",
@@ -4105,8 +4105,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 145,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "208278",
@@ -4135,8 +4135,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 14,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 146,
-      "prevActiveScore": 35.0
+      "prevListRank": 147,
+      "prevActiveScore": 50.0
     },
     {
       "id": "208361",
@@ -4165,8 +4165,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 14,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 147,
-      "prevActiveScore": 35.0
+      "prevListRank": 144,
+      "prevActiveScore": 50.0
     },
     {
       "id": "210536",
@@ -4195,8 +4195,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 148,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 48.4
     },
     {
       "id": "212063",
@@ -4225,8 +4225,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 44,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 149,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "210464",
@@ -4255,8 +4255,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 150,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 48.4
     }
   ],
   "WTA": [
@@ -4397,7 +4397,7 @@ window.TENNIS_DATA = {
         "top10_wins": 49
       },
       "leyendaScore": 0.0,
-      "prevListRank": 5,
+      "prevListRank": 8,
       "prevActiveScore": 90.6
     },
     {
@@ -4453,7 +4453,7 @@ window.TENNIS_DATA = {
         "top10_wins": 53
       },
       "leyendaScore": 30.5,
-      "prevListRank": 7,
+      "prevListRank": 5,
       "prevActiveScore": 90.5
     },
     {
@@ -4481,7 +4481,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 0.0,
-      "prevListRank": 8,
+      "prevListRank": 7,
       "prevActiveScore": 90.0
     },
     {
@@ -4537,7 +4537,7 @@ window.TENNIS_DATA = {
         "top10_wins": 20
       },
       "leyendaScore": 0.0,
-      "prevListRank": 10,
+      "prevListRank": 11,
       "prevActiveScore": 85.8
     },
     {
@@ -4565,7 +4565,7 @@ window.TENNIS_DATA = {
         "top10_wins": 19
       },
       "leyendaScore": 0.0,
-      "prevListRank": 11,
+      "prevListRank": 10,
       "prevActiveScore": 84.1
     },
     {
@@ -4649,7 +4649,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 14,
+      "prevListRank": 15,
       "prevActiveScore": 81.7
     },
     {
@@ -4677,7 +4677,7 @@ window.TENNIS_DATA = {
         "top10_wins": 34
       },
       "leyendaScore": 3.7,
-      "prevListRank": 15,
+      "prevListRank": 14,
       "prevActiveScore": 81.1
     },
     {
@@ -4705,7 +4705,7 @@ window.TENNIS_DATA = {
         "top10_wins": 9
       },
       "leyendaScore": 0.0,
-      "prevListRank": 16,
+      "prevListRank": 17,
       "prevActiveScore": 79.6
     },
     {
@@ -4733,7 +4733,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 14.8,
-      "prevListRank": 17,
+      "prevListRank": 16,
       "prevActiveScore": 79.4
     },
     {
@@ -4817,7 +4817,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 20,
+      "prevListRank": 37,
       "prevActiveScore": 76.6
     },
     {
@@ -4845,7 +4845,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 21,
+      "prevListRank": 22,
       "prevActiveScore": 76.3
     },
     {
@@ -4873,7 +4873,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 22,
+      "prevListRank": 20,
       "prevActiveScore": 76.3
     },
     {
@@ -4901,7 +4901,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 23,
+      "prevListRank": 21,
       "prevActiveScore": 75.6
     },
     {
@@ -4929,7 +4929,7 @@ window.TENNIS_DATA = {
         "top10_wins": 39
       },
       "leyendaScore": 0.0,
-      "prevListRank": 24,
+      "prevListRank": 23,
       "prevActiveScore": 75.6
     },
     {
@@ -4957,7 +4957,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 25,
+      "prevListRank": 26,
       "prevActiveScore": 72.1
     },
     {
@@ -4985,7 +4985,7 @@ window.TENNIS_DATA = {
         "top10_wins": 26
       },
       "leyendaScore": 3.7,
-      "prevListRank": 26,
+      "prevListRank": 28,
       "prevActiveScore": 71.9
     },
     {
@@ -5013,7 +5013,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 27,
+      "prevListRank": 24,
       "prevActiveScore": 71.2
     },
     {
@@ -5041,7 +5041,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 28,
+      "prevListRank": 27,
       "prevActiveScore": 71.1
     },
     {
@@ -5069,7 +5069,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 29,
+      "prevListRank": 30,
       "prevActiveScore": 69.6
     },
     {
@@ -5097,7 +5097,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 7.4,
-      "prevListRank": 30,
+      "prevListRank": 25,
       "prevActiveScore": 69.6
     },
     {
@@ -5125,7 +5125,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 31,
+      "prevListRank": 36,
       "prevActiveScore": 69.3
     },
     {
@@ -5153,7 +5153,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 32,
+      "prevListRank": 33,
       "prevActiveScore": 69.2
     },
     {
@@ -5181,7 +5181,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 33,
+      "prevListRank": 29,
       "prevActiveScore": 68.5
     },
     {
@@ -5209,8 +5209,8 @@ window.TENNIS_DATA = {
         "top10_wins": 19
       },
       "leyendaScore": 0.0,
-      "prevListRank": 34,
-      "prevActiveScore": 67.2
+      "prevListRank": 31,
+      "prevActiveScore": 67.4
     },
     {
       "id": "220348",
@@ -5237,7 +5237,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 35,
+      "prevListRank": 32,
       "prevActiveScore": 67.1
     },
     {
@@ -5265,8 +5265,8 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 36,
-      "prevActiveScore": 66.7
+      "prevListRank": 35,
+      "prevActiveScore": 66.6
     },
     {
       "id": "206289",
@@ -5293,7 +5293,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 0.0,
-      "prevListRank": 37,
+      "prevListRank": 40,
       "prevActiveScore": 65.9
     },
     {
@@ -5321,7 +5321,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 38,
+      "prevListRank": 39,
       "prevActiveScore": 65.9
     },
     {
@@ -5349,7 +5349,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 39,
+      "prevListRank": 45,
       "prevActiveScore": 65.8
     },
     {
@@ -5377,7 +5377,7 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 40,
+      "prevListRank": 59,
       "prevActiveScore": 65.0
     },
     {
@@ -5405,7 +5405,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 41,
+      "prevListRank": 38,
       "prevActiveScore": 64.7
     },
     {
@@ -5433,7 +5433,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 42,
+      "prevListRank": 43,
       "prevActiveScore": 64.1
     },
     {
@@ -5461,7 +5461,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 43,
+      "prevListRank": 47,
       "prevActiveScore": 63.8
     },
     {
@@ -5491,8 +5491,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 44,
-      "prevActiveScore": 63.8
+      "prevListRank": 46,
+      "prevActiveScore": 67.5
     },
     {
       "id": "220750",
@@ -5519,7 +5519,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 45,
+      "prevListRank": 50,
       "prevActiveScore": 62.8
     },
     {
@@ -5547,7 +5547,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 46,
+      "prevListRank": 41,
       "prevActiveScore": 62.6
     },
     {
@@ -5575,7 +5575,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 47,
+      "prevListRank": 34,
       "prevActiveScore": 62.5
     },
     {
@@ -5631,7 +5631,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 49,
+      "prevListRank": null,
       "prevActiveScore": 61.5
     },
     {
@@ -5659,7 +5659,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 50,
+      "prevListRank": 51,
       "prevActiveScore": 61.4
     },
     {
@@ -5687,7 +5687,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 51,
+      "prevListRank": 64,
       "prevActiveScore": 61.1
     },
     {
@@ -5715,7 +5715,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 52,
+      "prevListRank": 54,
       "prevActiveScore": 60.7
     },
     {
@@ -5743,7 +5743,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 53,
+      "prevListRank": 56,
       "prevActiveScore": 60.7
     },
     {
@@ -5771,7 +5771,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 54,
+      "prevListRank": 57,
       "prevActiveScore": 60.4
     },
     {
@@ -5799,7 +5799,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 55,
+      "prevListRank": 60,
       "prevActiveScore": 60.4
     },
     {
@@ -5827,7 +5827,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 56,
+      "prevListRank": 42,
       "prevActiveScore": 60.3
     },
     {
@@ -5855,7 +5855,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 57,
+      "prevListRank": 44,
       "prevActiveScore": 60.0
     },
     {
@@ -5883,7 +5883,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 58,
+      "prevListRank": 62,
       "prevActiveScore": 59.9
     },
     {
@@ -5911,7 +5911,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 59,
+      "prevListRank": 53,
       "prevActiveScore": 59.9
     },
     {
@@ -5939,7 +5939,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 60,
+      "prevListRank": 49,
       "prevActiveScore": 59.6
     },
     {
@@ -5995,7 +5995,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 62,
+      "prevListRank": 79,
       "prevActiveScore": 58.7
     },
     {
@@ -6051,7 +6051,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 64,
+      "prevListRank": 58,
       "prevActiveScore": 57.9
     },
     {
@@ -6079,7 +6079,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 65,
+      "prevListRank": 66,
       "prevActiveScore": 57.8
     },
     {
@@ -6107,7 +6107,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 66,
+      "prevListRank": 81,
       "prevActiveScore": 57.5
     },
     {
@@ -6135,7 +6135,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 67,
+      "prevListRank": 65,
       "prevActiveScore": 57.4
     },
     {
@@ -6165,8 +6165,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 68,
-      "prevActiveScore": 57.3
+      "prevListRank": 83,
+      "prevActiveScore": 61.0
     },
     {
       "id": "238184",
@@ -6193,7 +6193,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 69,
+      "prevListRank": 52,
       "prevActiveScore": 57.2
     },
     {
@@ -6221,7 +6221,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 70,
+      "prevListRank": 82,
       "prevActiveScore": 57.1
     },
     {
@@ -6249,7 +6249,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 3.7,
-      "prevListRank": 71,
+      "prevListRank": 55,
       "prevActiveScore": 57.1
     },
     {
@@ -6277,7 +6277,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 72,
+      "prevListRank": 73,
       "prevActiveScore": 56.5
     },
     {
@@ -6305,7 +6305,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 73,
+      "prevListRank": 76,
       "prevActiveScore": 56.0
     },
     {
@@ -6333,7 +6333,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 74,
+      "prevListRank": 72,
       "prevActiveScore": 55.8
     },
     {
@@ -6361,7 +6361,7 @@ window.TENNIS_DATA = {
         "top10_wins": 24
       },
       "leyendaScore": 0.0,
-      "prevListRank": 75,
+      "prevListRank": 69,
       "prevActiveScore": 55.8
     },
     {
@@ -6389,7 +6389,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 76,
+      "prevListRank": 74,
       "prevActiveScore": 55.4
     },
     {
@@ -6417,7 +6417,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 77,
+      "prevListRank": 75,
       "prevActiveScore": 55.3
     },
     {
@@ -6445,7 +6445,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 78,
+      "prevListRank": 89,
       "prevActiveScore": 54.8
     },
     {
@@ -6473,7 +6473,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 79,
+      "prevListRank": 80,
       "prevActiveScore": 53.8
     },
     {
@@ -6501,7 +6501,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 80,
+      "prevListRank": 67,
       "prevActiveScore": 53.2
     },
     {
@@ -6529,7 +6529,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 81,
+      "prevListRank": 94,
       "prevActiveScore": 52.8
     },
     {
@@ -6557,7 +6557,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 82,
+      "prevListRank": 105,
       "prevActiveScore": 52.7
     },
     {
@@ -6585,7 +6585,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 83,
+      "prevListRank": 77,
       "prevActiveScore": 52.7
     },
     {
@@ -6613,7 +6613,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 84,
+      "prevListRank": 85,
       "prevActiveScore": 52.5
     },
     {
@@ -6641,8 +6641,8 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 85,
-      "prevActiveScore": 52.1
+      "prevListRank": 68,
+      "prevActiveScore": 52.4
     },
     {
       "id": "269714",
@@ -6697,7 +6697,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 87,
+      "prevListRank": null,
       "prevActiveScore": 51.9
     },
     {
@@ -6725,7 +6725,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 88,
+      "prevListRank": null,
       "prevActiveScore": 51.9
     },
     {
@@ -6753,7 +6753,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 89,
+      "prevListRank": 87,
       "prevActiveScore": 51.9
     },
     {
@@ -6781,7 +6781,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 90,
+      "prevListRank": 88,
       "prevActiveScore": 51.9
     },
     {
@@ -6809,7 +6809,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 3.7,
-      "prevListRank": 91,
+      "prevListRank": null,
       "prevActiveScore": 51.8
     },
     {
@@ -6837,7 +6837,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 92,
+      "prevListRank": 78,
       "prevActiveScore": 51.3
     },
     {
@@ -6867,8 +6867,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 93,
-      "prevActiveScore": 51.1
+      "prevListRank": 115,
+      "prevActiveScore": 66.1
     },
     {
       "id": "222601",
@@ -6895,7 +6895,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 94,
+      "prevListRank": 93,
       "prevActiveScore": 50.7
     },
     {
@@ -6923,8 +6923,8 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 95,
-      "prevActiveScore": 50.7
+      "prevListRank": 108,
+      "prevActiveScore": 50.6
     },
     {
       "id": "238075",
@@ -6951,7 +6951,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 96,
+      "prevListRank": 84,
       "prevActiveScore": 50.1
     },
     {
@@ -6981,8 +6981,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 97,
-      "prevActiveScore": 49.9
+      "prevListRank": 96,
+      "prevActiveScore": 55.9
     },
     {
       "id": "215453",
@@ -7009,7 +7009,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 98,
+      "prevListRank": 97,
       "prevActiveScore": 49.8
     },
     {
@@ -7037,7 +7037,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 99,
+      "prevListRank": 112,
       "prevActiveScore": 49.7
     },
     {
@@ -7065,7 +7065,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 100,
+      "prevListRank": null,
       "prevActiveScore": 49.3
     },
     {
@@ -7095,8 +7095,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 101,
-      "prevActiveScore": 49.3
+      "prevListRank": 104,
+      "prevActiveScore": 64.2
     },
     {
       "id": "203514",
@@ -7125,8 +7125,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 102,
-      "prevActiveScore": 49.0
+      "prevListRank": 100,
+      "prevActiveScore": 59.0
     },
     {
       "id": "247669",
@@ -7155,8 +7155,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 103,
-      "prevActiveScore": 49.0
+      "prevListRank": 101,
+      "prevActiveScore": 55.0
     },
     {
       "id": "210622",
@@ -7185,8 +7185,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 104,
-      "prevActiveScore": 48.8
+      "prevListRank": 103,
+      "prevActiveScore": 63.8
     },
     {
       "id": "215020",
@@ -7213,7 +7213,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 105,
+      "prevListRank": 102,
       "prevActiveScore": 48.5
     },
     {
@@ -7241,7 +7241,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 106,
+      "prevListRank": 90,
       "prevActiveScore": 48.2
     },
     {
@@ -7269,7 +7269,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 107,
+      "prevListRank": 106,
       "prevActiveScore": 47.2
     },
     {
@@ -7297,7 +7297,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 108,
+      "prevListRank": 107,
       "prevActiveScore": 47.1
     },
     {
@@ -7325,7 +7325,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 109,
+      "prevListRank": null,
       "prevActiveScore": 47.0
     },
     {
@@ -7355,8 +7355,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 110,
-      "prevActiveScore": 46.8
+      "prevListRank": null,
+      "prevActiveScore": 50.5
     },
     {
       "id": "243420",
@@ -7383,7 +7383,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 111,
+      "prevListRank": 99,
       "prevActiveScore": 46.7
     },
     {
@@ -7413,8 +7413,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 112,
-      "prevActiveScore": 46.5
+      "prevListRank": 114,
+      "prevActiveScore": 52.5
     },
     {
       "id": "221039",
@@ -7441,7 +7441,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 113,
+      "prevListRank": 109,
       "prevActiveScore": 45.8
     },
     {
@@ -7471,8 +7471,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 114,
-      "prevActiveScore": 45.2
+      "prevListRank": 121,
+      "prevActiveScore": 51.2
     },
     {
       "id": "263644",
@@ -7499,7 +7499,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 115,
+      "prevListRank": 113,
       "prevActiveScore": 45.1
     },
     {
@@ -7530,7 +7530,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 116,
-      "prevActiveScore": 44.4
+      "prevActiveScore": 54.4
     },
     {
       "id": "215899",
@@ -7557,7 +7557,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 117,
+      "prevListRank": 111,
       "prevActiveScore": 44.2
     },
     {
@@ -7613,7 +7613,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 119,
+      "prevListRank": 117,
       "prevActiveScore": 43.5
     },
     {
@@ -7641,7 +7641,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 120,
+      "prevListRank": 122,
       "prevActiveScore": 42.9
     },
     {
@@ -7669,7 +7669,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 121,
+      "prevListRank": 123,
       "prevActiveScore": 42.9
     },
     {
@@ -7697,8 +7697,8 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 122,
-      "prevActiveScore": 42.9
+      "prevListRank": 120,
+      "prevActiveScore": 42.8
     },
     {
       "id": "220722",
@@ -7727,8 +7727,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 123,
-      "prevActiveScore": 42.3
+      "prevListRank": 125,
+      "prevActiveScore": 46.0
     },
     {
       "id": "221406",
@@ -7757,8 +7757,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 124,
-      "prevActiveScore": 42.0
+      "prevListRank": 129,
+      "prevActiveScore": 45.7
     },
     {
       "id": "215936",
@@ -7785,7 +7785,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 125,
+      "prevListRank": 126,
       "prevActiveScore": 41.6
     },
     {
@@ -7815,8 +7815,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 126,
-      "prevActiveScore": 41.0
+      "prevListRank": 133,
+      "prevActiveScore": 56.0
     },
     {
       "id": "214593",
@@ -7873,8 +7873,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 128,
-      "prevActiveScore": 40.5
+      "prevListRank": 135,
+      "prevActiveScore": 55.5
     },
     {
       "id": "260664",
@@ -7903,8 +7903,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 129,
-      "prevActiveScore": 40.3
+      "prevListRank": null,
+      "prevActiveScore": 55.3
     },
     {
       "id": "220416",
@@ -7931,7 +7931,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 130,
+      "prevListRank": 128,
       "prevActiveScore": 39.9
     },
     {
@@ -7959,7 +7959,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 131,
+      "prevListRank": 130,
       "prevActiveScore": 39.5
     },
     {
@@ -7989,8 +7989,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 132,
-      "prevActiveScore": 38.6
+      "prevListRank": 136,
+      "prevActiveScore": 48.6
     },
     {
       "id": "220662",
@@ -8017,7 +8017,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 133,
+      "prevListRank": 138,
       "prevActiveScore": 37.6
     },
     {
@@ -8047,8 +8047,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 134,
-      "prevActiveScore": 37.4
+      "prevListRank": null,
+      "prevActiveScore": 52.4
     },
     {
       "id": "215037",
@@ -8077,8 +8077,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 135,
-      "prevActiveScore": 37.1
+      "prevListRank": 139,
+      "prevActiveScore": 47.1
     },
     {
       "id": "215571",
@@ -8107,8 +8107,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 136,
-      "prevActiveScore": 36.7
+      "prevListRank": null,
+      "prevActiveScore": 46.7
     },
     {
       "id": "220466",
@@ -8137,8 +8137,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 137,
-      "prevActiveScore": 36.4
+      "prevListRank": null,
+      "prevActiveScore": 51.4
     },
     {
       "id": "220742",
@@ -8167,8 +8167,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 45,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 138,
-      "prevActiveScore": 36.2
+      "prevListRank": 140,
+      "prevActiveScore": 51.2
     },
     {
       "id": "210886",
@@ -8195,7 +8195,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 139,
+      "prevListRank": 134,
       "prevActiveScore": 35.7
     },
     {
@@ -8223,7 +8223,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 3.7,
-      "prevListRank": 140,
+      "prevListRank": null,
       "prevActiveScore": 35.3
     },
     {
@@ -8253,8 +8253,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 44,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 141,
-      "prevActiveScore": 35.0
+      "prevListRank": 146,
+      "prevActiveScore": 50.0
     },
     {
       "id": "221236",
@@ -8284,7 +8284,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
-      "prevActiveScore": 35.0
+      "prevActiveScore": 45.0
     },
     {
       "id": "221307",
@@ -8313,8 +8313,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 143,
-      "prevActiveScore": 35.0
+      "prevListRank": 141,
+      "prevActiveScore": 45.0
     },
     {
       "id": "211814",
@@ -8341,7 +8341,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 144,
+      "prevListRank": 143,
       "prevActiveScore": 35.0
     },
     {
@@ -8371,8 +8371,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 145,
-      "prevActiveScore": 35.0
+      "prevListRank": 148,
+      "prevActiveScore": 41.0
     },
     {
       "id": "236955",
@@ -8401,8 +8401,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 146,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "223168",
@@ -8431,8 +8431,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 147,
-      "prevActiveScore": 35.0
+      "prevListRank": 144,
+      "prevActiveScore": 45.0
     },
     {
       "id": "215042",
@@ -8461,8 +8461,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 20,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 148,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "222559",
@@ -8491,8 +8491,8 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 149,
-      "prevActiveScore": 35.0
+      "prevListRank": null,
+      "prevActiveScore": 50.0
     },
     {
       "id": "214461",
@@ -8522,7 +8522,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 150,
-      "prevActiveScore": 35.0
+      "prevActiveScore": 50.0
     }
   ],
   "ATP_CHANGES": {
@@ -9082,67 +9082,7 @@ window.TENNIS_DATA = {
   "ATP_SCORE_LOG": {
     "206173": [
       [
-        "20261207",
-        100.0
-      ],
-      [
-        "20261208",
-        100.0
-      ],
-      [
-        "20261209",
-        100.0
-      ],
-      [
-        "20261210",
-        100.0
-      ],
-      [
-        "20261211",
-        100.0
-      ],
-      [
-        "20261212",
-        100.0
-      ],
-      [
-        "20261213",
-        100.0
-      ],
-      [
-        "20261214",
-        100.0
-      ],
-      [
-        "20261215",
-        100.0
-      ],
-      [
         "20261216",
-        100.0
-      ],
-      [
-        "20261217",
-        100.0
-      ],
-      [
-        "20261218",
-        100.0
-      ],
-      [
-        "20261219",
-        100.0
-      ],
-      [
-        "20261220",
-        100.0
-      ],
-      [
-        "20261221",
-        100.0
-      ],
-      [
-        "20261222",
         100.0
       ],
       [
@@ -9152,68 +9092,8 @@ window.TENNIS_DATA = {
     ],
     "207989": [
       [
-        "20261207",
-        90.9
-      ],
-      [
-        "20261208",
-        90.9
-      ],
-      [
-        "20261209",
-        90.9
-      ],
-      [
-        "20261210",
-        90.9
-      ],
-      [
-        "20261211",
-        90.9
-      ],
-      [
-        "20261212",
-        90.9
-      ],
-      [
-        "20261213",
-        90.9
-      ],
-      [
-        "20261214",
-        90.9
-      ],
-      [
-        "20261215",
-        90.9
-      ],
-      [
         "20261216",
-        90.9
-      ],
-      [
-        "20261217",
-        90.9
-      ],
-      [
-        "20261218",
-        90.9
-      ],
-      [
-        "20261219",
-        90.9
-      ],
-      [
-        "20261220",
-        90.9
-      ],
-      [
-        "20261221",
-        90.9
-      ],
-      [
-        "20261222",
-        90.9
+        96.9
       ],
       [
         "20261223",
@@ -9222,67 +9102,7 @@ window.TENNIS_DATA = {
     ],
     "100644": [
       [
-        "20261207",
-        86.9
-      ],
-      [
-        "20261208",
-        86.9
-      ],
-      [
-        "20261209",
-        86.9
-      ],
-      [
-        "20261210",
-        86.9
-      ],
-      [
-        "20261211",
-        86.9
-      ],
-      [
-        "20261212",
-        86.9
-      ],
-      [
-        "20261213",
-        86.9
-      ],
-      [
-        "20261214",
-        86.9
-      ],
-      [
-        "20261215",
-        86.9
-      ],
-      [
         "20261216",
-        86.9
-      ],
-      [
-        "20261217",
-        86.9
-      ],
-      [
-        "20261218",
-        86.9
-      ],
-      [
-        "20261219",
-        86.9
-      ],
-      [
-        "20261220",
-        86.9
-      ],
-      [
-        "20261221",
-        86.9
-      ],
-      [
-        "20261222",
         86.9
       ],
       [
@@ -9292,67 +9112,7 @@ window.TENNIS_DATA = {
     ],
     "104925": [
       [
-        "20261207",
-        86.2
-      ],
-      [
-        "20261208",
-        86.2
-      ],
-      [
-        "20261209",
-        86.2
-      ],
-      [
-        "20261210",
-        86.2
-      ],
-      [
-        "20261211",
-        86.2
-      ],
-      [
-        "20261212",
-        86.2
-      ],
-      [
-        "20261213",
-        86.2
-      ],
-      [
-        "20261214",
-        86.2
-      ],
-      [
-        "20261215",
-        86.2
-      ],
-      [
         "20261216",
-        86.2
-      ],
-      [
-        "20261217",
-        86.2
-      ],
-      [
-        "20261218",
-        86.2
-      ],
-      [
-        "20261219",
-        86.2
-      ],
-      [
-        "20261220",
-        86.2
-      ],
-      [
-        "20261221",
-        86.2
-      ],
-      [
-        "20261222",
         86.2
       ],
       [
@@ -9362,67 +9122,7 @@ window.TENNIS_DATA = {
     ],
     "209950": [
       [
-        "20261207",
-        83.5
-      ],
-      [
-        "20261208",
-        83.5
-      ],
-      [
-        "20261209",
-        83.5
-      ],
-      [
-        "20261210",
-        83.5
-      ],
-      [
-        "20261211",
-        83.5
-      ],
-      [
-        "20261212",
-        83.5
-      ],
-      [
-        "20261213",
-        83.5
-      ],
-      [
-        "20261214",
-        83.5
-      ],
-      [
-        "20261215",
-        83.5
-      ],
-      [
         "20261216",
-        83.5
-      ],
-      [
-        "20261217",
-        83.5
-      ],
-      [
-        "20261218",
-        83.5
-      ],
-      [
-        "20261219",
-        83.5
-      ],
-      [
-        "20261220",
-        83.5
-      ],
-      [
-        "20261221",
-        83.5
-      ],
-      [
-        "20261222",
         83.5
       ],
       [
@@ -9432,67 +9132,7 @@ window.TENNIS_DATA = {
     ],
     "126205": [
       [
-        "20261207",
-        79.6
-      ],
-      [
-        "20261208",
-        79.6
-      ],
-      [
-        "20261209",
-        79.6
-      ],
-      [
-        "20261210",
-        79.6
-      ],
-      [
-        "20261211",
-        79.6
-      ],
-      [
-        "20261212",
-        79.6
-      ],
-      [
-        "20261213",
-        79.6
-      ],
-      [
-        "20261214",
-        79.6
-      ],
-      [
-        "20261215",
-        79.6
-      ],
-      [
         "20261216",
-        79.6
-      ],
-      [
-        "20261217",
-        79.6
-      ],
-      [
-        "20261218",
-        79.6
-      ],
-      [
-        "20261219",
-        79.6
-      ],
-      [
-        "20261220",
-        79.6
-      ],
-      [
-        "20261221",
-        79.6
-      ],
-      [
-        "20261222",
         79.6
       ],
       [
@@ -9502,67 +9142,7 @@ window.TENNIS_DATA = {
     ],
     "134770": [
       [
-        "20261207",
-        79.5
-      ],
-      [
-        "20261208",
-        79.5
-      ],
-      [
-        "20261209",
-        79.5
-      ],
-      [
-        "20261210",
-        79.5
-      ],
-      [
-        "20261211",
-        79.5
-      ],
-      [
-        "20261212",
-        79.5
-      ],
-      [
-        "20261213",
-        79.5
-      ],
-      [
-        "20261214",
-        79.5
-      ],
-      [
-        "20261215",
-        79.5
-      ],
-      [
         "20261216",
-        79.5
-      ],
-      [
-        "20261217",
-        79.5
-      ],
-      [
-        "20261218",
-        79.5
-      ],
-      [
-        "20261219",
-        79.5
-      ],
-      [
-        "20261220",
-        79.5
-      ],
-      [
-        "20261221",
-        79.5
-      ],
-      [
-        "20261222",
         79.5
       ],
       [
@@ -9572,67 +9152,7 @@ window.TENNIS_DATA = {
     ],
     "212588": [
       [
-        "20261207",
-        78.2
-      ],
-      [
-        "20261208",
-        78.2
-      ],
-      [
-        "20261209",
-        78.2
-      ],
-      [
-        "20261210",
-        78.2
-      ],
-      [
-        "20261211",
-        78.2
-      ],
-      [
-        "20261212",
-        78.2
-      ],
-      [
-        "20261213",
-        78.2
-      ],
-      [
-        "20261214",
-        78.2
-      ],
-      [
-        "20261215",
-        78.2
-      ],
-      [
         "20261216",
-        78.2
-      ],
-      [
-        "20261217",
-        78.2
-      ],
-      [
-        "20261218",
-        78.2
-      ],
-      [
-        "20261219",
-        78.2
-      ],
-      [
-        "20261220",
-        78.2
-      ],
-      [
-        "20261221",
-        78.2
-      ],
-      [
-        "20261222",
         78.2
       ],
       [
@@ -9642,67 +9162,7 @@ window.TENNIS_DATA = {
     ],
     "106421": [
       [
-        "20261207",
-        77.9
-      ],
-      [
-        "20261208",
-        77.9
-      ],
-      [
-        "20261209",
-        77.9
-      ],
-      [
-        "20261210",
-        77.9
-      ],
-      [
-        "20261211",
-        77.9
-      ],
-      [
-        "20261212",
-        77.9
-      ],
-      [
-        "20261213",
-        77.9
-      ],
-      [
-        "20261214",
-        77.9
-      ],
-      [
-        "20261215",
-        77.9
-      ],
-      [
         "20261216",
-        77.9
-      ],
-      [
-        "20261217",
-        77.9
-      ],
-      [
-        "20261218",
-        77.9
-      ],
-      [
-        "20261219",
-        77.9
-      ],
-      [
-        "20261220",
-        77.9
-      ],
-      [
-        "20261221",
-        77.9
-      ],
-      [
-        "20261222",
         77.9
       ],
       [
@@ -9712,67 +9172,7 @@ window.TENNIS_DATA = {
     ],
     "207518": [
       [
-        "20261207",
-        76.8
-      ],
-      [
-        "20261208",
-        76.8
-      ],
-      [
-        "20261209",
-        76.8
-      ],
-      [
-        "20261210",
-        76.8
-      ],
-      [
-        "20261211",
-        76.8
-      ],
-      [
-        "20261212",
-        76.8
-      ],
-      [
-        "20261213",
-        76.8
-      ],
-      [
-        "20261214",
-        76.8
-      ],
-      [
-        "20261215",
-        76.8
-      ],
-      [
         "20261216",
-        76.8
-      ],
-      [
-        "20261217",
-        76.8
-      ],
-      [
-        "20261218",
-        76.8
-      ],
-      [
-        "20261219",
-        76.8
-      ],
-      [
-        "20261220",
-        76.8
-      ],
-      [
-        "20261221",
-        76.8
-      ],
-      [
-        "20261222",
         76.8
       ],
       [
@@ -9782,67 +9182,7 @@ window.TENNIS_DATA = {
     ],
     "210097": [
       [
-        "20261207",
-        75.2
-      ],
-      [
-        "20261208",
-        75.2
-      ],
-      [
-        "20261209",
-        75.2
-      ],
-      [
-        "20261210",
-        75.2
-      ],
-      [
-        "20261211",
-        75.2
-      ],
-      [
-        "20261212",
-        75.2
-      ],
-      [
-        "20261213",
-        75.2
-      ],
-      [
-        "20261214",
-        75.2
-      ],
-      [
-        "20261215",
-        75.2
-      ],
-      [
         "20261216",
-        75.2
-      ],
-      [
-        "20261217",
-        75.2
-      ],
-      [
-        "20261218",
-        75.2
-      ],
-      [
-        "20261219",
-        75.2
-      ],
-      [
-        "20261220",
-        75.2
-      ],
-      [
-        "20261221",
-        75.2
-      ],
-      [
-        "20261222",
         75.2
       ],
       [
@@ -9852,67 +9192,7 @@ window.TENNIS_DATA = {
     ],
     "200282": [
       [
-        "20261207",
-        75.0
-      ],
-      [
-        "20261208",
-        75.0
-      ],
-      [
-        "20261209",
-        75.0
-      ],
-      [
-        "20261210",
-        75.0
-      ],
-      [
-        "20261211",
-        75.0
-      ],
-      [
-        "20261212",
-        75.0
-      ],
-      [
-        "20261213",
-        75.0
-      ],
-      [
-        "20261214",
-        75.0
-      ],
-      [
-        "20261215",
-        75.0
-      ],
-      [
         "20261216",
-        75.0
-      ],
-      [
-        "20261217",
-        75.0
-      ],
-      [
-        "20261218",
-        75.0
-      ],
-      [
-        "20261219",
-        75.0
-      ],
-      [
-        "20261220",
-        75.0
-      ],
-      [
-        "20261221",
-        75.0
-      ],
-      [
-        "20261222",
         75.0
       ],
       [
@@ -9922,67 +9202,7 @@ window.TENNIS_DATA = {
     ],
     "200000": [
       [
-        "20261207",
-        74.9
-      ],
-      [
-        "20261208",
-        74.9
-      ],
-      [
-        "20261209",
-        74.9
-      ],
-      [
-        "20261210",
-        74.9
-      ],
-      [
-        "20261211",
-        74.9
-      ],
-      [
-        "20261212",
-        74.9
-      ],
-      [
-        "20261213",
-        74.9
-      ],
-      [
-        "20261214",
-        74.9
-      ],
-      [
-        "20261215",
-        74.9
-      ],
-      [
         "20261216",
-        74.9
-      ],
-      [
-        "20261217",
-        74.9
-      ],
-      [
-        "20261218",
-        74.9
-      ],
-      [
-        "20261219",
-        74.9
-      ],
-      [
-        "20261220",
-        74.9
-      ],
-      [
-        "20261221",
-        74.9
-      ],
-      [
-        "20261222",
         74.9
       ],
       [
@@ -9992,67 +9212,7 @@ window.TENNIS_DATA = {
     ],
     "208103": [
       [
-        "20261207",
-        74.7
-      ],
-      [
-        "20261208",
-        74.7
-      ],
-      [
-        "20261209",
-        74.7
-      ],
-      [
-        "20261210",
-        74.7
-      ],
-      [
-        "20261211",
-        74.7
-      ],
-      [
-        "20261212",
-        74.7
-      ],
-      [
-        "20261213",
-        74.7
-      ],
-      [
-        "20261214",
-        74.7
-      ],
-      [
-        "20261215",
-        74.7
-      ],
-      [
         "20261216",
-        74.7
-      ],
-      [
-        "20261217",
-        74.7
-      ],
-      [
-        "20261218",
-        74.7
-      ],
-      [
-        "20261219",
-        74.7
-      ],
-      [
-        "20261220",
-        74.7
-      ],
-      [
-        "20261221",
-        74.7
-      ],
-      [
-        "20261222",
         74.7
       ],
       [
@@ -10062,67 +9222,7 @@ window.TENNIS_DATA = {
     ],
     "207925": [
       [
-        "20261207",
-        74.4
-      ],
-      [
-        "20261208",
-        74.4
-      ],
-      [
-        "20261209",
-        74.4
-      ],
-      [
-        "20261210",
-        74.4
-      ],
-      [
-        "20261211",
-        74.4
-      ],
-      [
-        "20261212",
-        74.4
-      ],
-      [
-        "20261213",
-        74.4
-      ],
-      [
-        "20261214",
-        74.4
-      ],
-      [
-        "20261215",
-        74.4
-      ],
-      [
         "20261216",
-        74.4
-      ],
-      [
-        "20261217",
-        74.4
-      ],
-      [
-        "20261218",
-        74.4
-      ],
-      [
-        "20261219",
-        74.4
-      ],
-      [
-        "20261220",
-        74.4
-      ],
-      [
-        "20261221",
-        74.4
-      ],
-      [
-        "20261222",
         74.4
       ],
       [
@@ -10132,67 +9232,7 @@ window.TENNIS_DATA = {
     ],
     "126203": [
       [
-        "20261207",
-        74.3
-      ],
-      [
-        "20261208",
-        74.3
-      ],
-      [
-        "20261209",
-        74.3
-      ],
-      [
-        "20261210",
-        74.3
-      ],
-      [
-        "20261211",
-        74.3
-      ],
-      [
-        "20261212",
-        74.3
-      ],
-      [
-        "20261213",
-        74.3
-      ],
-      [
-        "20261214",
-        74.3
-      ],
-      [
-        "20261215",
-        74.3
-      ],
-      [
         "20261216",
-        74.3
-      ],
-      [
-        "20261217",
-        74.3
-      ],
-      [
-        "20261218",
-        74.3
-      ],
-      [
-        "20261219",
-        74.3
-      ],
-      [
-        "20261220",
-        74.3
-      ],
-      [
-        "20261221",
-        74.3
-      ],
-      [
-        "20261222",
         74.3
       ],
       [
@@ -10202,67 +9242,7 @@ window.TENNIS_DATA = {
     ],
     "126207": [
       [
-        "20261207",
-        74.2
-      ],
-      [
-        "20261208",
-        74.2
-      ],
-      [
-        "20261209",
-        74.2
-      ],
-      [
-        "20261210",
-        74.2
-      ],
-      [
-        "20261211",
-        74.2
-      ],
-      [
-        "20261212",
-        74.2
-      ],
-      [
-        "20261213",
-        74.2
-      ],
-      [
-        "20261214",
-        74.2
-      ],
-      [
-        "20261215",
-        74.2
-      ],
-      [
         "20261216",
-        74.2
-      ],
-      [
-        "20261217",
-        74.2
-      ],
-      [
-        "20261218",
-        74.2
-      ],
-      [
-        "20261219",
-        74.2
-      ],
-      [
-        "20261220",
-        74.2
-      ],
-      [
-        "20261221",
-        74.2
-      ],
-      [
-        "20261222",
         74.2
       ],
       [
@@ -10272,67 +9252,7 @@ window.TENNIS_DATA = {
     ],
     "122330": [
       [
-        "20261207",
-        72.9
-      ],
-      [
-        "20261208",
-        72.9
-      ],
-      [
-        "20261209",
-        72.9
-      ],
-      [
-        "20261210",
-        72.9
-      ],
-      [
-        "20261211",
-        72.9
-      ],
-      [
-        "20261212",
-        72.9
-      ],
-      [
-        "20261213",
-        72.9
-      ],
-      [
-        "20261214",
-        72.9
-      ],
-      [
-        "20261215",
-        72.9
-      ],
-      [
         "20261216",
-        72.9
-      ],
-      [
-        "20261217",
-        72.9
-      ],
-      [
-        "20261218",
-        72.9
-      ],
-      [
-        "20261219",
-        72.9
-      ],
-      [
-        "20261220",
-        72.9
-      ],
-      [
-        "20261221",
-        72.9
-      ],
-      [
-        "20261222",
         72.9
       ],
       [
@@ -10342,67 +9262,7 @@ window.TENNIS_DATA = {
     ],
     "210530": [
       [
-        "20261207",
-        72.8
-      ],
-      [
-        "20261208",
-        72.8
-      ],
-      [
-        "20261209",
-        72.8
-      ],
-      [
-        "20261210",
-        72.8
-      ],
-      [
-        "20261211",
-        72.8
-      ],
-      [
-        "20261212",
-        72.8
-      ],
-      [
-        "20261213",
-        72.8
-      ],
-      [
-        "20261214",
-        72.8
-      ],
-      [
-        "20261215",
-        72.8
-      ],
-      [
         "20261216",
-        72.8
-      ],
-      [
-        "20261217",
-        72.8
-      ],
-      [
-        "20261218",
-        72.8
-      ],
-      [
-        "20261219",
-        72.8
-      ],
-      [
-        "20261220",
-        72.8
-      ],
-      [
-        "20261221",
-        72.8
-      ],
-      [
-        "20261222",
         72.8
       ],
       [
@@ -10412,67 +9272,7 @@ window.TENNIS_DATA = {
     ],
     "126094": [
       [
-        "20261207",
-        72.7
-      ],
-      [
-        "20261208",
-        72.7
-      ],
-      [
-        "20261209",
-        72.7
-      ],
-      [
-        "20261210",
-        72.7
-      ],
-      [
-        "20261211",
-        72.7
-      ],
-      [
-        "20261212",
-        72.7
-      ],
-      [
-        "20261213",
-        72.7
-      ],
-      [
-        "20261214",
-        72.7
-      ],
-      [
-        "20261215",
-        72.7
-      ],
-      [
         "20261216",
-        72.7
-      ],
-      [
-        "20261217",
-        72.7
-      ],
-      [
-        "20261218",
-        72.7
-      ],
-      [
-        "20261219",
-        72.7
-      ],
-      [
-        "20261220",
-        72.7
-      ],
-      [
-        "20261221",
-        72.7
-      ],
-      [
-        "20261222",
         72.7
       ],
       [
@@ -10482,67 +9282,7 @@ window.TENNIS_DATA = {
     ],
     "202103": [
       [
-        "20261207",
-        72.6
-      ],
-      [
-        "20261208",
-        72.6
-      ],
-      [
-        "20261209",
-        72.6
-      ],
-      [
-        "20261210",
-        72.6
-      ],
-      [
-        "20261211",
-        72.6
-      ],
-      [
-        "20261212",
-        72.6
-      ],
-      [
-        "20261213",
-        72.6
-      ],
-      [
-        "20261214",
-        72.6
-      ],
-      [
-        "20261215",
-        72.6
-      ],
-      [
         "20261216",
-        72.6
-      ],
-      [
-        "20261217",
-        72.6
-      ],
-      [
-        "20261218",
-        72.6
-      ],
-      [
-        "20261219",
-        72.6
-      ],
-      [
-        "20261220",
-        72.6
-      ],
-      [
-        "20261221",
-        72.6
-      ],
-      [
-        "20261222",
         72.6
       ],
       [
@@ -10552,67 +9292,7 @@ window.TENNIS_DATA = {
     ],
     "200473": [
       [
-        "20261207",
-        72.5
-      ],
-      [
-        "20261208",
-        72.5
-      ],
-      [
-        "20261209",
-        72.5
-      ],
-      [
-        "20261210",
-        72.5
-      ],
-      [
-        "20261211",
-        72.5
-      ],
-      [
-        "20261212",
-        72.5
-      ],
-      [
-        "20261213",
-        72.5
-      ],
-      [
-        "20261214",
-        72.5
-      ],
-      [
-        "20261215",
-        72.5
-      ],
-      [
         "20261216",
-        72.5
-      ],
-      [
-        "20261217",
-        72.5
-      ],
-      [
-        "20261218",
-        72.5
-      ],
-      [
-        "20261219",
-        72.5
-      ],
-      [
-        "20261220",
-        72.5
-      ],
-      [
-        "20261221",
-        72.5
-      ],
-      [
-        "20261222",
         72.5
       ],
       [
@@ -10622,67 +9302,7 @@ window.TENNIS_DATA = {
     ],
     "200221": [
       [
-        "20261207",
-        71.8
-      ],
-      [
-        "20261208",
-        71.8
-      ],
-      [
-        "20261209",
-        71.8
-      ],
-      [
-        "20261210",
-        71.8
-      ],
-      [
-        "20261211",
-        71.8
-      ],
-      [
-        "20261212",
-        71.8
-      ],
-      [
-        "20261213",
-        71.8
-      ],
-      [
-        "20261214",
-        71.8
-      ],
-      [
-        "20261215",
-        71.8
-      ],
-      [
         "20261216",
-        71.8
-      ],
-      [
-        "20261217",
-        71.8
-      ],
-      [
-        "20261218",
-        71.8
-      ],
-      [
-        "20261219",
-        71.8
-      ],
-      [
-        "20261220",
-        71.8
-      ],
-      [
-        "20261221",
-        71.8
-      ],
-      [
-        "20261222",
         71.8
       ],
       [
@@ -10692,67 +9312,7 @@ window.TENNIS_DATA = {
     ],
     "210696": [
       [
-        "20261207",
-        71.5
-      ],
-      [
-        "20261208",
-        71.5
-      ],
-      [
-        "20261209",
-        71.5
-      ],
-      [
-        "20261210",
-        71.5
-      ],
-      [
-        "20261211",
-        71.5
-      ],
-      [
-        "20261212",
-        71.5
-      ],
-      [
-        "20261213",
-        71.5
-      ],
-      [
-        "20261214",
-        71.5
-      ],
-      [
-        "20261215",
-        71.5
-      ],
-      [
         "20261216",
-        71.5
-      ],
-      [
-        "20261217",
-        71.5
-      ],
-      [
-        "20261218",
-        71.5
-      ],
-      [
-        "20261219",
-        71.5
-      ],
-      [
-        "20261220",
-        71.5
-      ],
-      [
-        "20261221",
-        71.5
-      ],
-      [
-        "20261222",
         71.5
       ],
       [
@@ -10762,67 +9322,7 @@ window.TENNIS_DATA = {
     ],
     "211663": [
       [
-        "20261207",
-        69.7
-      ],
-      [
-        "20261208",
-        69.7
-      ],
-      [
-        "20261209",
-        69.7
-      ],
-      [
-        "20261210",
-        69.7
-      ],
-      [
-        "20261211",
-        69.7
-      ],
-      [
-        "20261212",
-        69.7
-      ],
-      [
-        "20261213",
-        69.7
-      ],
-      [
-        "20261214",
-        69.7
-      ],
-      [
-        "20261215",
-        69.7
-      ],
-      [
         "20261216",
-        69.7
-      ],
-      [
-        "20261217",
-        69.7
-      ],
-      [
-        "20261218",
-        69.7
-      ],
-      [
-        "20261219",
-        69.7
-      ],
-      [
-        "20261220",
-        69.7
-      ],
-      [
-        "20261221",
-        69.7
-      ],
-      [
-        "20261222",
         69.7
       ],
       [
@@ -10832,67 +9332,7 @@ window.TENNIS_DATA = {
     ],
     "111575": [
       [
-        "20261207",
-        68.2
-      ],
-      [
-        "20261208",
-        68.2
-      ],
-      [
-        "20261209",
-        68.2
-      ],
-      [
-        "20261210",
-        68.2
-      ],
-      [
-        "20261211",
-        68.2
-      ],
-      [
-        "20261212",
-        68.2
-      ],
-      [
-        "20261213",
-        68.2
-      ],
-      [
-        "20261214",
-        68.2
-      ],
-      [
-        "20261215",
-        68.2
-      ],
-      [
         "20261216",
-        68.2
-      ],
-      [
-        "20261217",
-        68.2
-      ],
-      [
-        "20261218",
-        68.2
-      ],
-      [
-        "20261219",
-        68.2
-      ],
-      [
-        "20261220",
-        68.2
-      ],
-      [
-        "20261221",
-        68.2
-      ],
-      [
-        "20261222",
         68.2
       ],
       [
@@ -10902,67 +9342,7 @@ window.TENNIS_DATA = {
     ],
     "206909": [
       [
-        "20261207",
-        67.1
-      ],
-      [
-        "20261208",
-        67.1
-      ],
-      [
-        "20261209",
-        67.1
-      ],
-      [
-        "20261210",
-        67.1
-      ],
-      [
-        "20261211",
-        67.1
-      ],
-      [
-        "20261212",
-        67.1
-      ],
-      [
-        "20261213",
-        67.1
-      ],
-      [
-        "20261214",
-        67.1
-      ],
-      [
-        "20261215",
-        67.1
-      ],
-      [
         "20261216",
-        67.1
-      ],
-      [
-        "20261217",
-        67.1
-      ],
-      [
-        "20261218",
-        67.1
-      ],
-      [
-        "20261219",
-        67.1
-      ],
-      [
-        "20261220",
-        67.1
-      ],
-      [
-        "20261221",
-        67.1
-      ],
-      [
-        "20261222",
         67.1
       ],
       [
@@ -10972,67 +9352,7 @@ window.TENNIS_DATA = {
     ],
     "209860": [
       [
-        "20261207",
-        66.7
-      ],
-      [
-        "20261208",
-        66.7
-      ],
-      [
-        "20261209",
-        66.7
-      ],
-      [
-        "20261210",
-        66.7
-      ],
-      [
-        "20261211",
-        66.7
-      ],
-      [
-        "20261212",
-        66.7
-      ],
-      [
-        "20261213",
-        66.7
-      ],
-      [
-        "20261214",
-        66.7
-      ],
-      [
-        "20261215",
-        66.7
-      ],
-      [
         "20261216",
-        66.7
-      ],
-      [
-        "20261217",
-        66.7
-      ],
-      [
-        "20261218",
-        66.7
-      ],
-      [
-        "20261219",
-        66.7
-      ],
-      [
-        "20261220",
-        66.7
-      ],
-      [
-        "20261221",
-        66.7
-      ],
-      [
-        "20261222",
         66.7
       ],
       [
@@ -11042,67 +9362,7 @@ window.TENNIS_DATA = {
     ],
     "126610": [
       [
-        "20261207",
-        65.5
-      ],
-      [
-        "20261208",
-        65.5
-      ],
-      [
-        "20261209",
-        65.5
-      ],
-      [
-        "20261210",
-        65.5
-      ],
-      [
-        "20261211",
-        65.5
-      ],
-      [
-        "20261212",
-        65.5
-      ],
-      [
-        "20261213",
-        65.5
-      ],
-      [
-        "20261214",
-        65.5
-      ],
-      [
-        "20261215",
-        65.5
-      ],
-      [
         "20261216",
-        65.5
-      ],
-      [
-        "20261217",
-        65.5
-      ],
-      [
-        "20261218",
-        65.5
-      ],
-      [
-        "20261219",
-        65.5
-      ],
-      [
-        "20261220",
-        65.5
-      ],
-      [
-        "20261221",
-        65.5
-      ],
-      [
-        "20261222",
         65.5
       ],
       [
@@ -11112,67 +9372,7 @@ window.TENNIS_DATA = {
     ],
     "128034": [
       [
-        "20261207",
-        65.4
-      ],
-      [
-        "20261208",
-        65.4
-      ],
-      [
-        "20261209",
-        65.4
-      ],
-      [
-        "20261210",
-        65.4
-      ],
-      [
-        "20261211",
-        65.4
-      ],
-      [
-        "20261212",
-        65.4
-      ],
-      [
-        "20261213",
-        65.4
-      ],
-      [
-        "20261214",
-        65.4
-      ],
-      [
-        "20261215",
-        65.4
-      ],
-      [
         "20261216",
-        65.4
-      ],
-      [
-        "20261217",
-        65.4
-      ],
-      [
-        "20261218",
-        65.4
-      ],
-      [
-        "20261219",
-        65.4
-      ],
-      [
-        "20261220",
-        65.4
-      ],
-      [
-        "20261221",
-        65.4
-      ],
-      [
-        "20261222",
         65.4
       ],
       [
@@ -11182,67 +9382,7 @@ window.TENNIS_DATA = {
     ],
     "210506": [
       [
-        "20261207",
-        65.0
-      ],
-      [
-        "20261208",
-        65.0
-      ],
-      [
-        "20261209",
-        65.0
-      ],
-      [
-        "20261210",
-        65.0
-      ],
-      [
-        "20261211",
-        65.0
-      ],
-      [
-        "20261212",
-        65.0
-      ],
-      [
-        "20261213",
-        65.0
-      ],
-      [
-        "20261214",
-        65.0
-      ],
-      [
-        "20261215",
-        65.0
-      ],
-      [
         "20261216",
-        65.0
-      ],
-      [
-        "20261217",
-        65.0
-      ],
-      [
-        "20261218",
-        65.0
-      ],
-      [
-        "20261219",
-        65.0
-      ],
-      [
-        "20261220",
-        65.0
-      ],
-      [
-        "20261221",
-        65.0
-      ],
-      [
-        "20261222",
         65.0
       ],
       [
@@ -11252,67 +9392,7 @@ window.TENNIS_DATA = {
     ],
     "126774": [
       [
-        "20261207",
-        64.9
-      ],
-      [
-        "20261208",
-        64.9
-      ],
-      [
-        "20261209",
-        64.9
-      ],
-      [
-        "20261210",
-        64.9
-      ],
-      [
-        "20261211",
-        64.9
-      ],
-      [
-        "20261212",
-        64.9
-      ],
-      [
-        "20261213",
-        64.9
-      ],
-      [
-        "20261214",
-        64.9
-      ],
-      [
-        "20261215",
-        64.9
-      ],
-      [
         "20261216",
-        64.9
-      ],
-      [
-        "20261217",
-        64.9
-      ],
-      [
-        "20261218",
-        64.9
-      ],
-      [
-        "20261219",
-        64.9
-      ],
-      [
-        "20261220",
-        64.9
-      ],
-      [
-        "20261221",
-        64.9
-      ],
-      [
-        "20261222",
         64.9
       ],
       [
@@ -11322,67 +9402,7 @@ window.TENNIS_DATA = {
     ],
     "209414": [
       [
-        "20261207",
-        64.6
-      ],
-      [
-        "20261208",
-        64.6
-      ],
-      [
-        "20261209",
-        64.6
-      ],
-      [
-        "20261210",
-        64.6
-      ],
-      [
-        "20261211",
-        64.6
-      ],
-      [
-        "20261212",
-        64.6
-      ],
-      [
-        "20261213",
-        64.6
-      ],
-      [
-        "20261214",
-        64.6
-      ],
-      [
-        "20261215",
-        64.6
-      ],
-      [
         "20261216",
-        64.6
-      ],
-      [
-        "20261217",
-        64.6
-      ],
-      [
-        "20261218",
-        64.6
-      ],
-      [
-        "20261219",
-        64.6
-      ],
-      [
-        "20261220",
-        64.6
-      ],
-      [
-        "20261221",
-        64.6
-      ],
-      [
-        "20261222",
         64.6
       ],
       [
@@ -11392,67 +9412,7 @@ window.TENNIS_DATA = {
     ],
     "202058": [
       [
-        "20261207",
-        64.6
-      ],
-      [
-        "20261208",
-        64.6
-      ],
-      [
-        "20261209",
-        64.6
-      ],
-      [
-        "20261210",
-        64.6
-      ],
-      [
-        "20261211",
-        64.6
-      ],
-      [
-        "20261212",
-        64.6
-      ],
-      [
-        "20261213",
-        64.6
-      ],
-      [
-        "20261214",
-        64.6
-      ],
-      [
-        "20261215",
-        64.6
-      ],
-      [
         "20261216",
-        64.6
-      ],
-      [
-        "20261217",
-        64.6
-      ],
-      [
-        "20261218",
-        64.6
-      ],
-      [
-        "20261219",
-        64.6
-      ],
-      [
-        "20261220",
-        64.6
-      ],
-      [
-        "20261221",
-        64.6
-      ],
-      [
-        "20261222",
         64.6
       ],
       [
@@ -11462,67 +9422,7 @@ window.TENNIS_DATA = {
     ],
     "126214": [
       [
-        "20261207",
-        64.4
-      ],
-      [
-        "20261208",
-        64.4
-      ],
-      [
-        "20261209",
-        64.4
-      ],
-      [
-        "20261210",
-        64.4
-      ],
-      [
-        "20261211",
-        64.4
-      ],
-      [
-        "20261212",
-        64.4
-      ],
-      [
-        "20261213",
-        64.4
-      ],
-      [
-        "20261214",
-        64.4
-      ],
-      [
-        "20261215",
-        64.4
-      ],
-      [
         "20261216",
-        64.4
-      ],
-      [
-        "20261217",
-        64.4
-      ],
-      [
-        "20261218",
-        64.4
-      ],
-      [
-        "20261219",
-        64.4
-      ],
-      [
-        "20261220",
-        64.4
-      ],
-      [
-        "20261221",
-        64.4
-      ],
-      [
-        "20261222",
         64.4
       ],
       [
@@ -11532,67 +9432,7 @@ window.TENNIS_DATA = {
     ],
     "207830": [
       [
-        "20261207",
-        64.3
-      ],
-      [
-        "20261208",
-        64.3
-      ],
-      [
-        "20261209",
-        64.3
-      ],
-      [
-        "20261210",
-        64.3
-      ],
-      [
-        "20261211",
-        64.3
-      ],
-      [
-        "20261212",
-        64.3
-      ],
-      [
-        "20261213",
-        64.3
-      ],
-      [
-        "20261214",
-        64.3
-      ],
-      [
-        "20261215",
-        64.3
-      ],
-      [
         "20261216",
-        64.3
-      ],
-      [
-        "20261217",
-        64.3
-      ],
-      [
-        "20261218",
-        64.3
-      ],
-      [
-        "20261219",
-        64.3
-      ],
-      [
-        "20261220",
-        64.3
-      ],
-      [
-        "20261221",
-        64.3
-      ],
-      [
-        "20261222",
         64.3
       ],
       [
@@ -11602,68 +9442,8 @@ window.TENNIS_DATA = {
     ],
     "144684": [
       [
-        "20261207",
-        63.9
-      ],
-      [
-        "20261208",
-        63.9
-      ],
-      [
-        "20261209",
-        63.9
-      ],
-      [
-        "20261210",
-        63.9
-      ],
-      [
-        "20261211",
-        63.9
-      ],
-      [
-        "20261212",
-        63.9
-      ],
-      [
-        "20261213",
-        63.9
-      ],
-      [
-        "20261214",
-        63.9
-      ],
-      [
-        "20261215",
-        63.9
-      ],
-      [
         "20261216",
-        63.9
-      ],
-      [
-        "20261217",
-        63.9
-      ],
-      [
-        "20261218",
-        63.9
-      ],
-      [
-        "20261219",
-        63.9
-      ],
-      [
-        "20261220",
-        63.9
-      ],
-      [
-        "20261221",
-        63.9
-      ],
-      [
-        "20261222",
-        63.9
+        69.9
       ],
       [
         "20261223",
@@ -11672,67 +9452,7 @@ window.TENNIS_DATA = {
     ],
     "209260": [
       [
-        "20261207",
-        63.8
-      ],
-      [
-        "20261208",
-        63.8
-      ],
-      [
-        "20261209",
-        63.8
-      ],
-      [
-        "20261210",
-        63.8
-      ],
-      [
-        "20261211",
-        63.8
-      ],
-      [
-        "20261212",
-        63.8
-      ],
-      [
-        "20261213",
-        63.8
-      ],
-      [
-        "20261214",
-        63.8
-      ],
-      [
-        "20261215",
-        63.8
-      ],
-      [
         "20261216",
-        63.8
-      ],
-      [
-        "20261217",
-        63.8
-      ],
-      [
-        "20261218",
-        63.8
-      ],
-      [
-        "20261219",
-        63.8
-      ],
-      [
-        "20261220",
-        63.8
-      ],
-      [
-        "20261221",
-        63.8
-      ],
-      [
-        "20261222",
         63.8
       ],
       [
@@ -11742,67 +9462,7 @@ window.TENNIS_DATA = {
     ],
     "200005": [
       [
-        "20261207",
-        63.5
-      ],
-      [
-        "20261208",
-        63.5
-      ],
-      [
-        "20261209",
-        63.5
-      ],
-      [
-        "20261210",
-        63.5
-      ],
-      [
-        "20261211",
-        63.5
-      ],
-      [
-        "20261212",
-        63.5
-      ],
-      [
-        "20261213",
-        63.5
-      ],
-      [
-        "20261214",
-        63.5
-      ],
-      [
-        "20261215",
-        63.5
-      ],
-      [
         "20261216",
-        63.5
-      ],
-      [
-        "20261217",
-        63.5
-      ],
-      [
-        "20261218",
-        63.5
-      ],
-      [
-        "20261219",
-        63.5
-      ],
-      [
-        "20261220",
-        63.5
-      ],
-      [
-        "20261221",
-        63.5
-      ],
-      [
-        "20261222",
         63.5
       ],
       [
@@ -11812,67 +9472,7 @@ window.TENNIS_DATA = {
     ],
     "144869": [
       [
-        "20261207",
-        63.1
-      ],
-      [
-        "20261208",
-        63.1
-      ],
-      [
-        "20261209",
-        63.1
-      ],
-      [
-        "20261210",
-        63.1
-      ],
-      [
-        "20261211",
-        63.1
-      ],
-      [
-        "20261212",
-        63.1
-      ],
-      [
-        "20261213",
-        63.1
-      ],
-      [
-        "20261214",
-        63.1
-      ],
-      [
-        "20261215",
-        63.1
-      ],
-      [
         "20261216",
-        63.1
-      ],
-      [
-        "20261217",
-        63.1
-      ],
-      [
-        "20261218",
-        63.1
-      ],
-      [
-        "20261219",
-        63.1
-      ],
-      [
-        "20261220",
-        63.1
-      ],
-      [
-        "20261221",
-        63.1
-      ],
-      [
-        "20261222",
         63.1
       ],
       [
@@ -11882,67 +9482,7 @@ window.TENNIS_DATA = {
     ],
     "134868": [
       [
-        "20261207",
-        62.8
-      ],
-      [
-        "20261208",
-        62.8
-      ],
-      [
-        "20261209",
-        62.8
-      ],
-      [
-        "20261210",
-        62.8
-      ],
-      [
-        "20261211",
-        62.8
-      ],
-      [
-        "20261212",
-        62.8
-      ],
-      [
-        "20261213",
-        62.8
-      ],
-      [
-        "20261214",
-        62.8
-      ],
-      [
-        "20261215",
-        62.8
-      ],
-      [
         "20261216",
-        62.8
-      ],
-      [
-        "20261217",
-        62.8
-      ],
-      [
-        "20261218",
-        62.8
-      ],
-      [
-        "20261219",
-        62.8
-      ],
-      [
-        "20261220",
-        62.8
-      ],
-      [
-        "20261221",
-        62.8
-      ],
-      [
-        "20261222",
         62.8
       ],
       [
@@ -11952,67 +9492,7 @@ window.TENNIS_DATA = {
     ],
     "208286": [
       [
-        "20261207",
-        62.7
-      ],
-      [
-        "20261208",
-        62.7
-      ],
-      [
-        "20261209",
-        62.7
-      ],
-      [
-        "20261210",
-        62.7
-      ],
-      [
-        "20261211",
-        62.7
-      ],
-      [
-        "20261212",
-        62.7
-      ],
-      [
-        "20261213",
-        62.7
-      ],
-      [
-        "20261214",
-        62.7
-      ],
-      [
-        "20261215",
-        62.7
-      ],
-      [
         "20261216",
-        62.7
-      ],
-      [
-        "20261217",
-        62.7
-      ],
-      [
-        "20261218",
-        62.7
-      ],
-      [
-        "20261219",
-        62.7
-      ],
-      [
-        "20261220",
-        62.7
-      ],
-      [
-        "20261221",
-        62.7
-      ],
-      [
-        "20261222",
         62.7
       ],
       [
@@ -12022,67 +9502,7 @@ window.TENNIS_DATA = {
     ],
     "111815": [
       [
-        "20261207",
-        62.6
-      ],
-      [
-        "20261208",
-        62.6
-      ],
-      [
-        "20261209",
-        62.6
-      ],
-      [
-        "20261210",
-        62.6
-      ],
-      [
-        "20261211",
-        62.6
-      ],
-      [
-        "20261212",
-        62.6
-      ],
-      [
-        "20261213",
-        62.6
-      ],
-      [
-        "20261214",
-        62.6
-      ],
-      [
-        "20261215",
-        62.6
-      ],
-      [
         "20261216",
-        62.6
-      ],
-      [
-        "20261217",
-        62.6
-      ],
-      [
-        "20261218",
-        62.6
-      ],
-      [
-        "20261219",
-        62.6
-      ],
-      [
-        "20261220",
-        62.6
-      ],
-      [
-        "20261221",
-        62.6
-      ],
-      [
-        "20261222",
         62.6
       ],
       [
@@ -12092,67 +9512,7 @@ window.TENNIS_DATA = {
     ],
     "122298": [
       [
-        "20261207",
-        61.6
-      ],
-      [
-        "20261208",
-        61.6
-      ],
-      [
-        "20261209",
-        61.6
-      ],
-      [
-        "20261210",
-        61.6
-      ],
-      [
-        "20261211",
-        61.6
-      ],
-      [
-        "20261212",
-        61.6
-      ],
-      [
-        "20261213",
-        61.6
-      ],
-      [
-        "20261214",
-        61.6
-      ],
-      [
-        "20261215",
-        61.6
-      ],
-      [
         "20261216",
-        61.6
-      ],
-      [
-        "20261217",
-        61.6
-      ],
-      [
-        "20261218",
-        61.6
-      ],
-      [
-        "20261219",
-        61.6
-      ],
-      [
-        "20261220",
-        61.6
-      ],
-      [
-        "20261221",
-        61.6
-      ],
-      [
-        "20261222",
         61.6
       ],
       [
@@ -12162,67 +9522,7 @@ window.TENNIS_DATA = {
     ],
     "208363": [
       [
-        "20261207",
-        61.6
-      ],
-      [
-        "20261208",
-        61.6
-      ],
-      [
-        "20261209",
-        61.6
-      ],
-      [
-        "20261210",
-        61.6
-      ],
-      [
-        "20261211",
-        61.6
-      ],
-      [
-        "20261212",
-        61.6
-      ],
-      [
-        "20261213",
-        61.6
-      ],
-      [
-        "20261214",
-        61.6
-      ],
-      [
-        "20261215",
-        61.6
-      ],
-      [
         "20261216",
-        61.6
-      ],
-      [
-        "20261217",
-        61.6
-      ],
-      [
-        "20261218",
-        61.6
-      ],
-      [
-        "20261219",
-        61.6
-      ],
-      [
-        "20261220",
-        61.6
-      ],
-      [
-        "20261221",
-        61.6
-      ],
-      [
-        "20261222",
         61.6
       ],
       [
@@ -12232,67 +9532,7 @@ window.TENNIS_DATA = {
     ],
     "210084": [
       [
-        "20261207",
-        61.0
-      ],
-      [
-        "20261208",
-        61.0
-      ],
-      [
-        "20261209",
-        61.0
-      ],
-      [
-        "20261210",
-        61.0
-      ],
-      [
-        "20261211",
-        61.0
-      ],
-      [
-        "20261212",
-        61.0
-      ],
-      [
-        "20261213",
-        61.0
-      ],
-      [
-        "20261214",
-        61.0
-      ],
-      [
-        "20261215",
-        61.0
-      ],
-      [
         "20261216",
-        61.0
-      ],
-      [
-        "20261217",
-        61.0
-      ],
-      [
-        "20261218",
-        61.0
-      ],
-      [
-        "20261219",
-        61.0
-      ],
-      [
-        "20261220",
-        61.0
-      ],
-      [
-        "20261221",
-        61.0
-      ],
-      [
-        "20261222",
         61.0
       ],
       [
@@ -12302,67 +9542,7 @@ window.TENNIS_DATA = {
     ],
     "132686": [
       [
-        "20261207",
-        60.5
-      ],
-      [
-        "20261208",
-        60.5
-      ],
-      [
-        "20261209",
-        60.5
-      ],
-      [
-        "20261210",
-        60.5
-      ],
-      [
-        "20261211",
-        60.5
-      ],
-      [
-        "20261212",
-        60.5
-      ],
-      [
-        "20261213",
-        60.5
-      ],
-      [
-        "20261214",
-        60.5
-      ],
-      [
-        "20261215",
-        60.5
-      ],
-      [
         "20261216",
-        60.5
-      ],
-      [
-        "20261217",
-        60.5
-      ],
-      [
-        "20261218",
-        60.5
-      ],
-      [
-        "20261219",
-        60.5
-      ],
-      [
-        "20261220",
-        60.5
-      ],
-      [
-        "20261221",
-        60.5
-      ],
-      [
-        "20261222",
         60.5
       ],
       [
@@ -12372,67 +9552,7 @@ window.TENNIS_DATA = {
     ],
     "209226": [
       [
-        "20261207",
-        60.2
-      ],
-      [
-        "20261208",
-        60.2
-      ],
-      [
-        "20261209",
-        60.2
-      ],
-      [
-        "20261210",
-        60.2
-      ],
-      [
-        "20261211",
-        60.2
-      ],
-      [
-        "20261212",
-        60.2
-      ],
-      [
-        "20261213",
-        60.2
-      ],
-      [
-        "20261214",
-        60.2
-      ],
-      [
-        "20261215",
-        60.2
-      ],
-      [
         "20261216",
-        60.2
-      ],
-      [
-        "20261217",
-        60.2
-      ],
-      [
-        "20261218",
-        60.2
-      ],
-      [
-        "20261219",
-        60.2
-      ],
-      [
-        "20261220",
-        60.2
-      ],
-      [
-        "20261221",
-        60.2
-      ],
-      [
-        "20261222",
         60.2
       ],
       [
@@ -12442,67 +9562,7 @@ window.TENNIS_DATA = {
     ],
     "209098": [
       [
-        "20261207",
-        60.0
-      ],
-      [
-        "20261208",
-        60.0
-      ],
-      [
-        "20261209",
-        60.0
-      ],
-      [
-        "20261210",
-        60.0
-      ],
-      [
-        "20261211",
-        60.0
-      ],
-      [
-        "20261212",
-        60.0
-      ],
-      [
-        "20261213",
-        60.0
-      ],
-      [
-        "20261214",
-        60.0
-      ],
-      [
-        "20261215",
-        60.0
-      ],
-      [
         "20261216",
-        60.0
-      ],
-      [
-        "20261217",
-        60.0
-      ],
-      [
-        "20261218",
-        60.0
-      ],
-      [
-        "20261219",
-        60.0
-      ],
-      [
-        "20261220",
-        60.0
-      ],
-      [
-        "20261221",
-        60.0
-      ],
-      [
-        "20261222",
         60.0
       ],
       [
@@ -12512,67 +9572,7 @@ window.TENNIS_DATA = {
     ],
     "209920": [
       [
-        "20261207",
-        59.9
-      ],
-      [
-        "20261208",
-        59.9
-      ],
-      [
-        "20261209",
-        59.9
-      ],
-      [
-        "20261210",
-        59.9
-      ],
-      [
-        "20261211",
-        59.9
-      ],
-      [
-        "20261212",
-        59.9
-      ],
-      [
-        "20261213",
-        59.9
-      ],
-      [
-        "20261214",
-        59.9
-      ],
-      [
-        "20261215",
-        59.9
-      ],
-      [
         "20261216",
-        59.9
-      ],
-      [
-        "20261217",
-        59.9
-      ],
-      [
-        "20261218",
-        59.9
-      ],
-      [
-        "20261219",
-        59.9
-      ],
-      [
-        "20261220",
-        59.9
-      ],
-      [
-        "20261221",
-        59.9
-      ],
-      [
-        "20261222",
         59.9
       ],
       [
@@ -12582,67 +9582,7 @@ window.TENNIS_DATA = {
     ],
     "126239": [
       [
-        "20261207",
-        59.9
-      ],
-      [
-        "20261208",
-        59.9
-      ],
-      [
-        "20261209",
-        59.9
-      ],
-      [
-        "20261210",
-        59.9
-      ],
-      [
-        "20261211",
-        59.9
-      ],
-      [
-        "20261212",
-        59.9
-      ],
-      [
-        "20261213",
-        59.9
-      ],
-      [
-        "20261214",
-        59.9
-      ],
-      [
-        "20261215",
-        59.9
-      ],
-      [
         "20261216",
-        59.9
-      ],
-      [
-        "20261217",
-        59.9
-      ],
-      [
-        "20261218",
-        59.9
-      ],
-      [
-        "20261219",
-        59.9
-      ],
-      [
-        "20261220",
-        59.9
-      ],
-      [
-        "20261221",
-        59.9
-      ],
-      [
-        "20261222",
         59.9
       ],
       [
@@ -12652,67 +9592,7 @@ window.TENNIS_DATA = {
     ],
     "144719": [
       [
-        "20261207",
-        59.0
-      ],
-      [
-        "20261208",
-        59.0
-      ],
-      [
-        "20261209",
-        59.0
-      ],
-      [
-        "20261210",
-        59.0
-      ],
-      [
-        "20261211",
-        59.0
-      ],
-      [
-        "20261212",
-        59.0
-      ],
-      [
-        "20261213",
-        59.0
-      ],
-      [
-        "20261214",
-        59.0
-      ],
-      [
-        "20261215",
-        59.0
-      ],
-      [
         "20261216",
-        59.0
-      ],
-      [
-        "20261217",
-        59.0
-      ],
-      [
-        "20261218",
-        59.0
-      ],
-      [
-        "20261219",
-        59.0
-      ],
-      [
-        "20261220",
-        59.0
-      ],
-      [
-        "20261221",
-        59.0
-      ],
-      [
-        "20261222",
         59.0
       ],
       [
@@ -12722,67 +9602,7 @@ window.TENNIS_DATA = {
     ],
     "105870": [
       [
-        "20261207",
-        58.6
-      ],
-      [
-        "20261208",
-        58.6
-      ],
-      [
-        "20261209",
-        58.6
-      ],
-      [
-        "20261210",
-        58.6
-      ],
-      [
-        "20261211",
-        58.6
-      ],
-      [
-        "20261212",
-        58.6
-      ],
-      [
-        "20261213",
-        58.6
-      ],
-      [
-        "20261214",
-        58.6
-      ],
-      [
-        "20261215",
-        58.6
-      ],
-      [
         "20261216",
-        58.6
-      ],
-      [
-        "20261217",
-        58.6
-      ],
-      [
-        "20261218",
-        58.6
-      ],
-      [
-        "20261219",
-        58.6
-      ],
-      [
-        "20261220",
-        58.6
-      ],
-      [
-        "20261221",
-        58.6
-      ],
-      [
-        "20261222",
         58.6
       ],
       [
@@ -12792,67 +9612,7 @@ window.TENNIS_DATA = {
     ],
     "200267": [
       [
-        "20261207",
-        58.5
-      ],
-      [
-        "20261208",
-        58.5
-      ],
-      [
-        "20261209",
-        58.5
-      ],
-      [
-        "20261210",
-        58.5
-      ],
-      [
-        "20261211",
-        58.5
-      ],
-      [
-        "20261212",
-        58.5
-      ],
-      [
-        "20261213",
-        58.5
-      ],
-      [
-        "20261214",
-        58.5
-      ],
-      [
-        "20261215",
-        58.5
-      ],
-      [
         "20261216",
-        58.5
-      ],
-      [
-        "20261217",
-        58.5
-      ],
-      [
-        "20261218",
-        58.5
-      ],
-      [
-        "20261219",
-        58.5
-      ],
-      [
-        "20261220",
-        58.5
-      ],
-      [
-        "20261221",
-        58.5
-      ],
-      [
-        "20261222",
         58.5
       ],
       [
@@ -12862,67 +9622,7 @@ window.TENNIS_DATA = {
     ],
     "210338": [
       [
-        "20261207",
-        58.3
-      ],
-      [
-        "20261208",
-        58.3
-      ],
-      [
-        "20261209",
-        58.3
-      ],
-      [
-        "20261210",
-        58.3
-      ],
-      [
-        "20261211",
-        58.3
-      ],
-      [
-        "20261212",
-        58.3
-      ],
-      [
-        "20261213",
-        58.3
-      ],
-      [
-        "20261214",
-        58.3
-      ],
-      [
-        "20261215",
-        58.3
-      ],
-      [
         "20261216",
-        58.3
-      ],
-      [
-        "20261217",
-        58.3
-      ],
-      [
-        "20261218",
-        58.3
-      ],
-      [
-        "20261219",
-        58.3
-      ],
-      [
-        "20261220",
-        58.3
-      ],
-      [
-        "20261221",
-        58.3
-      ],
-      [
-        "20261222",
         58.3
       ],
       [
@@ -12932,67 +9632,7 @@ window.TENNIS_DATA = {
     ],
     "120770": [
       [
-        "20261207",
-        57.7
-      ],
-      [
-        "20261208",
-        57.7
-      ],
-      [
-        "20261209",
-        57.7
-      ],
-      [
-        "20261210",
-        57.7
-      ],
-      [
-        "20261211",
-        57.7
-      ],
-      [
-        "20261212",
-        57.7
-      ],
-      [
-        "20261213",
-        57.7
-      ],
-      [
-        "20261214",
-        57.7
-      ],
-      [
-        "20261215",
-        57.7
-      ],
-      [
         "20261216",
-        57.7
-      ],
-      [
-        "20261217",
-        57.7
-      ],
-      [
-        "20261218",
-        57.7
-      ],
-      [
-        "20261219",
-        57.7
-      ],
-      [
-        "20261220",
-        57.7
-      ],
-      [
-        "20261221",
-        57.7
-      ],
-      [
-        "20261222",
         57.7
       ],
       [
@@ -13002,67 +9642,7 @@ window.TENNIS_DATA = {
     ],
     "207678": [
       [
-        "20261207",
-        57.7
-      ],
-      [
-        "20261208",
-        57.7
-      ],
-      [
-        "20261209",
-        57.7
-      ],
-      [
-        "20261210",
-        57.7
-      ],
-      [
-        "20261211",
-        57.7
-      ],
-      [
-        "20261212",
-        57.7
-      ],
-      [
-        "20261213",
-        57.7
-      ],
-      [
-        "20261214",
-        57.7
-      ],
-      [
-        "20261215",
-        57.7
-      ],
-      [
         "20261216",
-        57.7
-      ],
-      [
-        "20261217",
-        57.7
-      ],
-      [
-        "20261218",
-        57.7
-      ],
-      [
-        "20261219",
-        57.7
-      ],
-      [
-        "20261220",
-        57.7
-      ],
-      [
-        "20261221",
-        57.7
-      ],
-      [
-        "20261222",
         57.7
       ],
       [
@@ -13072,67 +9652,7 @@ window.TENNIS_DATA = {
     ],
     "200240": [
       [
-        "20261207",
-        57.2
-      ],
-      [
-        "20261208",
-        57.2
-      ],
-      [
-        "20261209",
-        57.2
-      ],
-      [
-        "20261210",
-        57.2
-      ],
-      [
-        "20261211",
-        57.2
-      ],
-      [
-        "20261212",
-        57.2
-      ],
-      [
-        "20261213",
-        57.2
-      ],
-      [
-        "20261214",
-        57.2
-      ],
-      [
-        "20261215",
-        57.2
-      ],
-      [
         "20261216",
-        57.2
-      ],
-      [
-        "20261217",
-        57.2
-      ],
-      [
-        "20261218",
-        57.2
-      ],
-      [
-        "20261219",
-        57.2
-      ],
-      [
-        "20261220",
-        57.2
-      ],
-      [
-        "20261221",
-        57.2
-      ],
-      [
-        "20261222",
         57.2
       ],
       [
@@ -13142,67 +9662,7 @@ window.TENNIS_DATA = {
     ],
     "111460": [
       [
-        "20261207",
-        57.1
-      ],
-      [
-        "20261208",
-        57.1
-      ],
-      [
-        "20261209",
-        57.1
-      ],
-      [
-        "20261210",
-        57.1
-      ],
-      [
-        "20261211",
-        57.1
-      ],
-      [
-        "20261212",
-        57.1
-      ],
-      [
-        "20261213",
-        57.1
-      ],
-      [
-        "20261214",
-        57.1
-      ],
-      [
-        "20261215",
-        57.1
-      ],
-      [
         "20261216",
-        57.1
-      ],
-      [
-        "20261217",
-        57.1
-      ],
-      [
-        "20261218",
-        57.1
-      ],
-      [
-        "20261219",
-        57.1
-      ],
-      [
-        "20261220",
-        57.1
-      ],
-      [
-        "20261221",
-        57.1
-      ],
-      [
-        "20261222",
         57.1
       ],
       [
@@ -13212,67 +9672,7 @@ window.TENNIS_DATA = {
     ],
     "202104": [
       [
-        "20261207",
-        57.1
-      ],
-      [
-        "20261208",
-        57.1
-      ],
-      [
-        "20261209",
-        57.1
-      ],
-      [
-        "20261210",
-        57.1
-      ],
-      [
-        "20261211",
-        57.1
-      ],
-      [
-        "20261212",
-        57.1
-      ],
-      [
-        "20261213",
-        57.1
-      ],
-      [
-        "20261214",
-        57.1
-      ],
-      [
-        "20261215",
-        57.1
-      ],
-      [
         "20261216",
-        57.1
-      ],
-      [
-        "20261217",
-        57.1
-      ],
-      [
-        "20261218",
-        57.1
-      ],
-      [
-        "20261219",
-        57.1
-      ],
-      [
-        "20261220",
-        57.1
-      ],
-      [
-        "20261221",
-        57.1
-      ],
-      [
-        "20261222",
         57.1
       ],
       [
@@ -13282,67 +9682,7 @@ window.TENNIS_DATA = {
     ],
     "206681": [
       [
-        "20261207",
-        56.8
-      ],
-      [
-        "20261208",
-        56.8
-      ],
-      [
-        "20261209",
-        56.8
-      ],
-      [
-        "20261210",
-        56.8
-      ],
-      [
-        "20261211",
-        56.8
-      ],
-      [
-        "20261212",
-        56.8
-      ],
-      [
-        "20261213",
-        56.8
-      ],
-      [
-        "20261214",
-        56.8
-      ],
-      [
-        "20261215",
-        56.8
-      ],
-      [
         "20261216",
-        56.8
-      ],
-      [
-        "20261217",
-        56.8
-      ],
-      [
-        "20261218",
-        56.8
-      ],
-      [
-        "20261219",
-        56.8
-      ],
-      [
-        "20261220",
-        56.8
-      ],
-      [
-        "20261221",
-        56.8
-      ],
-      [
-        "20261222",
         56.8
       ],
       [
@@ -13352,67 +9692,7 @@ window.TENNIS_DATA = {
     ],
     "133430": [
       [
-        "20261207",
-        56.5
-      ],
-      [
-        "20261208",
-        56.5
-      ],
-      [
-        "20261209",
-        56.5
-      ],
-      [
-        "20261210",
-        56.5
-      ],
-      [
-        "20261211",
-        56.5
-      ],
-      [
-        "20261212",
-        56.5
-      ],
-      [
-        "20261213",
-        56.5
-      ],
-      [
-        "20261214",
-        56.5
-      ],
-      [
-        "20261215",
-        56.5
-      ],
-      [
         "20261216",
-        56.5
-      ],
-      [
-        "20261217",
-        56.5
-      ],
-      [
-        "20261218",
-        56.5
-      ],
-      [
-        "20261219",
-        56.5
-      ],
-      [
-        "20261220",
-        56.5
-      ],
-      [
-        "20261221",
-        56.5
-      ],
-      [
-        "20261222",
         56.5
       ],
       [
@@ -13422,67 +9702,7 @@ window.TENNIS_DATA = {
     ],
     "208169": [
       [
-        "20261207",
-        56.3
-      ],
-      [
-        "20261208",
-        56.3
-      ],
-      [
-        "20261209",
-        56.3
-      ],
-      [
-        "20261210",
-        56.3
-      ],
-      [
-        "20261211",
-        56.3
-      ],
-      [
-        "20261212",
-        56.3
-      ],
-      [
-        "20261213",
-        56.3
-      ],
-      [
-        "20261214",
-        56.3
-      ],
-      [
-        "20261215",
-        56.3
-      ],
-      [
         "20261216",
-        56.3
-      ],
-      [
-        "20261217",
-        56.3
-      ],
-      [
-        "20261218",
-        56.3
-      ],
-      [
-        "20261219",
-        56.3
-      ],
-      [
-        "20261220",
-        56.3
-      ],
-      [
-        "20261221",
-        56.3
-      ],
-      [
-        "20261222",
         56.3
       ],
       [
@@ -13492,67 +9712,7 @@ window.TENNIS_DATA = {
     ],
     "210262": [
       [
-        "20261207",
-        55.4
-      ],
-      [
-        "20261208",
-        55.4
-      ],
-      [
-        "20261209",
-        55.4
-      ],
-      [
-        "20261210",
-        55.4
-      ],
-      [
-        "20261211",
-        55.4
-      ],
-      [
-        "20261212",
-        55.4
-      ],
-      [
-        "20261213",
-        55.4
-      ],
-      [
-        "20261214",
-        55.4
-      ],
-      [
-        "20261215",
-        55.4
-      ],
-      [
         "20261216",
-        55.4
-      ],
-      [
-        "20261217",
-        55.4
-      ],
-      [
-        "20261218",
-        55.4
-      ],
-      [
-        "20261219",
-        55.4
-      ],
-      [
-        "20261220",
-        55.4
-      ],
-      [
-        "20261221",
-        55.4
-      ],
-      [
-        "20261222",
         55.4
       ],
       [
@@ -13562,67 +9722,7 @@ window.TENNIS_DATA = {
     ],
     "105526": [
       [
-        "20261207",
-        55.1
-      ],
-      [
-        "20261208",
-        55.1
-      ],
-      [
-        "20261209",
-        55.1
-      ],
-      [
-        "20261210",
-        55.1
-      ],
-      [
-        "20261211",
-        55.1
-      ],
-      [
-        "20261212",
-        55.1
-      ],
-      [
-        "20261213",
-        55.1
-      ],
-      [
-        "20261214",
-        55.1
-      ],
-      [
-        "20261215",
-        55.1
-      ],
-      [
         "20261216",
-        55.1
-      ],
-      [
-        "20261217",
-        55.1
-      ],
-      [
-        "20261218",
-        55.1
-      ],
-      [
-        "20261219",
-        55.1
-      ],
-      [
-        "20261220",
-        55.1
-      ],
-      [
-        "20261221",
-        55.1
-      ],
-      [
-        "20261222",
         55.1
       ],
       [
@@ -13632,67 +9732,7 @@ window.TENNIS_DATA = {
     ],
     "126504": [
       [
-        "20261207",
-        54.9
-      ],
-      [
-        "20261208",
-        54.9
-      ],
-      [
-        "20261209",
-        54.9
-      ],
-      [
-        "20261210",
-        54.9
-      ],
-      [
-        "20261211",
-        54.9
-      ],
-      [
-        "20261212",
-        54.9
-      ],
-      [
-        "20261213",
-        54.9
-      ],
-      [
-        "20261214",
-        54.9
-      ],
-      [
-        "20261215",
-        54.9
-      ],
-      [
         "20261216",
-        54.9
-      ],
-      [
-        "20261217",
-        54.9
-      ],
-      [
-        "20261218",
-        54.9
-      ],
-      [
-        "20261219",
-        54.9
-      ],
-      [
-        "20261220",
-        54.9
-      ],
-      [
-        "20261221",
-        54.9
-      ],
-      [
-        "20261222",
         54.9
       ],
       [
@@ -13702,67 +9742,7 @@ window.TENNIS_DATA = {
     ],
     "200059": [
       [
-        "20261207",
-        54.8
-      ],
-      [
-        "20261208",
-        54.8
-      ],
-      [
-        "20261209",
-        54.8
-      ],
-      [
-        "20261210",
-        54.8
-      ],
-      [
-        "20261211",
-        54.8
-      ],
-      [
-        "20261212",
-        54.8
-      ],
-      [
-        "20261213",
-        54.8
-      ],
-      [
-        "20261214",
-        54.8
-      ],
-      [
-        "20261215",
-        54.8
-      ],
-      [
         "20261216",
-        54.8
-      ],
-      [
-        "20261217",
-        54.8
-      ],
-      [
-        "20261218",
-        54.8
-      ],
-      [
-        "20261219",
-        54.8
-      ],
-      [
-        "20261220",
-        54.8
-      ],
-      [
-        "20261221",
-        54.8
-      ],
-      [
-        "20261222",
         54.8
       ],
       [
@@ -13772,67 +9752,7 @@ window.TENNIS_DATA = {
     ],
     "200116": [
       [
-        "20261207",
-        54.7
-      ],
-      [
-        "20261208",
-        54.7
-      ],
-      [
-        "20261209",
-        54.7
-      ],
-      [
-        "20261210",
-        54.7
-      ],
-      [
-        "20261211",
-        54.7
-      ],
-      [
-        "20261212",
-        54.7
-      ],
-      [
-        "20261213",
-        54.7
-      ],
-      [
-        "20261214",
-        54.7
-      ],
-      [
-        "20261215",
-        54.7
-      ],
-      [
         "20261216",
-        54.7
-      ],
-      [
-        "20261217",
-        54.7
-      ],
-      [
-        "20261218",
-        54.7
-      ],
-      [
-        "20261219",
-        54.7
-      ],
-      [
-        "20261220",
-        54.7
-      ],
-      [
-        "20261221",
-        54.7
-      ],
-      [
-        "20261222",
         54.7
       ],
       [
@@ -13842,67 +9762,7 @@ window.TENNIS_DATA = {
     ],
     "208882": [
       [
-        "20261207",
-        54.2
-      ],
-      [
-        "20261208",
-        54.2
-      ],
-      [
-        "20261209",
-        54.2
-      ],
-      [
-        "20261210",
-        54.2
-      ],
-      [
-        "20261211",
-        54.2
-      ],
-      [
-        "20261212",
-        54.2
-      ],
-      [
-        "20261213",
-        54.2
-      ],
-      [
-        "20261214",
-        54.2
-      ],
-      [
-        "20261215",
-        54.2
-      ],
-      [
         "20261216",
-        54.2
-      ],
-      [
-        "20261217",
-        54.2
-      ],
-      [
-        "20261218",
-        54.2
-      ],
-      [
-        "20261219",
-        54.2
-      ],
-      [
-        "20261220",
-        54.2
-      ],
-      [
-        "20261221",
-        54.2
-      ],
-      [
-        "20261222",
         54.2
       ],
       [
@@ -13912,67 +9772,7 @@ window.TENNIS_DATA = {
     ],
     "211776": [
       [
-        "20261207",
-        54.1
-      ],
-      [
-        "20261208",
-        54.1
-      ],
-      [
-        "20261209",
-        54.1
-      ],
-      [
-        "20261210",
-        54.1
-      ],
-      [
-        "20261211",
-        54.1
-      ],
-      [
-        "20261212",
-        54.1
-      ],
-      [
-        "20261213",
-        54.1
-      ],
-      [
-        "20261214",
-        54.1
-      ],
-      [
-        "20261215",
-        54.1
-      ],
-      [
         "20261216",
-        54.1
-      ],
-      [
-        "20261217",
-        54.1
-      ],
-      [
-        "20261218",
-        54.1
-      ],
-      [
-        "20261219",
-        54.1
-      ],
-      [
-        "20261220",
-        54.1
-      ],
-      [
-        "20261221",
-        54.1
-      ],
-      [
-        "20261222",
         54.1
       ],
       [
@@ -13982,67 +9782,7 @@ window.TENNIS_DATA = {
     ],
     "209279": [
       [
-        "20261207",
-        53.8
-      ],
-      [
-        "20261208",
-        53.8
-      ],
-      [
-        "20261209",
-        53.8
-      ],
-      [
-        "20261210",
-        53.8
-      ],
-      [
-        "20261211",
-        53.8
-      ],
-      [
-        "20261212",
-        53.8
-      ],
-      [
-        "20261213",
-        53.8
-      ],
-      [
-        "20261214",
-        53.8
-      ],
-      [
-        "20261215",
-        53.8
-      ],
-      [
         "20261216",
-        53.8
-      ],
-      [
-        "20261217",
-        53.8
-      ],
-      [
-        "20261218",
-        53.8
-      ],
-      [
-        "20261219",
-        53.8
-      ],
-      [
-        "20261220",
-        53.8
-      ],
-      [
-        "20261221",
-        53.8
-      ],
-      [
-        "20261222",
         53.8
       ],
       [
@@ -14052,67 +9792,7 @@ window.TENNIS_DATA = {
     ],
     "111794": [
       [
-        "20261207",
-        53.6
-      ],
-      [
-        "20261208",
-        53.6
-      ],
-      [
-        "20261209",
-        53.6
-      ],
-      [
-        "20261210",
-        53.6
-      ],
-      [
-        "20261211",
-        53.6
-      ],
-      [
-        "20261212",
-        53.6
-      ],
-      [
-        "20261213",
-        53.6
-      ],
-      [
-        "20261214",
-        53.6
-      ],
-      [
-        "20261215",
-        53.6
-      ],
-      [
         "20261216",
-        53.6
-      ],
-      [
-        "20261217",
-        53.6
-      ],
-      [
-        "20261218",
-        53.6
-      ],
-      [
-        "20261219",
-        53.6
-      ],
-      [
-        "20261220",
-        53.6
-      ],
-      [
-        "20261221",
-        53.6
-      ],
-      [
-        "20261222",
         53.6
       ],
       [
@@ -14122,67 +9802,7 @@ window.TENNIS_DATA = {
     ],
     "200175": [
       [
-        "20261207",
-        53.5
-      ],
-      [
-        "20261208",
-        53.5
-      ],
-      [
-        "20261209",
-        53.5
-      ],
-      [
-        "20261210",
-        53.5
-      ],
-      [
-        "20261211",
-        53.5
-      ],
-      [
-        "20261212",
-        53.5
-      ],
-      [
-        "20261213",
-        53.5
-      ],
-      [
-        "20261214",
-        53.5
-      ],
-      [
-        "20261215",
-        53.5
-      ],
-      [
         "20261216",
-        53.5
-      ],
-      [
-        "20261217",
-        53.5
-      ],
-      [
-        "20261218",
-        53.5
-      ],
-      [
-        "20261219",
-        53.5
-      ],
-      [
-        "20261220",
-        53.5
-      ],
-      [
-        "20261221",
-        53.5
-      ],
-      [
-        "20261222",
         53.5
       ],
       [
@@ -14192,67 +9812,7 @@ window.TENNIS_DATA = {
     ],
     "202385": [
       [
-        "20261207",
-        53.5
-      ],
-      [
-        "20261208",
-        53.5
-      ],
-      [
-        "20261209",
-        53.5
-      ],
-      [
-        "20261210",
-        53.5
-      ],
-      [
-        "20261211",
-        53.5
-      ],
-      [
-        "20261212",
-        53.5
-      ],
-      [
-        "20261213",
-        53.5
-      ],
-      [
-        "20261214",
-        53.5
-      ],
-      [
-        "20261215",
-        53.5
-      ],
-      [
         "20261216",
-        53.5
-      ],
-      [
-        "20261217",
-        53.5
-      ],
-      [
-        "20261218",
-        53.5
-      ],
-      [
-        "20261219",
-        53.5
-      ],
-      [
-        "20261220",
-        53.5
-      ],
-      [
-        "20261221",
-        53.5
-      ],
-      [
-        "20261222",
         53.5
       ],
       [
@@ -14262,67 +9822,7 @@ window.TENNIS_DATA = {
     ],
     "209976": [
       [
-        "20261207",
-        53.3
-      ],
-      [
-        "20261208",
-        53.3
-      ],
-      [
-        "20261209",
-        53.3
-      ],
-      [
-        "20261210",
-        53.3
-      ],
-      [
-        "20261211",
-        53.3
-      ],
-      [
-        "20261212",
-        53.3
-      ],
-      [
-        "20261213",
-        53.3
-      ],
-      [
-        "20261214",
-        53.3
-      ],
-      [
-        "20261215",
-        53.3
-      ],
-      [
         "20261216",
-        53.3
-      ],
-      [
-        "20261217",
-        53.3
-      ],
-      [
-        "20261218",
-        53.3
-      ],
-      [
-        "20261219",
-        53.3
-      ],
-      [
-        "20261220",
-        53.3
-      ],
-      [
-        "20261221",
-        53.3
-      ],
-      [
-        "20261222",
         53.3
       ],
       [
@@ -14332,67 +9832,7 @@ window.TENNIS_DATA = {
     ],
     "105227": [
       [
-        "20261207",
-        53.2
-      ],
-      [
-        "20261208",
-        53.2
-      ],
-      [
-        "20261209",
-        53.2
-      ],
-      [
-        "20261210",
-        53.2
-      ],
-      [
-        "20261211",
-        53.2
-      ],
-      [
-        "20261212",
-        53.2
-      ],
-      [
-        "20261213",
-        53.2
-      ],
-      [
-        "20261214",
-        53.2
-      ],
-      [
-        "20261215",
-        53.2
-      ],
-      [
         "20261216",
-        53.2
-      ],
-      [
-        "20261217",
-        53.2
-      ],
-      [
-        "20261218",
-        53.2
-      ],
-      [
-        "20261219",
-        53.2
-      ],
-      [
-        "20261220",
-        53.2
-      ],
-      [
-        "20261221",
-        53.2
-      ],
-      [
-        "20261222",
         53.2
       ],
       [
@@ -14402,67 +9842,7 @@ window.TENNIS_DATA = {
     ],
     "208260": [
       [
-        "20261207",
-        53.0
-      ],
-      [
-        "20261208",
-        53.0
-      ],
-      [
-        "20261209",
-        53.0
-      ],
-      [
-        "20261210",
-        53.0
-      ],
-      [
-        "20261211",
-        53.0
-      ],
-      [
-        "20261212",
-        53.0
-      ],
-      [
-        "20261213",
-        53.0
-      ],
-      [
-        "20261214",
-        53.0
-      ],
-      [
-        "20261215",
-        53.0
-      ],
-      [
         "20261216",
-        53.0
-      ],
-      [
-        "20261217",
-        53.0
-      ],
-      [
-        "20261218",
-        53.0
-      ],
-      [
-        "20261219",
-        53.0
-      ],
-      [
-        "20261220",
-        53.0
-      ],
-      [
-        "20261221",
-        53.0
-      ],
-      [
-        "20261222",
         53.0
       ],
       [
@@ -14472,67 +9852,7 @@ window.TENNIS_DATA = {
     ],
     "105916": [
       [
-        "20261207",
-        52.6
-      ],
-      [
-        "20261208",
-        52.6
-      ],
-      [
-        "20261209",
-        52.6
-      ],
-      [
-        "20261210",
-        52.6
-      ],
-      [
-        "20261211",
-        52.6
-      ],
-      [
-        "20261212",
-        52.6
-      ],
-      [
-        "20261213",
-        52.6
-      ],
-      [
-        "20261214",
-        52.6
-      ],
-      [
-        "20261215",
-        52.6
-      ],
-      [
         "20261216",
-        52.6
-      ],
-      [
-        "20261217",
-        52.6
-      ],
-      [
-        "20261218",
-        52.6
-      ],
-      [
-        "20261219",
-        52.6
-      ],
-      [
-        "20261220",
-        52.6
-      ],
-      [
-        "20261221",
-        52.6
-      ],
-      [
-        "20261222",
         52.6
       ],
       [
@@ -14542,67 +9862,7 @@ window.TENNIS_DATA = {
     ],
     "144895": [
       [
-        "20261207",
-        52.5
-      ],
-      [
-        "20261208",
-        52.5
-      ],
-      [
-        "20261209",
-        52.5
-      ],
-      [
-        "20261210",
-        52.5
-      ],
-      [
-        "20261211",
-        52.5
-      ],
-      [
-        "20261212",
-        52.5
-      ],
-      [
-        "20261213",
-        52.5
-      ],
-      [
-        "20261214",
-        52.5
-      ],
-      [
-        "20261215",
-        52.5
-      ],
-      [
         "20261216",
-        52.5
-      ],
-      [
-        "20261217",
-        52.5
-      ],
-      [
-        "20261218",
-        52.5
-      ],
-      [
-        "20261219",
-        52.5
-      ],
-      [
-        "20261220",
-        52.5
-      ],
-      [
-        "20261221",
-        52.5
-      ],
-      [
-        "20261222",
         52.5
       ],
       [
@@ -14612,67 +9872,7 @@ window.TENNIS_DATA = {
     ],
     "126952": [
       [
-        "20261207",
-        52.5
-      ],
-      [
-        "20261208",
-        52.5
-      ],
-      [
-        "20261209",
-        52.5
-      ],
-      [
-        "20261210",
-        52.5
-      ],
-      [
-        "20261211",
-        52.5
-      ],
-      [
-        "20261212",
-        52.5
-      ],
-      [
-        "20261213",
-        52.5
-      ],
-      [
-        "20261214",
-        52.5
-      ],
-      [
-        "20261215",
-        52.5
-      ],
-      [
         "20261216",
-        52.5
-      ],
-      [
-        "20261217",
-        52.5
-      ],
-      [
-        "20261218",
-        52.5
-      ],
-      [
-        "20261219",
-        52.5
-      ],
-      [
-        "20261220",
-        52.5
-      ],
-      [
-        "20261221",
-        52.5
-      ],
-      [
-        "20261222",
         52.5
       ],
       [
@@ -14682,67 +9882,7 @@ window.TENNIS_DATA = {
     ],
     "105807": [
       [
-        "20261207",
-        52.4
-      ],
-      [
-        "20261208",
-        52.4
-      ],
-      [
-        "20261209",
-        52.4
-      ],
-      [
-        "20261210",
-        52.4
-      ],
-      [
-        "20261211",
-        52.4
-      ],
-      [
-        "20261212",
-        52.4
-      ],
-      [
-        "20261213",
-        52.4
-      ],
-      [
-        "20261214",
-        52.4
-      ],
-      [
-        "20261215",
-        52.4
-      ],
-      [
         "20261216",
-        52.4
-      ],
-      [
-        "20261217",
-        52.4
-      ],
-      [
-        "20261218",
-        52.4
-      ],
-      [
-        "20261219",
-        52.4
-      ],
-      [
-        "20261220",
-        52.4
-      ],
-      [
-        "20261221",
-        52.4
-      ],
-      [
-        "20261222",
         52.4
       ],
       [
@@ -14752,67 +9892,7 @@ window.TENNIS_DATA = {
     ],
     "208597": [
       [
-        "20261207",
-        52.4
-      ],
-      [
-        "20261208",
-        52.4
-      ],
-      [
-        "20261209",
-        52.4
-      ],
-      [
-        "20261210",
-        52.4
-      ],
-      [
-        "20261211",
-        52.4
-      ],
-      [
-        "20261212",
-        52.4
-      ],
-      [
-        "20261213",
-        52.4
-      ],
-      [
-        "20261214",
-        52.4
-      ],
-      [
-        "20261215",
-        52.4
-      ],
-      [
         "20261216",
-        52.4
-      ],
-      [
-        "20261217",
-        52.4
-      ],
-      [
-        "20261218",
-        52.4
-      ],
-      [
-        "20261219",
-        52.4
-      ],
-      [
-        "20261220",
-        52.4
-      ],
-      [
-        "20261221",
-        52.4
-      ],
-      [
-        "20261222",
         52.4
       ],
       [
@@ -14822,67 +9902,7 @@ window.TENNIS_DATA = {
     ],
     "208010": [
       [
-        "20261207",
-        52.4
-      ],
-      [
-        "20261208",
-        52.4
-      ],
-      [
-        "20261209",
-        52.4
-      ],
-      [
-        "20261210",
-        52.4
-      ],
-      [
-        "20261211",
-        52.4
-      ],
-      [
-        "20261212",
-        52.4
-      ],
-      [
-        "20261213",
-        52.4
-      ],
-      [
-        "20261214",
-        52.4
-      ],
-      [
-        "20261215",
-        52.4
-      ],
-      [
         "20261216",
-        52.4
-      ],
-      [
-        "20261217",
-        52.4
-      ],
-      [
-        "20261218",
-        52.4
-      ],
-      [
-        "20261219",
-        52.4
-      ],
-      [
-        "20261220",
-        52.4
-      ],
-      [
-        "20261221",
-        52.4
-      ],
-      [
-        "20261222",
         52.4
       ],
       [
@@ -14892,67 +9912,7 @@ window.TENNIS_DATA = {
     ],
     "208233": [
       [
-        "20261207",
-        52.1
-      ],
-      [
-        "20261208",
-        52.1
-      ],
-      [
-        "20261209",
-        52.1
-      ],
-      [
-        "20261210",
-        52.1
-      ],
-      [
-        "20261211",
-        52.1
-      ],
-      [
-        "20261212",
-        52.1
-      ],
-      [
-        "20261213",
-        52.1
-      ],
-      [
-        "20261214",
-        52.1
-      ],
-      [
-        "20261215",
-        52.1
-      ],
-      [
         "20261216",
-        52.1
-      ],
-      [
-        "20261217",
-        52.1
-      ],
-      [
-        "20261218",
-        52.1
-      ],
-      [
-        "20261219",
-        52.1
-      ],
-      [
-        "20261220",
-        52.1
-      ],
-      [
-        "20261221",
-        52.1
-      ],
-      [
-        "20261222",
         52.1
       ],
       [
@@ -14962,67 +9922,7 @@ window.TENNIS_DATA = {
     ],
     "213608": [
       [
-        "20261207",
-        51.6
-      ],
-      [
-        "20261208",
-        51.6
-      ],
-      [
-        "20261209",
-        51.6
-      ],
-      [
-        "20261210",
-        51.6
-      ],
-      [
-        "20261211",
-        51.6
-      ],
-      [
-        "20261212",
-        51.6
-      ],
-      [
-        "20261213",
-        51.6
-      ],
-      [
-        "20261214",
-        51.6
-      ],
-      [
-        "20261215",
-        51.6
-      ],
-      [
         "20261216",
-        51.6
-      ],
-      [
-        "20261217",
-        51.6
-      ],
-      [
-        "20261218",
-        51.6
-      ],
-      [
-        "20261219",
-        51.6
-      ],
-      [
-        "20261220",
-        51.6
-      ],
-      [
-        "20261221",
-        51.6
-      ],
-      [
-        "20261222",
         51.6
       ],
       [
@@ -15032,67 +9932,7 @@ window.TENNIS_DATA = {
     ],
     "126127": [
       [
-        "20261207",
-        51.3
-      ],
-      [
-        "20261208",
-        51.3
-      ],
-      [
-        "20261209",
-        51.3
-      ],
-      [
-        "20261210",
-        51.3
-      ],
-      [
-        "20261211",
-        51.3
-      ],
-      [
-        "20261212",
-        51.3
-      ],
-      [
-        "20261213",
-        51.3
-      ],
-      [
-        "20261214",
-        51.3
-      ],
-      [
-        "20261215",
-        51.3
-      ],
-      [
         "20261216",
-        51.3
-      ],
-      [
-        "20261217",
-        51.3
-      ],
-      [
-        "20261218",
-        51.3
-      ],
-      [
-        "20261219",
-        51.3
-      ],
-      [
-        "20261220",
-        51.3
-      ],
-      [
-        "20261221",
-        51.3
-      ],
-      [
-        "20261222",
         51.3
       ],
       [
@@ -15102,67 +9942,7 @@ window.TENNIS_DATA = {
     ],
     "200615": [
       [
-        "20261207",
-        51.1
-      ],
-      [
-        "20261208",
-        51.1
-      ],
-      [
-        "20261209",
-        51.1
-      ],
-      [
-        "20261210",
-        51.1
-      ],
-      [
-        "20261211",
-        51.1
-      ],
-      [
-        "20261212",
-        51.1
-      ],
-      [
-        "20261213",
-        51.1
-      ],
-      [
-        "20261214",
-        51.1
-      ],
-      [
-        "20261215",
-        51.1
-      ],
-      [
         "20261216",
-        51.1
-      ],
-      [
-        "20261217",
-        51.1
-      ],
-      [
-        "20261218",
-        51.1
-      ],
-      [
-        "20261219",
-        51.1
-      ],
-      [
-        "20261220",
-        51.1
-      ],
-      [
-        "20261221",
-        51.1
-      ],
-      [
-        "20261222",
         51.1
       ],
       [
@@ -15172,67 +9952,7 @@ window.TENNIS_DATA = {
     ],
     "209147": [
       [
-        "20261207",
-        51.0
-      ],
-      [
-        "20261208",
-        51.0
-      ],
-      [
-        "20261209",
-        51.0
-      ],
-      [
-        "20261210",
-        51.0
-      ],
-      [
-        "20261211",
-        51.0
-      ],
-      [
-        "20261212",
-        51.0
-      ],
-      [
-        "20261213",
-        51.0
-      ],
-      [
-        "20261214",
-        51.0
-      ],
-      [
-        "20261215",
-        51.0
-      ],
-      [
         "20261216",
-        51.0
-      ],
-      [
-        "20261217",
-        51.0
-      ],
-      [
-        "20261218",
-        51.0
-      ],
-      [
-        "20261219",
-        51.0
-      ],
-      [
-        "20261220",
-        51.0
-      ],
-      [
-        "20261221",
-        51.0
-      ],
-      [
-        "20261222",
         51.0
       ],
       [
@@ -15242,67 +9962,7 @@ window.TENNIS_DATA = {
     ],
     "206736": [
       [
-        "20261207",
-        50.8
-      ],
-      [
-        "20261208",
-        50.8
-      ],
-      [
-        "20261209",
-        50.8
-      ],
-      [
-        "20261210",
-        50.8
-      ],
-      [
-        "20261211",
-        50.8
-      ],
-      [
-        "20261212",
-        50.8
-      ],
-      [
-        "20261213",
-        50.8
-      ],
-      [
-        "20261214",
-        50.8
-      ],
-      [
-        "20261215",
-        50.8
-      ],
-      [
         "20261216",
-        50.8
-      ],
-      [
-        "20261217",
-        50.8
-      ],
-      [
-        "20261218",
-        50.8
-      ],
-      [
-        "20261219",
-        50.8
-      ],
-      [
-        "20261220",
-        50.8
-      ],
-      [
-        "20261221",
-        50.8
-      ],
-      [
-        "20261222",
         50.8
       ],
       [
@@ -15312,67 +9972,7 @@ window.TENNIS_DATA = {
     ],
     "208024": [
       [
-        "20261207",
-        50.8
-      ],
-      [
-        "20261208",
-        50.8
-      ],
-      [
-        "20261209",
-        50.8
-      ],
-      [
-        "20261210",
-        50.8
-      ],
-      [
-        "20261211",
-        50.8
-      ],
-      [
-        "20261212",
-        50.8
-      ],
-      [
-        "20261213",
-        50.8
-      ],
-      [
-        "20261214",
-        50.8
-      ],
-      [
-        "20261215",
-        50.8
-      ],
-      [
         "20261216",
-        50.8
-      ],
-      [
-        "20261217",
-        50.8
-      ],
-      [
-        "20261218",
-        50.8
-      ],
-      [
-        "20261219",
-        50.8
-      ],
-      [
-        "20261220",
-        50.8
-      ],
-      [
-        "20261221",
-        50.8
-      ],
-      [
-        "20261222",
         50.8
       ],
       [
@@ -15382,67 +9982,7 @@ window.TENNIS_DATA = {
     ],
     "127157": [
       [
-        "20261207",
-        50.7
-      ],
-      [
-        "20261208",
-        50.7
-      ],
-      [
-        "20261209",
-        50.7
-      ],
-      [
-        "20261210",
-        50.7
-      ],
-      [
-        "20261211",
-        50.7
-      ],
-      [
-        "20261212",
-        50.7
-      ],
-      [
-        "20261213",
-        50.7
-      ],
-      [
-        "20261214",
-        50.7
-      ],
-      [
-        "20261215",
-        50.7
-      ],
-      [
         "20261216",
-        50.7
-      ],
-      [
-        "20261217",
-        50.7
-      ],
-      [
-        "20261218",
-        50.7
-      ],
-      [
-        "20261219",
-        50.7
-      ],
-      [
-        "20261220",
-        50.7
-      ],
-      [
-        "20261221",
-        50.7
-      ],
-      [
-        "20261222",
         50.7
       ],
       [
@@ -15452,67 +9992,7 @@ window.TENNIS_DATA = {
     ],
     "106218": [
       [
-        "20261207",
-        50.6
-      ],
-      [
-        "20261208",
-        50.6
-      ],
-      [
-        "20261209",
-        50.6
-      ],
-      [
-        "20261210",
-        50.6
-      ],
-      [
-        "20261211",
-        50.6
-      ],
-      [
-        "20261212",
-        50.6
-      ],
-      [
-        "20261213",
-        50.6
-      ],
-      [
-        "20261214",
-        50.6
-      ],
-      [
-        "20261215",
-        50.6
-      ],
-      [
         "20261216",
-        50.6
-      ],
-      [
-        "20261217",
-        50.6
-      ],
-      [
-        "20261218",
-        50.6
-      ],
-      [
-        "20261219",
-        50.6
-      ],
-      [
-        "20261220",
-        50.6
-      ],
-      [
-        "20261221",
-        50.6
-      ],
-      [
-        "20261222",
         50.6
       ],
       [
@@ -15522,67 +10002,7 @@ window.TENNIS_DATA = {
     ],
     "207663": [
       [
-        "20261207",
-        50.6
-      ],
-      [
-        "20261208",
-        50.6
-      ],
-      [
-        "20261209",
-        50.6
-      ],
-      [
-        "20261210",
-        50.6
-      ],
-      [
-        "20261211",
-        50.6
-      ],
-      [
-        "20261212",
-        50.6
-      ],
-      [
-        "20261213",
-        50.6
-      ],
-      [
-        "20261214",
-        50.6
-      ],
-      [
-        "20261215",
-        50.6
-      ],
-      [
         "20261216",
-        50.6
-      ],
-      [
-        "20261217",
-        50.6
-      ],
-      [
-        "20261218",
-        50.6
-      ],
-      [
-        "20261219",
-        50.6
-      ],
-      [
-        "20261220",
-        50.6
-      ],
-      [
-        "20261221",
-        50.6
-      ],
-      [
-        "20261222",
         50.6
       ],
       [
@@ -15592,67 +10012,7 @@ window.TENNIS_DATA = {
     ],
     "207411": [
       [
-        "20261207",
-        50.4
-      ],
-      [
-        "20261208",
-        50.4
-      ],
-      [
-        "20261209",
-        50.4
-      ],
-      [
-        "20261210",
-        50.4
-      ],
-      [
-        "20261211",
-        50.4
-      ],
-      [
-        "20261212",
-        50.4
-      ],
-      [
-        "20261213",
-        50.4
-      ],
-      [
-        "20261214",
-        50.4
-      ],
-      [
-        "20261215",
-        50.4
-      ],
-      [
         "20261216",
-        50.4
-      ],
-      [
-        "20261217",
-        50.4
-      ],
-      [
-        "20261218",
-        50.4
-      ],
-      [
-        "20261219",
-        50.4
-      ],
-      [
-        "20261220",
-        50.4
-      ],
-      [
-        "20261221",
-        50.4
-      ],
-      [
-        "20261222",
         50.4
       ],
       [
@@ -15662,67 +10022,7 @@ window.TENNIS_DATA = {
     ],
     "105173": [
       [
-        "20261207",
-        50.2
-      ],
-      [
-        "20261208",
-        50.2
-      ],
-      [
-        "20261209",
-        50.2
-      ],
-      [
-        "20261210",
-        50.2
-      ],
-      [
-        "20261211",
-        50.2
-      ],
-      [
-        "20261212",
-        50.2
-      ],
-      [
-        "20261213",
-        50.2
-      ],
-      [
-        "20261214",
-        50.2
-      ],
-      [
-        "20261215",
-        50.2
-      ],
-      [
         "20261216",
-        50.2
-      ],
-      [
-        "20261217",
-        50.2
-      ],
-      [
-        "20261218",
-        50.2
-      ],
-      [
-        "20261219",
-        50.2
-      ],
-      [
-        "20261220",
-        50.2
-      ],
-      [
-        "20261221",
-        50.2
-      ],
-      [
-        "20261222",
         50.2
       ],
       [
@@ -15732,67 +10032,7 @@ window.TENNIS_DATA = {
     ],
     "207494": [
       [
-        "20261207",
-        50.0
-      ],
-      [
-        "20261208",
-        50.0
-      ],
-      [
-        "20261209",
-        50.0
-      ],
-      [
-        "20261210",
-        50.0
-      ],
-      [
-        "20261211",
-        50.0
-      ],
-      [
-        "20261212",
-        50.0
-      ],
-      [
-        "20261213",
-        50.0
-      ],
-      [
-        "20261214",
-        50.0
-      ],
-      [
-        "20261215",
-        50.0
-      ],
-      [
         "20261216",
-        50.0
-      ],
-      [
-        "20261217",
-        50.0
-      ],
-      [
-        "20261218",
-        50.0
-      ],
-      [
-        "20261219",
-        50.0
-      ],
-      [
-        "20261220",
-        50.0
-      ],
-      [
-        "20261221",
-        50.0
-      ],
-      [
-        "20261222",
         50.0
       ],
       [
@@ -15802,67 +10042,7 @@ window.TENNIS_DATA = {
     ],
     "207680": [
       [
-        "20261207",
-        49.8
-      ],
-      [
-        "20261208",
-        49.8
-      ],
-      [
-        "20261209",
-        49.8
-      ],
-      [
-        "20261210",
-        49.8
-      ],
-      [
-        "20261211",
-        49.8
-      ],
-      [
-        "20261212",
-        49.8
-      ],
-      [
-        "20261213",
-        49.8
-      ],
-      [
-        "20261214",
-        49.8
-      ],
-      [
-        "20261215",
-        49.8
-      ],
-      [
         "20261216",
-        49.8
-      ],
-      [
-        "20261217",
-        49.8
-      ],
-      [
-        "20261218",
-        49.8
-      ],
-      [
-        "20261219",
-        49.8
-      ],
-      [
-        "20261220",
-        49.8
-      ],
-      [
-        "20261221",
-        49.8
-      ],
-      [
-        "20261222",
         49.8
       ],
       [
@@ -15872,67 +10052,7 @@ window.TENNIS_DATA = {
     ],
     "132283": [
       [
-        "20261207",
-        49.8
-      ],
-      [
-        "20261208",
-        49.8
-      ],
-      [
-        "20261209",
-        49.8
-      ],
-      [
-        "20261210",
-        49.8
-      ],
-      [
-        "20261211",
-        49.8
-      ],
-      [
-        "20261212",
-        49.8
-      ],
-      [
-        "20261213",
-        49.8
-      ],
-      [
-        "20261214",
-        49.8
-      ],
-      [
-        "20261215",
-        49.8
-      ],
-      [
         "20261216",
-        49.8
-      ],
-      [
-        "20261217",
-        49.8
-      ],
-      [
-        "20261218",
-        49.8
-      ],
-      [
-        "20261219",
-        49.8
-      ],
-      [
-        "20261220",
-        49.8
-      ],
-      [
-        "20261221",
-        49.8
-      ],
-      [
-        "20261222",
         49.8
       ],
       [
@@ -15942,67 +10062,7 @@ window.TENNIS_DATA = {
     ],
     "105932": [
       [
-        "20261207",
-        49.7
-      ],
-      [
-        "20261208",
-        49.7
-      ],
-      [
-        "20261209",
-        49.7
-      ],
-      [
-        "20261210",
-        49.7
-      ],
-      [
-        "20261211",
-        49.7
-      ],
-      [
-        "20261212",
-        49.7
-      ],
-      [
-        "20261213",
-        49.7
-      ],
-      [
-        "20261214",
-        49.7
-      ],
-      [
-        "20261215",
-        49.7
-      ],
-      [
         "20261216",
-        49.7
-      ],
-      [
-        "20261217",
-        49.7
-      ],
-      [
-        "20261218",
-        49.7
-      ],
-      [
-        "20261219",
-        49.7
-      ],
-      [
-        "20261220",
-        49.7
-      ],
-      [
-        "20261221",
-        49.7
-      ],
-      [
-        "20261222",
         49.7
       ],
       [
@@ -16012,67 +10072,7 @@ window.TENNIS_DATA = {
     ],
     "206499": [
       [
-        "20261207",
-        49.6
-      ],
-      [
-        "20261208",
-        49.6
-      ],
-      [
-        "20261209",
-        49.6
-      ],
-      [
-        "20261210",
-        49.6
-      ],
-      [
-        "20261211",
-        49.6
-      ],
-      [
-        "20261212",
-        49.6
-      ],
-      [
-        "20261213",
-        49.6
-      ],
-      [
-        "20261214",
-        49.6
-      ],
-      [
-        "20261215",
-        49.6
-      ],
-      [
         "20261216",
-        49.6
-      ],
-      [
-        "20261217",
-        49.6
-      ],
-      [
-        "20261218",
-        49.6
-      ],
-      [
-        "20261219",
-        49.6
-      ],
-      [
-        "20261220",
-        49.6
-      ],
-      [
-        "20261221",
-        49.6
-      ],
-      [
-        "20261222",
         49.6
       ],
       [
@@ -16082,68 +10082,8 @@ window.TENNIS_DATA = {
     ],
     "105777": [
       [
-        "20261207",
-        49.4
-      ],
-      [
-        "20261208",
-        49.4
-      ],
-      [
-        "20261209",
-        49.4
-      ],
-      [
-        "20261210",
-        49.4
-      ],
-      [
-        "20261211",
-        49.4
-      ],
-      [
-        "20261212",
-        49.4
-      ],
-      [
-        "20261213",
-        49.4
-      ],
-      [
-        "20261214",
-        49.4
-      ],
-      [
-        "20261215",
-        49.4
-      ],
-      [
         "20261216",
-        49.4
-      ],
-      [
-        "20261217",
-        49.4
-      ],
-      [
-        "20261218",
-        49.4
-      ],
-      [
-        "20261219",
-        49.4
-      ],
-      [
-        "20261220",
-        49.4
-      ],
-      [
-        "20261221",
-        49.4
-      ],
-      [
-        "20261222",
-        49.4
+        52.8
       ],
       [
         "20261223",
@@ -16152,67 +10092,7 @@ window.TENNIS_DATA = {
     ],
     "207686": [
       [
-        "20261207",
-        49.2
-      ],
-      [
-        "20261208",
-        49.2
-      ],
-      [
-        "20261209",
-        49.2
-      ],
-      [
-        "20261210",
-        49.2
-      ],
-      [
-        "20261211",
-        49.2
-      ],
-      [
-        "20261212",
-        49.2
-      ],
-      [
-        "20261213",
-        49.2
-      ],
-      [
-        "20261214",
-        49.2
-      ],
-      [
-        "20261215",
-        49.2
-      ],
-      [
         "20261216",
-        49.2
-      ],
-      [
-        "20261217",
-        49.2
-      ],
-      [
-        "20261218",
-        49.2
-      ],
-      [
-        "20261219",
-        49.2
-      ],
-      [
-        "20261220",
-        49.2
-      ],
-      [
-        "20261221",
-        49.2
-      ],
-      [
-        "20261222",
         49.2
       ],
       [
@@ -16222,67 +10102,7 @@ window.TENNIS_DATA = {
     ],
     "208014": [
       [
-        "20261207",
-        49.0
-      ],
-      [
-        "20261208",
-        49.0
-      ],
-      [
-        "20261209",
-        49.0
-      ],
-      [
-        "20261210",
-        49.0
-      ],
-      [
-        "20261211",
-        49.0
-      ],
-      [
-        "20261212",
-        49.0
-      ],
-      [
-        "20261213",
-        49.0
-      ],
-      [
-        "20261214",
-        49.0
-      ],
-      [
-        "20261215",
-        49.0
-      ],
-      [
         "20261216",
-        49.0
-      ],
-      [
-        "20261217",
-        49.0
-      ],
-      [
-        "20261218",
-        49.0
-      ],
-      [
-        "20261219",
-        49.0
-      ],
-      [
-        "20261220",
-        49.0
-      ],
-      [
-        "20261221",
-        49.0
-      ],
-      [
-        "20261222",
         49.0
       ],
       [
@@ -16292,67 +10112,7 @@ window.TENNIS_DATA = {
     ],
     "105477": [
       [
-        "20261207",
-        49.0
-      ],
-      [
-        "20261208",
-        49.0
-      ],
-      [
-        "20261209",
-        49.0
-      ],
-      [
-        "20261210",
-        49.0
-      ],
-      [
-        "20261211",
-        49.0
-      ],
-      [
-        "20261212",
-        49.0
-      ],
-      [
-        "20261213",
-        49.0
-      ],
-      [
-        "20261214",
-        49.0
-      ],
-      [
-        "20261215",
-        49.0
-      ],
-      [
         "20261216",
-        49.0
-      ],
-      [
-        "20261217",
-        49.0
-      ],
-      [
-        "20261218",
-        49.0
-      ],
-      [
-        "20261219",
-        49.0
-      ],
-      [
-        "20261220",
-        49.0
-      ],
-      [
-        "20261221",
-        49.0
-      ],
-      [
-        "20261222",
         49.0
       ],
       [
@@ -16362,67 +10122,7 @@ window.TENNIS_DATA = {
     ],
     "210116": [
       [
-        "20261207",
-        48.7
-      ],
-      [
-        "20261208",
-        48.7
-      ],
-      [
-        "20261209",
-        48.7
-      ],
-      [
-        "20261210",
-        48.7
-      ],
-      [
-        "20261211",
-        48.7
-      ],
-      [
-        "20261212",
-        48.7
-      ],
-      [
-        "20261213",
-        48.7
-      ],
-      [
-        "20261214",
-        48.7
-      ],
-      [
-        "20261215",
-        48.7
-      ],
-      [
         "20261216",
-        48.7
-      ],
-      [
-        "20261217",
-        48.7
-      ],
-      [
-        "20261218",
-        48.7
-      ],
-      [
-        "20261219",
-        48.7
-      ],
-      [
-        "20261220",
-        48.7
-      ],
-      [
-        "20261221",
-        48.7
-      ],
-      [
-        "20261222",
         48.7
       ],
       [
@@ -16432,68 +10132,8 @@ window.TENNIS_DATA = {
     ],
     "200624": [
       [
-        "20261207",
-        48.7
-      ],
-      [
-        "20261208",
-        48.7
-      ],
-      [
-        "20261209",
-        48.7
-      ],
-      [
-        "20261210",
-        48.7
-      ],
-      [
-        "20261211",
-        48.7
-      ],
-      [
-        "20261212",
-        48.7
-      ],
-      [
-        "20261213",
-        48.7
-      ],
-      [
-        "20261214",
-        48.7
-      ],
-      [
-        "20261215",
-        48.7
-      ],
-      [
         "20261216",
-        48.7
-      ],
-      [
-        "20261217",
-        48.7
-      ],
-      [
-        "20261218",
-        48.7
-      ],
-      [
-        "20261219",
-        48.7
-      ],
-      [
-        "20261220",
-        48.7
-      ],
-      [
-        "20261221",
-        48.7
-      ],
-      [
-        "20261222",
-        48.7
+        62.1
       ],
       [
         "20261223",
@@ -16502,67 +10142,7 @@ window.TENNIS_DATA = {
     ],
     "126128": [
       [
-        "20261207",
-        48.6
-      ],
-      [
-        "20261208",
-        48.6
-      ],
-      [
-        "20261209",
-        48.6
-      ],
-      [
-        "20261210",
-        48.6
-      ],
-      [
-        "20261211",
-        48.6
-      ],
-      [
-        "20261212",
-        48.6
-      ],
-      [
-        "20261213",
-        48.6
-      ],
-      [
-        "20261214",
-        48.6
-      ],
-      [
-        "20261215",
-        48.6
-      ],
-      [
         "20261216",
-        48.6
-      ],
-      [
-        "20261217",
-        48.6
-      ],
-      [
-        "20261218",
-        48.6
-      ],
-      [
-        "20261219",
-        48.6
-      ],
-      [
-        "20261220",
-        48.6
-      ],
-      [
-        "20261221",
-        48.6
-      ],
-      [
-        "20261222",
         48.6
       ],
       [
@@ -16572,67 +10152,7 @@ window.TENNIS_DATA = {
     ],
     "210319": [
       [
-        "20261207",
-        47.5
-      ],
-      [
-        "20261208",
-        47.5
-      ],
-      [
-        "20261209",
-        47.5
-      ],
-      [
-        "20261210",
-        47.5
-      ],
-      [
-        "20261211",
-        47.5
-      ],
-      [
-        "20261212",
-        47.5
-      ],
-      [
-        "20261213",
-        47.5
-      ],
-      [
-        "20261214",
-        47.5
-      ],
-      [
-        "20261215",
-        47.5
-      ],
-      [
         "20261216",
-        47.5
-      ],
-      [
-        "20261217",
-        47.5
-      ],
-      [
-        "20261218",
-        47.5
-      ],
-      [
-        "20261219",
-        47.5
-      ],
-      [
-        "20261220",
-        47.5
-      ],
-      [
-        "20261221",
-        47.5
-      ],
-      [
-        "20261222",
         47.5
       ],
       [
@@ -16642,67 +10162,7 @@ window.TENNIS_DATA = {
     ],
     "210460": [
       [
-        "20261207",
-        47.5
-      ],
-      [
-        "20261208",
-        47.5
-      ],
-      [
-        "20261209",
-        47.5
-      ],
-      [
-        "20261210",
-        47.5
-      ],
-      [
-        "20261211",
-        47.5
-      ],
-      [
-        "20261212",
-        47.5
-      ],
-      [
-        "20261213",
-        47.5
-      ],
-      [
-        "20261214",
-        47.5
-      ],
-      [
-        "20261215",
-        47.5
-      ],
-      [
         "20261216",
-        47.5
-      ],
-      [
-        "20261217",
-        47.5
-      ],
-      [
-        "20261218",
-        47.5
-      ],
-      [
-        "20261219",
-        47.5
-      ],
-      [
-        "20261220",
-        47.5
-      ],
-      [
-        "20261221",
-        47.5
-      ],
-      [
-        "20261222",
         47.5
       ],
       [
@@ -16712,68 +10172,8 @@ window.TENNIS_DATA = {
     ],
     "102093": [
       [
-        "20261207",
-        47.4
-      ],
-      [
-        "20261208",
-        47.4
-      ],
-      [
-        "20261209",
-        47.4
-      ],
-      [
-        "20261210",
-        47.4
-      ],
-      [
-        "20261211",
-        47.4
-      ],
-      [
-        "20261212",
-        47.4
-      ],
-      [
-        "20261213",
-        47.4
-      ],
-      [
-        "20261214",
-        47.4
-      ],
-      [
-        "20261215",
-        47.4
-      ],
-      [
         "20261216",
-        47.4
-      ],
-      [
-        "20261217",
-        47.4
-      ],
-      [
-        "20261218",
-        47.4
-      ],
-      [
-        "20261219",
-        47.4
-      ],
-      [
-        "20261220",
-        47.4
-      ],
-      [
-        "20261221",
-        47.4
-      ],
-      [
-        "20261222",
-        47.4
+        50.8
       ],
       [
         "20261223",
@@ -16782,67 +10182,7 @@ window.TENNIS_DATA = {
     ],
     "207681": [
       [
-        "20261207",
-        47.0
-      ],
-      [
-        "20261208",
-        47.0
-      ],
-      [
-        "20261209",
-        47.0
-      ],
-      [
-        "20261210",
-        47.0
-      ],
-      [
-        "20261211",
-        47.0
-      ],
-      [
-        "20261212",
-        47.0
-      ],
-      [
-        "20261213",
-        47.0
-      ],
-      [
-        "20261214",
-        47.0
-      ],
-      [
-        "20261215",
-        47.0
-      ],
-      [
         "20261216",
-        47.0
-      ],
-      [
-        "20261217",
-        47.0
-      ],
-      [
-        "20261218",
-        47.0
-      ],
-      [
-        "20261219",
-        47.0
-      ],
-      [
-        "20261220",
-        47.0
-      ],
-      [
-        "20261221",
-        47.0
-      ],
-      [
-        "20261222",
         47.0
       ],
       [
@@ -16852,67 +10192,7 @@ window.TENNIS_DATA = {
     ],
     "207182": [
       [
-        "20261207",
-        46.6
-      ],
-      [
-        "20261208",
-        46.6
-      ],
-      [
-        "20261209",
-        46.6
-      ],
-      [
-        "20261210",
-        46.6
-      ],
-      [
-        "20261211",
-        46.6
-      ],
-      [
-        "20261212",
-        46.6
-      ],
-      [
-        "20261213",
-        46.6
-      ],
-      [
-        "20261214",
-        46.6
-      ],
-      [
-        "20261215",
-        46.6
-      ],
-      [
         "20261216",
-        46.6
-      ],
-      [
-        "20261217",
-        46.6
-      ],
-      [
-        "20261218",
-        46.6
-      ],
-      [
-        "20261219",
-        46.6
-      ],
-      [
-        "20261220",
-        46.6
-      ],
-      [
-        "20261221",
-        46.6
-      ],
-      [
-        "20261222",
         46.6
       ],
       [
@@ -16922,68 +10202,8 @@ window.TENNIS_DATA = {
     ],
     "209259": [
       [
-        "20261207",
-        46.3
-      ],
-      [
-        "20261208",
-        46.3
-      ],
-      [
-        "20261209",
-        46.3
-      ],
-      [
-        "20261210",
-        46.3
-      ],
-      [
-        "20261211",
-        46.3
-      ],
-      [
-        "20261212",
-        46.3
-      ],
-      [
-        "20261213",
-        46.3
-      ],
-      [
-        "20261214",
-        46.3
-      ],
-      [
-        "20261215",
-        46.3
-      ],
-      [
         "20261216",
-        46.3
-      ],
-      [
-        "20261217",
-        46.3
-      ],
-      [
-        "20261218",
-        46.3
-      ],
-      [
-        "20261219",
-        46.3
-      ],
-      [
-        "20261220",
-        46.3
-      ],
-      [
-        "20261221",
-        46.3
-      ],
-      [
-        "20261222",
-        46.3
+        59.7
       ],
       [
         "20261223",
@@ -16992,67 +10212,7 @@ window.TENNIS_DATA = {
     ],
     "208021": [
       [
-        "20261207",
-        46.3
-      ],
-      [
-        "20261208",
-        46.3
-      ],
-      [
-        "20261209",
-        46.3
-      ],
-      [
-        "20261210",
-        46.3
-      ],
-      [
-        "20261211",
-        46.3
-      ],
-      [
-        "20261212",
-        46.3
-      ],
-      [
-        "20261213",
-        46.3
-      ],
-      [
-        "20261214",
-        46.3
-      ],
-      [
-        "20261215",
-        46.3
-      ],
-      [
         "20261216",
-        46.3
-      ],
-      [
-        "20261217",
-        46.3
-      ],
-      [
-        "20261218",
-        46.3
-      ],
-      [
-        "20261219",
-        46.3
-      ],
-      [
-        "20261220",
-        46.3
-      ],
-      [
-        "20261221",
-        46.3
-      ],
-      [
-        "20261222",
         46.3
       ],
       [
@@ -17062,67 +10222,7 @@ window.TENNIS_DATA = {
     ],
     "207985": [
       [
-        "20261207",
-        45.9
-      ],
-      [
-        "20261208",
-        45.9
-      ],
-      [
-        "20261209",
-        45.9
-      ],
-      [
-        "20261210",
-        45.9
-      ],
-      [
-        "20261211",
-        45.9
-      ],
-      [
-        "20261212",
-        45.9
-      ],
-      [
-        "20261213",
-        45.9
-      ],
-      [
-        "20261214",
-        45.9
-      ],
-      [
-        "20261215",
-        45.9
-      ],
-      [
         "20261216",
-        45.9
-      ],
-      [
-        "20261217",
-        45.9
-      ],
-      [
-        "20261218",
-        45.9
-      ],
-      [
-        "20261219",
-        45.9
-      ],
-      [
-        "20261220",
-        45.9
-      ],
-      [
-        "20261221",
-        45.9
-      ],
-      [
-        "20261222",
         45.9
       ],
       [
@@ -17132,67 +10232,7 @@ window.TENNIS_DATA = {
     ],
     "106000": [
       [
-        "20261207",
-        45.8
-      ],
-      [
-        "20261208",
-        45.8
-      ],
-      [
-        "20261209",
-        45.8
-      ],
-      [
-        "20261210",
-        45.8
-      ],
-      [
-        "20261211",
-        45.8
-      ],
-      [
-        "20261212",
-        45.8
-      ],
-      [
-        "20261213",
-        45.8
-      ],
-      [
-        "20261214",
-        45.8
-      ],
-      [
-        "20261215",
-        45.8
-      ],
-      [
         "20261216",
-        45.8
-      ],
-      [
-        "20261217",
-        45.8
-      ],
-      [
-        "20261218",
-        45.8
-      ],
-      [
-        "20261219",
-        45.8
-      ],
-      [
-        "20261220",
-        45.8
-      ],
-      [
-        "20261221",
-        45.8
-      ],
-      [
-        "20261222",
         45.8
       ],
       [
@@ -17202,67 +10242,7 @@ window.TENNIS_DATA = {
     ],
     "210389": [
       [
-        "20261207",
-        45.6
-      ],
-      [
-        "20261208",
-        45.6
-      ],
-      [
-        "20261209",
-        45.6
-      ],
-      [
-        "20261210",
-        45.6
-      ],
-      [
-        "20261211",
-        45.6
-      ],
-      [
-        "20261212",
-        45.6
-      ],
-      [
-        "20261213",
-        45.6
-      ],
-      [
-        "20261214",
-        45.6
-      ],
-      [
-        "20261215",
-        45.6
-      ],
-      [
         "20261216",
-        45.6
-      ],
-      [
-        "20261217",
-        45.6
-      ],
-      [
-        "20261218",
-        45.6
-      ],
-      [
-        "20261219",
-        45.6
-      ],
-      [
-        "20261220",
-        45.6
-      ],
-      [
-        "20261221",
-        45.6
-      ],
-      [
-        "20261222",
         45.6
       ],
       [
@@ -17272,67 +10252,7 @@ window.TENNIS_DATA = {
     ],
     "208659": [
       [
-        "20261207",
-        45.5
-      ],
-      [
-        "20261208",
-        45.5
-      ],
-      [
-        "20261209",
-        45.5
-      ],
-      [
-        "20261210",
-        45.5
-      ],
-      [
-        "20261211",
-        45.5
-      ],
-      [
-        "20261212",
-        45.5
-      ],
-      [
-        "20261213",
-        45.5
-      ],
-      [
-        "20261214",
-        45.5
-      ],
-      [
-        "20261215",
-        45.5
-      ],
-      [
         "20261216",
-        45.5
-      ],
-      [
-        "20261217",
-        45.5
-      ],
-      [
-        "20261218",
-        45.5
-      ],
-      [
-        "20261219",
-        45.5
-      ],
-      [
-        "20261220",
-        45.5
-      ],
-      [
-        "20261221",
-        45.5
-      ],
-      [
-        "20261222",
         45.5
       ],
       [
@@ -17342,67 +10262,7 @@ window.TENNIS_DATA = {
     ],
     "200443": [
       [
-        "20261207",
-        45.1
-      ],
-      [
-        "20261208",
-        45.1
-      ],
-      [
-        "20261209",
-        45.1
-      ],
-      [
-        "20261210",
-        45.1
-      ],
-      [
-        "20261211",
-        45.1
-      ],
-      [
-        "20261212",
-        45.1
-      ],
-      [
-        "20261213",
-        45.1
-      ],
-      [
-        "20261214",
-        45.1
-      ],
-      [
-        "20261215",
-        45.1
-      ],
-      [
         "20261216",
-        45.1
-      ],
-      [
-        "20261217",
-        45.1
-      ],
-      [
-        "20261218",
-        45.1
-      ],
-      [
-        "20261219",
-        45.1
-      ],
-      [
-        "20261220",
-        45.1
-      ],
-      [
-        "20261221",
-        45.1
-      ],
-      [
-        "20261222",
         45.1
       ],
       [
@@ -17412,67 +10272,7 @@ window.TENNIS_DATA = {
     ],
     "200514": [
       [
-        "20261207",
-        44.5
-      ],
-      [
-        "20261208",
-        44.5
-      ],
-      [
-        "20261209",
-        44.5
-      ],
-      [
-        "20261210",
-        44.5
-      ],
-      [
-        "20261211",
-        44.5
-      ],
-      [
-        "20261212",
-        44.5
-      ],
-      [
-        "20261213",
-        44.5
-      ],
-      [
-        "20261214",
-        44.5
-      ],
-      [
-        "20261215",
-        44.5
-      ],
-      [
         "20261216",
-        44.5
-      ],
-      [
-        "20261217",
-        44.5
-      ],
-      [
-        "20261218",
-        44.5
-      ],
-      [
-        "20261219",
-        44.5
-      ],
-      [
-        "20261220",
-        44.5
-      ],
-      [
-        "20261221",
-        44.5
-      ],
-      [
-        "20261222",
         44.5
       ],
       [
@@ -17482,67 +10282,7 @@ window.TENNIS_DATA = {
     ],
     "105902": [
       [
-        "20261207",
-        44.0
-      ],
-      [
-        "20261208",
-        44.0
-      ],
-      [
-        "20261209",
-        44.0
-      ],
-      [
-        "20261210",
-        44.0
-      ],
-      [
-        "20261211",
-        44.0
-      ],
-      [
-        "20261212",
-        44.0
-      ],
-      [
-        "20261213",
-        44.0
-      ],
-      [
-        "20261214",
-        44.0
-      ],
-      [
-        "20261215",
-        44.0
-      ],
-      [
         "20261216",
-        44.0
-      ],
-      [
-        "20261217",
-        44.0
-      ],
-      [
-        "20261218",
-        44.0
-      ],
-      [
-        "20261219",
-        44.0
-      ],
-      [
-        "20261220",
-        44.0
-      ],
-      [
-        "20261221",
-        44.0
-      ],
-      [
-        "20261222",
         44.0
       ],
       [
@@ -17552,67 +10292,7 @@ window.TENNIS_DATA = {
     ],
     "111513": [
       [
-        "20261207",
-        42.3
-      ],
-      [
-        "20261208",
-        42.3
-      ],
-      [
-        "20261209",
-        42.3
-      ],
-      [
-        "20261210",
-        42.3
-      ],
-      [
-        "20261211",
-        42.3
-      ],
-      [
-        "20261212",
-        42.3
-      ],
-      [
-        "20261213",
-        42.3
-      ],
-      [
-        "20261214",
-        42.3
-      ],
-      [
-        "20261215",
-        42.3
-      ],
-      [
         "20261216",
-        42.3
-      ],
-      [
-        "20261217",
-        42.3
-      ],
-      [
-        "20261218",
-        42.3
-      ],
-      [
-        "20261219",
-        42.3
-      ],
-      [
-        "20261220",
-        42.3
-      ],
-      [
-        "20261221",
-        42.3
-      ],
-      [
-        "20261222",
         42.3
       ],
       [
@@ -17622,67 +10302,7 @@ window.TENNIS_DATA = {
     ],
     "126846": [
       [
-        "20261207",
-        42.3
-      ],
-      [
-        "20261208",
-        42.3
-      ],
-      [
-        "20261209",
-        42.3
-      ],
-      [
-        "20261210",
-        42.3
-      ],
-      [
-        "20261211",
-        42.3
-      ],
-      [
-        "20261212",
-        42.3
-      ],
-      [
-        "20261213",
-        42.3
-      ],
-      [
-        "20261214",
-        42.3
-      ],
-      [
-        "20261215",
-        42.3
-      ],
-      [
         "20261216",
-        42.3
-      ],
-      [
-        "20261217",
-        42.3
-      ],
-      [
-        "20261218",
-        42.3
-      ],
-      [
-        "20261219",
-        42.3
-      ],
-      [
-        "20261220",
-        42.3
-      ],
-      [
-        "20261221",
-        42.3
-      ],
-      [
-        "20261222",
         42.3
       ],
       [
@@ -17692,68 +10312,8 @@ window.TENNIS_DATA = {
     ],
     "210012": [
       [
-        "20261207",
-        42.0
-      ],
-      [
-        "20261208",
-        42.0
-      ],
-      [
-        "20261209",
-        42.0
-      ],
-      [
-        "20261210",
-        42.0
-      ],
-      [
-        "20261211",
-        42.0
-      ],
-      [
-        "20261212",
-        42.0
-      ],
-      [
-        "20261213",
-        42.0
-      ],
-      [
-        "20261214",
-        42.0
-      ],
-      [
-        "20261215",
-        42.0
-      ],
-      [
         "20261216",
-        42.0
-      ],
-      [
-        "20261217",
-        42.0
-      ],
-      [
-        "20261218",
-        42.0
-      ],
-      [
-        "20261219",
-        42.0
-      ],
-      [
-        "20261220",
-        42.0
-      ],
-      [
-        "20261221",
-        42.0
-      ],
-      [
-        "20261222",
-        42.0
+        52.0
       ],
       [
         "20261223",
@@ -17762,67 +10322,7 @@ window.TENNIS_DATA = {
     ],
     "124116": [
       [
-        "20261207",
-        40.6
-      ],
-      [
-        "20261208",
-        40.6
-      ],
-      [
-        "20261209",
-        40.6
-      ],
-      [
-        "20261210",
-        40.6
-      ],
-      [
-        "20261211",
-        40.6
-      ],
-      [
-        "20261212",
-        40.6
-      ],
-      [
-        "20261213",
-        40.6
-      ],
-      [
-        "20261214",
-        40.6
-      ],
-      [
-        "20261215",
-        40.6
-      ],
-      [
         "20261216",
-        40.6
-      ],
-      [
-        "20261217",
-        40.6
-      ],
-      [
-        "20261218",
-        40.6
-      ],
-      [
-        "20261219",
-        40.6
-      ],
-      [
-        "20261220",
-        40.6
-      ],
-      [
-        "20261221",
-        40.6
-      ],
-      [
-        "20261222",
         40.6
       ],
       [
@@ -17832,67 +10332,7 @@ window.TENNIS_DATA = {
     ],
     "208316": [
       [
-        "20261207",
-        39.3
-      ],
-      [
-        "20261208",
-        39.3
-      ],
-      [
-        "20261209",
-        39.3
-      ],
-      [
-        "20261210",
-        39.3
-      ],
-      [
-        "20261211",
-        39.3
-      ],
-      [
-        "20261212",
-        39.3
-      ],
-      [
-        "20261213",
-        39.3
-      ],
-      [
-        "20261214",
-        39.3
-      ],
-      [
-        "20261215",
-        39.3
-      ],
-      [
         "20261216",
-        39.3
-      ],
-      [
-        "20261217",
-        39.3
-      ],
-      [
-        "20261218",
-        39.3
-      ],
-      [
-        "20261219",
-        39.3
-      ],
-      [
-        "20261220",
-        39.3
-      ],
-      [
-        "20261221",
-        39.3
-      ],
-      [
-        "20261222",
         39.3
       ],
       [
@@ -17902,67 +10342,7 @@ window.TENNIS_DATA = {
     ],
     "200384": [
       [
-        "20261207",
-        38.9
-      ],
-      [
-        "20261208",
-        38.9
-      ],
-      [
-        "20261209",
-        38.9
-      ],
-      [
-        "20261210",
-        38.9
-      ],
-      [
-        "20261211",
-        38.9
-      ],
-      [
-        "20261212",
-        38.9
-      ],
-      [
-        "20261213",
-        38.9
-      ],
-      [
-        "20261214",
-        38.9
-      ],
-      [
-        "20261215",
-        38.9
-      ],
-      [
         "20261216",
-        38.9
-      ],
-      [
-        "20261217",
-        38.9
-      ],
-      [
-        "20261218",
-        38.9
-      ],
-      [
-        "20261219",
-        38.9
-      ],
-      [
-        "20261220",
-        38.9
-      ],
-      [
-        "20261221",
-        38.9
-      ],
-      [
-        "20261222",
         38.9
       ],
       [
@@ -17972,67 +10352,7 @@ window.TENNIS_DATA = {
     ],
     "106198": [
       [
-        "20261207",
-        38.8
-      ],
-      [
-        "20261208",
-        38.8
-      ],
-      [
-        "20261209",
-        38.8
-      ],
-      [
-        "20261210",
-        38.8
-      ],
-      [
-        "20261211",
-        38.8
-      ],
-      [
-        "20261212",
-        38.8
-      ],
-      [
-        "20261213",
-        38.8
-      ],
-      [
-        "20261214",
-        38.8
-      ],
-      [
-        "20261215",
-        38.8
-      ],
-      [
         "20261216",
-        38.8
-      ],
-      [
-        "20261217",
-        38.8
-      ],
-      [
-        "20261218",
-        38.8
-      ],
-      [
-        "20261219",
-        38.8
-      ],
-      [
-        "20261220",
-        38.8
-      ],
-      [
-        "20261221",
-        38.8
-      ],
-      [
-        "20261222",
         38.8
       ],
       [
@@ -18042,68 +10362,8 @@ window.TENNIS_DATA = {
     ],
     "208843": [
       [
-        "20261207",
-        38.8
-      ],
-      [
-        "20261208",
-        38.8
-      ],
-      [
-        "20261209",
-        38.8
-      ],
-      [
-        "20261210",
-        38.8
-      ],
-      [
-        "20261211",
-        38.8
-      ],
-      [
-        "20261212",
-        38.8
-      ],
-      [
-        "20261213",
-        38.8
-      ],
-      [
-        "20261214",
-        38.8
-      ],
-      [
-        "20261215",
-        38.8
-      ],
-      [
         "20261216",
-        38.8
-      ],
-      [
-        "20261217",
-        38.8
-      ],
-      [
-        "20261218",
-        38.8
-      ],
-      [
-        "20261219",
-        38.8
-      ],
-      [
-        "20261220",
-        38.8
-      ],
-      [
-        "20261221",
-        38.8
-      ],
-      [
-        "20261222",
-        38.8
+        53.8
       ],
       [
         "20261223",
@@ -18112,67 +10372,7 @@ window.TENNIS_DATA = {
     ],
     "210748": [
       [
-        "20261207",
-        38.6
-      ],
-      [
-        "20261208",
-        38.6
-      ],
-      [
-        "20261209",
-        38.6
-      ],
-      [
-        "20261210",
-        38.6
-      ],
-      [
-        "20261211",
-        38.6
-      ],
-      [
-        "20261212",
-        38.6
-      ],
-      [
-        "20261213",
-        38.6
-      ],
-      [
-        "20261214",
-        38.6
-      ],
-      [
-        "20261215",
-        38.6
-      ],
-      [
         "20261216",
-        38.6
-      ],
-      [
-        "20261217",
-        38.6
-      ],
-      [
-        "20261218",
-        38.6
-      ],
-      [
-        "20261219",
-        38.6
-      ],
-      [
-        "20261220",
-        38.6
-      ],
-      [
-        "20261221",
-        38.6
-      ],
-      [
-        "20261222",
         38.6
       ],
       [
@@ -18182,68 +10382,8 @@ window.TENNIS_DATA = {
     ],
     "144750": [
       [
-        "20261207",
-        37.9
-      ],
-      [
-        "20261208",
-        37.9
-      ],
-      [
-        "20261209",
-        37.9
-      ],
-      [
-        "20261210",
-        37.9
-      ],
-      [
-        "20261211",
-        37.9
-      ],
-      [
-        "20261212",
-        37.9
-      ],
-      [
-        "20261213",
-        37.9
-      ],
-      [
-        "20261214",
-        37.9
-      ],
-      [
-        "20261215",
-        37.9
-      ],
-      [
         "20261216",
-        37.9
-      ],
-      [
-        "20261217",
-        37.9
-      ],
-      [
-        "20261218",
-        37.9
-      ],
-      [
-        "20261219",
-        37.9
-      ],
-      [
-        "20261220",
-        37.9
-      ],
-      [
-        "20261221",
-        37.9
-      ],
-      [
-        "20261222",
-        37.9
+        52.9
       ],
       [
         "20261223",
@@ -18252,68 +10392,8 @@ window.TENNIS_DATA = {
     ],
     "208852": [
       [
-        "20261207",
-        37.5
-      ],
-      [
-        "20261208",
-        37.5
-      ],
-      [
-        "20261209",
-        37.5
-      ],
-      [
-        "20261210",
-        37.5
-      ],
-      [
-        "20261211",
-        37.5
-      ],
-      [
-        "20261212",
-        37.5
-      ],
-      [
-        "20261213",
-        37.5
-      ],
-      [
-        "20261214",
-        37.5
-      ],
-      [
-        "20261215",
-        37.5
-      ],
-      [
         "20261216",
-        37.5
-      ],
-      [
-        "20261217",
-        37.5
-      ],
-      [
-        "20261218",
-        37.5
-      ],
-      [
-        "20261219",
-        37.5
-      ],
-      [
-        "20261220",
-        37.5
-      ],
-      [
-        "20261221",
-        37.5
-      ],
-      [
-        "20261222",
-        37.5
+        47.5
       ],
       [
         "20261223",
@@ -18322,68 +10402,8 @@ window.TENNIS_DATA = {
     ],
     "202261": [
       [
-        "20261207",
-        37.2
-      ],
-      [
-        "20261208",
-        37.2
-      ],
-      [
-        "20261209",
-        37.2
-      ],
-      [
-        "20261210",
-        37.2
-      ],
-      [
-        "20261211",
-        37.2
-      ],
-      [
-        "20261212",
-        37.2
-      ],
-      [
-        "20261213",
-        37.2
-      ],
-      [
-        "20261214",
-        37.2
-      ],
-      [
-        "20261215",
-        37.2
-      ],
-      [
         "20261216",
-        37.2
-      ],
-      [
-        "20261217",
-        37.2
-      ],
-      [
-        "20261218",
-        37.2
-      ],
-      [
-        "20261219",
-        37.2
-      ],
-      [
-        "20261220",
-        37.2
-      ],
-      [
-        "20261221",
-        37.2
-      ],
-      [
-        "20261222",
-        37.2
+        43.2
       ],
       [
         "20261223",
@@ -18392,68 +10412,8 @@ window.TENNIS_DATA = {
     ],
     "205734": [
       [
-        "20261207",
-        36.8
-      ],
-      [
-        "20261208",
-        36.8
-      ],
-      [
-        "20261209",
-        36.8
-      ],
-      [
-        "20261210",
-        36.8
-      ],
-      [
-        "20261211",
-        36.8
-      ],
-      [
-        "20261212",
-        36.8
-      ],
-      [
-        "20261213",
-        36.8
-      ],
-      [
-        "20261214",
-        36.8
-      ],
-      [
-        "20261215",
-        36.8
-      ],
-      [
         "20261216",
-        36.8
-      ],
-      [
-        "20261217",
-        36.8
-      ],
-      [
-        "20261218",
-        36.8
-      ],
-      [
-        "20261219",
-        36.8
-      ],
-      [
-        "20261220",
-        36.8
-      ],
-      [
-        "20261221",
-        36.8
-      ],
-      [
-        "20261222",
-        36.8
+        51.8
       ],
       [
         "20261223",
@@ -18462,68 +10422,8 @@ window.TENNIS_DATA = {
     ],
     "207352": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -18532,68 +10432,8 @@ window.TENNIS_DATA = {
     ],
     "200436": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -18602,68 +10442,8 @@ window.TENNIS_DATA = {
     ],
     "206889": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -18672,68 +10452,8 @@ window.TENNIS_DATA = {
     ],
     "123828": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        45.0
       ],
       [
         "20261223",
@@ -18742,68 +10462,8 @@ window.TENNIS_DATA = {
     ],
     "208013": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -18812,68 +10472,8 @@ window.TENNIS_DATA = {
     ],
     "124079": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        41.0
       ],
       [
         "20261223",
@@ -18882,68 +10482,8 @@ window.TENNIS_DATA = {
     ],
     "127339": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -18952,68 +10492,8 @@ window.TENNIS_DATA = {
     ],
     "208859": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19022,68 +10502,8 @@ window.TENNIS_DATA = {
     ],
     "200647": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19092,68 +10512,8 @@ window.TENNIS_DATA = {
     ],
     "200711": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19162,68 +10522,8 @@ window.TENNIS_DATA = {
     ],
     "209262": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19232,68 +10532,8 @@ window.TENNIS_DATA = {
     ],
     "208278": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19302,68 +10542,8 @@ window.TENNIS_DATA = {
     ],
     "208361": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19372,68 +10552,8 @@ window.TENNIS_DATA = {
     ],
     "210536": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        48.4
       ],
       [
         "20261223",
@@ -19442,68 +10562,8 @@ window.TENNIS_DATA = {
     ],
     "212063": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -19512,68 +10572,8 @@ window.TENNIS_DATA = {
     ],
     "210464": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        48.4
       ],
       [
         "20261223",
@@ -19584,67 +10584,7 @@ window.TENNIS_DATA = {
   "WTA_SCORE_LOG": {
     "214544": [
       [
-        "20261207",
-        100.0
-      ],
-      [
-        "20261208",
-        100.0
-      ],
-      [
-        "20261209",
-        100.0
-      ],
-      [
-        "20261210",
-        100.0
-      ],
-      [
-        "20261211",
-        100.0
-      ],
-      [
-        "20261212",
-        100.0
-      ],
-      [
-        "20261213",
-        100.0
-      ],
-      [
-        "20261214",
-        100.0
-      ],
-      [
-        "20261215",
-        100.0
-      ],
-      [
         "20261216",
-        100.0
-      ],
-      [
-        "20261217",
-        100.0
-      ],
-      [
-        "20261218",
-        100.0
-      ],
-      [
-        "20261219",
-        100.0
-      ],
-      [
-        "20261220",
-        100.0
-      ],
-      [
-        "20261221",
-        100.0
-      ],
-      [
-        "20261222",
         100.0
       ],
       [
@@ -19654,67 +10594,7 @@ window.TENNIS_DATA = {
     ],
     "214981": [
       [
-        "20261207",
-        93.4
-      ],
-      [
-        "20261208",
-        93.4
-      ],
-      [
-        "20261209",
-        93.4
-      ],
-      [
-        "20261210",
-        93.4
-      ],
-      [
-        "20261211",
-        93.4
-      ],
-      [
-        "20261212",
-        93.4
-      ],
-      [
-        "20261213",
-        93.4
-      ],
-      [
-        "20261214",
-        93.4
-      ],
-      [
-        "20261215",
-        93.4
-      ],
-      [
         "20261216",
-        93.4
-      ],
-      [
-        "20261217",
-        93.4
-      ],
-      [
-        "20261218",
-        93.4
-      ],
-      [
-        "20261219",
-        93.4
-      ],
-      [
-        "20261220",
-        93.4
-      ],
-      [
-        "20261221",
-        93.4
-      ],
-      [
-        "20261222",
         93.4
       ],
       [
@@ -19724,67 +10604,7 @@ window.TENNIS_DATA = {
     ],
     "259799": [
       [
-        "20261207",
-        92.4
-      ],
-      [
-        "20261208",
-        92.4
-      ],
-      [
-        "20261209",
-        92.4
-      ],
-      [
-        "20261210",
-        92.4
-      ],
-      [
-        "20261211",
-        92.4
-      ],
-      [
-        "20261212",
-        92.4
-      ],
-      [
-        "20261213",
-        92.4
-      ],
-      [
-        "20261214",
-        92.4
-      ],
-      [
-        "20261215",
-        92.4
-      ],
-      [
         "20261216",
-        92.4
-      ],
-      [
-        "20261217",
-        92.4
-      ],
-      [
-        "20261218",
-        92.4
-      ],
-      [
-        "20261219",
-        92.4
-      ],
-      [
-        "20261220",
-        92.4
-      ],
-      [
-        "20261221",
-        92.4
-      ],
-      [
-        "20261222",
         92.4
       ],
       [
@@ -19794,67 +10614,7 @@ window.TENNIS_DATA = {
     ],
     "221103": [
       [
-        "20261207",
-        91.3
-      ],
-      [
-        "20261208",
-        91.3
-      ],
-      [
-        "20261209",
-        91.3
-      ],
-      [
-        "20261210",
-        91.3
-      ],
-      [
-        "20261211",
-        91.3
-      ],
-      [
-        "20261212",
-        91.3
-      ],
-      [
-        "20261213",
-        91.3
-      ],
-      [
-        "20261214",
-        91.3
-      ],
-      [
-        "20261215",
-        91.3
-      ],
-      [
         "20261216",
-        91.3
-      ],
-      [
-        "20261217",
-        91.3
-      ],
-      [
-        "20261218",
-        91.3
-      ],
-      [
-        "20261219",
-        91.3
-      ],
-      [
-        "20261220",
-        91.3
-      ],
-      [
-        "20261221",
-        91.3
-      ],
-      [
-        "20261222",
         91.3
       ],
       [
@@ -19864,67 +10624,7 @@ window.TENNIS_DATA = {
     ],
     "202494": [
       [
-        "20261207",
-        90.6
-      ],
-      [
-        "20261208",
-        90.6
-      ],
-      [
-        "20261209",
-        90.6
-      ],
-      [
-        "20261210",
-        90.6
-      ],
-      [
-        "20261211",
-        90.6
-      ],
-      [
-        "20261212",
-        90.6
-      ],
-      [
-        "20261213",
-        90.6
-      ],
-      [
-        "20261214",
-        90.6
-      ],
-      [
-        "20261215",
-        90.6
-      ],
-      [
         "20261216",
-        90.6
-      ],
-      [
-        "20261217",
-        90.6
-      ],
-      [
-        "20261218",
-        90.6
-      ],
-      [
-        "20261219",
-        90.6
-      ],
-      [
-        "20261220",
-        90.6
-      ],
-      [
-        "20261221",
-        90.6
-      ],
-      [
-        "20261222",
         90.6
       ],
       [
@@ -19934,67 +10634,7 @@ window.TENNIS_DATA = {
     ],
     "216146": [
       [
-        "20261207",
-        90.6
-      ],
-      [
-        "20261208",
-        90.6
-      ],
-      [
-        "20261209",
-        90.6
-      ],
-      [
-        "20261210",
-        90.6
-      ],
-      [
-        "20261211",
-        90.6
-      ],
-      [
-        "20261212",
-        90.6
-      ],
-      [
-        "20261213",
-        90.6
-      ],
-      [
-        "20261214",
-        90.6
-      ],
-      [
-        "20261215",
-        90.6
-      ],
-      [
         "20261216",
-        90.6
-      ],
-      [
-        "20261217",
-        90.6
-      ],
-      [
-        "20261218",
-        90.6
-      ],
-      [
-        "20261219",
-        90.6
-      ],
-      [
-        "20261220",
-        90.6
-      ],
-      [
-        "20261221",
-        90.6
-      ],
-      [
-        "20261222",
         90.6
       ],
       [
@@ -20004,67 +10644,7 @@ window.TENNIS_DATA = {
     ],
     "216347": [
       [
-        "20261207",
-        90.5
-      ],
-      [
-        "20261208",
-        90.5
-      ],
-      [
-        "20261209",
-        90.5
-      ],
-      [
-        "20261210",
-        90.5
-      ],
-      [
-        "20261211",
-        90.5
-      ],
-      [
-        "20261212",
-        90.5
-      ],
-      [
-        "20261213",
-        90.5
-      ],
-      [
-        "20261214",
-        90.5
-      ],
-      [
-        "20261215",
-        90.5
-      ],
-      [
         "20261216",
-        90.5
-      ],
-      [
-        "20261217",
-        90.5
-      ],
-      [
-        "20261218",
-        90.5
-      ],
-      [
-        "20261219",
-        90.5
-      ],
-      [
-        "20261220",
-        90.5
-      ],
-      [
-        "20261221",
-        90.5
-      ],
-      [
-        "20261222",
         90.5
       ],
       [
@@ -20074,67 +10654,7 @@ window.TENNIS_DATA = {
     ],
     "202468": [
       [
-        "20261207",
-        90.0
-      ],
-      [
-        "20261208",
-        90.0
-      ],
-      [
-        "20261209",
-        90.0
-      ],
-      [
-        "20261210",
-        90.0
-      ],
-      [
-        "20261211",
-        90.0
-      ],
-      [
-        "20261212",
-        90.0
-      ],
-      [
-        "20261213",
-        90.0
-      ],
-      [
-        "20261214",
-        90.0
-      ],
-      [
-        "20261215",
-        90.0
-      ],
-      [
         "20261216",
-        90.0
-      ],
-      [
-        "20261217",
-        90.0
-      ],
-      [
-        "20261218",
-        90.0
-      ],
-      [
-        "20261219",
-        90.0
-      ],
-      [
-        "20261220",
-        90.0
-      ],
-      [
-        "20261221",
-        90.0
-      ],
-      [
-        "20261222",
         90.0
       ],
       [
@@ -20144,67 +10664,7 @@ window.TENNIS_DATA = {
     ],
     "214096": [
       [
-        "20261207",
-        85.8
-      ],
-      [
-        "20261208",
-        85.8
-      ],
-      [
-        "20261209",
-        85.8
-      ],
-      [
-        "20261210",
-        85.8
-      ],
-      [
-        "20261211",
-        85.8
-      ],
-      [
-        "20261212",
-        85.8
-      ],
-      [
-        "20261213",
-        85.8
-      ],
-      [
-        "20261214",
-        85.8
-      ],
-      [
-        "20261215",
-        85.8
-      ],
-      [
         "20261216",
-        85.8
-      ],
-      [
-        "20261217",
-        85.8
-      ],
-      [
-        "20261218",
-        85.8
-      ],
-      [
-        "20261219",
-        85.8
-      ],
-      [
-        "20261220",
-        85.8
-      ],
-      [
-        "20261221",
-        85.8
-      ],
-      [
-        "20261222",
         85.8
       ],
       [
@@ -20214,67 +10674,7 @@ window.TENNIS_DATA = {
     ],
     "201514": [
       [
-        "20261207",
-        85.8
-      ],
-      [
-        "20261208",
-        85.8
-      ],
-      [
-        "20261209",
-        85.8
-      ],
-      [
-        "20261210",
-        85.8
-      ],
-      [
-        "20261211",
-        85.8
-      ],
-      [
-        "20261212",
-        85.8
-      ],
-      [
-        "20261213",
-        85.8
-      ],
-      [
-        "20261214",
-        85.8
-      ],
-      [
-        "20261215",
-        85.8
-      ],
-      [
         "20261216",
-        85.8
-      ],
-      [
-        "20261217",
-        85.8
-      ],
-      [
-        "20261218",
-        85.8
-      ],
-      [
-        "20261219",
-        85.8
-      ],
-      [
-        "20261220",
-        85.8
-      ],
-      [
-        "20261221",
-        85.8
-      ],
-      [
-        "20261222",
         85.8
       ],
       [
@@ -20284,67 +10684,7 @@ window.TENNIS_DATA = {
     ],
     "216153": [
       [
-        "20261207",
-        84.1
-      ],
-      [
-        "20261208",
-        84.1
-      ],
-      [
-        "20261209",
-        84.1
-      ],
-      [
-        "20261210",
-        84.1
-      ],
-      [
-        "20261211",
-        84.1
-      ],
-      [
-        "20261212",
-        84.1
-      ],
-      [
-        "20261213",
-        84.1
-      ],
-      [
-        "20261214",
-        84.1
-      ],
-      [
-        "20261215",
-        84.1
-      ],
-      [
         "20261216",
-        84.1
-      ],
-      [
-        "20261217",
-        84.1
-      ],
-      [
-        "20261218",
-        84.1
-      ],
-      [
-        "20261219",
-        84.1
-      ],
-      [
-        "20261220",
-        84.1
-      ],
-      [
-        "20261221",
-        84.1
-      ],
-      [
-        "20261222",
         84.1
       ],
       [
@@ -20354,67 +10694,7 @@ window.TENNIS_DATA = {
     ],
     "202505": [
       [
-        "20261207",
-        83.4
-      ],
-      [
-        "20261208",
-        83.4
-      ],
-      [
-        "20261209",
-        83.4
-      ],
-      [
-        "20261210",
-        83.4
-      ],
-      [
-        "20261211",
-        83.4
-      ],
-      [
-        "20261212",
-        83.4
-      ],
-      [
-        "20261213",
-        83.4
-      ],
-      [
-        "20261214",
-        83.4
-      ],
-      [
-        "20261215",
-        83.4
-      ],
-      [
         "20261216",
-        83.4
-      ],
-      [
-        "20261217",
-        83.4
-      ],
-      [
-        "20261218",
-        83.4
-      ],
-      [
-        "20261219",
-        83.4
-      ],
-      [
-        "20261220",
-        83.4
-      ],
-      [
-        "20261221",
-        83.4
-      ],
-      [
-        "20261222",
         83.4
       ],
       [
@@ -20424,67 +10704,7 @@ window.TENNIS_DATA = {
     ],
     "239475": [
       [
-        "20261207",
-        83.4
-      ],
-      [
-        "20261208",
-        83.4
-      ],
-      [
-        "20261209",
-        83.4
-      ],
-      [
-        "20261210",
-        83.4
-      ],
-      [
-        "20261211",
-        83.4
-      ],
-      [
-        "20261212",
-        83.4
-      ],
-      [
-        "20261213",
-        83.4
-      ],
-      [
-        "20261214",
-        83.4
-      ],
-      [
-        "20261215",
-        83.4
-      ],
-      [
         "20261216",
-        83.4
-      ],
-      [
-        "20261217",
-        83.4
-      ],
-      [
-        "20261218",
-        83.4
-      ],
-      [
-        "20261219",
-        83.4
-      ],
-      [
-        "20261220",
-        83.4
-      ],
-      [
-        "20261221",
-        83.4
-      ],
-      [
-        "20261222",
         83.4
       ],
       [
@@ -20494,67 +10714,7 @@ window.TENNIS_DATA = {
     ],
     "216081": [
       [
-        "20261207",
-        81.7
-      ],
-      [
-        "20261208",
-        81.7
-      ],
-      [
-        "20261209",
-        81.7
-      ],
-      [
-        "20261210",
-        81.7
-      ],
-      [
-        "20261211",
-        81.7
-      ],
-      [
-        "20261212",
-        81.7
-      ],
-      [
-        "20261213",
-        81.7
-      ],
-      [
-        "20261214",
-        81.7
-      ],
-      [
-        "20261215",
-        81.7
-      ],
-      [
         "20261216",
-        81.7
-      ],
-      [
-        "20261217",
-        81.7
-      ],
-      [
-        "20261218",
-        81.7
-      ],
-      [
-        "20261219",
-        81.7
-      ],
-      [
-        "20261220",
-        81.7
-      ],
-      [
-        "20261221",
-        81.7
-      ],
-      [
-        "20261222",
         81.7
       ],
       [
@@ -20564,67 +10724,7 @@ window.TENNIS_DATA = {
     ],
     "201619": [
       [
-        "20261207",
-        81.1
-      ],
-      [
-        "20261208",
-        81.1
-      ],
-      [
-        "20261209",
-        81.1
-      ],
-      [
-        "20261210",
-        81.1
-      ],
-      [
-        "20261211",
-        81.1
-      ],
-      [
-        "20261212",
-        81.1
-      ],
-      [
-        "20261213",
-        81.1
-      ],
-      [
-        "20261214",
-        81.1
-      ],
-      [
-        "20261215",
-        81.1
-      ],
-      [
         "20261216",
-        81.1
-      ],
-      [
-        "20261217",
-        81.1
-      ],
-      [
-        "20261218",
-        81.1
-      ],
-      [
-        "20261219",
-        81.1
-      ],
-      [
-        "20261220",
-        81.1
-      ],
-      [
-        "20261221",
-        81.1
-      ],
-      [
-        "20261222",
         81.1
       ],
       [
@@ -20634,67 +10734,7 @@ window.TENNIS_DATA = {
     ],
     "215713": [
       [
-        "20261207",
-        79.6
-      ],
-      [
-        "20261208",
-        79.6
-      ],
-      [
-        "20261209",
-        79.6
-      ],
-      [
-        "20261210",
-        79.6
-      ],
-      [
-        "20261211",
-        79.6
-      ],
-      [
-        "20261212",
-        79.6
-      ],
-      [
-        "20261213",
-        79.6
-      ],
-      [
-        "20261214",
-        79.6
-      ],
-      [
-        "20261215",
-        79.6
-      ],
-      [
         "20261216",
-        79.6
-      ],
-      [
-        "20261217",
-        79.6
-      ],
-      [
-        "20261218",
-        79.6
-      ],
-      [
-        "20261219",
-        79.6
-      ],
-      [
-        "20261220",
-        79.6
-      ],
-      [
-        "20261221",
-        79.6
-      ],
-      [
-        "20261222",
         79.6
       ],
       [
@@ -20704,67 +10744,7 @@ window.TENNIS_DATA = {
     ],
     "211768": [
       [
-        "20261207",
-        79.4
-      ],
-      [
-        "20261208",
-        79.4
-      ],
-      [
-        "20261209",
-        79.4
-      ],
-      [
-        "20261210",
-        79.4
-      ],
-      [
-        "20261211",
-        79.4
-      ],
-      [
-        "20261212",
-        79.4
-      ],
-      [
-        "20261213",
-        79.4
-      ],
-      [
-        "20261214",
-        79.4
-      ],
-      [
-        "20261215",
-        79.4
-      ],
-      [
         "20261216",
-        79.4
-      ],
-      [
-        "20261217",
-        79.4
-      ],
-      [
-        "20261218",
-        79.4
-      ],
-      [
-        "20261219",
-        79.4
-      ],
-      [
-        "20261220",
-        79.4
-      ],
-      [
-        "20261221",
-        79.4
-      ],
-      [
-        "20261222",
         79.4
       ],
       [
@@ -20774,67 +10754,7 @@ window.TENNIS_DATA = {
     ],
     "222328": [
       [
-        "20261207",
-        78.7
-      ],
-      [
-        "20261208",
-        78.7
-      ],
-      [
-        "20261209",
-        78.7
-      ],
-      [
-        "20261210",
-        78.7
-      ],
-      [
-        "20261211",
-        78.7
-      ],
-      [
-        "20261212",
-        78.7
-      ],
-      [
-        "20261213",
-        78.7
-      ],
-      [
-        "20261214",
-        78.7
-      ],
-      [
-        "20261215",
-        78.7
-      ],
-      [
         "20261216",
-        78.7
-      ],
-      [
-        "20261217",
-        78.7
-      ],
-      [
-        "20261218",
-        78.7
-      ],
-      [
-        "20261219",
-        78.7
-      ],
-      [
-        "20261220",
-        78.7
-      ],
-      [
-        "20261221",
-        78.7
-      ],
-      [
-        "20261222",
         78.7
       ],
       [
@@ -20844,67 +10764,7 @@ window.TENNIS_DATA = {
     ],
     "210722": [
       [
-        "20261207",
-        77.5
-      ],
-      [
-        "20261208",
-        77.5
-      ],
-      [
-        "20261209",
-        77.5
-      ],
-      [
-        "20261210",
-        77.5
-      ],
-      [
-        "20261211",
-        77.5
-      ],
-      [
-        "20261212",
-        77.5
-      ],
-      [
-        "20261213",
-        77.5
-      ],
-      [
-        "20261214",
-        77.5
-      ],
-      [
-        "20261215",
-        77.5
-      ],
-      [
         "20261216",
-        77.5
-      ],
-      [
-        "20261217",
-        77.5
-      ],
-      [
-        "20261218",
-        77.5
-      ],
-      [
-        "20261219",
-        77.5
-      ],
-      [
-        "20261220",
-        77.5
-      ],
-      [
-        "20261221",
-        77.5
-      ],
-      [
-        "20261222",
         77.5
       ],
       [
@@ -20914,67 +10774,7 @@ window.TENNIS_DATA = {
     ],
     "221012": [
       [
-        "20261207",
-        76.6
-      ],
-      [
-        "20261208",
-        76.6
-      ],
-      [
-        "20261209",
-        76.6
-      ],
-      [
-        "20261210",
-        76.6
-      ],
-      [
-        "20261211",
-        76.6
-      ],
-      [
-        "20261212",
-        76.6
-      ],
-      [
-        "20261213",
-        76.6
-      ],
-      [
-        "20261214",
-        76.6
-      ],
-      [
-        "20261215",
-        76.6
-      ],
-      [
         "20261216",
-        76.6
-      ],
-      [
-        "20261217",
-        76.6
-      ],
-      [
-        "20261218",
-        76.6
-      ],
-      [
-        "20261219",
-        76.6
-      ],
-      [
-        "20261220",
-        76.6
-      ],
-      [
-        "20261221",
-        76.6
-      ],
-      [
-        "20261222",
         76.6
       ],
       [
@@ -20984,67 +10784,7 @@ window.TENNIS_DATA = {
     ],
     "223670": [
       [
-        "20261207",
-        76.3
-      ],
-      [
-        "20261208",
-        76.3
-      ],
-      [
-        "20261209",
-        76.3
-      ],
-      [
-        "20261210",
-        76.3
-      ],
-      [
-        "20261211",
-        76.3
-      ],
-      [
-        "20261212",
-        76.3
-      ],
-      [
-        "20261213",
-        76.3
-      ],
-      [
-        "20261214",
-        76.3
-      ],
-      [
-        "20261215",
-        76.3
-      ],
-      [
         "20261216",
-        76.3
-      ],
-      [
-        "20261217",
-        76.3
-      ],
-      [
-        "20261218",
-        76.3
-      ],
-      [
-        "20261219",
-        76.3
-      ],
-      [
-        "20261220",
-        76.3
-      ],
-      [
-        "20261221",
-        76.3
-      ],
-      [
-        "20261222",
         76.3
       ],
       [
@@ -21054,67 +10794,7 @@ window.TENNIS_DATA = {
     ],
     "260300": [
       [
-        "20261207",
-        76.3
-      ],
-      [
-        "20261208",
-        76.3
-      ],
-      [
-        "20261209",
-        76.3
-      ],
-      [
-        "20261210",
-        76.3
-      ],
-      [
-        "20261211",
-        76.3
-      ],
-      [
-        "20261212",
-        76.3
-      ],
-      [
-        "20261213",
-        76.3
-      ],
-      [
-        "20261214",
-        76.3
-      ],
-      [
-        "20261215",
-        76.3
-      ],
-      [
         "20261216",
-        76.3
-      ],
-      [
-        "20261217",
-        76.3
-      ],
-      [
-        "20261218",
-        76.3
-      ],
-      [
-        "20261219",
-        76.3
-      ],
-      [
-        "20261220",
-        76.3
-      ],
-      [
-        "20261221",
-        76.3
-      ],
-      [
-        "20261222",
         76.3
       ],
       [
@@ -21124,67 +10804,7 @@ window.TENNIS_DATA = {
     ],
     "214939": [
       [
-        "20261207",
-        75.6
-      ],
-      [
-        "20261208",
-        75.6
-      ],
-      [
-        "20261209",
-        75.6
-      ],
-      [
-        "20261210",
-        75.6
-      ],
-      [
-        "20261211",
-        75.6
-      ],
-      [
-        "20261212",
-        75.6
-      ],
-      [
-        "20261213",
-        75.6
-      ],
-      [
-        "20261214",
-        75.6
-      ],
-      [
-        "20261215",
-        75.6
-      ],
-      [
         "20261216",
-        75.6
-      ],
-      [
-        "20261217",
-        75.6
-      ],
-      [
-        "20261218",
-        75.6
-      ],
-      [
-        "20261219",
-        75.6
-      ],
-      [
-        "20261220",
-        75.6
-      ],
-      [
-        "20261221",
-        75.6
-      ],
-      [
-        "20261222",
         75.6
       ],
       [
@@ -21194,67 +10814,7 @@ window.TENNIS_DATA = {
     ],
     "201662": [
       [
-        "20261207",
-        75.6
-      ],
-      [
-        "20261208",
-        75.6
-      ],
-      [
-        "20261209",
-        75.6
-      ],
-      [
-        "20261210",
-        75.6
-      ],
-      [
-        "20261211",
-        75.6
-      ],
-      [
-        "20261212",
-        75.6
-      ],
-      [
-        "20261213",
-        75.6
-      ],
-      [
-        "20261214",
-        75.6
-      ],
-      [
-        "20261215",
-        75.6
-      ],
-      [
         "20261216",
-        75.6
-      ],
-      [
-        "20261217",
-        75.6
-      ],
-      [
-        "20261218",
-        75.6
-      ],
-      [
-        "20261219",
-        75.6
-      ],
-      [
-        "20261220",
-        75.6
-      ],
-      [
-        "20261221",
-        75.6
-      ],
-      [
-        "20261222",
         75.6
       ],
       [
@@ -21264,67 +10824,7 @@ window.TENNIS_DATA = {
     ],
     "213631": [
       [
-        "20261207",
-        72.1
-      ],
-      [
-        "20261208",
-        72.1
-      ],
-      [
-        "20261209",
-        72.1
-      ],
-      [
-        "20261210",
-        72.1
-      ],
-      [
-        "20261211",
-        72.1
-      ],
-      [
-        "20261212",
-        72.1
-      ],
-      [
-        "20261213",
-        72.1
-      ],
-      [
-        "20261214",
-        72.1
-      ],
-      [
-        "20261215",
-        72.1
-      ],
-      [
         "20261216",
-        72.1
-      ],
-      [
-        "20261217",
-        72.1
-      ],
-      [
-        "20261218",
-        72.1
-      ],
-      [
-        "20261219",
-        72.1
-      ],
-      [
-        "20261220",
-        72.1
-      ],
-      [
-        "20261221",
-        72.1
-      ],
-      [
-        "20261222",
         72.1
       ],
       [
@@ -21334,67 +10834,7 @@ window.TENNIS_DATA = {
     ],
     "211533": [
       [
-        "20261207",
-        71.9
-      ],
-      [
-        "20261208",
-        71.9
-      ],
-      [
-        "20261209",
-        71.9
-      ],
-      [
-        "20261210",
-        71.9
-      ],
-      [
-        "20261211",
-        71.9
-      ],
-      [
-        "20261212",
-        71.9
-      ],
-      [
-        "20261213",
-        71.9
-      ],
-      [
-        "20261214",
-        71.9
-      ],
-      [
-        "20261215",
-        71.9
-      ],
-      [
         "20261216",
-        71.9
-      ],
-      [
-        "20261217",
-        71.9
-      ],
-      [
-        "20261218",
-        71.9
-      ],
-      [
-        "20261219",
-        71.9
-      ],
-      [
-        "20261220",
-        71.9
-      ],
-      [
-        "20261221",
-        71.9
-      ],
-      [
-        "20261222",
         71.9
       ],
       [
@@ -21404,67 +10844,7 @@ window.TENNIS_DATA = {
     ],
     "211148": [
       [
-        "20261207",
-        71.2
-      ],
-      [
-        "20261208",
-        71.2
-      ],
-      [
-        "20261209",
-        71.2
-      ],
-      [
-        "20261210",
-        71.2
-      ],
-      [
-        "20261211",
-        71.2
-      ],
-      [
-        "20261212",
-        71.2
-      ],
-      [
-        "20261213",
-        71.2
-      ],
-      [
-        "20261214",
-        71.2
-      ],
-      [
-        "20261215",
-        71.2
-      ],
-      [
         "20261216",
-        71.2
-      ],
-      [
-        "20261217",
-        71.2
-      ],
-      [
-        "20261218",
-        71.2
-      ],
-      [
-        "20261219",
-        71.2
-      ],
-      [
-        "20261220",
-        71.2
-      ],
-      [
-        "20261221",
-        71.2
-      ],
-      [
-        "20261222",
         71.2
       ],
       [
@@ -21474,67 +10854,7 @@ window.TENNIS_DATA = {
     ],
     "215613": [
       [
-        "20261207",
-        71.1
-      ],
-      [
-        "20261208",
-        71.1
-      ],
-      [
-        "20261209",
-        71.1
-      ],
-      [
-        "20261210",
-        71.1
-      ],
-      [
-        "20261211",
-        71.1
-      ],
-      [
-        "20261212",
-        71.1
-      ],
-      [
-        "20261213",
-        71.1
-      ],
-      [
-        "20261214",
-        71.1
-      ],
-      [
-        "20261215",
-        71.1
-      ],
-      [
         "20261216",
-        71.1
-      ],
-      [
-        "20261217",
-        71.1
-      ],
-      [
-        "20261218",
-        71.1
-      ],
-      [
-        "20261219",
-        71.1
-      ],
-      [
-        "20261220",
-        71.1
-      ],
-      [
-        "20261221",
-        71.1
-      ],
-      [
-        "20261222",
         71.1
       ],
       [
@@ -21544,67 +10864,7 @@ window.TENNIS_DATA = {
     ],
     "223253": [
       [
-        "20261207",
-        69.6
-      ],
-      [
-        "20261208",
-        69.6
-      ],
-      [
-        "20261209",
-        69.6
-      ],
-      [
-        "20261210",
-        69.6
-      ],
-      [
-        "20261211",
-        69.6
-      ],
-      [
-        "20261212",
-        69.6
-      ],
-      [
-        "20261213",
-        69.6
-      ],
-      [
-        "20261214",
-        69.6
-      ],
-      [
-        "20261215",
-        69.6
-      ],
-      [
         "20261216",
-        69.6
-      ],
-      [
-        "20261217",
-        69.6
-      ],
-      [
-        "20261218",
-        69.6
-      ],
-      [
-        "20261219",
-        69.6
-      ],
-      [
-        "20261220",
-        69.6
-      ],
-      [
-        "20261221",
-        69.6
-      ],
-      [
-        "20261222",
         69.6
       ],
       [
@@ -21614,67 +10874,7 @@ window.TENNIS_DATA = {
     ],
     "206252": [
       [
-        "20261207",
-        69.6
-      ],
-      [
-        "20261208",
-        69.6
-      ],
-      [
-        "20261209",
-        69.6
-      ],
-      [
-        "20261210",
-        69.6
-      ],
-      [
-        "20261211",
-        69.6
-      ],
-      [
-        "20261212",
-        69.6
-      ],
-      [
-        "20261213",
-        69.6
-      ],
-      [
-        "20261214",
-        69.6
-      ],
-      [
-        "20261215",
-        69.6
-      ],
-      [
         "20261216",
-        69.6
-      ],
-      [
-        "20261217",
-        69.6
-      ],
-      [
-        "20261218",
-        69.6
-      ],
-      [
-        "20261219",
-        69.6
-      ],
-      [
-        "20261220",
-        69.6
-      ],
-      [
-        "20261221",
-        69.6
-      ],
-      [
-        "20261222",
         69.6
       ],
       [
@@ -21684,67 +10884,7 @@ window.TENNIS_DATA = {
     ],
     "220548": [
       [
-        "20261207",
-        69.3
-      ],
-      [
-        "20261208",
-        69.3
-      ],
-      [
-        "20261209",
-        69.3
-      ],
-      [
-        "20261210",
-        69.3
-      ],
-      [
-        "20261211",
-        69.3
-      ],
-      [
-        "20261212",
-        69.3
-      ],
-      [
-        "20261213",
-        69.3
-      ],
-      [
-        "20261214",
-        69.3
-      ],
-      [
-        "20261215",
-        69.3
-      ],
-      [
         "20261216",
-        69.3
-      ],
-      [
-        "20261217",
-        69.3
-      ],
-      [
-        "20261218",
-        69.3
-      ],
-      [
-        "20261219",
-        69.3
-      ],
-      [
-        "20261220",
-        69.3
-      ],
-      [
-        "20261221",
-        69.3
-      ],
-      [
-        "20261222",
         69.3
       ],
       [
@@ -21754,67 +10894,7 @@ window.TENNIS_DATA = {
     ],
     "220367": [
       [
-        "20261207",
-        69.2
-      ],
-      [
-        "20261208",
-        69.2
-      ],
-      [
-        "20261209",
-        69.2
-      ],
-      [
-        "20261210",
-        69.2
-      ],
-      [
-        "20261211",
-        69.2
-      ],
-      [
-        "20261212",
-        69.2
-      ],
-      [
-        "20261213",
-        69.2
-      ],
-      [
-        "20261214",
-        69.2
-      ],
-      [
-        "20261215",
-        69.2
-      ],
-      [
         "20261216",
-        69.2
-      ],
-      [
-        "20261217",
-        69.2
-      ],
-      [
-        "20261218",
-        69.2
-      ],
-      [
-        "20261219",
-        69.2
-      ],
-      [
-        "20261220",
-        69.2
-      ],
-      [
-        "20261221",
-        69.2
-      ],
-      [
-        "20261222",
         69.2
       ],
       [
@@ -21824,67 +10904,7 @@ window.TENNIS_DATA = {
     ],
     "221024": [
       [
-        "20261207",
-        68.4
-      ],
-      [
-        "20261208",
-        68.4
-      ],
-      [
-        "20261209",
-        68.4
-      ],
-      [
-        "20261210",
-        68.4
-      ],
-      [
-        "20261211",
-        68.4
-      ],
-      [
-        "20261212",
-        68.4
-      ],
-      [
-        "20261213",
-        68.4
-      ],
-      [
-        "20261214",
-        68.5
-      ],
-      [
-        "20261215",
-        68.5
-      ],
-      [
         "20261216",
-        68.5
-      ],
-      [
-        "20261217",
-        68.5
-      ],
-      [
-        "20261218",
-        68.5
-      ],
-      [
-        "20261219",
-        68.5
-      ],
-      [
-        "20261220",
-        68.5
-      ],
-      [
-        "20261221",
-        68.5
-      ],
-      [
-        "20261222",
         68.5
       ],
       [
@@ -21894,67 +10914,7 @@ window.TENNIS_DATA = {
     ],
     "206420": [
       [
-        "20261207",
-        67.2
-      ],
-      [
-        "20261208",
-        67.2
-      ],
-      [
-        "20261209",
-        67.2
-      ],
-      [
-        "20261210",
-        67.2
-      ],
-      [
-        "20261211",
-        67.2
-      ],
-      [
-        "20261212",
-        67.2
-      ],
-      [
-        "20261213",
-        67.2
-      ],
-      [
-        "20261214",
-        67.2
-      ],
-      [
-        "20261215",
-        67.2
-      ],
-      [
         "20261216",
-        67.2
-      ],
-      [
-        "20261217",
-        67.2
-      ],
-      [
-        "20261218",
-        67.2
-      ],
-      [
-        "20261219",
-        67.2
-      ],
-      [
-        "20261220",
-        67.2
-      ],
-      [
-        "20261221",
-        67.4
-      ],
-      [
-        "20261222",
         67.4
       ],
       [
@@ -21964,67 +10924,7 @@ window.TENNIS_DATA = {
     ],
     "220348": [
       [
-        "20261207",
-        67.1
-      ],
-      [
-        "20261208",
-        67.1
-      ],
-      [
-        "20261209",
-        67.1
-      ],
-      [
-        "20261210",
-        67.1
-      ],
-      [
-        "20261211",
-        67.1
-      ],
-      [
-        "20261212",
-        67.1
-      ],
-      [
-        "20261213",
-        67.1
-      ],
-      [
-        "20261214",
-        67.1
-      ],
-      [
-        "20261215",
-        67.1
-      ],
-      [
         "20261216",
-        67.1
-      ],
-      [
-        "20261217",
-        67.1
-      ],
-      [
-        "20261218",
-        67.1
-      ],
-      [
-        "20261219",
-        67.1
-      ],
-      [
-        "20261220",
-        67.1
-      ],
-      [
-        "20261221",
-        67.1
-      ],
-      [
-        "20261222",
         67.1
       ],
       [
@@ -22034,67 +10934,7 @@ window.TENNIS_DATA = {
     ],
     "215983": [
       [
-        "20261207",
-        66.7
-      ],
-      [
-        "20261208",
-        66.7
-      ],
-      [
-        "20261209",
-        66.7
-      ],
-      [
-        "20261210",
-        66.7
-      ],
-      [
-        "20261211",
-        66.7
-      ],
-      [
-        "20261212",
-        66.7
-      ],
-      [
-        "20261213",
-        66.7
-      ],
-      [
-        "20261214",
-        66.7
-      ],
-      [
-        "20261215",
-        66.7
-      ],
-      [
         "20261216",
-        66.7
-      ],
-      [
-        "20261217",
-        66.7
-      ],
-      [
-        "20261218",
-        66.7
-      ],
-      [
-        "20261219",
-        66.7
-      ],
-      [
-        "20261220",
-        66.7
-      ],
-      [
-        "20261221",
-        66.6
-      ],
-      [
-        "20261222",
         66.6
       ],
       [
@@ -22104,67 +10944,7 @@ window.TENNIS_DATA = {
     ],
     "206289": [
       [
-        "20261207",
-        65.9
-      ],
-      [
-        "20261208",
-        65.9
-      ],
-      [
-        "20261209",
-        65.9
-      ],
-      [
-        "20261210",
-        65.9
-      ],
-      [
-        "20261211",
-        65.9
-      ],
-      [
-        "20261212",
-        65.9
-      ],
-      [
-        "20261213",
-        65.9
-      ],
-      [
-        "20261214",
-        65.9
-      ],
-      [
-        "20261215",
-        65.9
-      ],
-      [
         "20261216",
-        65.9
-      ],
-      [
-        "20261217",
-        65.9
-      ],
-      [
-        "20261218",
-        65.9
-      ],
-      [
-        "20261219",
-        65.9
-      ],
-      [
-        "20261220",
-        65.9
-      ],
-      [
-        "20261221",
-        65.9
-      ],
-      [
-        "20261222",
         65.9
       ],
       [
@@ -22174,67 +10954,7 @@ window.TENNIS_DATA = {
     ],
     "223360": [
       [
-        "20261207",
-        65.9
-      ],
-      [
-        "20261208",
-        65.9
-      ],
-      [
-        "20261209",
-        65.9
-      ],
-      [
-        "20261210",
-        65.9
-      ],
-      [
-        "20261211",
-        65.9
-      ],
-      [
-        "20261212",
-        65.9
-      ],
-      [
-        "20261213",
-        65.9
-      ],
-      [
-        "20261214",
-        65.9
-      ],
-      [
-        "20261215",
-        65.9
-      ],
-      [
         "20261216",
-        65.9
-      ],
-      [
-        "20261217",
-        65.9
-      ],
-      [
-        "20261218",
-        65.9
-      ],
-      [
-        "20261219",
-        65.9
-      ],
-      [
-        "20261220",
-        65.9
-      ],
-      [
-        "20261221",
-        65.9
-      ],
-      [
-        "20261222",
         65.9
       ],
       [
@@ -22244,67 +10964,7 @@ window.TENNIS_DATA = {
     ],
     "211107": [
       [
-        "20261207",
-        65.8
-      ],
-      [
-        "20261208",
-        65.8
-      ],
-      [
-        "20261209",
-        65.8
-      ],
-      [
-        "20261210",
-        65.8
-      ],
-      [
-        "20261211",
-        65.8
-      ],
-      [
-        "20261212",
-        65.8
-      ],
-      [
-        "20261213",
-        65.8
-      ],
-      [
-        "20261214",
-        65.8
-      ],
-      [
-        "20261215",
-        65.8
-      ],
-      [
         "20261216",
-        65.8
-      ],
-      [
-        "20261217",
-        65.8
-      ],
-      [
-        "20261218",
-        65.8
-      ],
-      [
-        "20261219",
-        65.8
-      ],
-      [
-        "20261220",
-        65.8
-      ],
-      [
-        "20261221",
-        65.8
-      ],
-      [
-        "20261222",
         65.8
       ],
       [
@@ -22314,67 +10974,7 @@ window.TENNIS_DATA = {
     ],
     "202663": [
       [
-        "20261207",
-        65.0
-      ],
-      [
-        "20261208",
-        65.0
-      ],
-      [
-        "20261209",
-        65.0
-      ],
-      [
-        "20261210",
-        65.0
-      ],
-      [
-        "20261211",
-        65.0
-      ],
-      [
-        "20261212",
-        65.0
-      ],
-      [
-        "20261213",
-        65.0
-      ],
-      [
-        "20261214",
-        65.0
-      ],
-      [
-        "20261215",
-        65.0
-      ],
-      [
         "20261216",
-        65.0
-      ],
-      [
-        "20261217",
-        65.0
-      ],
-      [
-        "20261218",
-        65.0
-      ],
-      [
-        "20261219",
-        65.0
-      ],
-      [
-        "20261220",
-        65.0
-      ],
-      [
-        "20261221",
-        65.0
-      ],
-      [
-        "20261222",
         65.0
       ],
       [
@@ -22384,67 +10984,7 @@ window.TENNIS_DATA = {
     ],
     "215785": [
       [
-        "20261207",
-        64.7
-      ],
-      [
-        "20261208",
-        64.7
-      ],
-      [
-        "20261209",
-        64.7
-      ],
-      [
-        "20261210",
-        64.7
-      ],
-      [
-        "20261211",
-        64.7
-      ],
-      [
-        "20261212",
-        64.7
-      ],
-      [
-        "20261213",
-        64.7
-      ],
-      [
-        "20261214",
-        64.7
-      ],
-      [
-        "20261215",
-        64.7
-      ],
-      [
         "20261216",
-        64.7
-      ],
-      [
-        "20261217",
-        64.7
-      ],
-      [
-        "20261218",
-        64.7
-      ],
-      [
-        "20261219",
-        64.7
-      ],
-      [
-        "20261220",
-        64.7
-      ],
-      [
-        "20261221",
-        64.7
-      ],
-      [
-        "20261222",
         64.7
       ],
       [
@@ -22454,67 +10994,7 @@ window.TENNIS_DATA = {
     ],
     "239383": [
       [
-        "20261207",
-        64.1
-      ],
-      [
-        "20261208",
-        64.1
-      ],
-      [
-        "20261209",
-        64.1
-      ],
-      [
-        "20261210",
-        64.1
-      ],
-      [
-        "20261211",
-        64.1
-      ],
-      [
-        "20261212",
-        64.1
-      ],
-      [
-        "20261213",
-        64.1
-      ],
-      [
-        "20261214",
-        64.1
-      ],
-      [
-        "20261215",
-        64.1
-      ],
-      [
         "20261216",
-        64.1
-      ],
-      [
-        "20261217",
-        64.1
-      ],
-      [
-        "20261218",
-        64.1
-      ],
-      [
-        "20261219",
-        64.1
-      ],
-      [
-        "20261220",
-        64.1
-      ],
-      [
-        "20261221",
-        64.1
-      ],
-      [
-        "20261222",
         64.1
       ],
       [
@@ -22524,67 +11004,7 @@ window.TENNIS_DATA = {
     ],
     "214643": [
       [
-        "20261207",
-        63.8
-      ],
-      [
-        "20261208",
-        63.8
-      ],
-      [
-        "20261209",
-        63.8
-      ],
-      [
-        "20261210",
-        63.8
-      ],
-      [
-        "20261211",
-        63.8
-      ],
-      [
-        "20261212",
-        63.8
-      ],
-      [
-        "20261213",
-        63.8
-      ],
-      [
-        "20261214",
-        63.8
-      ],
-      [
-        "20261215",
-        63.8
-      ],
-      [
         "20261216",
-        63.8
-      ],
-      [
-        "20261217",
-        63.8
-      ],
-      [
-        "20261218",
-        63.8
-      ],
-      [
-        "20261219",
-        63.8
-      ],
-      [
-        "20261220",
-        63.8
-      ],
-      [
-        "20261221",
-        63.8
-      ],
-      [
-        "20261222",
         63.8
       ],
       [
@@ -22594,68 +11014,8 @@ window.TENNIS_DATA = {
     ],
     "266671": [
       [
-        "20261207",
-        63.8
-      ],
-      [
-        "20261208",
-        63.8
-      ],
-      [
-        "20261209",
-        63.8
-      ],
-      [
-        "20261210",
-        63.8
-      ],
-      [
-        "20261211",
-        63.8
-      ],
-      [
-        "20261212",
-        63.8
-      ],
-      [
-        "20261213",
-        63.8
-      ],
-      [
-        "20261214",
-        63.8
-      ],
-      [
-        "20261215",
-        63.8
-      ],
-      [
         "20261216",
-        63.8
-      ],
-      [
-        "20261217",
-        63.8
-      ],
-      [
-        "20261218",
-        63.8
-      ],
-      [
-        "20261219",
-        63.8
-      ],
-      [
-        "20261220",
-        63.8
-      ],
-      [
-        "20261221",
-        63.8
-      ],
-      [
-        "20261222",
-        63.8
+        67.5
       ],
       [
         "20261223",
@@ -22664,67 +11024,7 @@ window.TENNIS_DATA = {
     ],
     "220750": [
       [
-        "20261207",
-        62.8
-      ],
-      [
-        "20261208",
-        62.8
-      ],
-      [
-        "20261209",
-        62.8
-      ],
-      [
-        "20261210",
-        62.8
-      ],
-      [
-        "20261211",
-        62.8
-      ],
-      [
-        "20261212",
-        62.8
-      ],
-      [
-        "20261213",
-        62.8
-      ],
-      [
-        "20261214",
-        62.8
-      ],
-      [
-        "20261215",
-        62.8
-      ],
-      [
         "20261216",
-        62.8
-      ],
-      [
-        "20261217",
-        62.8
-      ],
-      [
-        "20261218",
-        62.8
-      ],
-      [
-        "20261219",
-        62.8
-      ],
-      [
-        "20261220",
-        62.8
-      ],
-      [
-        "20261221",
-        62.8
-      ],
-      [
-        "20261222",
         62.8
       ],
       [
@@ -22734,67 +11034,7 @@ window.TENNIS_DATA = {
     ],
     "220704": [
       [
-        "20261207",
-        62.5
-      ],
-      [
-        "20261208",
-        62.5
-      ],
-      [
-        "20261209",
-        62.5
-      ],
-      [
-        "20261210",
-        62.5
-      ],
-      [
-        "20261211",
-        62.5
-      ],
-      [
-        "20261212",
-        62.5
-      ],
-      [
-        "20261213",
-        62.5
-      ],
-      [
-        "20261214",
-        62.6
-      ],
-      [
-        "20261215",
-        62.6
-      ],
-      [
         "20261216",
-        62.6
-      ],
-      [
-        "20261217",
-        62.6
-      ],
-      [
-        "20261218",
-        62.6
-      ],
-      [
-        "20261219",
-        62.6
-      ],
-      [
-        "20261220",
-        62.6
-      ],
-      [
-        "20261221",
-        62.6
-      ],
-      [
-        "20261222",
         62.6
       ],
       [
@@ -22804,67 +11044,7 @@ window.TENNIS_DATA = {
     ],
     "211713": [
       [
-        "20261207",
-        62.5
-      ],
-      [
-        "20261208",
-        62.5
-      ],
-      [
-        "20261209",
-        62.5
-      ],
-      [
-        "20261210",
-        62.5
-      ],
-      [
-        "20261211",
-        62.5
-      ],
-      [
-        "20261212",
-        62.5
-      ],
-      [
-        "20261213",
-        62.5
-      ],
-      [
-        "20261214",
-        62.5
-      ],
-      [
-        "20261215",
-        62.5
-      ],
-      [
         "20261216",
-        62.5
-      ],
-      [
-        "20261217",
-        62.5
-      ],
-      [
-        "20261218",
-        62.5
-      ],
-      [
-        "20261219",
-        62.5
-      ],
-      [
-        "20261220",
-        62.5
-      ],
-      [
-        "20261221",
-        62.5
-      ],
-      [
-        "20261222",
         62.5
       ],
       [
@@ -22874,67 +11054,7 @@ window.TENNIS_DATA = {
     ],
     "211701": [
       [
-        "20261207",
-        62.1
-      ],
-      [
-        "20261208",
-        62.1
-      ],
-      [
-        "20261209",
-        62.1
-      ],
-      [
-        "20261210",
-        62.1
-      ],
-      [
-        "20261211",
-        62.1
-      ],
-      [
-        "20261212",
-        62.1
-      ],
-      [
-        "20261213",
-        62.1
-      ],
-      [
-        "20261214",
-        62.2
-      ],
-      [
-        "20261215",
-        62.2
-      ],
-      [
         "20261216",
-        62.2
-      ],
-      [
-        "20261217",
-        62.2
-      ],
-      [
-        "20261218",
-        62.2
-      ],
-      [
-        "20261219",
-        62.2
-      ],
-      [
-        "20261220",
-        62.2
-      ],
-      [
-        "20261221",
-        62.2
-      ],
-      [
-        "20261222",
         62.2
       ],
       [
@@ -22944,67 +11064,7 @@ window.TENNIS_DATA = {
     ],
     "214119": [
       [
-        "20261207",
-        61.5
-      ],
-      [
-        "20261208",
-        61.5
-      ],
-      [
-        "20261209",
-        61.5
-      ],
-      [
-        "20261210",
-        61.5
-      ],
-      [
-        "20261211",
-        61.5
-      ],
-      [
-        "20261212",
-        61.5
-      ],
-      [
-        "20261213",
-        61.5
-      ],
-      [
-        "20261214",
-        61.5
-      ],
-      [
-        "20261215",
-        61.5
-      ],
-      [
         "20261216",
-        61.5
-      ],
-      [
-        "20261217",
-        61.5
-      ],
-      [
-        "20261218",
-        61.5
-      ],
-      [
-        "20261219",
-        61.5
-      ],
-      [
-        "20261220",
-        61.5
-      ],
-      [
-        "20261221",
-        61.5
-      ],
-      [
-        "20261222",
         61.5
       ],
       [
@@ -23014,67 +11074,7 @@ window.TENNIS_DATA = {
     ],
     "220714": [
       [
-        "20261207",
-        61.4
-      ],
-      [
-        "20261208",
-        61.4
-      ],
-      [
-        "20261209",
-        61.4
-      ],
-      [
-        "20261210",
-        61.4
-      ],
-      [
-        "20261211",
-        61.4
-      ],
-      [
-        "20261212",
-        61.4
-      ],
-      [
-        "20261213",
-        61.4
-      ],
-      [
-        "20261214",
-        61.4
-      ],
-      [
-        "20261215",
-        61.4
-      ],
-      [
         "20261216",
-        61.4
-      ],
-      [
-        "20261217",
-        61.4
-      ],
-      [
-        "20261218",
-        61.4
-      ],
-      [
-        "20261219",
-        61.4
-      ],
-      [
-        "20261220",
-        61.4
-      ],
-      [
-        "20261221",
-        61.4
-      ],
-      [
-        "20261222",
         61.4
       ],
       [
@@ -23084,67 +11084,7 @@ window.TENNIS_DATA = {
     ],
     "221909": [
       [
-        "20261207",
-        61.1
-      ],
-      [
-        "20261208",
-        61.1
-      ],
-      [
-        "20261209",
-        61.1
-      ],
-      [
-        "20261210",
-        61.1
-      ],
-      [
-        "20261211",
-        61.1
-      ],
-      [
-        "20261212",
-        61.1
-      ],
-      [
-        "20261213",
-        61.1
-      ],
-      [
-        "20261214",
-        61.1
-      ],
-      [
-        "20261215",
-        61.1
-      ],
-      [
         "20261216",
-        61.1
-      ],
-      [
-        "20261217",
-        61.1
-      ],
-      [
-        "20261218",
-        61.1
-      ],
-      [
-        "20261219",
-        61.1
-      ],
-      [
-        "20261220",
-        61.1
-      ],
-      [
-        "20261221",
-        61.1
-      ],
-      [
-        "20261222",
         61.1
       ],
       [
@@ -23154,67 +11094,7 @@ window.TENNIS_DATA = {
     ],
     "260172": [
       [
-        "20261207",
-        60.7
-      ],
-      [
-        "20261208",
-        60.7
-      ],
-      [
-        "20261209",
-        60.7
-      ],
-      [
-        "20261210",
-        60.7
-      ],
-      [
-        "20261211",
-        60.7
-      ],
-      [
-        "20261212",
-        60.7
-      ],
-      [
-        "20261213",
-        60.7
-      ],
-      [
-        "20261214",
-        60.7
-      ],
-      [
-        "20261215",
-        60.7
-      ],
-      [
         "20261216",
-        60.7
-      ],
-      [
-        "20261217",
-        60.7
-      ],
-      [
-        "20261218",
-        60.7
-      ],
-      [
-        "20261219",
-        60.7
-      ],
-      [
-        "20261220",
-        60.7
-      ],
-      [
-        "20261221",
-        60.7
-      ],
-      [
-        "20261222",
         60.7
       ],
       [
@@ -23224,67 +11104,7 @@ window.TENNIS_DATA = {
     ],
     "263857": [
       [
-        "20261207",
-        60.7
-      ],
-      [
-        "20261208",
-        60.7
-      ],
-      [
-        "20261209",
-        60.7
-      ],
-      [
-        "20261210",
-        60.7
-      ],
-      [
-        "20261211",
-        60.7
-      ],
-      [
-        "20261212",
-        60.7
-      ],
-      [
-        "20261213",
-        60.7
-      ],
-      [
-        "20261214",
-        60.7
-      ],
-      [
-        "20261215",
-        60.7
-      ],
-      [
         "20261216",
-        60.7
-      ],
-      [
-        "20261217",
-        60.7
-      ],
-      [
-        "20261218",
-        60.7
-      ],
-      [
-        "20261219",
-        60.7
-      ],
-      [
-        "20261220",
-        60.7
-      ],
-      [
-        "20261221",
-        60.7
-      ],
-      [
-        "20261222",
         60.7
       ],
       [
@@ -23294,67 +11114,7 @@ window.TENNIS_DATA = {
     ],
     "216083": [
       [
-        "20261207",
-        60.3
-      ],
-      [
-        "20261208",
-        60.3
-      ],
-      [
-        "20261209",
-        60.3
-      ],
-      [
-        "20261210",
-        60.3
-      ],
-      [
-        "20261211",
-        60.3
-      ],
-      [
-        "20261212",
-        60.3
-      ],
-      [
-        "20261213",
-        60.3
-      ],
-      [
-        "20261214",
-        60.4
-      ],
-      [
-        "20261215",
-        60.4
-      ],
-      [
         "20261216",
-        60.4
-      ],
-      [
-        "20261217",
-        60.4
-      ],
-      [
-        "20261218",
-        60.4
-      ],
-      [
-        "20261219",
-        60.4
-      ],
-      [
-        "20261220",
-        60.4
-      ],
-      [
-        "20261221",
-        60.4
-      ],
-      [
-        "20261222",
         60.4
       ],
       [
@@ -23364,67 +11124,7 @@ window.TENNIS_DATA = {
     ],
     "203501": [
       [
-        "20261207",
-        60.4
-      ],
-      [
-        "20261208",
-        60.4
-      ],
-      [
-        "20261209",
-        60.4
-      ],
-      [
-        "20261210",
-        60.4
-      ],
-      [
-        "20261211",
-        60.4
-      ],
-      [
-        "20261212",
-        60.4
-      ],
-      [
-        "20261213",
-        60.4
-      ],
-      [
-        "20261214",
-        60.4
-      ],
-      [
-        "20261215",
-        60.4
-      ],
-      [
         "20261216",
-        60.4
-      ],
-      [
-        "20261217",
-        60.4
-      ],
-      [
-        "20261218",
-        60.4
-      ],
-      [
-        "20261219",
-        60.4
-      ],
-      [
-        "20261220",
-        60.4
-      ],
-      [
-        "20261221",
-        60.4
-      ],
-      [
-        "20261222",
         60.4
       ],
       [
@@ -23434,67 +11134,7 @@ window.TENNIS_DATA = {
     ],
     "220520": [
       [
-        "20261207",
-        60.3
-      ],
-      [
-        "20261208",
-        60.3
-      ],
-      [
-        "20261209",
-        60.3
-      ],
-      [
-        "20261210",
-        60.3
-      ],
-      [
-        "20261211",
-        60.3
-      ],
-      [
-        "20261212",
-        60.3
-      ],
-      [
-        "20261213",
-        60.3
-      ],
-      [
-        "20261214",
-        60.3
-      ],
-      [
-        "20261215",
-        60.3
-      ],
-      [
         "20261216",
-        60.3
-      ],
-      [
-        "20261217",
-        60.3
-      ],
-      [
-        "20261218",
-        60.3
-      ],
-      [
-        "20261219",
-        60.3
-      ],
-      [
-        "20261220",
-        60.3
-      ],
-      [
-        "20261221",
-        60.3
-      ],
-      [
-        "20261222",
         60.3
       ],
       [
@@ -23504,67 +11144,7 @@ window.TENNIS_DATA = {
     ],
     "220716": [
       [
-        "20261207",
-        60.0
-      ],
-      [
-        "20261208",
-        60.0
-      ],
-      [
-        "20261209",
-        60.0
-      ],
-      [
-        "20261210",
-        60.0
-      ],
-      [
-        "20261211",
-        60.0
-      ],
-      [
-        "20261212",
-        60.0
-      ],
-      [
-        "20261213",
-        60.0
-      ],
-      [
-        "20261214",
-        60.0
-      ],
-      [
-        "20261215",
-        60.0
-      ],
-      [
         "20261216",
-        60.0
-      ],
-      [
-        "20261217",
-        60.0
-      ],
-      [
-        "20261218",
-        60.0
-      ],
-      [
-        "20261219",
-        60.0
-      ],
-      [
-        "20261220",
-        60.0
-      ],
-      [
-        "20261221",
-        60.0
-      ],
-      [
-        "20261222",
         60.0
       ],
       [
@@ -23574,67 +11154,7 @@ window.TENNIS_DATA = {
     ],
     "230319": [
       [
-        "20261207",
-        59.9
-      ],
-      [
-        "20261208",
-        59.9
-      ],
-      [
-        "20261209",
-        59.9
-      ],
-      [
-        "20261210",
-        59.9
-      ],
-      [
-        "20261211",
-        59.9
-      ],
-      [
-        "20261212",
-        59.9
-      ],
-      [
-        "20261213",
-        59.9
-      ],
-      [
-        "20261214",
-        59.9
-      ],
-      [
-        "20261215",
-        59.9
-      ],
-      [
         "20261216",
-        59.9
-      ],
-      [
-        "20261217",
-        59.9
-      ],
-      [
-        "20261218",
-        59.9
-      ],
-      [
-        "20261219",
-        59.9
-      ],
-      [
-        "20261220",
-        59.9
-      ],
-      [
-        "20261221",
-        59.9
-      ],
-      [
-        "20261222",
         59.9
       ],
       [
@@ -23644,67 +11164,7 @@ window.TENNIS_DATA = {
     ],
     "211843": [
       [
-        "20261207",
-        61.2
-      ],
-      [
-        "20261208",
-        61.2
-      ],
-      [
-        "20261209",
-        61.2
-      ],
-      [
-        "20261210",
-        61.2
-      ],
-      [
-        "20261211",
-        61.2
-      ],
-      [
-        "20261212",
-        61.2
-      ],
-      [
-        "20261213",
-        61.2
-      ],
-      [
-        "20261214",
-        59.9
-      ],
-      [
-        "20261215",
-        59.9
-      ],
-      [
         "20261216",
-        59.9
-      ],
-      [
-        "20261217",
-        59.9
-      ],
-      [
-        "20261218",
-        59.9
-      ],
-      [
-        "20261219",
-        59.9
-      ],
-      [
-        "20261220",
-        59.9
-      ],
-      [
-        "20261221",
-        59.9
-      ],
-      [
-        "20261222",
         59.9
       ],
       [
@@ -23714,67 +11174,7 @@ window.TENNIS_DATA = {
     ],
     "211337": [
       [
-        "20261207",
-        59.6
-      ],
-      [
-        "20261208",
-        59.6
-      ],
-      [
-        "20261209",
-        59.6
-      ],
-      [
-        "20261210",
-        59.6
-      ],
-      [
-        "20261211",
-        59.6
-      ],
-      [
-        "20261212",
-        59.6
-      ],
-      [
-        "20261213",
-        59.6
-      ],
-      [
-        "20261214",
-        59.6
-      ],
-      [
-        "20261215",
-        59.6
-      ],
-      [
         "20261216",
-        59.6
-      ],
-      [
-        "20261217",
-        59.6
-      ],
-      [
-        "20261218",
-        59.6
-      ],
-      [
-        "20261219",
-        59.6
-      ],
-      [
-        "20261220",
-        59.6
-      ],
-      [
-        "20261221",
-        59.6
-      ],
-      [
-        "20261222",
         59.6
       ],
       [
@@ -23784,67 +11184,7 @@ window.TENNIS_DATA = {
     ],
     "202499": [
       [
-        "20261207",
-        59.3
-      ],
-      [
-        "20261208",
-        59.3
-      ],
-      [
-        "20261209",
-        59.3
-      ],
-      [
-        "20261210",
-        59.3
-      ],
-      [
-        "20261211",
-        59.3
-      ],
-      [
-        "20261212",
-        59.3
-      ],
-      [
-        "20261213",
-        59.3
-      ],
-      [
-        "20261214",
-        59.3
-      ],
-      [
-        "20261215",
-        59.3
-      ],
-      [
         "20261216",
-        59.3
-      ],
-      [
-        "20261217",
-        59.3
-      ],
-      [
-        "20261218",
-        59.3
-      ],
-      [
-        "20261219",
-        59.3
-      ],
-      [
-        "20261220",
-        59.3
-      ],
-      [
-        "20261221",
-        59.3
-      ],
-      [
-        "20261222",
         59.3
       ],
       [
@@ -23854,67 +11194,7 @@ window.TENNIS_DATA = {
     ],
     "221883": [
       [
-        "20261207",
-        58.7
-      ],
-      [
-        "20261208",
-        58.7
-      ],
-      [
-        "20261209",
-        58.7
-      ],
-      [
-        "20261210",
-        58.7
-      ],
-      [
-        "20261211",
-        58.7
-      ],
-      [
-        "20261212",
-        58.7
-      ],
-      [
-        "20261213",
-        58.7
-      ],
-      [
-        "20261214",
-        58.7
-      ],
-      [
-        "20261215",
-        58.7
-      ],
-      [
         "20261216",
-        58.7
-      ],
-      [
-        "20261217",
-        58.7
-      ],
-      [
-        "20261218",
-        58.7
-      ],
-      [
-        "20261219",
-        58.7
-      ],
-      [
-        "20261220",
-        58.7
-      ],
-      [
-        "20261221",
-        58.7
-      ],
-      [
-        "20261222",
         58.7
       ],
       [
@@ -23924,67 +11204,7 @@ window.TENNIS_DATA = {
     ],
     "211817": [
       [
-        "20261207",
-        58.6
-      ],
-      [
-        "20261208",
-        58.6
-      ],
-      [
-        "20261209",
-        58.6
-      ],
-      [
-        "20261210",
-        58.6
-      ],
-      [
-        "20261211",
-        58.6
-      ],
-      [
-        "20261212",
-        58.6
-      ],
-      [
-        "20261213",
-        58.6
-      ],
-      [
-        "20261214",
-        58.6
-      ],
-      [
-        "20261215",
-        58.6
-      ],
-      [
         "20261216",
-        58.6
-      ],
-      [
-        "20261217",
-        58.6
-      ],
-      [
-        "20261218",
-        58.6
-      ],
-      [
-        "20261219",
-        58.6
-      ],
-      [
-        "20261220",
-        58.6
-      ],
-      [
-        "20261221",
-        58.6
-      ],
-      [
-        "20261222",
         58.6
       ],
       [
@@ -23994,67 +11214,7 @@ window.TENNIS_DATA = {
     ],
     "233741": [
       [
-        "20261207",
-        57.9
-      ],
-      [
-        "20261208",
-        57.9
-      ],
-      [
-        "20261209",
-        57.9
-      ],
-      [
-        "20261210",
-        57.9
-      ],
-      [
-        "20261211",
-        57.9
-      ],
-      [
-        "20261212",
-        57.9
-      ],
-      [
-        "20261213",
-        57.9
-      ],
-      [
-        "20261214",
-        57.9
-      ],
-      [
-        "20261215",
-        57.9
-      ],
-      [
         "20261216",
-        57.9
-      ],
-      [
-        "20261217",
-        57.9
-      ],
-      [
-        "20261218",
-        57.9
-      ],
-      [
-        "20261219",
-        57.9
-      ],
-      [
-        "20261220",
-        57.9
-      ],
-      [
-        "20261221",
-        57.9
-      ],
-      [
-        "20261222",
         57.9
       ],
       [
@@ -24064,67 +11224,7 @@ window.TENNIS_DATA = {
     ],
     "214388": [
       [
-        "20261207",
-        57.8
-      ],
-      [
-        "20261208",
-        57.8
-      ],
-      [
-        "20261209",
-        57.8
-      ],
-      [
-        "20261210",
-        57.8
-      ],
-      [
-        "20261211",
-        57.8
-      ],
-      [
-        "20261212",
-        57.8
-      ],
-      [
-        "20261213",
-        57.8
-      ],
-      [
-        "20261214",
-        57.8
-      ],
-      [
-        "20261215",
-        57.8
-      ],
-      [
         "20261216",
-        57.8
-      ],
-      [
-        "20261217",
-        57.8
-      ],
-      [
-        "20261218",
-        57.8
-      ],
-      [
-        "20261219",
-        57.8
-      ],
-      [
-        "20261220",
-        57.8
-      ],
-      [
-        "20261221",
-        57.8
-      ],
-      [
-        "20261222",
         57.8
       ],
       [
@@ -24134,67 +11234,7 @@ window.TENNIS_DATA = {
     ],
     "214040": [
       [
-        "20261207",
-        57.4
-      ],
-      [
-        "20261208",
-        57.4
-      ],
-      [
-        "20261209",
-        57.4
-      ],
-      [
-        "20261210",
-        57.4
-      ],
-      [
-        "20261211",
-        57.4
-      ],
-      [
-        "20261212",
-        57.4
-      ],
-      [
-        "20261213",
-        57.4
-      ],
-      [
-        "20261214",
-        57.5
-      ],
-      [
-        "20261215",
-        57.5
-      ],
-      [
         "20261216",
-        57.5
-      ],
-      [
-        "20261217",
-        57.5
-      ],
-      [
-        "20261218",
-        57.5
-      ],
-      [
-        "20261219",
-        57.5
-      ],
-      [
-        "20261220",
-        57.5
-      ],
-      [
-        "20261221",
-        57.5
-      ],
-      [
-        "20261222",
         57.5
       ],
       [
@@ -24204,67 +11244,7 @@ window.TENNIS_DATA = {
     ],
     "220309": [
       [
-        "20261207",
-        57.2
-      ],
-      [
-        "20261208",
-        57.2
-      ],
-      [
-        "20261209",
-        57.2
-      ],
-      [
-        "20261210",
-        57.2
-      ],
-      [
-        "20261211",
-        57.2
-      ],
-      [
-        "20261212",
-        57.2
-      ],
-      [
-        "20261213",
-        57.2
-      ],
-      [
-        "20261214",
-        57.4
-      ],
-      [
-        "20261215",
-        57.4
-      ],
-      [
         "20261216",
-        57.4
-      ],
-      [
-        "20261217",
-        57.4
-      ],
-      [
-        "20261218",
-        57.4
-      ],
-      [
-        "20261219",
-        57.4
-      ],
-      [
-        "20261220",
-        57.4
-      ],
-      [
-        "20261221",
-        57.4
-      ],
-      [
-        "20261222",
         57.4
       ],
       [
@@ -24274,68 +11254,8 @@ window.TENNIS_DATA = {
     ],
     "211651": [
       [
-        "20261207",
-        57.1
-      ],
-      [
-        "20261208",
-        57.1
-      ],
-      [
-        "20261209",
-        57.1
-      ],
-      [
-        "20261210",
-        57.1
-      ],
-      [
-        "20261211",
-        57.1
-      ],
-      [
-        "20261212",
-        57.1
-      ],
-      [
-        "20261213",
-        57.1
-      ],
-      [
-        "20261214",
-        57.3
-      ],
-      [
-        "20261215",
-        57.3
-      ],
-      [
         "20261216",
-        57.3
-      ],
-      [
-        "20261217",
-        57.3
-      ],
-      [
-        "20261218",
-        57.3
-      ],
-      [
-        "20261219",
-        57.3
-      ],
-      [
-        "20261220",
-        57.3
-      ],
-      [
-        "20261221",
-        57.3
-      ],
-      [
-        "20261222",
-        57.3
+        61.0
       ],
       [
         "20261223",
@@ -24344,67 +11264,7 @@ window.TENNIS_DATA = {
     ],
     "238184": [
       [
-        "20261207",
-        57.2
-      ],
-      [
-        "20261208",
-        57.2
-      ],
-      [
-        "20261209",
-        57.2
-      ],
-      [
-        "20261210",
-        57.2
-      ],
-      [
-        "20261211",
-        57.2
-      ],
-      [
-        "20261212",
-        57.2
-      ],
-      [
-        "20261213",
-        57.2
-      ],
-      [
-        "20261214",
-        57.2
-      ],
-      [
-        "20261215",
-        57.2
-      ],
-      [
         "20261216",
-        57.2
-      ],
-      [
-        "20261217",
-        57.2
-      ],
-      [
-        "20261218",
-        57.2
-      ],
-      [
-        "20261219",
-        57.2
-      ],
-      [
-        "20261220",
-        57.2
-      ],
-      [
-        "20261221",
-        57.2
-      ],
-      [
-        "20261222",
         57.2
       ],
       [
@@ -24414,67 +11274,7 @@ window.TENNIS_DATA = {
     ],
     "219917": [
       [
-        "20261207",
-        57.0
-      ],
-      [
-        "20261208",
-        57.0
-      ],
-      [
-        "20261209",
-        57.0
-      ],
-      [
-        "20261210",
-        57.0
-      ],
-      [
-        "20261211",
-        57.0
-      ],
-      [
-        "20261212",
-        57.0
-      ],
-      [
-        "20261213",
-        57.0
-      ],
-      [
-        "20261214",
-        57.1
-      ],
-      [
-        "20261215",
-        57.1
-      ],
-      [
         "20261216",
-        57.1
-      ],
-      [
-        "20261217",
-        57.1
-      ],
-      [
-        "20261218",
-        57.1
-      ],
-      [
-        "20261219",
-        57.1
-      ],
-      [
-        "20261220",
-        57.1
-      ],
-      [
-        "20261221",
-        57.1
-      ],
-      [
-        "20261222",
         57.1
       ],
       [
@@ -24484,67 +11284,7 @@ window.TENNIS_DATA = {
     ],
     "221054": [
       [
-        "20261207",
-        57.1
-      ],
-      [
-        "20261208",
-        57.1
-      ],
-      [
-        "20261209",
-        57.1
-      ],
-      [
-        "20261210",
-        57.1
-      ],
-      [
-        "20261211",
-        57.1
-      ],
-      [
-        "20261212",
-        57.1
-      ],
-      [
-        "20261213",
-        57.1
-      ],
-      [
-        "20261214",
-        57.1
-      ],
-      [
-        "20261215",
-        57.1
-      ],
-      [
         "20261216",
-        57.1
-      ],
-      [
-        "20261217",
-        57.1
-      ],
-      [
-        "20261218",
-        57.1
-      ],
-      [
-        "20261219",
-        57.1
-      ],
-      [
-        "20261220",
-        57.1
-      ],
-      [
-        "20261221",
-        57.1
-      ],
-      [
-        "20261222",
         57.1
       ],
       [
@@ -24554,67 +11294,7 @@ window.TENNIS_DATA = {
     ],
     "222045": [
       [
-        "20261207",
-        56.7
-      ],
-      [
-        "20261208",
-        56.7
-      ],
-      [
-        "20261209",
-        56.7
-      ],
-      [
-        "20261210",
-        56.7
-      ],
-      [
-        "20261211",
-        56.7
-      ],
-      [
-        "20261212",
-        56.7
-      ],
-      [
-        "20261213",
-        56.7
-      ],
-      [
-        "20261214",
-        56.5
-      ],
-      [
-        "20261215",
-        56.5
-      ],
-      [
         "20261216",
-        56.5
-      ],
-      [
-        "20261217",
-        56.5
-      ],
-      [
-        "20261218",
-        56.5
-      ],
-      [
-        "20261219",
-        56.5
-      ],
-      [
-        "20261220",
-        56.5
-      ],
-      [
-        "20261221",
-        56.5
-      ],
-      [
-        "20261222",
         56.5
       ],
       [
@@ -24624,67 +11304,7 @@ window.TENNIS_DATA = {
     ],
     "215035": [
       [
-        "20261207",
-        55.9
-      ],
-      [
-        "20261208",
-        55.9
-      ],
-      [
-        "20261209",
-        55.9
-      ],
-      [
-        "20261210",
-        55.9
-      ],
-      [
-        "20261211",
-        55.9
-      ],
-      [
-        "20261212",
-        55.9
-      ],
-      [
-        "20261213",
-        55.9
-      ],
-      [
-        "20261214",
-        56.0
-      ],
-      [
-        "20261215",
-        56.0
-      ],
-      [
         "20261216",
-        56.0
-      ],
-      [
-        "20261217",
-        56.0
-      ],
-      [
-        "20261218",
-        56.0
-      ],
-      [
-        "20261219",
-        56.0
-      ],
-      [
-        "20261220",
-        56.0
-      ],
-      [
-        "20261221",
-        56.0
-      ],
-      [
-        "20261222",
         56.0
       ],
       [
@@ -24694,67 +11314,7 @@ window.TENNIS_DATA = {
     ],
     "211684": [
       [
-        "20261207",
-        55.7
-      ],
-      [
-        "20261208",
-        55.7
-      ],
-      [
-        "20261209",
-        55.7
-      ],
-      [
-        "20261210",
-        55.7
-      ],
-      [
-        "20261211",
-        55.7
-      ],
-      [
-        "20261212",
-        55.7
-      ],
-      [
-        "20261213",
-        55.7
-      ],
-      [
-        "20261214",
-        55.8
-      ],
-      [
-        "20261215",
-        55.8
-      ],
-      [
         "20261216",
-        55.8
-      ],
-      [
-        "20261217",
-        55.8
-      ],
-      [
-        "20261218",
-        55.8
-      ],
-      [
-        "20261219",
-        55.8
-      ],
-      [
-        "20261220",
-        55.8
-      ],
-      [
-        "20261221",
-        55.8
-      ],
-      [
-        "20261222",
         55.8
       ],
       [
@@ -24764,67 +11324,7 @@ window.TENNIS_DATA = {
     ],
     "214082": [
       [
-        "20261207",
-        55.8
-      ],
-      [
-        "20261208",
-        55.8
-      ],
-      [
-        "20261209",
-        55.8
-      ],
-      [
-        "20261210",
-        55.8
-      ],
-      [
-        "20261211",
-        55.8
-      ],
-      [
-        "20261212",
-        55.8
-      ],
-      [
-        "20261213",
-        55.8
-      ],
-      [
-        "20261214",
-        55.8
-      ],
-      [
-        "20261215",
-        55.8
-      ],
-      [
         "20261216",
-        55.8
-      ],
-      [
-        "20261217",
-        55.8
-      ],
-      [
-        "20261218",
-        55.8
-      ],
-      [
-        "20261219",
-        55.8
-      ],
-      [
-        "20261220",
-        55.8
-      ],
-      [
-        "20261221",
-        55.8
-      ],
-      [
-        "20261222",
         55.8
       ],
       [
@@ -24834,67 +11334,7 @@ window.TENNIS_DATA = {
     ],
     "221333": [
       [
-        "20261207",
-        55.4
-      ],
-      [
-        "20261208",
-        55.4
-      ],
-      [
-        "20261209",
-        55.4
-      ],
-      [
-        "20261210",
-        55.4
-      ],
-      [
-        "20261211",
-        55.4
-      ],
-      [
-        "20261212",
-        55.4
-      ],
-      [
-        "20261213",
-        55.4
-      ],
-      [
-        "20261214",
-        55.4
-      ],
-      [
-        "20261215",
-        55.4
-      ],
-      [
         "20261216",
-        55.4
-      ],
-      [
-        "20261217",
-        55.4
-      ],
-      [
-        "20261218",
-        55.4
-      ],
-      [
-        "20261219",
-        55.4
-      ],
-      [
-        "20261220",
-        55.4
-      ],
-      [
-        "20261221",
-        55.4
-      ],
-      [
-        "20261222",
         55.4
       ],
       [
@@ -24904,67 +11344,7 @@ window.TENNIS_DATA = {
     ],
     "213710": [
       [
-        "20261207",
-        55.6
-      ],
-      [
-        "20261208",
-        55.6
-      ],
-      [
-        "20261209",
-        55.6
-      ],
-      [
-        "20261210",
-        55.6
-      ],
-      [
-        "20261211",
-        55.6
-      ],
-      [
-        "20261212",
-        55.6
-      ],
-      [
-        "20261213",
-        55.6
-      ],
-      [
-        "20261214",
-        55.3
-      ],
-      [
-        "20261215",
-        55.3
-      ],
-      [
         "20261216",
-        55.3
-      ],
-      [
-        "20261217",
-        55.3
-      ],
-      [
-        "20261218",
-        55.3
-      ],
-      [
-        "20261219",
-        55.3
-      ],
-      [
-        "20261220",
-        55.3
-      ],
-      [
-        "20261221",
-        55.3
-      ],
-      [
-        "20261222",
         55.3
       ],
       [
@@ -24974,67 +11354,7 @@ window.TENNIS_DATA = {
     ],
     "201709": [
       [
-        "20261207",
-        54.6
-      ],
-      [
-        "20261208",
-        54.6
-      ],
-      [
-        "20261209",
-        54.6
-      ],
-      [
-        "20261210",
-        54.6
-      ],
-      [
-        "20261211",
-        54.6
-      ],
-      [
-        "20261212",
-        54.6
-      ],
-      [
-        "20261213",
-        54.6
-      ],
-      [
-        "20261214",
-        54.8
-      ],
-      [
-        "20261215",
-        54.8
-      ],
-      [
         "20261216",
-        54.8
-      ],
-      [
-        "20261217",
-        54.8
-      ],
-      [
-        "20261218",
-        54.8
-      ],
-      [
-        "20261219",
-        54.8
-      ],
-      [
-        "20261220",
-        54.8
-      ],
-      [
-        "20261221",
-        54.8
-      ],
-      [
-        "20261222",
         54.8
       ],
       [
@@ -25044,67 +11364,7 @@ window.TENNIS_DATA = {
     ],
     "252499": [
       [
-        "20261207",
-        53.8
-      ],
-      [
-        "20261208",
-        53.8
-      ],
-      [
-        "20261209",
-        53.8
-      ],
-      [
-        "20261210",
-        53.8
-      ],
-      [
-        "20261211",
-        53.8
-      ],
-      [
-        "20261212",
-        53.8
-      ],
-      [
-        "20261213",
-        53.8
-      ],
-      [
-        "20261214",
-        53.8
-      ],
-      [
-        "20261215",
-        53.8
-      ],
-      [
         "20261216",
-        53.8
-      ],
-      [
-        "20261217",
-        53.8
-      ],
-      [
-        "20261218",
-        53.8
-      ],
-      [
-        "20261219",
-        53.8
-      ],
-      [
-        "20261220",
-        53.8
-      ],
-      [
-        "20261221",
-        53.8
-      ],
-      [
-        "20261222",
         53.8
       ],
       [
@@ -25114,67 +11374,7 @@ window.TENNIS_DATA = {
     ],
     "203530": [
       [
-        "20261207",
-        53.2
-      ],
-      [
-        "20261208",
-        53.2
-      ],
-      [
-        "20261209",
-        53.2
-      ],
-      [
-        "20261210",
-        53.2
-      ],
-      [
-        "20261211",
-        53.2
-      ],
-      [
-        "20261212",
-        53.2
-      ],
-      [
-        "20261213",
-        53.2
-      ],
-      [
-        "20261214",
-        53.2
-      ],
-      [
-        "20261215",
-        53.2
-      ],
-      [
         "20261216",
-        53.2
-      ],
-      [
-        "20261217",
-        53.2
-      ],
-      [
-        "20261218",
-        53.2
-      ],
-      [
-        "20261219",
-        53.2
-      ],
-      [
-        "20261220",
-        53.2
-      ],
-      [
-        "20261221",
-        53.2
-      ],
-      [
-        "20261222",
         53.2
       ],
       [
@@ -25184,67 +11384,7 @@ window.TENNIS_DATA = {
     ],
     "213583": [
       [
-        "20261207",
-        52.7
-      ],
-      [
-        "20261208",
-        52.7
-      ],
-      [
-        "20261209",
-        52.7
-      ],
-      [
-        "20261210",
-        52.7
-      ],
-      [
-        "20261211",
-        52.7
-      ],
-      [
-        "20261212",
-        52.7
-      ],
-      [
-        "20261213",
-        52.7
-      ],
-      [
-        "20261214",
-        52.8
-      ],
-      [
-        "20261215",
-        52.8
-      ],
-      [
         "20261216",
-        52.8
-      ],
-      [
-        "20261217",
-        52.8
-      ],
-      [
-        "20261218",
-        52.8
-      ],
-      [
-        "20261219",
-        52.8
-      ],
-      [
-        "20261220",
-        52.8
-      ],
-      [
-        "20261221",
-        52.8
-      ],
-      [
-        "20261222",
         52.8
       ],
       [
@@ -25254,67 +11394,7 @@ window.TENNIS_DATA = {
     ],
     "215872": [
       [
-        "20261207",
-        52.5
-      ],
-      [
-        "20261208",
-        52.5
-      ],
-      [
-        "20261209",
-        52.5
-      ],
-      [
-        "20261210",
-        52.5
-      ],
-      [
-        "20261211",
-        52.5
-      ],
-      [
-        "20261212",
-        52.5
-      ],
-      [
-        "20261213",
-        52.5
-      ],
-      [
-        "20261214",
-        52.7
-      ],
-      [
-        "20261215",
-        52.7
-      ],
-      [
         "20261216",
-        52.7
-      ],
-      [
-        "20261217",
-        52.7
-      ],
-      [
-        "20261218",
-        52.7
-      ],
-      [
-        "20261219",
-        52.7
-      ],
-      [
-        "20261220",
-        52.7
-      ],
-      [
-        "20261221",
-        52.7
-      ],
-      [
-        "20261222",
         52.7
       ],
       [
@@ -25324,67 +11404,7 @@ window.TENNIS_DATA = {
     ],
     "222145": [
       [
-        "20261207",
-        52.6
-      ],
-      [
-        "20261208",
-        52.6
-      ],
-      [
-        "20261209",
-        52.6
-      ],
-      [
-        "20261210",
-        52.6
-      ],
-      [
-        "20261211",
-        52.6
-      ],
-      [
-        "20261212",
-        52.6
-      ],
-      [
-        "20261213",
-        52.6
-      ],
-      [
-        "20261214",
-        52.7
-      ],
-      [
-        "20261215",
-        52.7
-      ],
-      [
         "20261216",
-        52.7
-      ],
-      [
-        "20261217",
-        52.7
-      ],
-      [
-        "20261218",
-        52.7
-      ],
-      [
-        "20261219",
-        52.7
-      ],
-      [
-        "20261220",
-        52.7
-      ],
-      [
-        "20261221",
-        52.7
-      ],
-      [
-        "20261222",
         52.7
       ],
       [
@@ -25394,67 +11414,7 @@ window.TENNIS_DATA = {
     ],
     "221354": [
       [
-        "20261207",
-        52.5
-      ],
-      [
-        "20261208",
-        52.5
-      ],
-      [
-        "20261209",
-        52.5
-      ],
-      [
-        "20261210",
-        52.5
-      ],
-      [
-        "20261211",
-        52.5
-      ],
-      [
-        "20261212",
-        52.5
-      ],
-      [
-        "20261213",
-        52.5
-      ],
-      [
-        "20261214",
-        52.5
-      ],
-      [
-        "20261215",
-        52.5
-      ],
-      [
         "20261216",
-        52.5
-      ],
-      [
-        "20261217",
-        52.5
-      ],
-      [
-        "20261218",
-        52.5
-      ],
-      [
-        "20261219",
-        52.5
-      ],
-      [
-        "20261220",
-        52.5
-      ],
-      [
-        "20261221",
-        52.5
-      ],
-      [
-        "20261222",
         52.5
       ],
       [
@@ -25464,67 +11424,7 @@ window.TENNIS_DATA = {
     ],
     "201533": [
       [
-        "20261207",
-        52.1
-      ],
-      [
-        "20261208",
-        52.1
-      ],
-      [
-        "20261209",
-        52.1
-      ],
-      [
-        "20261210",
-        52.1
-      ],
-      [
-        "20261211",
-        52.1
-      ],
-      [
-        "20261212",
-        52.1
-      ],
-      [
-        "20261213",
-        52.1
-      ],
-      [
-        "20261214",
-        52.1
-      ],
-      [
-        "20261215",
-        52.1
-      ],
-      [
         "20261216",
-        52.1
-      ],
-      [
-        "20261217",
-        52.1
-      ],
-      [
-        "20261218",
-        52.1
-      ],
-      [
-        "20261219",
-        52.1
-      ],
-      [
-        "20261220",
-        52.1
-      ],
-      [
-        "20261221",
-        52.4
-      ],
-      [
-        "20261222",
         52.4
       ],
       [
@@ -25534,67 +11434,7 @@ window.TENNIS_DATA = {
     ],
     "269714": [
       [
-        "20261207",
-        51.9
-      ],
-      [
-        "20261208",
-        51.9
-      ],
-      [
-        "20261209",
-        51.9
-      ],
-      [
-        "20261210",
-        51.9
-      ],
-      [
-        "20261211",
-        51.9
-      ],
-      [
-        "20261212",
-        51.9
-      ],
-      [
-        "20261213",
-        51.9
-      ],
-      [
-        "20261214",
-        51.9
-      ],
-      [
-        "20261215",
-        51.9
-      ],
-      [
         "20261216",
-        51.9
-      ],
-      [
-        "20261217",
-        51.9
-      ],
-      [
-        "20261218",
-        51.9
-      ],
-      [
-        "20261219",
-        51.9
-      ],
-      [
-        "20261220",
-        51.9
-      ],
-      [
-        "20261221",
-        51.9
-      ],
-      [
-        "20261222",
         51.9
       ],
       [
@@ -25604,67 +11444,7 @@ window.TENNIS_DATA = {
     ],
     "260168": [
       [
-        "20261207",
-        51.9
-      ],
-      [
-        "20261208",
-        51.9
-      ],
-      [
-        "20261209",
-        51.9
-      ],
-      [
-        "20261210",
-        51.9
-      ],
-      [
-        "20261211",
-        51.9
-      ],
-      [
-        "20261212",
-        51.9
-      ],
-      [
-        "20261213",
-        51.9
-      ],
-      [
-        "20261214",
-        51.9
-      ],
-      [
-        "20261215",
-        51.9
-      ],
-      [
         "20261216",
-        51.9
-      ],
-      [
-        "20261217",
-        51.9
-      ],
-      [
-        "20261218",
-        51.9
-      ],
-      [
-        "20261219",
-        51.9
-      ],
-      [
-        "20261220",
-        51.9
-      ],
-      [
-        "20261221",
-        51.9
-      ],
-      [
-        "20261222",
         51.9
       ],
       [
@@ -25674,67 +11454,7 @@ window.TENNIS_DATA = {
     ],
     "267020": [
       [
-        "20261207",
-        51.9
-      ],
-      [
-        "20261208",
-        51.9
-      ],
-      [
-        "20261209",
-        51.9
-      ],
-      [
-        "20261210",
-        51.9
-      ],
-      [
-        "20261211",
-        51.9
-      ],
-      [
-        "20261212",
-        51.9
-      ],
-      [
-        "20261213",
-        51.9
-      ],
-      [
-        "20261214",
-        51.9
-      ],
-      [
-        "20261215",
-        51.9
-      ],
-      [
         "20261216",
-        51.9
-      ],
-      [
-        "20261217",
-        51.9
-      ],
-      [
-        "20261218",
-        51.9
-      ],
-      [
-        "20261219",
-        51.9
-      ],
-      [
-        "20261220",
-        51.9
-      ],
-      [
-        "20261221",
-        51.9
-      ],
-      [
-        "20261222",
         51.9
       ],
       [
@@ -25744,67 +11464,7 @@ window.TENNIS_DATA = {
     ],
     "259871": [
       [
-        "20261207",
-        51.9
-      ],
-      [
-        "20261208",
-        51.9
-      ],
-      [
-        "20261209",
-        51.9
-      ],
-      [
-        "20261210",
-        51.9
-      ],
-      [
-        "20261211",
-        51.9
-      ],
-      [
-        "20261212",
-        51.9
-      ],
-      [
-        "20261213",
-        51.9
-      ],
-      [
-        "20261214",
-        51.9
-      ],
-      [
-        "20261215",
-        51.9
-      ],
-      [
         "20261216",
-        51.9
-      ],
-      [
-        "20261217",
-        51.9
-      ],
-      [
-        "20261218",
-        51.9
-      ],
-      [
-        "20261219",
-        51.9
-      ],
-      [
-        "20261220",
-        51.9
-      ],
-      [
-        "20261221",
-        51.9
-      ],
-      [
-        "20261222",
         51.9
       ],
       [
@@ -25814,67 +11474,7 @@ window.TENNIS_DATA = {
     ],
     "221803": [
       [
-        "20261207",
-        51.9
-      ],
-      [
-        "20261208",
-        51.9
-      ],
-      [
-        "20261209",
-        51.9
-      ],
-      [
-        "20261210",
-        51.9
-      ],
-      [
-        "20261211",
-        51.9
-      ],
-      [
-        "20261212",
-        51.9
-      ],
-      [
-        "20261213",
-        51.9
-      ],
-      [
-        "20261214",
-        51.9
-      ],
-      [
-        "20261215",
-        51.9
-      ],
-      [
         "20261216",
-        51.9
-      ],
-      [
-        "20261217",
-        51.9
-      ],
-      [
-        "20261218",
-        51.9
-      ],
-      [
-        "20261219",
-        51.9
-      ],
-      [
-        "20261220",
-        51.9
-      ],
-      [
-        "20261221",
-        51.9
-      ],
-      [
-        "20261222",
         51.9
       ],
       [
@@ -25884,67 +11484,7 @@ window.TENNIS_DATA = {
     ],
     "215370": [
       [
-        "20261207",
-        51.8
-      ],
-      [
-        "20261208",
-        51.8
-      ],
-      [
-        "20261209",
-        51.8
-      ],
-      [
-        "20261210",
-        51.8
-      ],
-      [
-        "20261211",
-        51.8
-      ],
-      [
-        "20261212",
-        51.8
-      ],
-      [
-        "20261213",
-        51.8
-      ],
-      [
-        "20261214",
-        51.8
-      ],
-      [
-        "20261215",
-        51.8
-      ],
-      [
         "20261216",
-        51.8
-      ],
-      [
-        "20261217",
-        51.8
-      ],
-      [
-        "20261218",
-        51.8
-      ],
-      [
-        "20261219",
-        51.8
-      ],
-      [
-        "20261220",
-        51.8
-      ],
-      [
-        "20261221",
-        51.8
-      ],
-      [
-        "20261222",
         51.8
       ],
       [
@@ -25954,67 +11494,7 @@ window.TENNIS_DATA = {
     ],
     "215910": [
       [
-        "20261207",
-        51.3
-      ],
-      [
-        "20261208",
-        51.3
-      ],
-      [
-        "20261209",
-        51.3
-      ],
-      [
-        "20261210",
-        51.3
-      ],
-      [
-        "20261211",
-        51.3
-      ],
-      [
-        "20261212",
-        51.3
-      ],
-      [
-        "20261213",
-        51.3
-      ],
-      [
-        "20261214",
-        51.3
-      ],
-      [
-        "20261215",
-        51.3
-      ],
-      [
         "20261216",
-        51.3
-      ],
-      [
-        "20261217",
-        51.3
-      ],
-      [
-        "20261218",
-        51.3
-      ],
-      [
-        "20261219",
-        51.3
-      ],
-      [
-        "20261220",
-        51.3
-      ],
-      [
-        "20261221",
-        51.3
-      ],
-      [
-        "20261222",
         51.3
       ],
       [
@@ -26024,68 +11504,8 @@ window.TENNIS_DATA = {
     ],
     "222661": [
       [
-        "20261207",
-        51.2
-      ],
-      [
-        "20261208",
-        51.2
-      ],
-      [
-        "20261209",
-        51.2
-      ],
-      [
-        "20261210",
-        51.2
-      ],
-      [
-        "20261211",
-        51.2
-      ],
-      [
-        "20261212",
-        51.2
-      ],
-      [
-        "20261213",
-        51.2
-      ],
-      [
-        "20261214",
-        51.1
-      ],
-      [
-        "20261215",
-        51.1
-      ],
-      [
         "20261216",
-        51.1
-      ],
-      [
-        "20261217",
-        51.1
-      ],
-      [
-        "20261218",
-        51.1
-      ],
-      [
-        "20261219",
-        51.1
-      ],
-      [
-        "20261220",
-        51.1
-      ],
-      [
-        "20261221",
-        51.1
-      ],
-      [
-        "20261222",
-        51.1
+        66.1
       ],
       [
         "20261223",
@@ -26094,67 +11514,7 @@ window.TENNIS_DATA = {
     ],
     "222601": [
       [
-        "20261207",
-        50.7
-      ],
-      [
-        "20261208",
-        50.7
-      ],
-      [
-        "20261209",
-        50.7
-      ],
-      [
-        "20261210",
-        50.7
-      ],
-      [
-        "20261211",
-        50.7
-      ],
-      [
-        "20261212",
-        50.7
-      ],
-      [
-        "20261213",
-        50.7
-      ],
-      [
-        "20261214",
-        50.7
-      ],
-      [
-        "20261215",
-        50.7
-      ],
-      [
         "20261216",
-        50.7
-      ],
-      [
-        "20261217",
-        50.7
-      ],
-      [
-        "20261218",
-        50.7
-      ],
-      [
-        "20261219",
-        50.7
-      ],
-      [
-        "20261220",
-        50.7
-      ],
-      [
-        "20261221",
-        50.7
-      ],
-      [
-        "20261222",
         50.7
       ],
       [
@@ -26164,67 +11524,7 @@ window.TENNIS_DATA = {
     ],
     "259733": [
       [
-        "20261207",
-        50.7
-      ],
-      [
-        "20261208",
-        50.7
-      ],
-      [
-        "20261209",
-        50.7
-      ],
-      [
-        "20261210",
-        50.7
-      ],
-      [
-        "20261211",
-        50.7
-      ],
-      [
-        "20261212",
-        50.7
-      ],
-      [
-        "20261213",
-        50.7
-      ],
-      [
-        "20261214",
-        50.7
-      ],
-      [
-        "20261215",
-        50.7
-      ],
-      [
         "20261216",
-        50.7
-      ],
-      [
-        "20261217",
-        50.7
-      ],
-      [
-        "20261218",
-        50.7
-      ],
-      [
-        "20261219",
-        50.7
-      ],
-      [
-        "20261220",
-        50.7
-      ],
-      [
-        "20261221",
-        50.6
-      ],
-      [
-        "20261222",
         50.6
       ],
       [
@@ -26234,67 +11534,7 @@ window.TENNIS_DATA = {
     ],
     "238075": [
       [
-        "20261207",
-        50.1
-      ],
-      [
-        "20261208",
-        50.1
-      ],
-      [
-        "20261209",
-        50.1
-      ],
-      [
-        "20261210",
-        50.1
-      ],
-      [
-        "20261211",
-        50.1
-      ],
-      [
-        "20261212",
-        50.1
-      ],
-      [
-        "20261213",
-        50.1
-      ],
-      [
-        "20261214",
-        50.1
-      ],
-      [
-        "20261215",
-        50.1
-      ],
-      [
         "20261216",
-        50.1
-      ],
-      [
-        "20261217",
-        50.1
-      ],
-      [
-        "20261218",
-        50.1
-      ],
-      [
-        "20261219",
-        50.1
-      ],
-      [
-        "20261220",
-        50.1
-      ],
-      [
-        "20261221",
-        50.1
-      ],
-      [
-        "20261222",
         50.1
       ],
       [
@@ -26304,68 +11544,8 @@ window.TENNIS_DATA = {
     ],
     "222966": [
       [
-        "20261207",
-        49.9
-      ],
-      [
-        "20261208",
-        49.9
-      ],
-      [
-        "20261209",
-        49.9
-      ],
-      [
-        "20261210",
-        49.9
-      ],
-      [
-        "20261211",
-        49.9
-      ],
-      [
-        "20261212",
-        49.9
-      ],
-      [
-        "20261213",
-        49.9
-      ],
-      [
-        "20261214",
-        49.9
-      ],
-      [
-        "20261215",
-        49.9
-      ],
-      [
         "20261216",
-        49.9
-      ],
-      [
-        "20261217",
-        49.9
-      ],
-      [
-        "20261218",
-        49.9
-      ],
-      [
-        "20261219",
-        49.9
-      ],
-      [
-        "20261220",
-        49.9
-      ],
-      [
-        "20261221",
-        49.9
-      ],
-      [
-        "20261222",
-        49.9
+        55.9
       ],
       [
         "20261223",
@@ -26374,67 +11554,7 @@ window.TENNIS_DATA = {
     ],
     "215453": [
       [
-        "20261207",
-        49.8
-      ],
-      [
-        "20261208",
-        49.8
-      ],
-      [
-        "20261209",
-        49.8
-      ],
-      [
-        "20261210",
-        49.8
-      ],
-      [
-        "20261211",
-        49.8
-      ],
-      [
-        "20261212",
-        49.8
-      ],
-      [
-        "20261213",
-        49.8
-      ],
-      [
-        "20261214",
-        49.8
-      ],
-      [
-        "20261215",
-        49.8
-      ],
-      [
         "20261216",
-        49.8
-      ],
-      [
-        "20261217",
-        49.8
-      ],
-      [
-        "20261218",
-        49.8
-      ],
-      [
-        "20261219",
-        49.8
-      ],
-      [
-        "20261220",
-        49.8
-      ],
-      [
-        "20261221",
-        49.8
-      ],
-      [
-        "20261222",
         49.8
       ],
       [
@@ -26444,67 +11564,7 @@ window.TENNIS_DATA = {
     ],
     "214906": [
       [
-        "20261207",
-        49.7
-      ],
-      [
-        "20261208",
-        49.7
-      ],
-      [
-        "20261209",
-        49.7
-      ],
-      [
-        "20261210",
-        49.7
-      ],
-      [
-        "20261211",
-        49.7
-      ],
-      [
-        "20261212",
-        49.7
-      ],
-      [
-        "20261213",
-        49.7
-      ],
-      [
-        "20261214",
-        49.7
-      ],
-      [
-        "20261215",
-        49.7
-      ],
-      [
         "20261216",
-        49.7
-      ],
-      [
-        "20261217",
-        49.7
-      ],
-      [
-        "20261218",
-        49.7
-      ],
-      [
-        "20261219",
-        49.7
-      ],
-      [
-        "20261220",
-        49.7
-      ],
-      [
-        "20261221",
-        49.7
-      ],
-      [
-        "20261222",
         49.7
       ],
       [
@@ -26514,67 +11574,7 @@ window.TENNIS_DATA = {
     ],
     "220554": [
       [
-        "20261207",
-        49.3
-      ],
-      [
-        "20261208",
-        49.3
-      ],
-      [
-        "20261209",
-        49.3
-      ],
-      [
-        "20261210",
-        49.3
-      ],
-      [
-        "20261211",
-        49.3
-      ],
-      [
-        "20261212",
-        49.3
-      ],
-      [
-        "20261213",
-        49.3
-      ],
-      [
-        "20261214",
-        49.3
-      ],
-      [
-        "20261215",
-        49.3
-      ],
-      [
         "20261216",
-        49.3
-      ],
-      [
-        "20261217",
-        49.3
-      ],
-      [
-        "20261218",
-        49.3
-      ],
-      [
-        "20261219",
-        49.3
-      ],
-      [
-        "20261220",
-        49.3
-      ],
-      [
-        "20261221",
-        49.3
-      ],
-      [
-        "20261222",
         49.3
       ],
       [
@@ -26584,68 +11584,8 @@ window.TENNIS_DATA = {
     ],
     "223194": [
       [
-        "20261207",
-        49.3
-      ],
-      [
-        "20261208",
-        49.3
-      ],
-      [
-        "20261209",
-        49.3
-      ],
-      [
-        "20261210",
-        49.3
-      ],
-      [
-        "20261211",
-        49.3
-      ],
-      [
-        "20261212",
-        49.3
-      ],
-      [
-        "20261213",
-        49.3
-      ],
-      [
-        "20261214",
-        49.3
-      ],
-      [
-        "20261215",
-        49.3
-      ],
-      [
         "20261216",
-        49.3
-      ],
-      [
-        "20261217",
-        49.3
-      ],
-      [
-        "20261218",
-        49.3
-      ],
-      [
-        "20261219",
-        49.3
-      ],
-      [
-        "20261220",
-        49.3
-      ],
-      [
-        "20261221",
-        49.2
-      ],
-      [
-        "20261222",
-        49.2
+        64.2
       ],
       [
         "20261223",
@@ -26654,68 +11594,8 @@ window.TENNIS_DATA = {
     ],
     "203514": [
       [
-        "20261207",
-        49.0
-      ],
-      [
-        "20261208",
-        49.0
-      ],
-      [
-        "20261209",
-        49.0
-      ],
-      [
-        "20261210",
-        49.0
-      ],
-      [
-        "20261211",
-        49.0
-      ],
-      [
-        "20261212",
-        49.0
-      ],
-      [
-        "20261213",
-        49.0
-      ],
-      [
-        "20261214",
-        49.0
-      ],
-      [
-        "20261215",
-        49.0
-      ],
-      [
         "20261216",
-        49.0
-      ],
-      [
-        "20261217",
-        49.0
-      ],
-      [
-        "20261218",
-        49.0
-      ],
-      [
-        "20261219",
-        49.0
-      ],
-      [
-        "20261220",
-        49.0
-      ],
-      [
-        "20261221",
-        49.0
-      ],
-      [
-        "20261222",
-        49.0
+        59.0
       ],
       [
         "20261223",
@@ -26724,68 +11604,8 @@ window.TENNIS_DATA = {
     ],
     "247669": [
       [
-        "20261207",
-        49.0
-      ],
-      [
-        "20261208",
-        49.0
-      ],
-      [
-        "20261209",
-        49.0
-      ],
-      [
-        "20261210",
-        49.0
-      ],
-      [
-        "20261211",
-        49.0
-      ],
-      [
-        "20261212",
-        49.0
-      ],
-      [
-        "20261213",
-        49.0
-      ],
-      [
-        "20261214",
-        49.0
-      ],
-      [
-        "20261215",
-        49.0
-      ],
-      [
         "20261216",
-        49.0
-      ],
-      [
-        "20261217",
-        49.0
-      ],
-      [
-        "20261218",
-        49.0
-      ],
-      [
-        "20261219",
-        49.0
-      ],
-      [
-        "20261220",
-        49.0
-      ],
-      [
-        "20261221",
-        49.0
-      ],
-      [
-        "20261222",
-        49.0
+        55.0
       ],
       [
         "20261223",
@@ -26794,68 +11614,8 @@ window.TENNIS_DATA = {
     ],
     "210622": [
       [
-        "20261207",
-        48.8
-      ],
-      [
-        "20261208",
-        48.8
-      ],
-      [
-        "20261209",
-        48.8
-      ],
-      [
-        "20261210",
-        48.8
-      ],
-      [
-        "20261211",
-        48.8
-      ],
-      [
-        "20261212",
-        48.8
-      ],
-      [
-        "20261213",
-        48.8
-      ],
-      [
-        "20261214",
-        48.8
-      ],
-      [
-        "20261215",
-        48.8
-      ],
-      [
         "20261216",
-        48.8
-      ],
-      [
-        "20261217",
-        48.8
-      ],
-      [
-        "20261218",
-        48.8
-      ],
-      [
-        "20261219",
-        48.8
-      ],
-      [
-        "20261220",
-        48.8
-      ],
-      [
-        "20261221",
-        48.8
-      ],
-      [
-        "20261222",
-        48.8
+        63.8
       ],
       [
         "20261223",
@@ -26864,67 +11624,7 @@ window.TENNIS_DATA = {
     ],
     "215020": [
       [
-        "20261207",
-        48.4
-      ],
-      [
-        "20261208",
-        48.4
-      ],
-      [
-        "20261209",
-        48.4
-      ],
-      [
-        "20261210",
-        48.4
-      ],
-      [
-        "20261211",
-        48.4
-      ],
-      [
-        "20261212",
-        48.4
-      ],
-      [
-        "20261213",
-        48.4
-      ],
-      [
-        "20261214",
-        48.5
-      ],
-      [
-        "20261215",
-        48.5
-      ],
-      [
         "20261216",
-        48.5
-      ],
-      [
-        "20261217",
-        48.5
-      ],
-      [
-        "20261218",
-        48.5
-      ],
-      [
-        "20261219",
-        48.5
-      ],
-      [
-        "20261220",
-        48.5
-      ],
-      [
-        "20261221",
-        48.5
-      ],
-      [
-        "20261222",
         48.5
       ],
       [
@@ -26934,67 +11634,7 @@ window.TENNIS_DATA = {
     ],
     "213887": [
       [
-        "20261207",
-        48.2
-      ],
-      [
-        "20261208",
-        48.2
-      ],
-      [
-        "20261209",
-        48.2
-      ],
-      [
-        "20261210",
-        48.2
-      ],
-      [
-        "20261211",
-        48.2
-      ],
-      [
-        "20261212",
-        48.2
-      ],
-      [
-        "20261213",
-        48.2
-      ],
-      [
-        "20261214",
-        48.2
-      ],
-      [
-        "20261215",
-        48.2
-      ],
-      [
         "20261216",
-        48.2
-      ],
-      [
-        "20261217",
-        48.2
-      ],
-      [
-        "20261218",
-        48.2
-      ],
-      [
-        "20261219",
-        48.2
-      ],
-      [
-        "20261220",
-        48.2
-      ],
-      [
-        "20261221",
-        48.2
-      ],
-      [
-        "20261222",
         48.2
       ],
       [
@@ -27004,67 +11644,7 @@ window.TENNIS_DATA = {
     ],
     "221407": [
       [
-        "20261207",
-        47.2
-      ],
-      [
-        "20261208",
-        47.2
-      ],
-      [
-        "20261209",
-        47.2
-      ],
-      [
-        "20261210",
-        47.2
-      ],
-      [
-        "20261211",
-        47.2
-      ],
-      [
-        "20261212",
-        47.2
-      ],
-      [
-        "20261213",
-        47.2
-      ],
-      [
-        "20261214",
-        47.2
-      ],
-      [
-        "20261215",
-        47.2
-      ],
-      [
         "20261216",
-        47.2
-      ],
-      [
-        "20261217",
-        47.2
-      ],
-      [
-        "20261218",
-        47.2
-      ],
-      [
-        "20261219",
-        47.2
-      ],
-      [
-        "20261220",
-        47.2
-      ],
-      [
-        "20261221",
-        47.2
-      ],
-      [
-        "20261222",
         47.2
       ],
       [
@@ -27074,67 +11654,7 @@ window.TENNIS_DATA = {
     ],
     "220465": [
       [
-        "20261207",
-        47.1
-      ],
-      [
-        "20261208",
-        47.1
-      ],
-      [
-        "20261209",
-        47.1
-      ],
-      [
-        "20261210",
-        47.1
-      ],
-      [
-        "20261211",
-        47.1
-      ],
-      [
-        "20261212",
-        47.1
-      ],
-      [
-        "20261213",
-        47.1
-      ],
-      [
-        "20261214",
-        47.1
-      ],
-      [
-        "20261215",
-        47.1
-      ],
-      [
         "20261216",
-        47.1
-      ],
-      [
-        "20261217",
-        47.1
-      ],
-      [
-        "20261218",
-        47.1
-      ],
-      [
-        "20261219",
-        47.1
-      ],
-      [
-        "20261220",
-        47.1
-      ],
-      [
-        "20261221",
-        47.1
-      ],
-      [
-        "20261222",
         47.1
       ],
       [
@@ -27144,67 +11664,7 @@ window.TENNIS_DATA = {
     ],
     "216262": [
       [
-        "20261207",
-        47.0
-      ],
-      [
-        "20261208",
-        47.0
-      ],
-      [
-        "20261209",
-        47.0
-      ],
-      [
-        "20261210",
-        47.0
-      ],
-      [
-        "20261211",
-        47.0
-      ],
-      [
-        "20261212",
-        47.0
-      ],
-      [
-        "20261213",
-        47.0
-      ],
-      [
-        "20261214",
-        47.0
-      ],
-      [
-        "20261215",
-        47.0
-      ],
-      [
         "20261216",
-        47.0
-      ],
-      [
-        "20261217",
-        47.0
-      ],
-      [
-        "20261218",
-        47.0
-      ],
-      [
-        "20261219",
-        47.0
-      ],
-      [
-        "20261220",
-        47.0
-      ],
-      [
-        "20261221",
-        47.0
-      ],
-      [
-        "20261222",
         47.0
       ],
       [
@@ -27214,68 +11674,8 @@ window.TENNIS_DATA = {
     ],
     "221905": [
       [
-        "20261207",
-        46.8
-      ],
-      [
-        "20261208",
-        46.8
-      ],
-      [
-        "20261209",
-        46.8
-      ],
-      [
-        "20261210",
-        46.8
-      ],
-      [
-        "20261211",
-        46.8
-      ],
-      [
-        "20261212",
-        46.8
-      ],
-      [
-        "20261213",
-        46.8
-      ],
-      [
-        "20261214",
-        46.8
-      ],
-      [
-        "20261215",
-        46.8
-      ],
-      [
         "20261216",
-        46.8
-      ],
-      [
-        "20261217",
-        46.8
-      ],
-      [
-        "20261218",
-        46.8
-      ],
-      [
-        "20261219",
-        46.8
-      ],
-      [
-        "20261220",
-        46.8
-      ],
-      [
-        "20261221",
-        46.8
-      ],
-      [
-        "20261222",
-        46.8
+        50.5
       ],
       [
         "20261223",
@@ -27284,67 +11684,7 @@ window.TENNIS_DATA = {
     ],
     "243420": [
       [
-        "20261207",
-        46.7
-      ],
-      [
-        "20261208",
-        46.7
-      ],
-      [
-        "20261209",
-        46.7
-      ],
-      [
-        "20261210",
-        46.7
-      ],
-      [
-        "20261211",
-        46.7
-      ],
-      [
-        "20261212",
-        46.7
-      ],
-      [
-        "20261213",
-        46.7
-      ],
-      [
-        "20261214",
-        46.7
-      ],
-      [
-        "20261215",
-        46.7
-      ],
-      [
         "20261216",
-        46.7
-      ],
-      [
-        "20261217",
-        46.7
-      ],
-      [
-        "20261218",
-        46.7
-      ],
-      [
-        "20261219",
-        46.7
-      ],
-      [
-        "20261220",
-        46.7
-      ],
-      [
-        "20261221",
-        46.7
-      ],
-      [
-        "20261222",
         46.7
       ],
       [
@@ -27354,68 +11694,8 @@ window.TENNIS_DATA = {
     ],
     "205925": [
       [
-        "20261207",
-        46.5
-      ],
-      [
-        "20261208",
-        46.5
-      ],
-      [
-        "20261209",
-        46.5
-      ],
-      [
-        "20261210",
-        46.5
-      ],
-      [
-        "20261211",
-        46.5
-      ],
-      [
-        "20261212",
-        46.5
-      ],
-      [
-        "20261213",
-        46.5
-      ],
-      [
-        "20261214",
-        46.5
-      ],
-      [
-        "20261215",
-        46.5
-      ],
-      [
         "20261216",
-        46.5
-      ],
-      [
-        "20261217",
-        46.5
-      ],
-      [
-        "20261218",
-        46.5
-      ],
-      [
-        "20261219",
-        46.5
-      ],
-      [
-        "20261220",
-        46.5
-      ],
-      [
-        "20261221",
-        46.5
-      ],
-      [
-        "20261222",
-        46.5
+        52.5
       ],
       [
         "20261223",
@@ -27424,67 +11704,7 @@ window.TENNIS_DATA = {
     ],
     "221039": [
       [
-        "20261207",
-        45.8
-      ],
-      [
-        "20261208",
-        45.8
-      ],
-      [
-        "20261209",
-        45.8
-      ],
-      [
-        "20261210",
-        45.8
-      ],
-      [
-        "20261211",
-        45.8
-      ],
-      [
-        "20261212",
-        45.8
-      ],
-      [
-        "20261213",
-        45.8
-      ],
-      [
-        "20261214",
-        45.8
-      ],
-      [
-        "20261215",
-        45.8
-      ],
-      [
         "20261216",
-        45.8
-      ],
-      [
-        "20261217",
-        45.8
-      ],
-      [
-        "20261218",
-        45.8
-      ],
-      [
-        "20261219",
-        45.8
-      ],
-      [
-        "20261220",
-        45.8
-      ],
-      [
-        "20261221",
-        45.8
-      ],
-      [
-        "20261222",
         45.8
       ],
       [
@@ -27494,68 +11714,8 @@ window.TENNIS_DATA = {
     ],
     "221237": [
       [
-        "20261207",
-        45.2
-      ],
-      [
-        "20261208",
-        45.2
-      ],
-      [
-        "20261209",
-        45.2
-      ],
-      [
-        "20261210",
-        45.2
-      ],
-      [
-        "20261211",
-        45.2
-      ],
-      [
-        "20261212",
-        45.2
-      ],
-      [
-        "20261213",
-        45.2
-      ],
-      [
-        "20261214",
-        45.2
-      ],
-      [
-        "20261215",
-        45.2
-      ],
-      [
         "20261216",
-        45.2
-      ],
-      [
-        "20261217",
-        45.2
-      ],
-      [
-        "20261218",
-        45.2
-      ],
-      [
-        "20261219",
-        45.2
-      ],
-      [
-        "20261220",
-        45.2
-      ],
-      [
-        "20261221",
-        45.2
-      ],
-      [
-        "20261222",
-        45.2
+        51.2
       ],
       [
         "20261223",
@@ -27564,67 +11724,7 @@ window.TENNIS_DATA = {
     ],
     "263644": [
       [
-        "20261207",
-        45.1
-      ],
-      [
-        "20261208",
-        45.1
-      ],
-      [
-        "20261209",
-        45.1
-      ],
-      [
-        "20261210",
-        45.1
-      ],
-      [
-        "20261211",
-        45.1
-      ],
-      [
-        "20261212",
-        45.1
-      ],
-      [
-        "20261213",
-        45.1
-      ],
-      [
-        "20261214",
-        45.1
-      ],
-      [
-        "20261215",
-        45.1
-      ],
-      [
         "20261216",
-        45.1
-      ],
-      [
-        "20261217",
-        45.1
-      ],
-      [
-        "20261218",
-        45.1
-      ],
-      [
-        "20261219",
-        45.1
-      ],
-      [
-        "20261220",
-        45.1
-      ],
-      [
-        "20261221",
-        45.1
-      ],
-      [
-        "20261222",
         45.1
       ],
       [
@@ -27634,68 +11734,8 @@ window.TENNIS_DATA = {
     ],
     "220699": [
       [
-        "20261207",
-        44.4
-      ],
-      [
-        "20261208",
-        44.4
-      ],
-      [
-        "20261209",
-        44.4
-      ],
-      [
-        "20261210",
-        44.4
-      ],
-      [
-        "20261211",
-        44.4
-      ],
-      [
-        "20261212",
-        44.4
-      ],
-      [
-        "20261213",
-        44.4
-      ],
-      [
-        "20261214",
-        44.4
-      ],
-      [
-        "20261215",
-        44.4
-      ],
-      [
         "20261216",
-        44.4
-      ],
-      [
-        "20261217",
-        44.4
-      ],
-      [
-        "20261218",
-        44.4
-      ],
-      [
-        "20261219",
-        44.4
-      ],
-      [
-        "20261220",
-        44.4
-      ],
-      [
-        "20261221",
-        44.4
-      ],
-      [
-        "20261222",
-        44.4
+        54.4
       ],
       [
         "20261223",
@@ -27704,67 +11744,7 @@ window.TENNIS_DATA = {
     ],
     "215899": [
       [
-        "20261207",
-        44.2
-      ],
-      [
-        "20261208",
-        44.2
-      ],
-      [
-        "20261209",
-        44.2
-      ],
-      [
-        "20261210",
-        44.2
-      ],
-      [
-        "20261211",
-        44.2
-      ],
-      [
-        "20261212",
-        44.2
-      ],
-      [
-        "20261213",
-        44.2
-      ],
-      [
-        "20261214",
-        44.2
-      ],
-      [
-        "20261215",
-        44.2
-      ],
-      [
         "20261216",
-        44.2
-      ],
-      [
-        "20261217",
-        44.2
-      ],
-      [
-        "20261218",
-        44.2
-      ],
-      [
-        "20261219",
-        44.2
-      ],
-      [
-        "20261220",
-        44.2
-      ],
-      [
-        "20261221",
-        44.2
-      ],
-      [
-        "20261222",
         44.2
       ],
       [
@@ -27774,67 +11754,7 @@ window.TENNIS_DATA = {
     ],
     "220435": [
       [
-        "20261207",
-        43.9
-      ],
-      [
-        "20261208",
-        43.9
-      ],
-      [
-        "20261209",
-        43.9
-      ],
-      [
-        "20261210",
-        43.9
-      ],
-      [
-        "20261211",
-        43.9
-      ],
-      [
-        "20261212",
-        43.9
-      ],
-      [
-        "20261213",
-        43.9
-      ],
-      [
-        "20261214",
-        44.0
-      ],
-      [
-        "20261215",
-        44.0
-      ],
-      [
         "20261216",
-        44.0
-      ],
-      [
-        "20261217",
-        44.0
-      ],
-      [
-        "20261218",
-        44.0
-      ],
-      [
-        "20261219",
-        44.0
-      ],
-      [
-        "20261220",
-        44.0
-      ],
-      [
-        "20261221",
-        44.0
-      ],
-      [
-        "20261222",
         44.0
       ],
       [
@@ -27844,67 +11764,7 @@ window.TENNIS_DATA = {
     ],
     "216016": [
       [
-        "20261207",
-        43.5
-      ],
-      [
-        "20261208",
-        43.5
-      ],
-      [
-        "20261209",
-        43.5
-      ],
-      [
-        "20261210",
-        43.5
-      ],
-      [
-        "20261211",
-        43.5
-      ],
-      [
-        "20261212",
-        43.5
-      ],
-      [
-        "20261213",
-        43.5
-      ],
-      [
-        "20261214",
-        43.5
-      ],
-      [
-        "20261215",
-        43.5
-      ],
-      [
         "20261216",
-        43.5
-      ],
-      [
-        "20261217",
-        43.5
-      ],
-      [
-        "20261218",
-        43.5
-      ],
-      [
-        "20261219",
-        43.5
-      ],
-      [
-        "20261220",
-        43.5
-      ],
-      [
-        "20261221",
-        43.5
-      ],
-      [
-        "20261222",
         43.5
       ],
       [
@@ -27914,67 +11774,7 @@ window.TENNIS_DATA = {
     ],
     "211539": [
       [
-        "20261207",
-        43.5
-      ],
-      [
-        "20261208",
-        43.5
-      ],
-      [
-        "20261209",
-        43.5
-      ],
-      [
-        "20261210",
-        43.5
-      ],
-      [
-        "20261211",
-        43.5
-      ],
-      [
-        "20261212",
-        43.5
-      ],
-      [
-        "20261213",
-        43.5
-      ],
-      [
-        "20261214",
-        42.9
-      ],
-      [
-        "20261215",
-        42.9
-      ],
-      [
         "20261216",
-        42.9
-      ],
-      [
-        "20261217",
-        42.9
-      ],
-      [
-        "20261218",
-        42.9
-      ],
-      [
-        "20261219",
-        42.9
-      ],
-      [
-        "20261220",
-        42.9
-      ],
-      [
-        "20261221",
-        42.9
-      ],
-      [
-        "20261222",
         42.9
       ],
       [
@@ -27984,67 +11784,7 @@ window.TENNIS_DATA = {
     ],
     "214459": [
       [
-        "20261207",
-        42.9
-      ],
-      [
-        "20261208",
-        42.9
-      ],
-      [
-        "20261209",
-        42.9
-      ],
-      [
-        "20261210",
-        42.9
-      ],
-      [
-        "20261211",
-        42.9
-      ],
-      [
-        "20261212",
-        42.9
-      ],
-      [
-        "20261213",
-        42.9
-      ],
-      [
-        "20261214",
-        42.9
-      ],
-      [
-        "20261215",
-        42.9
-      ],
-      [
         "20261216",
-        42.9
-      ],
-      [
-        "20261217",
-        42.9
-      ],
-      [
-        "20261218",
-        42.9
-      ],
-      [
-        "20261219",
-        42.9
-      ],
-      [
-        "20261220",
-        42.9
-      ],
-      [
-        "20261221",
-        42.9
-      ],
-      [
-        "20261222",
         42.9
       ],
       [
@@ -28054,67 +11794,7 @@ window.TENNIS_DATA = {
     ],
     "221257": [
       [
-        "20261207",
-        42.9
-      ],
-      [
-        "20261208",
-        42.9
-      ],
-      [
-        "20261209",
-        42.9
-      ],
-      [
-        "20261210",
-        42.9
-      ],
-      [
-        "20261211",
-        42.9
-      ],
-      [
-        "20261212",
-        42.9
-      ],
-      [
-        "20261213",
-        42.9
-      ],
-      [
-        "20261214",
-        42.9
-      ],
-      [
-        "20261215",
-        42.9
-      ],
-      [
         "20261216",
-        42.9
-      ],
-      [
-        "20261217",
-        42.9
-      ],
-      [
-        "20261218",
-        42.9
-      ],
-      [
-        "20261219",
-        42.9
-      ],
-      [
-        "20261220",
-        42.9
-      ],
-      [
-        "20261221",
-        42.8
-      ],
-      [
-        "20261222",
         42.8
       ],
       [
@@ -28124,68 +11804,8 @@ window.TENNIS_DATA = {
     ],
     "220722": [
       [
-        "20261207",
-        42.3
-      ],
-      [
-        "20261208",
-        42.3
-      ],
-      [
-        "20261209",
-        42.3
-      ],
-      [
-        "20261210",
-        42.3
-      ],
-      [
-        "20261211",
-        42.3
-      ],
-      [
-        "20261212",
-        42.3
-      ],
-      [
-        "20261213",
-        42.3
-      ],
-      [
-        "20261214",
-        42.3
-      ],
-      [
-        "20261215",
-        42.3
-      ],
-      [
         "20261216",
-        42.3
-      ],
-      [
-        "20261217",
-        42.3
-      ],
-      [
-        "20261218",
-        42.3
-      ],
-      [
-        "20261219",
-        42.3
-      ],
-      [
-        "20261220",
-        42.3
-      ],
-      [
-        "20261221",
-        42.3
-      ],
-      [
-        "20261222",
-        42.3
+        46.0
       ],
       [
         "20261223",
@@ -28194,68 +11814,8 @@ window.TENNIS_DATA = {
     ],
     "221406": [
       [
-        "20261207",
-        41.9
-      ],
-      [
-        "20261208",
-        41.9
-      ],
-      [
-        "20261209",
-        41.9
-      ],
-      [
-        "20261210",
-        41.9
-      ],
-      [
-        "20261211",
-        41.9
-      ],
-      [
-        "20261212",
-        41.9
-      ],
-      [
-        "20261213",
-        41.9
-      ],
-      [
-        "20261214",
-        42.0
-      ],
-      [
-        "20261215",
-        42.0
-      ],
-      [
         "20261216",
-        42.0
-      ],
-      [
-        "20261217",
-        42.0
-      ],
-      [
-        "20261218",
-        42.0
-      ],
-      [
-        "20261219",
-        42.0
-      ],
-      [
-        "20261220",
-        42.0
-      ],
-      [
-        "20261221",
-        42.0
-      ],
-      [
-        "20261222",
-        42.0
+        45.7
       ],
       [
         "20261223",
@@ -28264,67 +11824,7 @@ window.TENNIS_DATA = {
     ],
     "215936": [
       [
-        "20261207",
-        41.4
-      ],
-      [
-        "20261208",
-        41.4
-      ],
-      [
-        "20261209",
-        41.4
-      ],
-      [
-        "20261210",
-        41.4
-      ],
-      [
-        "20261211",
-        41.4
-      ],
-      [
-        "20261212",
-        41.4
-      ],
-      [
-        "20261213",
-        41.4
-      ],
-      [
-        "20261214",
-        41.6
-      ],
-      [
-        "20261215",
-        41.6
-      ],
-      [
         "20261216",
-        41.6
-      ],
-      [
-        "20261217",
-        41.6
-      ],
-      [
-        "20261218",
-        41.6
-      ],
-      [
-        "20261219",
-        41.6
-      ],
-      [
-        "20261220",
-        41.6
-      ],
-      [
-        "20261221",
-        41.6
-      ],
-      [
-        "20261222",
         41.6
       ],
       [
@@ -28334,68 +11834,8 @@ window.TENNIS_DATA = {
     ],
     "216566": [
       [
-        "20261207",
-        41.0
-      ],
-      [
-        "20261208",
-        41.0
-      ],
-      [
-        "20261209",
-        41.0
-      ],
-      [
-        "20261210",
-        41.0
-      ],
-      [
-        "20261211",
-        41.0
-      ],
-      [
-        "20261212",
-        41.0
-      ],
-      [
-        "20261213",
-        41.0
-      ],
-      [
-        "20261214",
-        41.0
-      ],
-      [
-        "20261215",
-        41.0
-      ],
-      [
         "20261216",
-        41.0
-      ],
-      [
-        "20261217",
-        41.0
-      ],
-      [
-        "20261218",
-        41.0
-      ],
-      [
-        "20261219",
-        41.0
-      ],
-      [
-        "20261220",
-        41.0
-      ],
-      [
-        "20261221",
-        41.0
-      ],
-      [
-        "20261222",
-        41.0
+        56.0
       ],
       [
         "20261223",
@@ -28404,67 +11844,7 @@ window.TENNIS_DATA = {
     ],
     "214593": [
       [
-        "20261207",
-        40.6
-      ],
-      [
-        "20261208",
-        40.6
-      ],
-      [
-        "20261209",
-        40.6
-      ],
-      [
-        "20261210",
-        40.6
-      ],
-      [
-        "20261211",
-        40.6
-      ],
-      [
-        "20261212",
-        40.6
-      ],
-      [
-        "20261213",
-        40.6
-      ],
-      [
-        "20261214",
-        40.6
-      ],
-      [
-        "20261215",
-        40.6
-      ],
-      [
         "20261216",
-        40.6
-      ],
-      [
-        "20261217",
-        40.6
-      ],
-      [
-        "20261218",
-        40.6
-      ],
-      [
-        "20261219",
-        40.6
-      ],
-      [
-        "20261220",
-        40.6
-      ],
-      [
-        "20261221",
-        40.6
-      ],
-      [
-        "20261222",
         40.6
       ],
       [
@@ -28474,68 +11854,8 @@ window.TENNIS_DATA = {
     ],
     "222290": [
       [
-        "20261207",
-        40.4
-      ],
-      [
-        "20261208",
-        40.4
-      ],
-      [
-        "20261209",
-        40.4
-      ],
-      [
-        "20261210",
-        40.4
-      ],
-      [
-        "20261211",
-        40.4
-      ],
-      [
-        "20261212",
-        40.4
-      ],
-      [
-        "20261213",
-        40.4
-      ],
-      [
-        "20261214",
-        40.5
-      ],
-      [
-        "20261215",
-        40.5
-      ],
-      [
         "20261216",
-        40.5
-      ],
-      [
-        "20261217",
-        40.5
-      ],
-      [
-        "20261218",
-        40.5
-      ],
-      [
-        "20261219",
-        40.5
-      ],
-      [
-        "20261220",
-        40.5
-      ],
-      [
-        "20261221",
-        40.5
-      ],
-      [
-        "20261222",
-        40.5
+        55.5
       ],
       [
         "20261223",
@@ -28544,68 +11864,8 @@ window.TENNIS_DATA = {
     ],
     "260664": [
       [
-        "20261207",
-        40.3
-      ],
-      [
-        "20261208",
-        40.3
-      ],
-      [
-        "20261209",
-        40.3
-      ],
-      [
-        "20261210",
-        40.3
-      ],
-      [
-        "20261211",
-        40.3
-      ],
-      [
-        "20261212",
-        40.3
-      ],
-      [
-        "20261213",
-        40.3
-      ],
-      [
-        "20261214",
-        40.3
-      ],
-      [
-        "20261215",
-        40.3
-      ],
-      [
         "20261216",
-        40.3
-      ],
-      [
-        "20261217",
-        40.3
-      ],
-      [
-        "20261218",
-        40.3
-      ],
-      [
-        "20261219",
-        40.3
-      ],
-      [
-        "20261220",
-        40.3
-      ],
-      [
-        "20261221",
-        40.3
-      ],
-      [
-        "20261222",
-        40.3
+        55.3
       ],
       [
         "20261223",
@@ -28614,67 +11874,7 @@ window.TENNIS_DATA = {
     ],
     "220416": [
       [
-        "20261207",
-        39.9
-      ],
-      [
-        "20261208",
-        39.9
-      ],
-      [
-        "20261209",
-        39.9
-      ],
-      [
-        "20261210",
-        39.9
-      ],
-      [
-        "20261211",
-        39.9
-      ],
-      [
-        "20261212",
-        39.9
-      ],
-      [
-        "20261213",
-        39.9
-      ],
-      [
-        "20261214",
-        39.9
-      ],
-      [
-        "20261215",
-        39.9
-      ],
-      [
         "20261216",
-        39.9
-      ],
-      [
-        "20261217",
-        39.9
-      ],
-      [
-        "20261218",
-        39.9
-      ],
-      [
-        "20261219",
-        39.9
-      ],
-      [
-        "20261220",
-        39.9
-      ],
-      [
-        "20261221",
-        39.9
-      ],
-      [
-        "20261222",
         39.9
       ],
       [
@@ -28684,67 +11884,7 @@ window.TENNIS_DATA = {
     ],
     "206417": [
       [
-        "20261207",
-        39.5
-      ],
-      [
-        "20261208",
-        39.5
-      ],
-      [
-        "20261209",
-        39.5
-      ],
-      [
-        "20261210",
-        39.5
-      ],
-      [
-        "20261211",
-        39.5
-      ],
-      [
-        "20261212",
-        39.5
-      ],
-      [
-        "20261213",
-        39.5
-      ],
-      [
-        "20261214",
-        39.5
-      ],
-      [
-        "20261215",
-        39.5
-      ],
-      [
         "20261216",
-        39.5
-      ],
-      [
-        "20261217",
-        39.5
-      ],
-      [
-        "20261218",
-        39.5
-      ],
-      [
-        "20261219",
-        39.5
-      ],
-      [
-        "20261220",
-        39.5
-      ],
-      [
-        "20261221",
-        39.5
-      ],
-      [
-        "20261222",
         39.5
       ],
       [
@@ -28754,68 +11894,8 @@ window.TENNIS_DATA = {
     ],
     "221985": [
       [
-        "20261207",
-        38.6
-      ],
-      [
-        "20261208",
-        38.6
-      ],
-      [
-        "20261209",
-        38.6
-      ],
-      [
-        "20261210",
-        38.6
-      ],
-      [
-        "20261211",
-        38.6
-      ],
-      [
-        "20261212",
-        38.6
-      ],
-      [
-        "20261213",
-        38.6
-      ],
-      [
-        "20261214",
-        38.6
-      ],
-      [
-        "20261215",
-        38.6
-      ],
-      [
         "20261216",
-        38.6
-      ],
-      [
-        "20261217",
-        38.6
-      ],
-      [
-        "20261218",
-        38.6
-      ],
-      [
-        "20261219",
-        38.6
-      ],
-      [
-        "20261220",
-        38.6
-      ],
-      [
-        "20261221",
-        38.6
-      ],
-      [
-        "20261222",
-        38.6
+        48.6
       ],
       [
         "20261223",
@@ -28824,67 +11904,7 @@ window.TENNIS_DATA = {
     ],
     "220662": [
       [
-        "20261207",
-        37.6
-      ],
-      [
-        "20261208",
-        37.6
-      ],
-      [
-        "20261209",
-        37.6
-      ],
-      [
-        "20261210",
-        37.6
-      ],
-      [
-        "20261211",
-        37.6
-      ],
-      [
-        "20261212",
-        37.6
-      ],
-      [
-        "20261213",
-        37.6
-      ],
-      [
-        "20261214",
-        37.6
-      ],
-      [
-        "20261215",
-        37.6
-      ],
-      [
         "20261216",
-        37.6
-      ],
-      [
-        "20261217",
-        37.6
-      ],
-      [
-        "20261218",
-        37.6
-      ],
-      [
-        "20261219",
-        37.6
-      ],
-      [
-        "20261220",
-        37.6
-      ],
-      [
-        "20261221",
-        37.6
-      ],
-      [
-        "20261222",
         37.6
       ],
       [
@@ -28894,68 +11914,8 @@ window.TENNIS_DATA = {
     ],
     "266376": [
       [
-        "20261207",
-        37.4
-      ],
-      [
-        "20261208",
-        37.4
-      ],
-      [
-        "20261209",
-        37.4
-      ],
-      [
-        "20261210",
-        37.4
-      ],
-      [
-        "20261211",
-        37.4
-      ],
-      [
-        "20261212",
-        37.4
-      ],
-      [
-        "20261213",
-        37.4
-      ],
-      [
-        "20261214",
-        37.4
-      ],
-      [
-        "20261215",
-        37.4
-      ],
-      [
         "20261216",
-        37.4
-      ],
-      [
-        "20261217",
-        37.4
-      ],
-      [
-        "20261218",
-        37.4
-      ],
-      [
-        "20261219",
-        37.4
-      ],
-      [
-        "20261220",
-        37.4
-      ],
-      [
-        "20261221",
-        37.4
-      ],
-      [
-        "20261222",
-        37.4
+        52.4
       ],
       [
         "20261223",
@@ -28964,68 +11924,8 @@ window.TENNIS_DATA = {
     ],
     "215037": [
       [
-        "20261207",
-        37.1
-      ],
-      [
-        "20261208",
-        37.1
-      ],
-      [
-        "20261209",
-        37.1
-      ],
-      [
-        "20261210",
-        37.1
-      ],
-      [
-        "20261211",
-        37.1
-      ],
-      [
-        "20261212",
-        37.1
-      ],
-      [
-        "20261213",
-        37.1
-      ],
-      [
-        "20261214",
-        37.1
-      ],
-      [
-        "20261215",
-        37.1
-      ],
-      [
         "20261216",
-        37.1
-      ],
-      [
-        "20261217",
-        37.1
-      ],
-      [
-        "20261218",
-        37.1
-      ],
-      [
-        "20261219",
-        37.1
-      ],
-      [
-        "20261220",
-        37.1
-      ],
-      [
-        "20261221",
-        37.1
-      ],
-      [
-        "20261222",
-        37.1
+        47.1
       ],
       [
         "20261223",
@@ -29034,68 +11934,8 @@ window.TENNIS_DATA = {
     ],
     "215571": [
       [
-        "20261207",
-        36.7
-      ],
-      [
-        "20261208",
-        36.7
-      ],
-      [
-        "20261209",
-        36.7
-      ],
-      [
-        "20261210",
-        36.7
-      ],
-      [
-        "20261211",
-        36.7
-      ],
-      [
-        "20261212",
-        36.7
-      ],
-      [
-        "20261213",
-        36.7
-      ],
-      [
-        "20261214",
-        36.7
-      ],
-      [
-        "20261215",
-        36.7
-      ],
-      [
         "20261216",
-        36.7
-      ],
-      [
-        "20261217",
-        36.7
-      ],
-      [
-        "20261218",
-        36.7
-      ],
-      [
-        "20261219",
-        36.7
-      ],
-      [
-        "20261220",
-        36.7
-      ],
-      [
-        "20261221",
-        36.7
-      ],
-      [
-        "20261222",
-        36.7
+        46.7
       ],
       [
         "20261223",
@@ -29104,68 +11944,8 @@ window.TENNIS_DATA = {
     ],
     "220466": [
       [
-        "20261207",
-        36.4
-      ],
-      [
-        "20261208",
-        36.4
-      ],
-      [
-        "20261209",
-        36.4
-      ],
-      [
-        "20261210",
-        36.4
-      ],
-      [
-        "20261211",
-        36.4
-      ],
-      [
-        "20261212",
-        36.4
-      ],
-      [
-        "20261213",
-        36.4
-      ],
-      [
-        "20261214",
-        36.4
-      ],
-      [
-        "20261215",
-        36.4
-      ],
-      [
         "20261216",
-        36.4
-      ],
-      [
-        "20261217",
-        36.4
-      ],
-      [
-        "20261218",
-        36.4
-      ],
-      [
-        "20261219",
-        36.4
-      ],
-      [
-        "20261220",
-        36.4
-      ],
-      [
-        "20261221",
-        36.4
-      ],
-      [
-        "20261222",
-        36.4
+        51.4
       ],
       [
         "20261223",
@@ -29174,68 +11954,8 @@ window.TENNIS_DATA = {
     ],
     "220742": [
       [
-        "20261207",
-        36.2
-      ],
-      [
-        "20261208",
-        36.2
-      ],
-      [
-        "20261209",
-        36.2
-      ],
-      [
-        "20261210",
-        36.2
-      ],
-      [
-        "20261211",
-        36.2
-      ],
-      [
-        "20261212",
-        36.2
-      ],
-      [
-        "20261213",
-        36.2
-      ],
-      [
-        "20261214",
-        36.2
-      ],
-      [
-        "20261215",
-        36.2
-      ],
-      [
         "20261216",
-        36.2
-      ],
-      [
-        "20261217",
-        36.2
-      ],
-      [
-        "20261218",
-        36.2
-      ],
-      [
-        "20261219",
-        36.2
-      ],
-      [
-        "20261220",
-        36.2
-      ],
-      [
-        "20261221",
-        36.2
-      ],
-      [
-        "20261222",
-        36.2
+        51.2
       ],
       [
         "20261223",
@@ -29244,67 +11964,7 @@ window.TENNIS_DATA = {
     ],
     "210886": [
       [
-        "20261207",
-        35.7
-      ],
-      [
-        "20261208",
-        35.7
-      ],
-      [
-        "20261209",
-        35.7
-      ],
-      [
-        "20261210",
-        35.7
-      ],
-      [
-        "20261211",
-        35.7
-      ],
-      [
-        "20261212",
-        35.7
-      ],
-      [
-        "20261213",
-        35.7
-      ],
-      [
-        "20261214",
-        35.7
-      ],
-      [
-        "20261215",
-        35.7
-      ],
-      [
         "20261216",
-        35.7
-      ],
-      [
-        "20261217",
-        35.7
-      ],
-      [
-        "20261218",
-        35.7
-      ],
-      [
-        "20261219",
-        35.7
-      ],
-      [
-        "20261220",
-        35.7
-      ],
-      [
-        "20261221",
-        35.7
-      ],
-      [
-        "20261222",
         35.7
       ],
       [
@@ -29314,67 +11974,7 @@ window.TENNIS_DATA = {
     ],
     "201585": [
       [
-        "20261207",
-        35.3
-      ],
-      [
-        "20261208",
-        35.3
-      ],
-      [
-        "20261209",
-        35.3
-      ],
-      [
-        "20261210",
-        35.3
-      ],
-      [
-        "20261211",
-        35.3
-      ],
-      [
-        "20261212",
-        35.3
-      ],
-      [
-        "20261213",
-        35.3
-      ],
-      [
-        "20261214",
-        35.3
-      ],
-      [
-        "20261215",
-        35.3
-      ],
-      [
         "20261216",
-        35.3
-      ],
-      [
-        "20261217",
-        35.3
-      ],
-      [
-        "20261218",
-        35.3
-      ],
-      [
-        "20261219",
-        35.3
-      ],
-      [
-        "20261220",
-        35.3
-      ],
-      [
-        "20261221",
-        35.3
-      ],
-      [
-        "20261222",
         35.3
       ],
       [
@@ -29384,68 +11984,8 @@ window.TENNIS_DATA = {
     ],
     "211279": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -29454,68 +11994,8 @@ window.TENNIS_DATA = {
     ],
     "221236": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        45.0
       ],
       [
         "20261223",
@@ -29524,68 +12004,8 @@ window.TENNIS_DATA = {
     ],
     "221307": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        45.0
       ],
       [
         "20261223",
@@ -29594,67 +12014,7 @@ window.TENNIS_DATA = {
     ],
     "211814": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
         35.0
       ],
       [
@@ -29664,68 +12024,8 @@ window.TENNIS_DATA = {
     ],
     "223333": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        41.0
       ],
       [
         "20261223",
@@ -29734,68 +12034,8 @@ window.TENNIS_DATA = {
     ],
     "236955": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -29804,68 +12044,8 @@ window.TENNIS_DATA = {
     ],
     "223168": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        45.0
       ],
       [
         "20261223",
@@ -29874,68 +12054,8 @@ window.TENNIS_DATA = {
     ],
     "215042": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -29944,68 +12064,8 @@ window.TENNIS_DATA = {
     ],
     "222559": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",
@@ -30014,68 +12074,8 @@ window.TENNIS_DATA = {
     ],
     "214461": [
       [
-        "20261207",
-        35.0
-      ],
-      [
-        "20261208",
-        35.0
-      ],
-      [
-        "20261209",
-        35.0
-      ],
-      [
-        "20261210",
-        35.0
-      ],
-      [
-        "20261211",
-        35.0
-      ],
-      [
-        "20261212",
-        35.0
-      ],
-      [
-        "20261213",
-        35.0
-      ],
-      [
-        "20261214",
-        35.0
-      ],
-      [
-        "20261215",
-        35.0
-      ],
-      [
         "20261216",
-        35.0
-      ],
-      [
-        "20261217",
-        35.0
-      ],
-      [
-        "20261218",
-        35.0
-      ],
-      [
-        "20261219",
-        35.0
-      ],
-      [
-        "20261220",
-        35.0
-      ],
-      [
-        "20261221",
-        35.0
-      ],
-      [
-        "20261222",
-        35.0
+        50.0
       ],
       [
         "20261223",

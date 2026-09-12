@@ -23,6 +23,7 @@ CHECKS = {
     "afl":     {"file": "afl_data.js",     "var": "AFL_DATA",     "field": "UPDATED",     "max_hours": 72},
     "golf":    {"file": "golf_data.js",    "var": "GOLF_DATA",    "field": "UPDATED",     "max_hours": 36},
     "football": {"file": "football_data.js", "var": "FOOTBALL_DATA", "field": "UPDATED",   "max_hours": 36},
+    "clubfootball": {"file": "clubfootball_data.js", "var": "CLUBFOOTBALL_DATA", "field": "UPDATED", "max_hours": 36},
 }
 
 

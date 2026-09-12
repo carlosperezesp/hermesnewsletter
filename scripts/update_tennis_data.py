@@ -603,7 +603,10 @@ def _espn_current_tournament_status(tour: str, players: list[dict]) -> dict:
         prev = entrants.get(key)
         # When concurrent draws mention the same player, the one where they are
         # still alive wins (a singles player only truly plays one event a week).
-        if prev and prev.get("state") == "alive" and state != "alive":
+        # Within the SAME event a later-round loss must eliminate them — without
+        # the tournament check, anyone who ever won a match stayed alive forever.
+        if (prev and prev.get("state") == "alive" and state != "alive"
+                and prev.get("tournament") != tournament):
             return
         entrants[key] = {
             "name": (prev or {}).get("name") or name,

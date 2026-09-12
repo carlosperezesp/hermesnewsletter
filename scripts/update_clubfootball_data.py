@@ -29,6 +29,9 @@ SEASON_START = "20260901"   # fase liga 2026-27
 SEASON_END = "20270601"
 SEED_URLS = ["https://clubelo.com/2026-08-31/Ranking", "https://clubelo.com/Ranking"]
 SEED_CACHE = CACHE / "clubelo_seed_202627.json"   # permanente: la semilla no se re-lee
+# Copia comprometida en el repo: el CI no tiene .sports_cache (gitignorado) y la
+# semilla debe ser idéntica en cada máquina — es el punto de partida congelado.
+SEED_REPO = ROOT / "data_sources" / "clubelo_seed_202627.json"
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions"
 ESPN_STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings?season=2026"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Hermes/1.0"}
@@ -88,6 +91,8 @@ def fetch_seed() -> dict:
     """{norm_nombre: elo} de ClubElo, congelado como semilla de la temporada."""
     if SEED_CACHE.exists():
         return json.loads(SEED_CACHE.read_text())
+    if SEED_REPO.exists():
+        return json.loads(SEED_REPO.read_text())
     table = {}
     for url in SEED_URLS:
         try:
@@ -194,6 +199,8 @@ def _parse_minute(txt: str):
 def fetch_match_players(event_id: str):
     """[(athlete_id, nombre, team_id, minutos)] de un partido acabado (cache permanente)."""
     d = json.loads(_get(f"{ESPN}/summary?event={event_id}", ttl_h=6, permanent=True) or "{}")
+    if not d:
+        return None   # fetch fallido: distinto de "sin alineaciones publicadas"
     out = []
     for side in d.get("rosters", []):
         team_id = str(side.get("team", {}).get("id", ""))
@@ -239,6 +246,7 @@ def process(events, teams_by_id, seed):
     """Aplica el Elo partido a partido. Muta teams_by_id; devuelve (jugados, próximos, jugador_acum)."""
     played, upcoming = [], []
     players = {}   # (athlete_id, team_id) -> {name, teamId, delta, minutes, matches}
+    summary_failures = 0
     finished = []
     for ev in events:
         comp = (ev.get("competitions") or [{}])[0]
@@ -273,7 +281,11 @@ def process(events, teams_by_id, seed):
                     "deltaAway": round(-delta, 1), "expHome": round(exp_h * 100)})
         played.append(row)
         # atribución a jugadores por minutos
-        for pid, name, team_id, minutes in fetch_match_players(ev["id"]):
+        rosters = fetch_match_players(ev["id"])
+        if rosters is None:
+            summary_failures += 1
+            rosters = []
+        for pid, name, team_id, minutes in rosters:
             if team_id not in (hid, aid):
                 continue
             d = (delta if team_id == hid else -delta) * minutes / 90.0
@@ -289,12 +301,16 @@ def process(events, teams_by_id, seed):
         exp_h = 1 / (1 + 10 ** (-((eh + HOME_ADV) - ea) / 400))
         row["expHome"] = round(exp_h * 100)
         ups.append(row)
-    return played, ups, players
+    return played, ups, players, summary_failures
 
 
 def main():
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     seed = fetch_seed()
+    if not seed:
+        # Sin la semilla congelada el ranking entero sería inventado (todos 1500):
+        # abortar sin escribir y conservar el fichero anterior.
+        print("[ERROR] sin semilla ClubElo"); sys.exit(1)
     standings = fetch_standings()
     if not standings:
         print("[ERROR] sin clasificación ESPN"); sys.exit(1)
@@ -311,7 +327,13 @@ def main():
         print(f"[WARN] sin semilla ClubElo (usan 1500): {missing}", file=sys.stderr)
 
     events = fetch_events()
-    played, upcoming, players_acc = process(events, teams_by_id, seed)
+    if not events:
+        print("[ERROR] sin partidos ESPN"); sys.exit(1)
+    played, upcoming, players_acc, summary_failures = process(events, teams_by_id, seed)
+    if summary_failures:
+        # Un summary caído dejaría a esos jugadores sin sus minutos y el ranking
+        # de jugadores saldría cojo; el bot corre 6×/día, ya cuajará otra pasada.
+        print(f"[ERROR] {summary_failures} summaries sin datos"); sys.exit(1)
 
     ranking = sorted(teams_by_id.values(), key=lambda t: -t["elo"])
     ELO_RANKING = [{

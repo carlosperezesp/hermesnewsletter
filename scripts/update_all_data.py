@@ -26,6 +26,7 @@ UPDATES = [
     ("MotoGP",  SCRIPTS / "update_motogp_data.py"),
     ("Rugby",   SCRIPTS / "update_rugby_data.py"),
     ("Football", SCRIPTS / "update_football_data.py"),
+    ("Fútbol Clubes", SCRIPTS / "update_clubfootball_data.py"),
     ("Cricket", SCRIPTS / "update_cricket_data.py"),
     ("Athletics", SCRIPTS / "update_athletics_data.py"),
     # Glory log: debe ir el ÚLTIMO, lee los *_data.js ya generados.
