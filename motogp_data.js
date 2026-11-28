@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-28 20:34 UTC
+// Auto-generated 2026-11-28 21:16 UTC
 window.MOTOGP_DATA = {
-  "UPDATED": "2026-11-28 20:34 UTC",
+  "UPDATED": "2026-11-28 21:16 UTC",
   "SEASON": "2026",
   "ROUND": 20,
   "TOTAL_ROUNDS": 22,
@@ -38,7 +38,7 @@ window.MOTOGP_DATA = {
         "pts": 406.0
       },
       "seasonPct": 73.8,
-      "prevRank": 3,
+      "prevRank": 2,
       "age": 28
     },
     {
@@ -55,7 +55,7 @@ window.MOTOGP_DATA = {
         "pts": 405.0
       },
       "seasonPct": 73.6,
-      "prevRank": 2,
+      "prevRank": 3,
       "age": 28
     },
     {
