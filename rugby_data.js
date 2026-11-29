@@ -1,6 +1,6 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-11-29 02:21 UTC",
+  "UPDATED": "2026-11-29 14:16 UTC",
   "LAST_MATCH": "2026-11-28",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
@@ -319,7 +319,7 @@ window.RUGBY_DATA = {
     "upcoming": [
       {
         "date": "2026-11-29",
-        "status": "scheduled",
+        "status": "live",
         "competition": "Nations Championship",
         "home": {
           "name": "Scotland",
@@ -337,8 +337,8 @@ window.RUGBY_DATA = {
             "secondary": "#f6b40e"
           }
         },
-        "homeScore": null,
-        "awayScore": null,
+        "homeScore": 7,
+        "awayScore": 17,
         "venue": "Allianz Stadium",
         "city": "London"
       },

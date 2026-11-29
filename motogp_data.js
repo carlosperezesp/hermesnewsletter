@@ -1,11 +1,11 @@
-// Auto-generated 2026-11-29 02:20 UTC
+// Auto-generated 2026-11-29 14:16 UTC
 window.MOTOGP_DATA = {
-  "UPDATED": "2026-11-29 02:20 UTC",
+  "UPDATED": "2026-11-29 14:16 UTC",
   "SEASON": "2026",
-  "ROUND": 20,
+  "ROUND": 3,
   "TOTAL_ROUNDS": 22,
   "MAX_SEASON_PTS": 550,
-  "IMPORTANCE": 9.4,
+  "IMPORTANCE": 10.0,
   "RIDERS": [
     {
       "position": 1,
@@ -15,12 +15,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/es.png",
       "primary": "#CC0000",
       "secondary": "#FFD200",
-      "points": 439.0,
-      "score": 79.8,
+      "points": 459.0,
+      "score": 83.5,
       "stats": {
-        "pts": 439.0
+        "pts": 459.0
       },
-      "seasonPct": 79.8,
+      "seasonPct": 83.5,
       "prevRank": 1,
       "age": 33
     },
@@ -32,12 +32,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/it.png",
       "primary": "#003366",
       "secondary": "#E8002D",
-      "points": 406.0,
-      "score": 73.8,
+      "points": 419.0,
+      "score": 76.2,
       "stats": {
-        "pts": 406.0
+        "pts": 419.0
       },
-      "seasonPct": 73.8,
+      "seasonPct": 76.2,
       "prevRank": 2,
       "age": 28
     },
@@ -49,12 +49,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/es.png",
       "primary": "#003366",
       "secondary": "#E8002D",
-      "points": 405.0,
-      "score": 73.6,
+      "points": 416.0,
+      "score": 75.6,
       "stats": {
-        "pts": 405.0
+        "pts": 416.0
       },
-      "seasonPct": 73.6,
+      "seasonPct": 75.6,
       "prevRank": 3,
       "age": 28
     },
@@ -66,12 +66,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/es.png",
       "primary": "#E86825",
       "secondary": "#000000",
-      "points": 318.0,
-      "score": 57.8,
+      "points": 334.0,
+      "score": 60.7,
       "stats": {
-        "pts": 318.0
+        "pts": 334.0
       },
-      "seasonPct": 57.8,
+      "seasonPct": 60.7,
       "prevRank": 4,
       "age": 22
     },
@@ -83,12 +83,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/jp.png",
       "primary": "#003366",
       "secondary": "#E8002D",
-      "points": 315.0,
-      "score": 57.3,
+      "points": 325.0,
+      "score": 59.1,
       "stats": {
-        "pts": 315.0
+        "pts": 325.0
       },
-      "seasonPct": 57.3,
+      "seasonPct": 59.1,
       "prevRank": 5,
       "age": 25
     },
@@ -100,12 +100,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/it.png",
       "primary": "#CC0000",
       "secondary": "#FFD200",
-      "points": 301.0,
-      "score": 54.7,
+      "points": 308.0,
+      "score": 56.0,
       "stats": {
-        "pts": 301.0
+        "pts": 308.0
       },
-      "seasonPct": 54.7,
+      "seasonPct": 56.0,
       "prevRank": 6,
       "age": 28
     },
@@ -117,12 +117,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/es.png",
       "primary": "#003366",
       "secondary": "#E8002D",
-      "points": 283.0,
-      "score": 51.5,
+      "points": 308.0,
+      "score": 56.0,
       "stats": {
-        "pts": 283.0
+        "pts": 308.0
       },
-      "seasonPct": 51.5,
+      "seasonPct": 56.0,
       "prevRank": 7,
       "age": 26
     },
@@ -168,12 +168,12 @@ window.MOTOGP_DATA = {
       "logo": "https://flagcdn.com/24x18/it.png",
       "primary": "#E86825",
       "secondary": "#000000",
-      "points": 159.0,
-      "score": 28.9,
+      "points": 167.0,
+      "score": 30.4,
       "stats": {
-        "pts": 159.0
+        "pts": 167.0
       },
-      "seasonPct": 28.9,
+      "seasonPct": 30.4,
       "prevRank": 10,
       "age": 29
     }
@@ -186,7 +186,7 @@ window.MOTOGP_DATA = {
       "primary": "#E86825",
       "secondary": "#000000",
       "bike": "KTM",
-      "score": 57.8,
+      "score": 60.7,
       "position": 4,
       "age": 22,
       "note": "Top 4 a los 22"
@@ -198,7 +198,7 @@ window.MOTOGP_DATA = {
       "primary": "#003366",
       "secondary": "#E8002D",
       "bike": "Aprilia",
-      "score": 57.3,
+      "score": 59.1,
       "position": 5,
       "age": 25,
       "note": "Top 5 a los 25"
@@ -210,7 +210,7 @@ window.MOTOGP_DATA = {
       "primary": "#CC0000",
       "secondary": "#FFD200",
       "bike": "Ducati",
-      "score": 25.3,
+      "score": 26.9,
       "position": 11,
       "age": 21,
       "note": "Irrumpe a los 21 (P11)"
@@ -282,8 +282,8 @@ window.MOTOGP_DATA = {
     }
   ],
   "LAST_RACE": {
-    "round": 21,
-    "name": "Portuguese motorcycle Grand Prix",
+    "round": 22,
+    "name": "Valencian motorcycle Grand Prix",
     "winner": "Marco Bezzecchi",
     "country": "ITA",
     "bike": "Aprilia",

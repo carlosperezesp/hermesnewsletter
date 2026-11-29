@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-29 02:22 UTC",
+  "UPDATED": "2026-11-29 14:17 UTC",
   "EVENTS": [
+    {
+      "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
+      "sport": "motogp",
+      "detail": "MotoGP",
+      "text": "Marco Bezzecchi ganó el Valencian motorcycle Grand Prix",
+      "weight": 100,
+      "firstSeen": "2026-11-29"
+    },
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
       "sport": "nascar",
@@ -79,6 +87,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-15"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Logan Cooley",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Logan Cooley entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jamal Murray",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Jamal Murray entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-11-29"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Roman Josi",
       "sport": "nhl",
       "detail": "NHL",
@@ -140,24 +166,6 @@ window.GLORY_DATA = {
       "text": "AJ Dybantsa entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Kevin Durant entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Logan Mailloux",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Logan Mailloux entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-22"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
@@ -316,8 +324,8 @@ window.GLORY_DATA = {
       "Carolina Hurricanes",
       "Minnesota Wild",
       "Edmonton Oilers",
-      "Boston Bruins",
       "Dallas Stars",
+      "Boston Bruins",
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
@@ -325,24 +333,24 @@ window.GLORY_DATA = {
       "Macklin Celebrini",
       "Beckett Sennecke",
       "Lane Hutson",
-      "Jackson LaCombe",
-      "Cole Hutson",
       "Cutter Gauthier",
       "Connor Bedard",
+      "Cole Hutson",
       "Leo Carlsson",
-      "Logan Mailloux"
+      "Jackson LaCombe",
+      "Logan Cooley"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
       "Giannis Antetokounmpo",
       "Nikola Jokic",
-      "Kevin Durant",
       "Luka Doncic",
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",
-      "Karl-Anthony Towns"
+      "Karl-Anthony Towns",
+      "Jamal Murray"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
@@ -361,10 +369,10 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Cameron Boozer",
-      "Franz Wagner",
       "Scottie Barnes",
       "Cade Cunningham",
       "Deni Avdija",
+      "Franz Wagner",
       "Dylan Harper",
       "AJ Dybantsa"
     ],
