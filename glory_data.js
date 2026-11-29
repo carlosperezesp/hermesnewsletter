@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-29 20:54 UTC",
+  "UPDATED": "2026-11-29 21:28 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",

@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-29 20:53 UTC
+// Auto-generated 2026-11-29 21:27 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-11-29 20:53 UTC",
+  "UPDATED": "2026-11-29 21:27 UTC",
   "SEASON": "2026",
   "ROUND": 21,
   "TOTAL_ROUNDS": 25,
@@ -79,7 +79,7 @@ window.F1_DATA = {
         "pts": 282.0,
         "wins": 0
       },
-      "prevRank": 4,
+      "prevRank": 3,
       "age": 28
     },
     {
@@ -104,7 +104,7 @@ window.F1_DATA = {
         "pts": 275.0,
         "wins": 0
       },
-      "prevRank": 3,
+      "prevRank": 4,
       "age": 41
     },
     {
