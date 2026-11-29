@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-29 15:43 UTC
+// Auto-generated 2026-11-29 20:54 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-11-29 15:43 UTC",
+  "UPDATED": "2026-11-29 20:54 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -8887,7 +8887,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "IEB+ Argentina Open",
         "state": "alive",
-        "round": "F",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 46.7
@@ -10020,15 +10020,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "F",
-          "w": "Guiomar Maristany Zuleta De Reales",
+          "w": "Veronika Erjavec",
           "w_logo": "",
-          "l": "Veronika Erjavec",
+          "l": "Guiomar Maristany Zuleta De Reales",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-4",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 36.7,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 36.7,
           "match_score": 36.7
         }
       ]

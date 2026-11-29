@@ -1,20 +1,70 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-11-29 15:43 UTC",
+  "UPDATED": "2026-11-29 20:54 UTC",
   "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
     "file": "data_sources/rugby_mens_data.csv",
     "incremental": "ESPN scorepanel by national team/year",
     "historicalThrough": "2023-12-03",
-    "incrementalMatches": 389,
+    "incrementalMatches": 390,
     "teams": 162,
-    "matches": 10084,
+    "matches": 10085,
     "through": "2026-11-29"
   },
   "IMPORTANCE": 6.5,
   "CALENDAR": {
     "recent": [
+      {
+        "date": "2026-11-29",
+        "status": "final",
+        "competition": "Nations Championship",
+        "home": {
+          "name": "Scotland",
+          "teamCode": "SCO",
+          "colors": {
+            "primary": "#005eb8",
+            "secondary": "#ffffff"
+          }
+        },
+        "away": {
+          "name": "Argentina",
+          "teamCode": "ARG",
+          "colors": {
+            "primary": "#75aadb",
+            "secondary": "#f6b40e"
+          }
+        },
+        "homeScore": 26,
+        "awayScore": 34,
+        "venue": "Allianz Stadium",
+        "city": "London"
+      },
+      {
+        "date": "2026-11-29",
+        "status": "final",
+        "competition": "Nations Championship",
+        "home": {
+          "name": "France",
+          "teamCode": "FRA",
+          "colors": {
+            "primary": "#1d4f91",
+            "secondary": "#d80f2a"
+          }
+        },
+        "away": {
+          "name": "South Africa",
+          "teamCode": "RSA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb612"
+          }
+        },
+        "homeScore": 40,
+        "awayScore": 34,
+        "venue": "Allianz Stadium",
+        "city": "London"
+      },
       {
         "date": "2026-11-28",
         "status": "final",
@@ -264,110 +314,9 @@ window.RUGBY_DATA = {
         "awayScore": 21,
         "venue": "Bluenergy Stadium",
         "city": "Udine"
-      },
-      {
-        "date": "2026-11-15",
-        "status": "final",
-        "competition": "Nations Championship",
-        "home": {
-          "name": "Scotland",
-          "teamCode": "SCO",
-          "colors": {
-            "primary": "#005eb8",
-            "secondary": "#ffffff"
-          }
-        },
-        "away": {
-          "name": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#00843d"
-          }
-        },
-        "homeScore": 15,
-        "awayScore": 12,
-        "venue": "Scottish Gas Murrayfield",
-        "city": "Edinburgh"
-      },
-      {
-        "date": "2026-11-14",
-        "status": "final",
-        "competition": "Nations Championship",
-        "home": {
-          "name": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#ffffff",
-            "secondary": "#cf142b"
-          }
-        },
-        "away": {
-          "name": "Japan",
-          "teamCode": "JPN",
-          "colors": {
-            "primary": "#bc002d",
-            "secondary": "#ffffff"
-          }
-        },
-        "homeScore": 78,
-        "awayScore": 15,
-        "venue": "Allianz Stadium",
-        "city": "London"
       }
     ],
-    "upcoming": [
-      {
-        "date": "2026-11-29",
-        "status": "live",
-        "competition": "Nations Championship",
-        "home": {
-          "name": "Scotland",
-          "teamCode": "SCO",
-          "colors": {
-            "primary": "#005eb8",
-            "secondary": "#ffffff"
-          }
-        },
-        "away": {
-          "name": "Argentina",
-          "teamCode": "ARG",
-          "colors": {
-            "primary": "#75aadb",
-            "secondary": "#f6b40e"
-          }
-        },
-        "homeScore": 7,
-        "awayScore": 17,
-        "venue": "Allianz Stadium",
-        "city": "London"
-      },
-      {
-        "date": "2026-11-29",
-        "status": "scheduled",
-        "competition": "Nations Championship",
-        "home": {
-          "name": "France",
-          "teamCode": "FRA",
-          "colors": {
-            "primary": "#1d4f91",
-            "secondary": "#d80f2a"
-          }
-        },
-        "away": {
-          "name": "South Africa",
-          "teamCode": "RSA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb612"
-          }
-        },
-        "homeScore": null,
-        "awayScore": null,
-        "venue": "Allianz Stadium",
-        "city": "London"
-      }
-    ]
+    "upcoming": []
   },
   "ELO_MODEL": {
     "base": 1500.0,
@@ -386,23 +335,23 @@ window.RUGBY_DATA = {
       "name": "South Africa",
       "teamCode": "RSA",
       "country": "South Africa",
-      "elo": 2667.1,
-      "eloRaw": 2667.1,
-      "lastMatch": "2026-11-21",
-      "inactiveDays": 8,
+      "elo": 2637.3,
+      "eloRaw": 2637.3,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
       "peakElo": 2739.8,
       "peakDate": "2026-09-12",
       "worldCups": 4,
       "record": {
         "w": 364,
-        "l": 182,
+        "l": 183,
         "d": 25
       },
       "colors": {
         "primary": "#007a4d",
         "secondary": "#ffb612"
       },
-      "note": "364V-182D-25E · último 2026-11-21 · raw 2667"
+      "note": "364V-183D-25E · último 2026-11-29 · raw 2637"
     },
     {
       "rank": 2,
@@ -455,15 +404,15 @@ window.RUGBY_DATA = {
       "name": "France",
       "teamCode": "FRA",
       "country": "France",
-      "elo": 2553.9,
-      "eloRaw": 2553.9,
-      "lastMatch": "2026-11-21",
-      "inactiveDays": 8,
+      "elo": 2583.7,
+      "eloRaw": 2583.7,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
       "peakElo": 2587.1,
       "peakDate": "2025-03-15",
       "worldCups": 0,
       "record": {
-        "w": 577,
+        "w": 578,
         "l": 345,
         "d": 38
       },
@@ -471,7 +420,7 @@ window.RUGBY_DATA = {
         "primary": "#1d4f91",
         "secondary": "#d80f2a"
       },
-      "note": "577V-345D-38E · último 2026-11-21 · raw 2554"
+      "note": "578V-345D-38E · último 2026-11-29 · raw 2584"
     },
     {
       "rank": 5,

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-29 15:43 UTC",
+  "UPDATED": "2026-11-29 20:54 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -87,6 +87,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-15"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Artemi Panarin entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-11-29"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Logan Cooley",
       "sport": "nhl",
       "detail": "NHL",
@@ -128,15 +137,6 @@ window.GLORY_DATA = {
       "detail": "NBA",
       "anchor": "nba-jovenes-promesas",
       "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mark Scheifele",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Mark Scheifele entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-11-26"
     },
@@ -310,11 +310,11 @@ window.GLORY_DATA = {
       "Connor McDavid",
       "Leon Draisaitl",
       "David Pastrnak",
+      "Artemi Panarin",
       "Auston Matthews",
       "Jake Guentzel",
       "Roman Josi",
-      "Kirill Kaprizov",
-      "Mark Scheifele"
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -550,8 +550,8 @@ window.GLORY_DATA = {
       "Jorge Martín",
       "Pedro Acosta",
       "Ai Ogura",
-      "Fabio Di Giannantonio",
       "Raúl Fernández",
+      "Fabio Di Giannantonio",
       "Álex Márquez",
       "Francesco Bagnaia",
       "Enea Bastianini"
@@ -571,8 +571,8 @@ window.GLORY_DATA = {
     "f1:DRIVERS": [
       "Kimi Antonelli",
       "Max Verstappen",
-      "Lewis Hamilton",
       "George Russell",
+      "Lewis Hamilton",
       "Lando Norris",
       "Charles Leclerc",
       "Oscar Piastri",

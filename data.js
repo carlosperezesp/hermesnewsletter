@@ -1721,6 +1721,40 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8478550,
+      "first": "Artemi",
+      "last": "Panarin",
+      "name": "Artemi Panarin",
+      "pos": "LW",
+      "teamCode": "LAK",
+      "age": 35,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#a2aaad"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+      "score": 76,
+      "stats": {
+        "gp": 20,
+        "g": 10,
+        "a": 15,
+        "p": 25,
+        "pm": -5,
+        "toi": 20.9,
+        "shots": 63
+      },
+      "trajectory": [
+        42,
+        44,
+        46,
+        48,
+        76
+      ],
+      "legendScore": 61.8
+    },
+    {
       "id": 8479318,
       "first": "Auston",
       "last": "Matthews",
@@ -2156,8 +2190,7 @@ window.NHL_DATA = {
         48,
         50,
         75
-      ],
-      "legendScore": 58.5
+      ]
     },
     {
       "id": 8480839,
@@ -2258,39 +2291,6 @@ window.NHL_DATA = {
         75
       ],
       "legendScore": 51.5
-    },
-    {
-      "id": 8478550,
-      "first": "Artemi",
-      "last": "Panarin",
-      "name": "Artemi Panarin",
-      "pos": "LW",
-      "teamCode": "LAK",
-      "age": 35,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#a2aaad"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
-      "score": 74,
-      "stats": {
-        "gp": 20,
-        "g": 10,
-        "a": 14,
-        "p": 24,
-        "pm": -5,
-        "toi": 20.9,
-        "shots": 63
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        74
-      ]
     },
     {
       "id": 8479542,
@@ -5309,7 +5309,7 @@ window.NHL_DATA = {
         "p": 19,
         "pm": 2,
         "toi": 19.6,
-        "shots": 75
+        "shots": 76
       },
       "trajectory": [
         40,
@@ -8526,7 +8526,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": -5,
         "toi": 16.5,
-        "shots": 50
+        "shots": 51
       },
       "trajectory": [
         40,
@@ -18491,6 +18491,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8476879,
+      "first": "Cody",
+      "last": "Ceci",
+      "name": "Cody Ceci",
+      "pos": "D",
+      "teamCode": "LAK",
+      "age": 32,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#a2aaad"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476879.png",
+      "score": 49,
+      "stats": {
+        "gp": 13,
+        "g": 0,
+        "a": 3,
+        "p": 3,
+        "pm": 0,
+        "toi": 15.4,
+        "shots": 10
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        49
+      ]
+    },
+    {
       "id": 8483787,
       "first": "Cole",
       "last": "Knuble",
@@ -20330,39 +20363,6 @@ window.NHL_DATA = {
         "pm": -3,
         "toi": 17.5,
         "shots": 6
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        47
-      ]
-    },
-    {
-      "id": 8476879,
-      "first": "Cody",
-      "last": "Ceci",
-      "name": "Cody Ceci",
-      "pos": "D",
-      "teamCode": "LAK",
-      "age": 32,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#a2aaad"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8476879.png",
-      "score": 47,
-      "stats": {
-        "gp": 13,
-        "g": 0,
-        "a": 2,
-        "p": 2,
-        "pm": 0,
-        "toi": 15.4,
-        "shots": 10
       },
       "trajectory": [
         37,
@@ -23184,9 +23184,9 @@ window.NHL_DATA = {
       "name": "Michael Eyssimont",
       "pos": "C",
       "teamCode": "BOS",
-      "age": 30,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ffb81c",
         "secondary": "#111111"
@@ -24065,37 +24065,6 @@ window.NHL_DATA = {
         41,
         43,
         45,
-        44
-      ]
-    },
-    {
-      "id": 8480843,
-      "first": "Lukas",
-      "last": "Dostal",
-      "name": "Lukas Dostal",
-      "pos": "G",
-      "teamCode": "ANA",
-      "age": 26,
-      "country": "Czechia",
-      "birthCountry": "CZE",
-      "colors": {
-        "primary": "#f47a38",
-        "secondary": "#b9975b"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8480843.png",
-      "score": 44,
-      "stats": {
-        "gp": 15,
-        "w": 4,
-        "svpct": 0.858,
-        "gaa": 3.97,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
         44
       ]
     },
@@ -24987,6 +24956,37 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        43
+      ]
+    },
+    {
+      "id": 8480843,
+      "first": "Lukas",
+      "last": "Dostal",
+      "name": "Lukas Dostal",
+      "pos": "G",
+      "teamCode": "ANA",
+      "age": 26,
+      "country": "Czechia",
+      "birthCountry": "CZE",
+      "colors": {
+        "primary": "#f47a38",
+        "secondary": "#b9975b"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/ANA/8480843.png",
+      "score": 43,
+      "stats": {
+        "gp": 15,
+        "w": 4,
+        "svpct": 0.856,
+        "gaa": 3.97,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
         43
       ]
     },
@@ -31594,6 +31594,208 @@ window.NHL_DATA = {
       }
     },
     {
+      "id": 8478550,
+      "name": "Artemi Panarin",
+      "pos": "LW",
+      "active": true,
+      "teamCode": "LAK",
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "birthDate": "1991-10-30",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+      "currentScore": 76,
+      "legendScore": null,
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#a2aaad"
+      },
+      "seasons": [
+        {
+          "season": "2015-16",
+          "seasonId": 20152016,
+          "age": 23,
+          "team": "Blackhawks",
+          "teamName": "Chicago Blackhawks",
+          "gp": 80,
+          "g": 30,
+          "a": 47,
+          "p": 77,
+          "pm": 8,
+          "score": 58
+        },
+        {
+          "season": "2016-17",
+          "seasonId": 20162017,
+          "age": 24,
+          "team": "Blackhawks",
+          "teamName": "Chicago Blackhawks",
+          "gp": 82,
+          "g": 31,
+          "a": 43,
+          "p": 74,
+          "pm": 18,
+          "score": 57
+        },
+        {
+          "season": "2017-18",
+          "seasonId": 20172018,
+          "age": 25,
+          "team": "Blue Jackets",
+          "teamName": "Columbus Blue Jackets",
+          "gp": 81,
+          "g": 27,
+          "a": 55,
+          "p": 82,
+          "pm": 23,
+          "score": 60
+        },
+        {
+          "season": "2018-19",
+          "seasonId": 20182019,
+          "age": 26,
+          "team": "Blue Jackets",
+          "teamName": "Columbus Blue Jackets",
+          "gp": 79,
+          "g": 28,
+          "a": 59,
+          "p": 87,
+          "pm": 14,
+          "score": 61
+        },
+        {
+          "season": "2019-20",
+          "seasonId": 20192020,
+          "age": 27,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 69,
+          "g": 32,
+          "a": 63,
+          "p": 95,
+          "pm": 36,
+          "score": 69
+        },
+        {
+          "season": "2020-21",
+          "seasonId": 20202021,
+          "age": 28,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 42,
+          "g": 17,
+          "a": 41,
+          "p": 58,
+          "pm": 14,
+          "score": 68
+        },
+        {
+          "season": "2021-22",
+          "seasonId": 20212022,
+          "age": 29,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 75,
+          "g": 22,
+          "a": 74,
+          "p": 96,
+          "pm": 21,
+          "score": 65
+        },
+        {
+          "season": "2022-23",
+          "seasonId": 20222023,
+          "age": 30,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 82,
+          "g": 29,
+          "a": 63,
+          "p": 92,
+          "pm": 4,
+          "score": 61
+        },
+        {
+          "season": "2023-24",
+          "seasonId": 20232024,
+          "age": 31,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 82,
+          "g": 49,
+          "a": 71,
+          "p": 120,
+          "pm": 18,
+          "score": 70
+        },
+        {
+          "season": "2024-25",
+          "seasonId": 20242025,
+          "age": 32,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 80,
+          "g": 37,
+          "a": 52,
+          "p": 89,
+          "pm": -9,
+          "score": 61
+        },
+        {
+          "season": "2025-26",
+          "seasonId": 20252026,
+          "age": 33,
+          "team": "Rangers",
+          "teamName": "New York Rangers",
+          "gp": 52,
+          "g": 19,
+          "a": 38,
+          "p": 57,
+          "pm": -16,
+          "score": 60
+        },
+        {
+          "season": "2025-26",
+          "seasonId": 20252026,
+          "age": 33,
+          "team": "Kings",
+          "teamName": "Los Angeles Kings",
+          "gp": 26,
+          "g": 9,
+          "a": 18,
+          "p": 27,
+          "pm": 9,
+          "score": 61
+        },
+        {
+          "season": "2026-27",
+          "seasonId": 20262027,
+          "age": 34,
+          "team": "Kings",
+          "teamName": "Los Angeles Kings",
+          "gp": 20,
+          "g": 10,
+          "a": 15,
+          "p": 25,
+          "pm": -5,
+          "score": 64
+        }
+      ],
+      "bestSeason": {
+        "season": "2023-24",
+        "seasonId": 20232024,
+        "age": 31,
+        "team": "Rangers",
+        "teamName": "New York Rangers",
+        "gp": 82,
+        "g": 49,
+        "a": 71,
+        "p": 120,
+        "pm": 18,
+        "score": 70
+      },
+      "age22Season": null
+    },
+    {
       "id": 8478402,
       "name": "Connor McDavid",
       "pos": "C",
@@ -36837,194 +37039,6 @@ window.NHL_DATA = {
       }
     },
     {
-      "id": 8479314,
-      "name": "Matthew Tkachuk",
-      "pos": "LW",
-      "active": true,
-      "teamCode": "FLA",
-      "country": "United States",
-      "birthCountry": "USA",
-      "birthDate": "1997-12-11",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8479314.png",
-      "currentScore": 75,
-      "legendScore": null,
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#c8102e"
-      },
-      "seasons": [
-        {
-          "season": "2016-17",
-          "seasonId": 20162017,
-          "age": 18,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 76,
-          "g": 13,
-          "a": 35,
-          "p": 48,
-          "pm": 14,
-          "score": 50
-        },
-        {
-          "season": "2017-18",
-          "seasonId": 20172018,
-          "age": 19,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 68,
-          "g": 24,
-          "a": 25,
-          "p": 49,
-          "pm": -1,
-          "score": 52
-        },
-        {
-          "season": "2018-19",
-          "seasonId": 20182019,
-          "age": 20,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 80,
-          "g": 34,
-          "a": 43,
-          "p": 77,
-          "pm": 14,
-          "score": 58
-        },
-        {
-          "season": "2019-20",
-          "seasonId": 20192020,
-          "age": 21,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 69,
-          "g": 23,
-          "a": 38,
-          "p": 61,
-          "pm": -5,
-          "score": 56
-        },
-        {
-          "season": "2020-21",
-          "seasonId": 20202021,
-          "age": 22,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 56,
-          "g": 16,
-          "a": 27,
-          "p": 43,
-          "pm": 6,
-          "score": 54
-        },
-        {
-          "season": "2021-22",
-          "seasonId": 20212022,
-          "age": 23,
-          "team": "Flames",
-          "teamName": "Calgary Flames",
-          "gp": 82,
-          "g": 42,
-          "a": 62,
-          "p": 104,
-          "pm": 57,
-          "score": 67
-        },
-        {
-          "season": "2022-23",
-          "seasonId": 20222023,
-          "age": 24,
-          "team": "Panthers",
-          "teamName": "Florida Panthers",
-          "gp": 79,
-          "g": 40,
-          "a": 69,
-          "p": 109,
-          "pm": 29,
-          "score": 69
-        },
-        {
-          "season": "2023-24",
-          "seasonId": 20232024,
-          "age": 25,
-          "team": "Panthers",
-          "teamName": "Florida Panthers",
-          "gp": 80,
-          "g": 26,
-          "a": 62,
-          "p": 88,
-          "pm": 19,
-          "score": 62
-        },
-        {
-          "season": "2024-25",
-          "seasonId": 20242025,
-          "age": 26,
-          "team": "Panthers",
-          "teamName": "Florida Panthers",
-          "gp": 52,
-          "g": 22,
-          "a": 35,
-          "p": 57,
-          "pm": -3,
-          "score": 61
-        },
-        {
-          "season": "2025-26",
-          "seasonId": 20252026,
-          "age": 27,
-          "team": "Panthers",
-          "teamName": "Florida Panthers",
-          "gp": 31,
-          "g": 13,
-          "a": 21,
-          "p": 34,
-          "pm": -6,
-          "score": 60
-        },
-        {
-          "season": "2026-27",
-          "seasonId": 20262027,
-          "age": 28,
-          "team": "Panthers",
-          "teamName": "Florida Panthers",
-          "gp": 27,
-          "g": 7,
-          "a": 28,
-          "p": 35,
-          "pm": 3,
-          "score": 65
-        }
-      ],
-      "bestSeason": {
-        "season": "2022-23",
-        "seasonId": 20222023,
-        "age": 24,
-        "team": "Panthers",
-        "teamName": "Florida Panthers",
-        "gp": 79,
-        "g": 40,
-        "a": 69,
-        "p": 109,
-        "pm": 29,
-        "score": 69
-      },
-      "age22Season": {
-        "season": "2020-21",
-        "seasonId": 20202021,
-        "age": 22,
-        "team": "Flames",
-        "teamName": "Calgary Flames",
-        "gp": 56,
-        "g": 16,
-        "a": 27,
-        "p": 43,
-        "pm": 6,
-        "score": 54
-      }
-    },
-    {
       "id": 8477495,
       "name": "Seth Jones",
       "pos": "D",
@@ -40007,6 +40021,25 @@ window.NHL_DATA = {
         "prevRank": 5
       },
       {
+        "id": 8478550,
+        "name": "Artemi Panarin",
+        "pos": "LW",
+        "teamCode": "LAK",
+        "country": "Russia",
+        "colors": {
+          "primary": "#111111",
+          "secondary": "#a2aaad"
+        },
+        "age": 35,
+        "careerScore": 61.8,
+        "threshold": 93.1,
+        "gap": 31.3,
+        "cups": 0,
+        "seasons": 13,
+        "note": "Multiple elite seasons + several Cups needed",
+        "prevRank": null
+      },
+      {
         "id": 8479318,
         "name": "Auston Matthews",
         "pos": "C",
@@ -40081,25 +40114,6 @@ window.NHL_DATA = {
         "seasons": 7,
         "note": "Multiple elite seasons + several Cups needed",
         "prevRank": 9
-      },
-      {
-        "id": 8476460,
-        "name": "Mark Scheifele",
-        "pos": "C",
-        "teamCode": "WPG",
-        "country": "Canada",
-        "colors": {
-          "primary": "#041e42",
-          "secondary": "#7b303e"
-        },
-        "age": 33,
-        "careerScore": 58.8,
-        "threshold": 93.1,
-        "gap": 34.3,
-        "cups": 0,
-        "seasons": 14,
-        "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 10
       }
     ],
     "teams": [
@@ -40492,10 +40506,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-11-29 15:42 UTC",
+  "LAST_UPDATE": "2026-11-29 20:52 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-11-29T15:42:15Z"
+    "standingsDateTimeUtc": "2026-11-29T20:52:30Z"
   }
 };
