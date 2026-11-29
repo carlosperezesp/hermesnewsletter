@@ -363,6 +363,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "ORL",
+      "city": "Orlando Magic",
+      "shortName": "Orlando",
+      "commonName": "Magic",
+      "conf": "E",
+      "gp": 18,
+      "w": 8,
+      "l": 10,
+      "winPct": 0.444,
+      "gf": 1942,
+      "ga": 2001,
+      "gd": -59,
+      "score": 31,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "colors": {
+        "primary": "#0077c0",
+        "secondary": "#c4ced4"
+      }
+    },
+    {
       "code": "TOR",
       "city": "Toronto Raptors",
       "shortName": "Toronto",
@@ -383,39 +403,19 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "ORL",
-      "city": "Orlando Magic",
-      "shortName": "Orlando",
-      "commonName": "Magic",
-      "conf": "E",
-      "gp": 17,
-      "w": 7,
-      "l": 10,
-      "winPct": 0.412,
-      "gf": 1826,
-      "ga": 1910,
-      "gd": -84,
-      "score": 25,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-      "colors": {
-        "primary": "#0077c0",
-        "secondary": "#c4ced4"
-      }
-    },
-    {
       "code": "WSH",
       "city": "Washington Wizards",
       "shortName": "Washington",
       "commonName": "Wizards",
       "conf": "E",
-      "gp": 19,
+      "gp": 20,
       "w": 7,
-      "l": 12,
-      "winPct": 0.368,
-      "gf": 2102,
-      "ga": 2208,
-      "gd": -106,
-      "score": 20,
+      "l": 13,
+      "winPct": 0.35,
+      "gf": 2193,
+      "ga": 2324,
+      "gd": -131,
+      "score": 17,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "colors": {
         "primary": "#002b5e",
@@ -9526,7 +9526,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-11-28 21:16 UTC",
+  "LAST_UPDATE": "2026-11-29 01:15 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

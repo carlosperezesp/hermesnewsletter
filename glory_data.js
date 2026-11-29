@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-28 21:17 UTC",
+  "UPDATED": "2026-11-29 01:18 UTC",
   "EVENTS": [
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
@@ -68,15 +68,6 @@ window.GLORY_DATA = {
       "text": "Los Angeles Lakers es nuevo nº1 · dinastías",
       "weight": 92,
       "firstSeen": "2026-11-22"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Matthew Schaefer es nuevo nº1 · jóvenes promesas",
-      "weight": 92,
-      "firstSeen": "2026-11-14"
     },
     {
       "id": "tennis:in:ATP:Rafael Jodar:20261112",

@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-11-28 21:17 UTC",
+  "UPDATED": "2026-11-29 01:18 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1674,
+    "matches": 1673,
     "archives": [
       {
         "name": "Tests",
@@ -13,7 +13,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 173
+        "matches": 172
       },
       {
         "name": "T20Is",
@@ -1464,24 +1464,6 @@ window.CRICKET_DATA = {
           "wickets": 65
         },
         {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 72.6,
-          "batting": 9.1,
-          "bowling": 72.6,
-          "overall": 54.0,
-          "runs": 226,
-          "wickets": 99
-        },
-        {
           "id": "m-jansen",
           "name": "M Jansen",
           "role": "Bowler",
@@ -1570,6 +1552,24 @@ window.CRICKET_DATA = {
           "overall": 45.7,
           "runs": 88,
           "wickets": 116
+        },
+        {
+          "id": "jnt-seales",
+          "name": "JNT Seales",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 69.3,
+          "batting": 8.2,
+          "bowling": 69.3,
+          "overall": 50.0,
+          "runs": 197,
+          "wickets": 95
         },
         {
           "id": "sm-boland",
@@ -2084,24 +2084,6 @@ window.CRICKET_DATA = {
           "wickets": 65
         },
         {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 75.2,
-          "batting": 9.4,
-          "bowling": 75.2,
-          "overall": 58.2,
-          "runs": 226,
-          "wickets": 99
-        },
-        {
           "id": "ja-duffy",
           "name": "JA Duffy",
           "role": "Bowler",
@@ -2136,6 +2118,24 @@ window.CRICKET_DATA = {
           "overall": 47.7,
           "runs": 54,
           "wickets": 83
+        },
+        {
+          "id": "jnt-seales",
+          "name": "JNT Seales",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 71.9,
+          "batting": 8.4,
+          "bowling": 71.9,
+          "overall": 53.8,
+          "runs": 197,
+          "wickets": 95
         }
       ]
     },
@@ -2260,11 +2260,11 @@ window.CRICKET_DATA = {
             "secondary": "#f6c344"
           },
           "logo": "",
-          "score": 83.5,
-          "batting": 26.3,
-          "bowling": 55.1,
-          "overall": 83.5,
-          "runs": 1722,
+          "score": 83.9,
+          "batting": 26.5,
+          "bowling": 55.2,
+          "overall": 83.9,
+          "runs": 1713,
           "wickets": 81
         },
         {
@@ -2496,11 +2496,11 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 59.0,
-          "batting": 59.0,
+          "score": 59.1,
+          "batting": 59.1,
           "bowling": 5.1,
-          "overall": 38.0,
-          "runs": 2766,
+          "overall": 38.1,
+          "runs": 2709,
           "wickets": 8
         }
       ],
@@ -2650,24 +2650,6 @@ window.CRICKET_DATA = {
           "wickets": 104
         },
         {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 70.2,
-          "batting": 9.6,
-          "bowling": 70.2,
-          "overall": 56.9,
-          "runs": 226,
-          "wickets": 99
-        },
-        {
           "id": "arshdeep-singh",
           "name": "Arshdeep Singh",
           "role": "Bowler",
@@ -2684,6 +2666,24 @@ window.CRICKET_DATA = {
           "overall": 57.5,
           "runs": 98,
           "wickets": 103
+        },
+        {
+          "id": "s-joseph",
+          "name": "S Joseph",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 68.8,
+          "batting": 17.1,
+          "bowling": 68.8,
+          "overall": 75.2,
+          "runs": 342,
+          "wickets": 96
         }
       ]
     }

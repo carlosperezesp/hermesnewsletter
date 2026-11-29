@@ -4619,7 +4619,7 @@ window.MLB_DATA = {
       "name": "Mauricio Dubon",
       "first": "Mauricio",
       "last": "Dubon",
-      "pos": "2B",
+      "pos": "LF",
       "teamCode": "ATL",
       "age": 32,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/35304.png",
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-11-28 21:16 UTC",
+  "LAST_UPDATE": "2026-11-29 01:15 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
