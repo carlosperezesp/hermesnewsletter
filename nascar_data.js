@@ -1,5 +1,5 @@
 window.NASCAR_DATA = {
-  "UPDATED": "2026-11-29 14:15 UTC",
+  "UPDATED": "2026-11-29 15:43 UTC",
   "SEASON": 2026,
   "ROUND": 40,
   "TOTAL_ROUNDS": 36,
@@ -300,7 +300,7 @@ window.NASCAR_DATA = {
       "playoffScore": 56.2,
       "score": 91.4,
       "legendScore": 12.0,
-      "age": 30
+      "age": 31
     },
     {
       "id": "shane_van_gisbergen",
@@ -408,7 +408,7 @@ window.NASCAR_DATA = {
       "playoffScore": 37.5,
       "score": 93.7,
       "legendScore": 3.9,
-      "age": 28
+      "age": 29
     },
     {
       "id": "daniel_suarez",

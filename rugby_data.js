@@ -1,16 +1,16 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-11-29 14:16 UTC",
-  "LAST_MATCH": "2026-11-28",
+  "UPDATED": "2026-11-29 15:43 UTC",
+  "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
     "file": "data_sources/rugby_mens_data.csv",
     "incremental": "ESPN scorepanel by national team/year",
     "historicalThrough": "2023-12-03",
-    "incrementalMatches": 388,
+    "incrementalMatches": 389,
     "teams": 162,
-    "matches": 10083,
-    "through": "2026-11-28"
+    "matches": 10084,
+    "through": "2026-11-29"
   },
   "IMPORTANCE": 6.5,
   "CALENDAR": {
@@ -389,7 +389,7 @@ window.RUGBY_DATA = {
       "elo": 2667.1,
       "eloRaw": 2667.1,
       "lastMatch": "2026-11-21",
-      "inactiveDays": 7,
+      "inactiveDays": 8,
       "peakElo": 2739.8,
       "peakDate": "2026-09-12",
       "worldCups": 4,
@@ -412,7 +412,7 @@ window.RUGBY_DATA = {
       "elo": 2601.0,
       "eloRaw": 2601.0,
       "lastMatch": "2026-11-28",
-      "inactiveDays": 0,
+      "inactiveDays": 1,
       "peakElo": 2749.6,
       "peakDate": "2016-10-22",
       "worldCups": 3,
@@ -435,7 +435,7 @@ window.RUGBY_DATA = {
       "elo": 2584.0,
       "eloRaw": 2584.0,
       "lastMatch": "2026-11-27",
-      "inactiveDays": 1,
+      "inactiveDays": 2,
       "peakElo": 2684.1,
       "peakDate": "2023-10-07",
       "worldCups": 0,
@@ -458,7 +458,7 @@ window.RUGBY_DATA = {
       "elo": 2553.9,
       "eloRaw": 2553.9,
       "lastMatch": "2026-11-21",
-      "inactiveDays": 7,
+      "inactiveDays": 8,
       "peakElo": 2587.1,
       "peakDate": "2025-03-15",
       "worldCups": 0,
@@ -481,7 +481,7 @@ window.RUGBY_DATA = {
       "elo": 2455.0,
       "eloRaw": 2455.0,
       "lastMatch": "2026-11-28",
-      "inactiveDays": 0,
+      "inactiveDays": 1,
       "peakElo": 2568.0,
       "peakDate": "2019-10-26",
       "worldCups": 1,
@@ -501,33 +501,56 @@ window.RUGBY_DATA = {
       "name": "Scotland",
       "teamCode": "SCO",
       "country": "Scotland",
-      "elo": 2383.2,
-      "eloRaw": 2383.2,
-      "lastMatch": "2026-11-21",
-      "inactiveDays": 7,
+      "elo": 2339.6,
+      "eloRaw": 2339.6,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
       "peakElo": 2384.1,
       "peakDate": "2026-07-18",
       "worldCups": 0,
       "record": {
         "w": 348,
-        "l": 395,
+        "l": 396,
         "d": 63
       },
       "colors": {
         "primary": "#005eb8",
         "secondary": "#ffffff"
       },
-      "note": "348V-395D-63E · último 2026-11-21 · raw 2383"
+      "note": "348V-396D-63E · último 2026-11-29 · raw 2340"
     },
     {
       "rank": 7,
+      "name": "Argentina",
+      "teamCode": "ARG",
+      "country": "Argentina",
+      "elo": 2293.8,
+      "eloRaw": 2293.8,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
+      "peakElo": 2354.6,
+      "peakDate": "2025-11-16",
+      "worldCups": 0,
+      "record": {
+        "w": 261,
+        "l": 234,
+        "d": 14
+      },
+      "colors": {
+        "primary": "#75aadb",
+        "secondary": "#f6b40e"
+      },
+      "note": "261V-234D-14E · último 2026-11-29 · raw 2294"
+    },
+    {
+      "rank": 8,
       "name": "Australia",
       "teamCode": "AUS",
       "country": "Australia",
       "elo": 2269.2,
       "eloRaw": 2269.2,
       "lastMatch": "2026-11-27",
-      "inactiveDays": 1,
+      "inactiveDays": 2,
       "peakElo": 2471.1,
       "peakDate": "2015-10-25",
       "worldCups": 2,
@@ -543,29 +566,6 @@ window.RUGBY_DATA = {
       "note": "354V-341D-21E · último 2026-11-27 · raw 2269"
     },
     {
-      "rank": 8,
-      "name": "Argentina",
-      "teamCode": "ARG",
-      "country": "Argentina",
-      "elo": 2250.2,
-      "eloRaw": 2250.2,
-      "lastMatch": "2026-11-21",
-      "inactiveDays": 7,
-      "peakElo": 2354.6,
-      "peakDate": "2025-11-16",
-      "worldCups": 0,
-      "record": {
-        "w": 260,
-        "l": 234,
-        "d": 14
-      },
-      "colors": {
-        "primary": "#75aadb",
-        "secondary": "#f6b40e"
-      },
-      "note": "260V-234D-14E · último 2026-11-21 · raw 2250"
-    },
-    {
       "rank": 9,
       "name": "Fiji",
       "teamCode": "FIJ",
@@ -573,7 +573,7 @@ window.RUGBY_DATA = {
       "elo": 2157.1,
       "eloRaw": 2157.1,
       "lastMatch": "2026-11-27",
-      "inactiveDays": 1,
+      "inactiveDays": 2,
       "peakElo": 2249.9,
       "peakDate": "2025-09-21",
       "worldCups": 0,
@@ -596,7 +596,7 @@ window.RUGBY_DATA = {
       "elo": 2150.9,
       "eloRaw": 2150.9,
       "lastMatch": "2026-11-28",
-      "inactiveDays": 0,
+      "inactiveDays": 1,
       "peakElo": 2470.8,
       "peakDate": "2019-03-16",
       "worldCups": 0,

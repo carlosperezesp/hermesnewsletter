@@ -846,7 +846,7 @@ window.NHL_DATA = {
         91
       ],
       "legendScore": 66.2,
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 8478864,
@@ -881,7 +881,7 @@ window.NHL_DATA = {
         90
       ],
       "legendScore": 59.0,
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 8480069,
@@ -948,7 +948,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 9
+      "prevRank": 7
     },
     {
       "id": 8476999,
@@ -980,7 +980,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 13
+      "prevRank": 8
     },
     {
       "id": 8485366,
@@ -1015,7 +1015,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 44.4,
-      "prevRank": 7
+      "prevRank": 9
     },
     {
       "id": 8477492,
@@ -1050,7 +1050,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 71.9,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 8482661,
@@ -26482,9 +26482,9 @@ window.NHL_DATA = {
       "name": "Gavin Brindley",
       "pos": "C",
       "teamCode": "COL",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#6f263d",
         "secondary": "#236192"
@@ -40229,7 +40229,7 @@ window.NHL_DATA = {
           "primary": "#006847",
           "secondary": "#8f8f8c"
         },
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "teamCode": "BOS",
@@ -40245,7 +40245,7 @@ window.NHL_DATA = {
           "primary": "#ffb81c",
           "secondary": "#111111"
         },
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "teamCode": "NYR",
@@ -40353,7 +40353,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.5,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 8484144,
@@ -40371,7 +40371,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.7,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 8
+        "prevRank": 6
       },
       {
         "id": 8484873,
@@ -40389,7 +40389,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.9,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 8484153,
@@ -40407,7 +40407,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8481605,
@@ -40425,7 +40425,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.4,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
+        "prevRank": 9
       },
       {
         "id": 8483431,
@@ -40443,7 +40443,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -40492,10 +40492,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-11-29 14:15 UTC",
+  "LAST_UPDATE": "2026-11-29 15:42 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-11-29T14:14:45Z"
+    "standingsDateTimeUtc": "2026-11-29T15:42:15Z"
   }
 };

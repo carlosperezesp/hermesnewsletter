@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-29 14:15 UTC
+// Auto-generated 2026-11-29 15:42 UTC
 window.CYCLING_DATA = {
-  "UPDATED": "2026-11-29 14:15 UTC",
+  "UPDATED": "2026-11-29 15:42 UTC",
   "LEGENDS": [
     {
       "id": "eddy_merckx",
