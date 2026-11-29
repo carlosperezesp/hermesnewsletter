@@ -483,6 +483,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "BKN",
+      "city": "Brooklyn Nets",
+      "shortName": "Brooklyn",
+      "commonName": "Nets",
+      "conf": "E",
+      "gp": 19,
+      "w": 5,
+      "l": 14,
+      "winPct": 0.263,
+      "gf": 2101,
+      "ga": 2261,
+      "gd": -160,
+      "score": 6,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#ffffff"
+      }
+    },
+    {
       "code": "LAC",
       "city": "LA Clippers",
       "shortName": "LA",
@@ -503,39 +523,19 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "BKN",
-      "city": "Brooklyn Nets",
-      "shortName": "Brooklyn",
-      "commonName": "Nets",
-      "conf": "E",
-      "gp": 18,
-      "w": 4,
-      "l": 14,
-      "winPct": 0.222,
-      "gf": 1983,
-      "ga": 2145,
-      "gd": -162,
-      "score": 2,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-      "colors": {
-        "primary": "#000000",
-        "secondary": "#ffffff"
-      }
-    },
-    {
       "code": "CHA",
       "city": "Charlotte Hornets",
       "shortName": "Charlotte",
       "commonName": "Hornets",
       "conf": "E",
-      "gp": 17,
+      "gp": 18,
       "w": 4,
-      "l": 13,
-      "winPct": 0.235,
-      "gf": 1715,
-      "ga": 1881,
-      "gd": -166,
-      "score": 2,
+      "l": 14,
+      "winPct": 0.222,
+      "gf": 1831,
+      "ga": 1999,
+      "gd": -168,
+      "score": 1,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "colors": {
         "primary": "#1d1160",
@@ -9526,7 +9526,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-11-29 01:15 UTC",
+  "LAST_UPDATE": "2026-11-29 02:19 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
