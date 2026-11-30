@@ -9281,7 +9281,7 @@ window.NBA_DATA = {
           "primary": "#c4ced4",
           "secondary": "#000000"
         },
-        "prevRank": 3
+        "prevRank": 2
       },
       {
         "teamCode": "BOS",
@@ -9297,7 +9297,7 @@ window.NBA_DATA = {
           "primary": "#007a33",
           "secondary": "#ba9653"
         },
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "teamCode": "MIN",
@@ -9313,7 +9313,7 @@ window.NBA_DATA = {
           "primary": "#0c2340",
           "secondary": "#236192"
         },
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "teamCode": "DEN",
@@ -9329,7 +9329,7 @@ window.NBA_DATA = {
           "primary": "#0e2240",
           "secondary": "#fec524"
         },
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "teamCode": "OKC",
@@ -9626,7 +9626,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-11-30 01:55 UTC",
+  "LAST_UPDATE": "2026-11-30 02:45 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
