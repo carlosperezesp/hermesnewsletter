@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-30 02:47 UTC",
+  "UPDATED": "2026-11-30 16:58 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -78,6 +78,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Alperen Sengun entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-11-30"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
       "sport": "nhl",
       "detail": "NHL",
@@ -92,15 +110,6 @@ window.GLORY_DATA = {
       "detail": "NHL",
       "anchor": "nhl-jovenes-promesas",
       "text": "Logan Cooley entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jamal Murray",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Jamal Murray entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-11-29"
     },
@@ -121,15 +130,6 @@ window.GLORY_DATA = {
       "text": "SM Boland entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-26"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cole Hutson",
@@ -332,7 +332,7 @@ window.GLORY_DATA = {
       "Anthony Davis",
       "Jaylen Brown",
       "Karl-Anthony Towns",
-      "Jamal Murray"
+      "Victor Wembanyama"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
@@ -350,13 +350,13 @@ window.GLORY_DATA = {
       "Victor Wembanyama",
       "Cooper Flagg",
       "Darius Acuff Jr.",
-      "Cameron Boozer",
       "Scottie Barnes",
-      "Cade Cunningham",
-      "Deni Avdija",
+      "Cameron Boozer",
       "Franz Wagner",
+      "Cade Cunningham",
       "Dylan Harper",
-      "AJ Dybantsa"
+      "AJ Dybantsa",
+      "Alperen Sengun"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",
@@ -398,12 +398,12 @@ window.GLORY_DATA = {
       "Dak Prescott",
       "Joe Burrow",
       "Jared Goff",
-      "Matthew Stafford",
       "Kirk Cousins",
+      "Matthew Stafford",
       "Geno Smith",
+      "C.J. Stroud",
       "Jordan Love",
       "Brock Purdy",
-      "C.J. Stroud",
       "Trevor Lawrence"
     ],
     "nfl:ROAD_TO_GLORY.youngProspects": [

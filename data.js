@@ -8523,7 +8523,7 @@ window.NHL_DATA = {
         "p": 13,
         "pm": 8,
         "toi": 13.3,
-        "shots": 36
+        "shots": 37
       },
       "trajectory": [
         39,
@@ -10352,9 +10352,9 @@ window.NHL_DATA = {
       "name": "Justin Holl",
       "pos": "D",
       "teamCode": "WSH",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 34,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#041e42",
         "secondary": "#c8102e"
@@ -16462,7 +16462,7 @@ window.NHL_DATA = {
         "p": 12,
         "pm": -8,
         "toi": 14.2,
-        "shots": 49
+        "shots": 50
       },
       "trajectory": [
         39,
@@ -26630,7 +26630,7 @@ window.NHL_DATA = {
         "p": 3,
         "pm": -4,
         "toi": 9.9,
-        "shots": 20
+        "shots": 21
       },
       "trajectory": [
         38,
@@ -29815,9 +29815,9 @@ window.NHL_DATA = {
       "name": "Tyler Pitlick",
       "pos": "C",
       "teamCode": "MIN",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 35,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -40539,10 +40539,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-11-30 02:45 UTC",
+  "LAST_UPDATE": "2026-11-30 16:55 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-11-30T02:45:30Z"
+    "standingsDateTimeUtc": "2026-11-30T16:55:15Z"
   }
 };
