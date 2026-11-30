@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-29 21:28 UTC",
+  "UPDATED": "2026-11-30 01:58 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -43,14 +43,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-20"
     },
     {
-      "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
-      "sport": "indycar",
-      "detail": "IndyCar",
-      "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
-      "weight": 100,
-      "firstSeen": "2026-11-15"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.players:new1:LeBron James",
       "sport": "nba",
       "detail": "NBA",
@@ -76,15 +68,6 @@ window.GLORY_DATA = {
       "text": "Los Angeles Lakers es nuevo nº1 · dinastías",
       "weight": 92,
       "firstSeen": "2026-11-22"
-    },
-    {
-      "id": "tennis:in:ATP:Rafael Jodar:20261112",
-      "sport": "tennis",
-      "detail": "Tenis",
-      "text": "Rafael Jodar entra en el top 10 ATP",
-      "weight": 90,
-      "anchor": "tennis-atp",
-      "firstSeen": "2026-11-15"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
@@ -211,15 +194,6 @@ window.GLORY_DATA = {
       "text": "Scottie Barnes entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "tennis:out:ATP:Alex De Minaur:20261112",
-      "sport": "tennis",
-      "detail": "Tenis",
-      "text": "Alex De Minaur sale del top 10 ATP",
-      "weight": 78,
-      "anchor": "tennis-atp",
-      "firstSeen": "2026-11-15"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:JNT Seales",
@@ -354,10 +328,10 @@ window.GLORY_DATA = {
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
-      "Boston Celtics",
       "San Antonio Spurs",
-      "Denver Nuggets",
+      "Boston Celtics",
       "Minnesota Timberwolves",
+      "Denver Nuggets",
       "Oklahoma City Thunder",
       "Golden State Warriors",
       "New York Knicks",
@@ -550,8 +524,8 @@ window.GLORY_DATA = {
       "Jorge Martín",
       "Pedro Acosta",
       "Ai Ogura",
-      "Raúl Fernández",
       "Fabio Di Giannantonio",
+      "Raúl Fernández",
       "Álex Márquez",
       "Francesco Bagnaia",
       "Enea Bastianini"

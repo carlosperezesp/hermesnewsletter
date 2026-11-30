@@ -3,6 +3,29 @@
 window.NFL_DATA = {
   "TEAMS": [
     {
+      "code": "SF",
+      "city": "San Francisco 49ers",
+      "shortName": "San Francisco",
+      "commonName": "49ers",
+      "conf": "NFC",
+      "div": "NFC West",
+      "gp": 11,
+      "w": 10,
+      "l": 1,
+      "t": 0,
+      "winPct": 0.909,
+      "pf": 336,
+      "pa": 223,
+      "pd": 113,
+      "seed": 1,
+      "score": 81,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "colors": {
+        "primary": "#aa0000",
+        "secondary": "#b3995d"
+      }
+    },
+    {
       "code": "BUF",
       "city": "Buffalo Bills",
       "shortName": "Buffalo",
@@ -23,29 +46,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#00338d",
         "secondary": "#c60c30"
-      }
-    },
-    {
-      "code": "SF",
-      "city": "San Francisco 49ers",
-      "shortName": "San Francisco",
-      "commonName": "49ers",
-      "conf": "NFC",
-      "div": "NFC West",
-      "gp": 10,
-      "w": 9,
-      "l": 1,
-      "t": 0,
-      "winPct": 0.9,
-      "pf": 316,
-      "pa": 206,
-      "pd": 110,
-      "seed": 1,
-      "score": 81,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "colors": {
-        "primary": "#aa0000",
-        "secondary": "#b3995d"
       }
     },
     {
@@ -285,20 +285,43 @@ window.NFL_DATA = {
       "commonName": "Seahawks",
       "conf": "NFC",
       "div": "NFC West",
-      "gp": 10,
+      "gp": 11,
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "winPct": 0.6,
-      "pf": 223,
-      "pa": 175,
-      "pd": 48,
-      "seed": 8,
-      "score": 52,
+      "winPct": 0.545,
+      "pf": 240,
+      "pa": 195,
+      "pd": 45,
+      "seed": 9,
+      "score": 47,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
       "colors": {
         "primary": "#002244",
         "secondary": "#69be28"
+      }
+    },
+    {
+      "code": "NE",
+      "city": "New England Patriots",
+      "shortName": "New England",
+      "commonName": "Patriots",
+      "conf": "AFC",
+      "div": "AFC East",
+      "gp": 11,
+      "w": 6,
+      "l": 5,
+      "t": 0,
+      "winPct": 0.545,
+      "pf": 256,
+      "pa": 252,
+      "pd": 4,
+      "seed": 8,
+      "score": 44,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
       }
     },
     {
@@ -316,7 +339,7 @@ window.NFL_DATA = {
       "pf": 239,
       "pa": 247,
       "pd": -8,
-      "seed": 9,
+      "seed": 8,
       "score": 43,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
       "colors": {
@@ -417,45 +440,22 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "NE",
-      "city": "New England Patriots",
-      "shortName": "New England",
-      "commonName": "Patriots",
-      "conf": "AFC",
-      "div": "AFC East",
-      "gp": 10,
-      "w": 5,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.5,
-      "pf": 221,
-      "pa": 242,
-      "pd": -21,
-      "seed": 8,
-      "score": 38,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#c60c30"
-      }
-    },
-    {
       "code": "WSH",
       "city": "Washington Commanders",
       "shortName": "Washington",
       "commonName": "Commanders",
       "conf": "NFC",
       "div": "NFC East",
-      "gp": 10,
-      "w": 4,
+      "gp": 11,
+      "w": 5,
       "l": 5,
       "t": 1,
-      "winPct": 0.45,
-      "pf": 218,
-      "pa": 243,
-      "pd": -25,
+      "winPct": 0.5,
+      "pf": 245,
+      "pa": 260,
+      "pd": -15,
       "seed": 10,
-      "score": 34,
+      "score": 39,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
       "colors": {
         "primary": "#5a1414",
@@ -592,7 +592,7 @@ window.NFL_DATA = {
       "pf": 224,
       "pa": 276,
       "pd": -52,
-      "seed": 16,
+      "seed": 15,
       "score": 18,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
       "colors": {
@@ -653,42 +653,19 @@ window.NFL_DATA = {
       "commonName": "Cardinals",
       "conf": "NFC",
       "div": "NFC West",
-      "gp": 11,
+      "gp": 12,
       "w": 3,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "winPct": 0.273,
-      "pf": 191,
-      "pa": 323,
-      "pd": -132,
-      "seed": 15,
-      "score": 12,
+      "winPct": 0.25,
+      "pf": 208,
+      "pa": 350,
+      "pd": -142,
+      "seed": 16,
+      "score": 11,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
       "colors": {
         "primary": "#97233f",
-        "secondary": "#ffb612"
-      }
-    },
-    {
-      "code": "LAC",
-      "city": "Los Angeles Chargers",
-      "shortName": "Los Angeles",
-      "commonName": "Chargers",
-      "conf": "AFC",
-      "div": "AFC West",
-      "gp": 10,
-      "w": 1,
-      "l": 9,
-      "t": 0,
-      "winPct": 0.1,
-      "pf": 168,
-      "pa": 266,
-      "pd": -98,
-      "seed": 14,
-      "score": 0,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "colors": {
-        "primary": "#0080c6",
         "secondary": "#ffb612"
       }
     },
@@ -707,7 +684,7 @@ window.NFL_DATA = {
       "pf": 169,
       "pa": 273,
       "pd": -104,
-      "seed": 15,
+      "seed": 14,
       "score": 0,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "colors": {
@@ -736,6 +713,29 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#0c2340",
         "secondary": "#4b92db"
+      }
+    },
+    {
+      "code": "LAC",
+      "city": "Los Angeles Chargers",
+      "shortName": "Los Angeles",
+      "commonName": "Chargers",
+      "conf": "AFC",
+      "div": "AFC West",
+      "gp": 11,
+      "w": 1,
+      "l": 10,
+      "t": 0,
+      "winPct": 0.091,
+      "pf": 178,
+      "pa": 301,
+      "pd": -123,
+      "seed": 15,
+      "score": 0,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "colors": {
+        "primary": "#0080c6",
+        "secondary": "#ffb612"
       }
     }
   ],
@@ -2280,7 +2280,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-11-29 21:26 UTC",
+  "LAST_UPDATE": "2026-11-30 01:55 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

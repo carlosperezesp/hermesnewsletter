@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-29 21:27 UTC
+// Auto-generated 2026-11-30 01:56 UTC
 window.MOTOGP_DATA = {
-  "UPDATED": "2026-11-29 21:27 UTC",
+  "UPDATED": "2026-11-30 01:56 UTC",
   "SEASON": "2026",
   "ROUND": 3,
   "TOTAL_ROUNDS": 22,
@@ -94,6 +94,23 @@ window.MOTOGP_DATA = {
     },
     {
       "position": 6,
+      "name": "Fabio Di Giannantonio",
+      "country": "ITA",
+      "bike": "Ducati",
+      "logo": "https://flagcdn.com/24x18/it.png",
+      "primary": "#CC0000",
+      "secondary": "#FFD200",
+      "points": 310.0,
+      "score": 56.4,
+      "stats": {
+        "pts": 310.0
+      },
+      "seasonPct": 56.4,
+      "prevRank": 7,
+      "age": 28
+    },
+    {
+      "position": 7,
       "name": "Raúl Fernández",
       "country": "ESP",
       "bike": "Aprilia",
@@ -108,23 +125,6 @@ window.MOTOGP_DATA = {
       "seasonPct": 56.0,
       "prevRank": 6,
       "age": 26
-    },
-    {
-      "position": 7,
-      "name": "Fabio Di Giannantonio",
-      "country": "ITA",
-      "bike": "Ducati",
-      "logo": "https://flagcdn.com/24x18/it.png",
-      "primary": "#CC0000",
-      "secondary": "#FFD200",
-      "points": 308.0,
-      "score": 56.0,
-      "stats": {
-        "pts": 308.0
-      },
-      "seasonPct": 56.0,
-      "prevRank": 7,
-      "age": 28
     },
     {
       "position": 8,

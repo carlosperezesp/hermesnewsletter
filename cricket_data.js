@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-11-29 21:28 UTC",
+  "UPDATED": "2026-11-30 01:57 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1673,
+    "matches": 1668,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 974
+        "matches": 969
       },
       {
         "name": "IPL",
@@ -638,7 +638,7 @@ window.CRICKET_DATA = {
           "batting": 25.2,
           "bowling": 52.2,
           "overall": 83.0,
-          "runs": 787,
+          "runs": 764,
           "wickets": 75
         },
         {
@@ -802,7 +802,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.5,
           "overall": 23.8,
-          "runs": 1908,
+          "runs": 1903,
           "wickets": 1
         },
         {
@@ -1712,12 +1712,12 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 83.5,
-          "batting": 29.8,
-          "bowling": 48.9,
-          "overall": 83.5,
-          "runs": 1246,
-          "wickets": 58
+          "score": 81.1,
+          "batting": 29.1,
+          "bowling": 47.3,
+          "overall": 81.1,
+          "runs": 1172,
+          "wickets": 56
         },
         {
           "id": "c-bosch",
@@ -2279,11 +2279,11 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/pk.png",
           "score": 83.5,
-          "batting": 31.3,
-          "bowling": 46.3,
+          "batting": 31.8,
+          "bowling": 45.6,
           "overall": 83.5,
-          "runs": 1021,
-          "wickets": 66
+          "runs": 1014,
+          "wickets": 65
         },
         {
           "id": "ma-starc",
@@ -2314,12 +2314,12 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 83.0,
-          "batting": 34.9,
-          "bowling": 41.0,
-          "overall": 83.0,
-          "runs": 1246,
-          "wickets": 58
+          "score": 80.6,
+          "batting": 34.0,
+          "bowling": 39.7,
+          "overall": 80.6,
+          "runs": 1172,
+          "wickets": 56
         }
       ],
       "batting": [
@@ -2606,12 +2606,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/pk.png",
-          "score": 77.3,
+          "score": 76.8,
           "batting": 8.4,
-          "bowling": 77.3,
-          "overall": 55.9,
+          "bowling": 76.8,
+          "overall": 55.7,
           "runs": 120,
-          "wickets": 113
+          "wickets": 112
         },
         {
           "id": "shaheen-shah-afridi",
