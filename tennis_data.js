@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-30 16:58 UTC
+// Auto-generated 2026-11-30 19:33 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-11-30 16:58 UTC",
+  "UPDATED": "2026-11-30 19:33 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10022,9 +10022,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Manon Leonard",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 51.9,
           "l_score": null,
           "match_score": 51.9
@@ -10035,9 +10035,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Barbora Palicova",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-0 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 50.9,
           "l_score": null,
           "match_score": 50.9
@@ -10061,7 +10061,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Darya Khamutsianskaya",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-2 6-3",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10133,7 +10133,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Zhibek Kulambayeva",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-1 2-1",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10146,7 +10146,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Lea Ma",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-3 2-1",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10194,14 +10194,12 @@ window.TENNIS_DATA = {
       "Anastasia Zolotareva",
       "Aran Teixido Garcia",
       "Ayana Akli",
-      "Barbora Palicova",
       "Bianca Jolie Fernandez",
       "Carolina Alves",
       "Clara Burel",
       "Clervie Ngounoue",
       "Daria Egorova",
       "Darja Semenistaja",
-      "Darya Khamutsianskaya",
       "Despina Papamichail",
       "Diana Martynov",
       "Diletta Cherubini",
@@ -10243,11 +10241,13 @@ window.TENNIS_DATA = {
     ],
     "out": [
       "Anna-Lena Friedsam",
+      "Barbora Palicova",
       "Darya Astakhova",
+      "Darya Khamutsianskaya",
       "Jenny Lim",
       "Valentina Ryser"
     ],
-    "aliveCount": 52,
+    "aliveCount": 50,
     "matchesSeen": 30
   },
   "ATP_SCORE_LOG": {

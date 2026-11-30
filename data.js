@@ -9149,7 +9149,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 19,
         "w": 9,
-        "svpct": 0.891,
+        "svpct": 0.892,
         "gaa": 3.11,
         "so": 0
       },
@@ -21154,7 +21154,7 @@ window.NHL_DATA = {
         "p": 7,
         "pm": -2,
         "toi": 13.4,
-        "shots": 27
+        "shots": 28
       },
       "trajectory": [
         38,
@@ -24504,9 +24504,9 @@ window.NHL_DATA = {
       "name": "Andrei Kuzmenko",
       "pos": "LW",
       "teamCode": "PIT",
-      "age": 30,
-      "country": "Russia",
-      "birthCountry": "RUS",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#111111",
         "secondary": "#cfc493"
@@ -40539,10 +40539,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-11-30 16:55 UTC",
+  "LAST_UPDATE": "2026-11-30 19:30 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-11-30T16:55:15Z"
+    "standingsDateTimeUtc": "2026-11-30T19:30:00Z"
   }
 };
