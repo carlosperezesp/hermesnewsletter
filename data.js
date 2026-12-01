@@ -273,15 +273,15 @@ window.NHL_DATA = {
       "commonName": "Jets",
       "conf": "W",
       "div": "Central",
-      "gp": 28,
+      "gp": 29,
       "w": 14,
-      "l": 10,
+      "l": 11,
       "ot": 4,
       "pts": 32,
-      "gf": 87,
-      "ga": 89,
-      "gd": -2,
-      "score": 54,
+      "gf": 89,
+      "ga": 92,
+      "gd": -3,
+      "score": 53,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "colors": {
         "primary": "#041e42",
@@ -421,6 +421,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "TOR",
+      "city": "Toronto Maple Leafs",
+      "shortName": "Toronto",
+      "commonName": "Maple Leafs",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 29,
+      "w": 11,
+      "l": 14,
+      "ot": 4,
+      "pts": 26,
+      "gf": 90,
+      "ga": 98,
+      "gd": -8,
+      "score": 47,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      }
+    },
+    {
       "code": "BUF",
       "city": "Buffalo Sabres",
       "shortName": "Buffalo",
@@ -449,18 +471,40 @@ window.NHL_DATA = {
       "commonName": "Flyers",
       "conf": "E",
       "div": "Metro",
-      "gp": 29,
+      "gp": 30,
       "w": 10,
-      "l": 13,
+      "l": 14,
       "ot": 6,
       "pts": 26,
-      "gf": 76,
-      "ga": 99,
-      "gd": -23,
+      "gf": 78,
+      "ga": 102,
+      "gd": -24,
       "score": 44,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
       "colors": {
         "primary": "#f74902",
+        "secondary": "#111111"
+      }
+    },
+    {
+      "code": "CHI",
+      "city": "Chicago Blackhawks",
+      "shortName": "Chicago",
+      "commonName": "Blackhawks",
+      "conf": "W",
+      "div": "Central",
+      "gp": 28,
+      "w": 12,
+      "l": 14,
+      "ot": 2,
+      "pts": 26,
+      "gf": 75,
+      "ga": 102,
+      "gd": -27,
+      "score": 45,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+      "colors": {
+        "primary": "#cf0a2c",
         "secondary": "#111111"
       }
     },
@@ -531,28 +575,6 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "TOR",
-      "city": "Toronto Maple Leafs",
-      "shortName": "Toronto",
-      "commonName": "Maple Leafs",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 28,
-      "w": 10,
-      "l": 14,
-      "ot": 4,
-      "pts": 24,
-      "gf": 87,
-      "ga": 96,
-      "gd": -9,
-      "score": 45,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      }
-    },
-    {
       "code": "CGY",
       "city": "Calgary Flames",
       "shortName": "Calgary",
@@ -572,28 +594,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#c8102e",
         "secondary": "#f1be48"
-      }
-    },
-    {
-      "code": "CHI",
-      "city": "Chicago Blackhawks",
-      "shortName": "Chicago",
-      "commonName": "Blackhawks",
-      "conf": "W",
-      "div": "Central",
-      "gp": 27,
-      "w": 11,
-      "l": 14,
-      "ot": 2,
-      "pts": 24,
-      "gf": 72,
-      "ga": 100,
-      "gd": -28,
-      "score": 44,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
       }
     },
     {
@@ -948,7 +948,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 8485366,
@@ -983,7 +983,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 44.4,
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "id": 8477492,
@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 71.9,
-      "prevRank": 10
+      "prevRank": 9
     },
     {
       "id": 8478460,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 54.0,
-      "prevRank": 15
+      "prevRank": 10
     },
     {
       "id": 8479979,
@@ -1087,74 +1087,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8478398,
-      "first": "Kyle",
-      "last": "Connor",
-      "name": "Kyle Connor",
-      "pos": "LW",
-      "teamCode": "WPG",
-      "age": 29,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
-      "score": 81,
-      "stats": {
-        "gp": 28,
-        "g": 22,
-        "a": 16,
-        "p": 38,
-        "pm": 8,
-        "toi": 21.6,
-        "shots": 117
-      },
-      "trajectory": [
-        44,
-        47,
-        49,
-        51,
-        81
-      ],
-      "legendScore": 57.6
-    },
-    {
-      "id": 8479323,
-      "first": "Adam",
-      "last": "Fox",
-      "name": "Adam Fox",
-      "pos": "D",
-      "teamCode": "NYR",
-      "age": 28,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-      "score": 80,
-      "stats": {
-        "gp": 26,
-        "g": 2,
-        "a": 26,
-        "p": 28,
-        "pm": 2,
-        "toi": 23.1,
-        "shots": 41
-      },
-      "trajectory": [
-        42,
-        45,
-        47,
-        49,
-        80
-      ],
-      "legendScore": 50.7
-    },
-    {
       "id": 8482661,
       "first": "Jesper",
       "last": "Wallstedt",
@@ -1184,6 +1116,74 @@ window.NHL_DATA = {
         60,
         80
       ]
+    },
+    {
+      "id": 8478398,
+      "first": "Kyle",
+      "last": "Connor",
+      "name": "Kyle Connor",
+      "pos": "LW",
+      "teamCode": "WPG",
+      "age": 29,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
+      "score": 80,
+      "stats": {
+        "gp": 29,
+        "g": 22,
+        "a": 16,
+        "p": 38,
+        "pm": 9,
+        "toi": 21.6,
+        "shots": 121
+      },
+      "trajectory": [
+        44,
+        47,
+        49,
+        51,
+        80
+      ],
+      "legendScore": 57.4
+    },
+    {
+      "id": 8479323,
+      "first": "Adam",
+      "last": "Fox",
+      "name": "Adam Fox",
+      "pos": "D",
+      "teamCode": "NYR",
+      "age": 28,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
+      "score": 79,
+      "stats": {
+        "gp": 27,
+        "g": 2,
+        "a": 26,
+        "p": 28,
+        "pm": 1,
+        "toi": 23.1,
+        "shots": 43
+      },
+      "trajectory": [
+        42,
+        45,
+        47,
+        49,
+        79
+      ],
+      "legendScore": 50.5
     },
     {
       "id": 8481605,
@@ -1437,13 +1437,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png",
       "score": 78,
       "stats": {
-        "gp": 26,
-        "g": 14,
+        "gp": 27,
+        "g": 15,
         "a": 21,
-        "p": 35,
+        "p": 36,
         "pm": 14,
         "toi": 19.7,
-        "shots": 72
+        "shots": 74
       },
       "trajectory": [
         43,
@@ -1452,7 +1452,7 @@ window.NHL_DATA = {
         50,
         78
       ],
-      "legendScore": 56.8
+      "legendScore": 56.6
     },
     {
       "id": 8477495,
@@ -1487,6 +1487,40 @@ window.NHL_DATA = {
         78
       ],
       "legendScore": 53.5
+    },
+    {
+      "id": 8479318,
+      "first": "Auston",
+      "last": "Matthews",
+      "name": "Auston Matthews",
+      "pos": "C",
+      "teamCode": "TOR",
+      "age": 29,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
+      "score": 77,
+      "stats": {
+        "gp": 29,
+        "g": 14,
+        "a": 22,
+        "p": 36,
+        "pm": 12,
+        "toi": 20.8,
+        "shots": 89
+      },
+      "trajectory": [
+        43,
+        46,
+        48,
+        50,
+        77
+      ],
+      "legendScore": 60.7
     },
     {
       "id": 8478403,
@@ -1690,40 +1724,6 @@ window.NHL_DATA = {
       "legendScore": 61.8
     },
     {
-      "id": 8479318,
-      "first": "Auston",
-      "last": "Matthews",
-      "name": "Auston Matthews",
-      "pos": "C",
-      "teamCode": "TOR",
-      "age": 29,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
-      "score": 76,
-      "stats": {
-        "gp": 28,
-        "g": 14,
-        "a": 20,
-        "p": 34,
-        "pm": 11,
-        "toi": 20.8,
-        "shots": 86
-      },
-      "trajectory": [
-        43,
-        46,
-        48,
-        50,
-        76
-      ],
-      "legendScore": 60.7
-    },
-    {
       "id": 8483445,
       "first": "Cutter",
       "last": "Gauthier",
@@ -1855,74 +1855,6 @@ window.NHL_DATA = {
         76
       ],
       "legendScore": 59.7
-    },
-    {
-      "id": 8477504,
-      "first": "Josh",
-      "last": "Morrissey",
-      "name": "Josh Morrissey",
-      "pos": "D",
-      "teamCode": "WPG",
-      "age": 31,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8477504.png",
-      "score": 76,
-      "stats": {
-        "gp": 13,
-        "g": 2,
-        "a": 9,
-        "p": 11,
-        "pm": 13,
-        "toi": 23.7,
-        "shots": 32
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        76
-      ],
-      "legendScore": 51.9
-    },
-    {
-      "id": 8476460,
-      "first": "Mark",
-      "last": "Scheifele",
-      "name": "Mark Scheifele",
-      "pos": "C",
-      "teamCode": "WPG",
-      "age": 33,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
-      "score": 76,
-      "stats": {
-        "gp": 28,
-        "g": 9,
-        "a": 25,
-        "p": 34,
-        "pm": 13,
-        "toi": 21.6,
-        "shots": 60
-      },
-      "trajectory": [
-        43,
-        46,
-        48,
-        50,
-        76
-      ],
-      "legendScore": 58.8
     },
     {
       "id": 8481557,
@@ -2126,6 +2058,40 @@ window.NHL_DATA = {
       "legendScore": 30.9
     },
     {
+      "id": 8476460,
+      "first": "Mark",
+      "last": "Scheifele",
+      "name": "Mark Scheifele",
+      "pos": "C",
+      "teamCode": "WPG",
+      "age": 33,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
+      "score": 75,
+      "stats": {
+        "gp": 29,
+        "g": 9,
+        "a": 26,
+        "p": 35,
+        "pm": 13,
+        "toi": 21.5,
+        "shots": 63
+      },
+      "trajectory": [
+        43,
+        46,
+        48,
+        50,
+        75
+      ],
+      "legendScore": 58.8
+    },
+    {
       "id": 8480039,
       "first": "Martin",
       "last": "Necas",
@@ -2190,7 +2156,8 @@ window.NHL_DATA = {
         48,
         50,
         75
-      ]
+      ],
+      "legendScore": 58.5
     },
     {
       "id": 8480839,
@@ -2358,6 +2325,39 @@ window.NHL_DATA = {
         74
       ],
       "legendScore": 47.1
+    },
+    {
+      "id": 8477504,
+      "first": "Josh",
+      "last": "Morrissey",
+      "name": "Josh Morrissey",
+      "pos": "D",
+      "teamCode": "WPG",
+      "age": 31,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8477504.png",
+      "score": 74,
+      "stats": {
+        "gp": 14,
+        "g": 2,
+        "a": 9,
+        "p": 11,
+        "pm": 14,
+        "toi": 23.8,
+        "shots": 33
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        74
+      ]
     },
     {
       "id": 8483431,
@@ -2821,40 +2821,6 @@ window.NHL_DATA = {
       "legendScore": 40.6
     },
     {
-      "id": 8482100,
-      "first": "Alexander",
-      "last": "Nikishin",
-      "name": "Alexander Nikishin",
-      "pos": "D",
-      "teamCode": "CAR",
-      "age": 25,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482100.png",
-      "score": 71,
-      "stats": {
-        "gp": 7,
-        "g": 3,
-        "a": 3,
-        "p": 6,
-        "pm": 5,
-        "toi": 16.8,
-        "shots": 11
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        71
-      ],
-      "legendScore": 55.3
-    },
-    {
       "id": 8479343,
       "first": "Clayton",
       "last": "Keller",
@@ -3038,13 +3004,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478178.png",
       "score": 70,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 2,
-        "a": 18,
-        "p": 20,
+        "a": 19,
+        "p": 21,
         "pm": -8,
         "toi": 23.8,
-        "shots": 73
+        "shots": 75
       },
       "trajectory": [
         41,
@@ -3286,37 +3252,6 @@ window.NHL_DATA = {
       "legendScore": 54.3
     },
     {
-      "id": 8476914,
-      "first": "Joonas",
-      "last": "Korpisalo",
-      "name": "Joonas Korpisalo",
-      "pos": "G",
-      "teamCode": "NYR",
-      "age": 32,
-      "country": "Finland",
-      "birthCountry": "FIN",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476914.png",
-      "score": 69,
-      "stats": {
-        "gp": 5,
-        "w": 4,
-        "svpct": 0.93,
-        "gaa": 2.01,
-        "so": 1
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        69
-      ]
-    },
-    {
       "id": 8484177,
       "first": "Lenni",
       "last": "Hameenaho",
@@ -3431,13 +3366,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476906.png",
       "score": 69,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 3,
-        "a": 17,
-        "p": 20,
-        "pm": 18,
-        "toi": 17.6,
-        "shots": 45
+        "a": 18,
+        "p": 21,
+        "pm": 19,
+        "toi": 17.7,
+        "shots": 46
       },
       "trajectory": [
         41,
@@ -3477,6 +3412,40 @@ window.NHL_DATA = {
         60,
         69
       ]
+    },
+    {
+      "id": 8482100,
+      "first": "Alexander",
+      "last": "Nikishin",
+      "name": "Alexander Nikishin",
+      "pos": "D",
+      "teamCode": "CAR",
+      "age": 25,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482100.png",
+      "score": 68,
+      "stats": {
+        "gp": 8,
+        "g": 3,
+        "a": 3,
+        "p": 6,
+        "pm": 6,
+        "toi": 16.9,
+        "shots": 12
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        68
+      ],
+      "legendScore": 53.7
     },
     {
       "id": 8478444,
@@ -3659,19 +3628,19 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482809.png",
       "score": 68,
       "stats": {
-        "gp": 26,
-        "g": 8,
+        "gp": 27,
+        "g": 9,
         "a": 17,
-        "p": 25,
-        "pm": 18,
+        "p": 26,
+        "pm": 20,
         "toi": 17.9,
-        "shots": 69
+        "shots": 70
       },
       "trajectory": [
         42,
-        44,
-        46,
-        48,
+        45,
+        47,
+        49,
         68
       ],
       "legendScore": 54.3
@@ -3878,35 +3847,64 @@ window.NHL_DATA = {
       "legendScore": 57.1
     },
     {
-      "id": 8480830,
-      "first": "Andrei",
-      "last": "Svechnikov",
-      "name": "Andrei Svechnikov",
-      "pos": "RW",
+      "id": 8476932,
+      "first": "Anthony",
+      "last": "Stolarz",
+      "name": "Anthony Stolarz",
+      "pos": "G",
+      "teamCode": "TOR",
+      "age": 32,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476932.png",
+      "score": 67,
+      "stats": {
+        "gp": 14,
+        "w": 8,
+        "svpct": 0.907,
+        "gaa": 2.58,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        67
+      ]
+    },
+    {
+      "id": 8483548,
+      "first": "Brandon",
+      "last": "Bussi",
+      "name": "Brandon Bussi",
+      "pos": "G",
       "teamCode": "CAR",
-      "age": 26,
-      "country": "Russia",
-      "birthCountry": "RUS",
+      "age": 28,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#cc0000",
         "secondary": "#111111"
       },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8483548.png",
       "score": 67,
       "stats": {
-        "gp": 26,
-        "g": 13,
-        "a": 11,
-        "p": 24,
-        "pm": 13,
-        "toi": 17.4,
-        "shots": 71
+        "gp": 11,
+        "w": 7,
+        "svpct": 0.903,
+        "gaa": 2.43,
+        "so": 1
       },
       "trajectory": [
-        41,
-        44,
-        46,
-        48,
+        50,
+        54,
+        57,
+        60,
         67
       ]
     },
@@ -4043,6 +4041,37 @@ window.NHL_DATA = {
       "legendScore": 58.5
     },
     {
+      "id": 8476914,
+      "first": "Joonas",
+      "last": "Korpisalo",
+      "name": "Joonas Korpisalo",
+      "pos": "G",
+      "teamCode": "NYR",
+      "age": 32,
+      "country": "Finland",
+      "birthCountry": "FIN",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476914.png",
+      "score": 67,
+      "stats": {
+        "gp": 6,
+        "w": 4,
+        "svpct": 0.916,
+        "gaa": 2.51,
+        "so": 1
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        67
+      ]
+    },
+    {
       "id": 8482660,
       "first": "Kent",
       "last": "Johnson",
@@ -4109,40 +4138,6 @@ window.NHL_DATA = {
         67
       ],
       "legendScore": 53.7
-    },
-    {
-      "id": 8483506,
-      "first": "Sam",
-      "last": "Rinzel",
-      "name": "Sam Rinzel",
-      "pos": "D",
-      "teamCode": "CHI",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483506.png",
-      "score": 67,
-      "stats": {
-        "gp": 26,
-        "g": 2,
-        "a": 17,
-        "p": 19,
-        "pm": 0,
-        "toi": 19.2,
-        "shots": 42
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        67
-      ],
-      "legendScore": 55.7
     },
     {
       "id": 8484859,
@@ -4313,33 +4308,35 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8476932,
-      "first": "Anthony",
-      "last": "Stolarz",
-      "name": "Anthony Stolarz",
-      "pos": "G",
-      "teamCode": "TOR",
-      "age": 32,
-      "country": "United States",
-      "birthCountry": "USA",
+      "id": 8480830,
+      "first": "Andrei",
+      "last": "Svechnikov",
+      "name": "Andrei Svechnikov",
+      "pos": "RW",
+      "teamCode": "CAR",
+      "age": 26,
+      "country": "Russia",
+      "birthCountry": "RUS",
       "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
+        "primary": "#cc0000",
+        "secondary": "#111111"
       },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476932.png",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480830.png",
       "score": 66,
       "stats": {
-        "gp": 13,
-        "w": 7,
-        "svpct": 0.907,
-        "gaa": 2.63,
-        "so": 0
+        "gp": 27,
+        "g": 13,
+        "a": 11,
+        "p": 24,
+        "pm": 13,
+        "toi": 17.3,
+        "shots": 75
       },
       "trajectory": [
-        50,
-        54,
-        57,
-        60,
+        41,
+        44,
+        46,
+        48,
         66
       ]
     },
@@ -4490,13 +4487,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478458.png",
       "score": 66,
       "stats": {
-        "gp": 25,
-        "g": 9,
+        "gp": 26,
+        "g": 10,
         "a": 14,
-        "p": 23,
+        "p": 24,
         "pm": 2,
         "toi": 17.4,
-        "shots": 62
+        "shots": 66
       },
       "trajectory": [
         41,
@@ -4534,39 +4531,6 @@ window.NHL_DATA = {
         54,
         57,
         60,
-        66
-      ]
-    },
-    {
-      "id": 8480893,
-      "first": "Kirill",
-      "last": "Marchenko",
-      "name": "Kirill Marchenko",
-      "pos": "RW",
-      "teamCode": "TOR",
-      "age": 26,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8480893.png",
-      "score": 66,
-      "stats": {
-        "gp": 16,
-        "g": 6,
-        "a": 9,
-        "p": 15,
-        "pm": -3,
-        "toi": 17.5,
-        "shots": 38
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
         66
       ]
     },
@@ -4703,6 +4667,40 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8483506,
+      "first": "Sam",
+      "last": "Rinzel",
+      "name": "Sam Rinzel",
+      "pos": "D",
+      "teamCode": "CHI",
+      "age": 22,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483506.png",
+      "score": 66,
+      "stats": {
+        "gp": 27,
+        "g": 2,
+        "a": 17,
+        "p": 19,
+        "pm": 0,
+        "toi": 19.2,
+        "shots": 42
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        66
+      ],
+      "legendScore": 55.2
+    },
+    {
       "id": 8483482,
       "first": "Tristan",
       "last": "Luneau",
@@ -4735,73 +4733,6 @@ window.NHL_DATA = {
         66
       ],
       "legendScore": 55.2
-    },
-    {
-      "id": 8477939,
-      "first": "William",
-      "last": "Nylander",
-      "name": "William Nylander",
-      "pos": "RW",
-      "teamCode": "TOR",
-      "age": 30,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477939.png",
-      "score": 66,
-      "stats": {
-        "gp": 28,
-        "g": 11,
-        "a": 14,
-        "p": 25,
-        "pm": -7,
-        "toi": 19.8,
-        "shots": 67
-      },
-      "trajectory": [
-        42,
-        44,
-        46,
-        48,
-        66
-      ]
-    },
-    {
-      "id": 8482109,
-      "first": "Alexis",
-      "last": "Lafrenière",
-      "name": "Alexis Lafrenière",
-      "pos": "LW",
-      "teamCode": "NYR",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
-      "score": 65,
-      "stats": {
-        "gp": 26,
-        "g": 10,
-        "a": 12,
-        "p": 22,
-        "pm": -1,
-        "toi": 18.7,
-        "shots": 57
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        65
-      ],
-      "legendScore": 52.1
     },
     {
       "id": 8476883,
@@ -4932,6 +4863,40 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8482142,
+      "first": "Jamie",
+      "last": "Drysdale",
+      "name": "Jamie Drysdale",
+      "pos": "D",
+      "teamCode": "PHI",
+      "age": 24,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
+      "score": 65,
+      "stats": {
+        "gp": 30,
+        "g": 3,
+        "a": 14,
+        "p": 17,
+        "pm": 4,
+        "toi": 22.7,
+        "shots": 39
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        65
+      ],
+      "legendScore": 52.1
+    },
+    {
       "id": 8483516,
       "first": "Jimmy",
       "last": "Snuggerud",
@@ -4964,6 +4929,39 @@ window.NHL_DATA = {
         65
       ],
       "legendScore": 54.6
+    },
+    {
+      "id": 8480893,
+      "first": "Kirill",
+      "last": "Marchenko",
+      "name": "Kirill Marchenko",
+      "pos": "RW",
+      "teamCode": "TOR",
+      "age": 26,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8480893.png",
+      "score": 65,
+      "stats": {
+        "gp": 17,
+        "g": 6,
+        "a": 9,
+        "p": 15,
+        "pm": -3,
+        "toi": 17.5,
+        "shots": 42
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        65
+      ]
     },
     {
       "id": 8475913,
@@ -5161,6 +5159,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8477939,
+      "first": "William",
+      "last": "Nylander",
+      "name": "William Nylander",
+      "pos": "RW",
+      "teamCode": "TOR",
+      "age": 30,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477939.png",
+      "score": 65,
+      "stats": {
+        "gp": 29,
+        "g": 11,
+        "a": 14,
+        "p": 25,
+        "pm": -7,
+        "toi": 19.6,
+        "shots": 69
+      },
+      "trajectory": [
+        42,
+        44,
+        46,
+        48,
+        65
+      ]
+    },
+    {
       "id": 8478499,
       "first": "Adin",
       "last": "Hill",
@@ -5221,6 +5252,40 @@ window.NHL_DATA = {
         43,
         45,
         47,
+        64
+      ],
+      "legendScore": 51.6
+    },
+    {
+      "id": 8482109,
+      "first": "Alexis",
+      "last": "Lafrenière",
+      "name": "Alexis Lafrenière",
+      "pos": "LW",
+      "teamCode": "NYR",
+      "age": 25,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482109.png",
+      "score": 64,
+      "stats": {
+        "gp": 27,
+        "g": 10,
+        "a": 12,
+        "p": 22,
+        "pm": -1,
+        "toi": 18.6,
+        "shots": 60
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
         64
       ],
       "legendScore": 51.6
@@ -5354,40 +5419,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482142,
-      "first": "Jamie",
-      "last": "Drysdale",
-      "name": "Jamie Drysdale",
-      "pos": "D",
-      "teamCode": "PHI",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482142.png",
-      "score": 64,
-      "stats": {
-        "gp": 29,
-        "g": 3,
-        "a": 13,
-        "p": 16,
-        "pm": 3,
-        "toi": 22.6,
-        "shots": 37
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        64
-      ],
-      "legendScore": 51.6
-    },
-    {
       "id": 8479407,
       "first": "Jesper",
       "last": "Bratt",
@@ -5411,39 +5442,6 @@ window.NHL_DATA = {
         "pm": 8,
         "toi": 17.3,
         "shots": 57
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        64
-      ]
-    },
-    {
-      "id": 8476459,
-      "first": "Mika",
-      "last": "Zibanejad",
-      "name": "Mika Zibanejad",
-      "pos": "C",
-      "teamCode": "NYR",
-      "age": 33,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
-      "score": 64,
-      "stats": {
-        "gp": 26,
-        "g": 7,
-        "a": 14,
-        "p": 21,
-        "pm": -3,
-        "toi": 20.5,
-        "shots": 51
       },
       "trajectory": [
         41,
@@ -5503,13 +5501,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png",
       "score": 64,
       "stats": {
-        "gp": 28,
-        "g": 4,
+        "gp": 29,
+        "g": 5,
         "a": 10,
-        "p": 14,
+        "p": 15,
         "pm": -2,
-        "toi": 23.9,
-        "shots": 56
+        "toi": 23.8,
+        "shots": 57
       },
       "trajectory": [
         40,
@@ -5603,21 +5601,55 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480336.png",
       "score": 64,
       "stats": {
-        "gp": 26,
-        "g": 5,
+        "gp": 27,
+        "g": 6,
         "a": 8,
-        "p": 13,
-        "pm": 16,
+        "p": 14,
+        "pm": 18,
         "toi": 20.8,
-        "shots": 57
+        "shots": 58
       },
       "trajectory": [
-        39,
-        42,
-        44,
-        46,
+        40,
+        43,
+        45,
+        47,
         64
       ]
+    },
+    {
+      "id": 8482093,
+      "first": "Seth",
+      "last": "Jarvis",
+      "name": "Seth Jarvis",
+      "pos": "RW",
+      "teamCode": "CAR",
+      "age": 24,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482093.png",
+      "score": 64,
+      "stats": {
+        "gp": 16,
+        "g": 2,
+        "a": 12,
+        "p": 14,
+        "pm": 7,
+        "toi": 16.8,
+        "shots": 37
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        64
+      ],
+      "legendScore": 51.6
     },
     {
       "id": 8478407,
@@ -6082,6 +6114,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8476459,
+      "first": "Mika",
+      "last": "Zibanejad",
+      "name": "Mika Zibanejad",
+      "pos": "C",
+      "teamCode": "NYR",
+      "age": 33,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476459.png",
+      "score": 63,
+      "stats": {
+        "gp": 27,
+        "g": 7,
+        "a": 14,
+        "p": 21,
+        "pm": -4,
+        "toi": 20.4,
+        "shots": 53
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
+        63
+      ]
+    },
+    {
       "id": 8475324,
       "first": "Nick",
       "last": "Jensen",
@@ -6146,6 +6211,40 @@ window.NHL_DATA = {
         48,
         63
       ]
+    },
+    {
+      "id": 8484390,
+      "first": "Roman",
+      "last": "Kantserov",
+      "name": "Roman Kantserov",
+      "pos": "RW",
+      "teamCode": "CHI",
+      "age": 22,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
+      "score": 63,
+      "stats": {
+        "gp": 28,
+        "g": 15,
+        "a": 7,
+        "p": 22,
+        "pm": -6,
+        "toi": 18.3,
+        "shots": 48
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
+        63
+      ],
+      "legendScore": 53.5
     },
     {
       "id": 8476454,
@@ -6263,13 +6362,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482149.png",
       "score": 62,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 10,
-        "a": 11,
-        "p": 21,
-        "pm": 3,
+        "a": 12,
+        "p": 22,
+        "pm": 4,
         "toi": 17.8,
-        "shots": 71
+        "shots": 73
       },
       "trajectory": [
         41,
@@ -6345,35 +6444,33 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8480049,
-      "first": "Dylan",
-      "last": "Samberg",
-      "name": "Dylan Samberg",
-      "pos": "D",
-      "teamCode": "WPG",
-      "age": 27,
+      "id": 8482123,
+      "first": "Drew",
+      "last": "Commesso",
+      "name": "Drew Commesso",
+      "pos": "G",
+      "teamCode": "CHI",
+      "age": 24,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
       },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480049.png",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482123.png",
       "score": 62,
       "stats": {
-        "gp": 28,
-        "g": 3,
-        "a": 10,
-        "p": 13,
-        "pm": 7,
-        "toi": 22.3,
-        "shots": 32
+        "gp": 2,
+        "w": 2,
+        "svpct": 0.902,
+        "gaa": 2.51,
+        "so": 0
       },
       "trajectory": [
-        39,
-        42,
-        44,
-        46,
+        50,
+        54,
+        57,
+        60,
         62
       ]
     },
@@ -6427,13 +6524,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480014.png",
       "score": 62,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 7,
-        "a": 14,
-        "p": 21,
-        "pm": 1,
+        "a": 15,
+        "p": 22,
+        "pm": 0,
         "toi": 18.9,
-        "shots": 57
+        "shots": 59
       },
       "trajectory": [
         41,
@@ -6460,13 +6557,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476468.png",
       "score": 62,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 5,
         "a": 15,
         "p": 20,
         "pm": -3,
         "toi": 19.5,
-        "shots": 54
+        "shots": 55
       },
       "trajectory": [
         41,
@@ -6574,39 +6671,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8476853,
-      "first": "Morgan",
-      "last": "Rielly",
-      "name": "Morgan Rielly",
-      "pos": "D",
-      "teamCode": "TOR",
-      "age": 32,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476853.png",
-      "score": 62,
-      "stats": {
-        "gp": 24,
-        "g": 2,
-        "a": 12,
-        "p": 14,
-        "pm": -4,
-        "toi": 19.2,
-        "shots": 28
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        62
-      ]
-    },
-    {
       "id": 8479400,
       "first": "Pierre-Luc",
       "last": "Dubois",
@@ -6638,40 +6702,6 @@ window.NHL_DATA = {
         47,
         62
       ]
-    },
-    {
-      "id": 8484390,
-      "first": "Roman",
-      "last": "Kantserov",
-      "name": "Roman Kantserov",
-      "pos": "RW",
-      "teamCode": "CHI",
-      "age": 22,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484390.png",
-      "score": 62,
-      "stats": {
-        "gp": 27,
-        "g": 15,
-        "a": 5,
-        "p": 20,
-        "pm": -8,
-        "toi": 18.3,
-        "shots": 46
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        62
-      ],
-      "legendScore": 53.0
     },
     {
       "id": 8481601,
@@ -6757,13 +6787,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478439.png",
       "score": 62,
       "stats": {
-        "gp": 19,
-        "g": 5,
+        "gp": 20,
+        "g": 6,
         "a": 10,
-        "p": 15,
+        "p": 16,
         "pm": -4,
         "toi": 17.5,
-        "shots": 41
+        "shots": 42
       },
       "trajectory": [
         40,
@@ -6840,37 +6870,6 @@ window.NHL_DATA = {
         61
       ],
       "legendScore": 55.1
-    },
-    {
-      "id": 8483548,
-      "first": "Brandon",
-      "last": "Bussi",
-      "name": "Brandon Bussi",
-      "pos": "G",
-      "teamCode": "CAR",
-      "age": 28,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8483548.png",
-      "score": 61,
-      "stats": {
-        "gp": 10,
-        "w": 6,
-        "svpct": 0.891,
-        "gaa": 2.67,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        61
-      ]
     },
     {
       "id": 8475170,
@@ -7005,37 +7004,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482123,
-      "first": "Drew",
-      "last": "Commesso",
-      "name": "Drew Commesso",
-      "pos": "G",
-      "teamCode": "CHI",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482123.png",
-      "score": 61,
-      "stats": {
-        "gp": 1,
-        "w": 1,
-        "svpct": 0.88,
-        "gaa": 3.0,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        61
-      ]
-    },
-    {
       "id": 8477946,
       "first": "Dylan",
       "last": "Larkin",
@@ -7098,6 +7066,39 @@ window.NHL_DATA = {
         41,
         43,
         45,
+        61
+      ]
+    },
+    {
+      "id": 8480049,
+      "first": "Dylan",
+      "last": "Samberg",
+      "name": "Dylan Samberg",
+      "pos": "D",
+      "teamCode": "WPG",
+      "age": 27,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480049.png",
+      "score": 61,
+      "stats": {
+        "gp": 29,
+        "g": 3,
+        "a": 10,
+        "p": 13,
+        "pm": 7,
+        "toi": 22.3,
+        "shots": 33
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         61
       ]
     },
@@ -7327,6 +7328,39 @@ window.NHL_DATA = {
         54,
         57,
         60,
+        61
+      ]
+    },
+    {
+      "id": 8476853,
+      "first": "Morgan",
+      "last": "Rielly",
+      "name": "Morgan Rielly",
+      "pos": "D",
+      "teamCode": "TOR",
+      "age": 32,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476853.png",
+      "score": 61,
+      "stats": {
+        "gp": 25,
+        "g": 2,
+        "a": 12,
+        "p": 14,
+        "pm": -5,
+        "toi": 19.2,
+        "shots": 28
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
         61
       ]
     },
@@ -7687,40 +7721,6 @@ window.NHL_DATA = {
       "legendScore": 49.9
     },
     {
-      "id": 8483493,
-      "first": "Frank",
-      "last": "Nazar",
-      "name": "Frank Nazar",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483493.png",
-      "score": 60,
-      "stats": {
-        "gp": 25,
-        "g": 12,
-        "a": 5,
-        "p": 17,
-        "pm": -15,
-        "toi": 18.4,
-        "shots": 50
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        60
-      ],
-      "legendScore": 51.9
-    },
-    {
       "id": 8476885,
       "first": "Jacob",
       "last": "Trouba",
@@ -7850,6 +7850,40 @@ window.NHL_DATA = {
       "legendScore": 49.4
     },
     {
+      "id": 8484387,
+      "first": "Matvei",
+      "last": "Michkov",
+      "name": "Matvei Michkov",
+      "pos": "RW",
+      "teamCode": "PHI",
+      "age": 21,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
+      "score": 60,
+      "stats": {
+        "gp": 28,
+        "g": 12,
+        "a": 9,
+        "p": 21,
+        "pm": -13,
+        "toi": 16.2,
+        "shots": 41
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
+        60
+      ],
+      "legendScore": 52.6
+    },
+    {
       "id": 8475809,
       "first": "Scott",
       "last": "Wedgewood",
@@ -7910,40 +7944,6 @@ window.NHL_DATA = {
         60,
         60
       ]
-    },
-    {
-      "id": 8482093,
-      "first": "Seth",
-      "last": "Jarvis",
-      "name": "Seth Jarvis",
-      "pos": "RW",
-      "teamCode": "CAR",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8482093.png",
-      "score": 60,
-      "stats": {
-        "gp": 15,
-        "g": 2,
-        "a": 9,
-        "p": 11,
-        "pm": 6,
-        "toi": 16.6,
-        "shots": 33
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        60
-      ],
-      "legendScore": 49.4
     },
     {
       "id": 8483495,
@@ -8011,6 +8011,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8475791,
+      "first": "Taylor",
+      "last": "Hall",
+      "name": "Taylor Hall",
+      "pos": "LW",
+      "teamCode": "CAR",
+      "age": 35,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8475791.png",
+      "score": 60,
+      "stats": {
+        "gp": 18,
+        "g": 4,
+        "a": 10,
+        "p": 14,
+        "pm": 6,
+        "toi": 13.3,
+        "shots": 40
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        60
+      ]
+    },
+    {
       "id": 8478438,
       "first": "Tommy",
       "last": "Novak",
@@ -8040,6 +8073,39 @@ window.NHL_DATA = {
         43,
         45,
         47,
+        60
+      ]
+    },
+    {
+      "id": 8477948,
+      "first": "Travis",
+      "last": "Sanheim",
+      "name": "Travis Sanheim",
+      "pos": "D",
+      "teamCode": "PHI",
+      "age": 30,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477948.png",
+      "score": 60,
+      "stats": {
+        "gp": 30,
+        "g": 4,
+        "a": 7,
+        "p": 11,
+        "pm": -7,
+        "toi": 24.3,
+        "shots": 50
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         60
       ]
     },
@@ -8321,13 +8387,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8484158.png",
       "score": 59,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 9,
         "a": 10,
         "p": 19,
-        "pm": 1,
+        "pm": 0,
         "toi": 16.7,
-        "shots": 54
+        "shots": 55
       },
       "trajectory": [
         40,
@@ -8404,6 +8470,40 @@ window.NHL_DATA = {
         46,
         59
       ]
+    },
+    {
+      "id": 8483493,
+      "first": "Frank",
+      "last": "Nazar",
+      "name": "Frank Nazar",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 22,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483493.png",
+      "score": 59,
+      "stats": {
+        "gp": 26,
+        "g": 12,
+        "a": 5,
+        "p": 17,
+        "pm": -16,
+        "toi": 18.4,
+        "shots": 51
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        59
+      ],
+      "legendScore": 51.3
     },
     {
       "id": 8485395,
@@ -8774,40 +8874,6 @@ window.NHL_DATA = {
       "legendScore": 48.9
     },
     {
-      "id": 8484387,
-      "first": "Matvei",
-      "last": "Michkov",
-      "name": "Matvei Michkov",
-      "pos": "RW",
-      "teamCode": "PHI",
-      "age": 21,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484387.png",
-      "score": 59,
-      "stats": {
-        "gp": 27,
-        "g": 11,
-        "a": 9,
-        "p": 20,
-        "pm": -14,
-        "toi": 16.2,
-        "shots": 38
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        59
-      ],
-      "legendScore": 52.0
-    },
-    {
       "id": 8484268,
       "first": "Nikita",
       "last": "Tolopilo",
@@ -8866,39 +8932,6 @@ window.NHL_DATA = {
         54,
         57,
         60,
-        59
-      ]
-    },
-    {
-      "id": 8477499,
-      "first": "Rasmus",
-      "last": "Ristolainen",
-      "name": "Rasmus Ristolainen",
-      "pos": "D",
-      "teamCode": "PHI",
-      "age": 32,
-      "country": "Finland",
-      "birthCountry": "FIN",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477499.png",
-      "score": 59,
-      "stats": {
-        "gp": 13,
-        "g": 3,
-        "a": 3,
-        "p": 6,
-        "pm": 0,
-        "toi": 19.0,
-        "shots": 15
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
         59
       ]
     },
@@ -8997,70 +9030,6 @@ window.NHL_DATA = {
         54,
         57,
         60,
-        59
-      ]
-    },
-    {
-      "id": 8479973,
-      "first": "Stuart",
-      "last": "Skinner",
-      "name": "Stuart Skinner",
-      "pos": "G",
-      "teamCode": "WPG",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png",
-      "score": 59,
-      "stats": {
-        "gp": 19,
-        "w": 9,
-        "svpct": 0.892,
-        "gaa": 3.11,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        59
-      ]
-    },
-    {
-      "id": 8477948,
-      "first": "Travis",
-      "last": "Sanheim",
-      "name": "Travis Sanheim",
-      "pos": "D",
-      "teamCode": "PHI",
-      "age": 30,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477948.png",
-      "score": 59,
-      "stats": {
-        "gp": 29,
-        "g": 4,
-        "a": 6,
-        "p": 10,
-        "pm": -7,
-        "toi": 24.4,
-        "shots": 49
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
         59
       ]
     },
@@ -9358,39 +9327,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8475166,
-      "first": "John",
-      "last": "Tavares",
-      "name": "John Tavares",
-      "pos": "C",
-      "teamCode": "TOR",
-      "age": 36,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475166.png",
-      "score": 58,
-      "stats": {
-        "gp": 18,
-        "g": 5,
-        "a": 7,
-        "p": 12,
-        "pm": -13,
-        "toi": 17.0,
-        "shots": 42
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        58
-      ]
-    },
-    {
       "id": 8480817,
       "first": "K'Andre",
       "last": "Miller",
@@ -9407,13 +9343,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480817.png",
       "score": 58,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "g": 1,
         "a": 7,
         "p": 8,
-        "pm": 15,
-        "toi": 21.6,
-        "shots": 38
+        "pm": 17,
+        "toi": 21.5,
+        "shots": 39
       },
       "trajectory": [
         38,
@@ -9520,6 +9456,39 @@ window.NHL_DATA = {
         43,
         45,
         47,
+        58
+      ]
+    },
+    {
+      "id": 8477499,
+      "first": "Rasmus",
+      "last": "Ristolainen",
+      "name": "Rasmus Ristolainen",
+      "pos": "D",
+      "teamCode": "PHI",
+      "age": 32,
+      "country": "Finland",
+      "birthCountry": "FIN",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477499.png",
+      "score": 58,
+      "stats": {
+        "gp": 14,
+        "g": 3,
+        "a": 3,
+        "p": 6,
+        "pm": 0,
+        "toi": 19.0,
+        "shots": 16
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         58
       ]
     },
@@ -9871,11 +9840,11 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8477989.png",
       "score": 57,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "g": 5,
         "a": 12,
         "p": 17,
-        "pm": -1,
+        "pm": -2,
         "toi": 18.0,
         "shots": 45
       },
@@ -10115,6 +10084,39 @@ window.NHL_DATA = {
         43,
         45,
         47,
+        57
+      ]
+    },
+    {
+      "id": 8475166,
+      "first": "John",
+      "last": "Tavares",
+      "name": "John Tavares",
+      "pos": "C",
+      "teamCode": "TOR",
+      "age": 36,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475166.png",
+      "score": 57,
+      "stats": {
+        "gp": 19,
+        "g": 5,
+        "a": 7,
+        "p": 12,
+        "pm": -13,
+        "toi": 16.9,
+        "shots": 44
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         57
       ]
     },
@@ -10447,6 +10449,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8476873,
+      "first": "Mark",
+      "last": "Jankowski",
+      "name": "Mark Jankowski",
+      "pos": "LW",
+      "teamCode": "CAR",
+      "age": 32,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476873.png",
+      "score": 57,
+      "stats": {
+        "gp": 23,
+        "g": 11,
+        "a": 3,
+        "p": 14,
+        "pm": 2,
+        "toi": 13.9,
+        "shots": 46
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        57
+      ]
+    },
+    {
       "id": 8482511,
       "first": "Mason",
       "last": "Lohrei",
@@ -10646,6 +10681,37 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8479973,
+      "first": "Stuart",
+      "last": "Skinner",
+      "name": "Stuart Skinner",
+      "pos": "G",
+      "teamCode": "WPG",
+      "age": 28,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479973.png",
+      "score": 57,
+      "stats": {
+        "gp": 20,
+        "w": 9,
+        "svpct": 0.889,
+        "gaa": 3.11,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        57
+      ]
+    },
+    {
       "id": 8486171,
       "first": "T.J.",
       "last": "Hughes",
@@ -10678,39 +10744,6 @@ window.NHL_DATA = {
         57
       ],
       "legendScore": 47.8
-    },
-    {
-      "id": 8475791,
-      "first": "Taylor",
-      "last": "Hall",
-      "name": "Taylor Hall",
-      "pos": "LW",
-      "teamCode": "CAR",
-      "age": 35,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8475791.png",
-      "score": 57,
-      "stats": {
-        "gp": 17,
-        "g": 4,
-        "a": 7,
-        "p": 11,
-        "pm": 4,
-        "toi": 13.3,
-        "shots": 37
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        57
-      ]
     },
     {
       "id": 8478414,
@@ -11110,40 +11143,6 @@ window.NHL_DATA = {
       "legendScore": 49.7
     },
     {
-      "id": 8484142,
-      "first": "Denver",
-      "last": "Barkey",
-      "name": "Denver Barkey",
-      "pos": "C",
-      "teamCode": "PHI",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
-      "score": 56,
-      "stats": {
-        "gp": 25,
-        "g": 5,
-        "a": 10,
-        "p": 15,
-        "pm": 2,
-        "toi": 15.0,
-        "shots": 25
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        56
-      ],
-      "legendScore": 50.3
-    },
-    {
       "id": 8477919,
       "first": "Frederick",
       "last": "Gaudreau",
@@ -11193,12 +11192,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476958.png",
       "score": 56,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 2,
         "a": 5,
         "p": 7,
         "pm": 11,
-        "toi": 21.4,
+        "toi": 21.3,
         "shots": 44
       },
       "trajectory": [
@@ -11409,39 +11408,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8481604,
-      "first": "Pavel",
-      "last": "Dorofeyev",
-      "name": "Pavel Dorofeyev",
-      "pos": "RW",
-      "teamCode": "NYR",
-      "age": 26,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481604.png",
-      "score": 56,
-      "stats": {
-        "gp": 21,
-        "g": 6,
-        "a": 6,
-        "p": 12,
-        "pm": -18,
-        "toi": 16.8,
-        "shots": 64
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        56
-      ]
-    },
-    {
       "id": 8478854,
       "first": "Ryan",
       "last": "Shea",
@@ -11473,74 +11439,6 @@ window.NHL_DATA = {
         45,
         56
       ]
-    },
-    {
-      "id": 8481533,
-      "first": "Trevor",
-      "last": "Zegras",
-      "name": "Trevor Zegras",
-      "pos": "C",
-      "teamCode": "PHI",
-      "age": 25,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481533.png",
-      "score": 56,
-      "stats": {
-        "gp": 29,
-        "g": 5,
-        "a": 11,
-        "p": 16,
-        "pm": -13,
-        "toi": 18.2,
-        "shots": 53
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        56
-      ],
-      "legendScore": 47.2
-    },
-    {
-      "id": 8481789,
-      "first": "Tye",
-      "last": "Kartye",
-      "name": "Tye Kartye",
-      "pos": "LW",
-      "teamCode": "NYR",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481789.png",
-      "score": 56,
-      "stats": {
-        "gp": 26,
-        "g": 7,
-        "a": 7,
-        "p": 14,
-        "pm": -4,
-        "toi": 17.3,
-        "shots": 50
-      },
-      "trajectory": [
-        40,
-        43,
-        45,
-        47,
-        56
-      ],
-      "legendScore": 47.2
     },
     {
       "id": 8477479,
@@ -11592,13 +11490,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8478882.png",
       "score": 56,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 2,
         "a": 6,
         "p": 8,
-        "pm": 5,
+        "pm": 4,
         "toi": 21.3,
-        "shots": 37
+        "shots": 41
       },
       "trajectory": [
         38,
@@ -11607,6 +11505,40 @@ window.NHL_DATA = {
         45,
         56
       ]
+    },
+    {
+      "id": 8482176,
+      "first": "Wyatt",
+      "last": "Kaiser",
+      "name": "Wyatt Kaiser",
+      "pos": "D",
+      "teamCode": "CHI",
+      "age": 24,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482176.png",
+      "score": 56,
+      "stats": {
+        "gp": 25,
+        "g": 4,
+        "a": 6,
+        "p": 10,
+        "pm": -16,
+        "toi": 19.7,
+        "shots": 22
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        56
+      ],
+      "legendScore": 47.2
     },
     {
       "id": 8484768,
@@ -11742,6 +11674,107 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8482110,
+      "first": "Dawson",
+      "last": "Mercer",
+      "name": "Dawson Mercer",
+      "pos": "C",
+      "teamCode": "NJD",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482110.png",
+      "score": 55,
+      "stats": {
+        "gp": 10,
+        "g": 0,
+        "a": 4,
+        "p": 4,
+        "pm": -2,
+        "toi": 15.1,
+        "shots": 22
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        55
+      ]
+    },
+    {
+      "id": 8482110,
+      "first": "Dawson",
+      "last": "Mercer",
+      "name": "Dawson Mercer",
+      "pos": "C",
+      "teamCode": "WPG",
+      "age": 25,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482110.png",
+      "score": 55,
+      "stats": {
+        "gp": 19,
+        "g": 6,
+        "a": 4,
+        "p": 10,
+        "pm": 0,
+        "toi": 16.1,
+        "shots": 29
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        55
+      ],
+      "legendScore": 46.7
+    },
+    {
+      "id": 8484142,
+      "first": "Denver",
+      "last": "Barkey",
+      "name": "Denver Barkey",
+      "pos": "C",
+      "teamCode": "PHI",
+      "age": 21,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484142.png",
+      "score": 55,
+      "stats": {
+        "gp": 26,
+        "g": 5,
+        "a": 10,
+        "p": 15,
+        "pm": 2,
+        "toi": 15.1,
+        "shots": 25
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        55
+      ],
+      "legendScore": 49.8
+    },
+    {
       "id": 8484386,
       "first": "Dmitri",
       "last": "Simashev",
@@ -11856,13 +11889,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8486067.png",
       "score": 55,
       "stats": {
-        "gp": 28,
-        "g": 7,
+        "gp": 29,
+        "g": 8,
         "a": 10,
-        "p": 17,
+        "p": 18,
         "pm": -8,
-        "toi": 13.9,
-        "shots": 44
+        "toi": 14.0,
+        "shots": 45
       },
       "trajectory": [
         40,
@@ -11954,13 +11987,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8478970.png",
       "score": 55,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 3,
         "a": 4,
         "p": 7,
         "pm": 11,
-        "toi": 20.6,
-        "shots": 34
+        "toi": 20.5,
+        "shots": 36
       },
       "trajectory": [
         38,
@@ -12135,39 +12168,6 @@ window.NHL_DATA = {
       "legendScore": 46.7
     },
     {
-      "id": 8476873,
-      "first": "Mark",
-      "last": "Jankowski",
-      "name": "Mark Jankowski",
-      "pos": "LW",
-      "teamCode": "CAR",
-      "age": 32,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476873.png",
-      "score": 55,
-      "stats": {
-        "gp": 22,
-        "g": 10,
-        "a": 2,
-        "p": 12,
-        "pm": 0,
-        "toi": 14.0,
-        "shots": 43
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        55
-      ]
-    },
-    {
       "id": 8482745,
       "first": "Mason",
       "last": "McTavish",
@@ -12301,6 +12301,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8481604,
+      "first": "Pavel",
+      "last": "Dorofeyev",
+      "name": "Pavel Dorofeyev",
+      "pos": "RW",
+      "teamCode": "NYR",
+      "age": 26,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481604.png",
+      "score": 55,
+      "stats": {
+        "gp": 22,
+        "g": 6,
+        "a": 6,
+        "p": 12,
+        "pm": -19,
+        "toi": 16.6,
+        "shots": 66
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        55
+      ]
+    },
+    {
       "id": 8480995,
       "first": "Pontus",
       "last": "Holmberg",
@@ -12334,6 +12367,107 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8481533,
+      "first": "Trevor",
+      "last": "Zegras",
+      "name": "Trevor Zegras",
+      "pos": "C",
+      "teamCode": "PHI",
+      "age": 25,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481533.png",
+      "score": 55,
+      "stats": {
+        "gp": 30,
+        "g": 5,
+        "a": 11,
+        "p": 16,
+        "pm": -13,
+        "toi": 18.1,
+        "shots": 55
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        55
+      ],
+      "legendScore": 46.7
+    },
+    {
+      "id": 8479442,
+      "first": "Troy",
+      "last": "Stecher",
+      "name": "Troy Stecher",
+      "pos": "D",
+      "teamCode": "TOR",
+      "age": 32,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479442.png",
+      "score": 55,
+      "stats": {
+        "gp": 29,
+        "g": 2,
+        "a": 7,
+        "p": 9,
+        "pm": 7,
+        "toi": 18.9,
+        "shots": 31
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        55
+      ]
+    },
+    {
+      "id": 8481789,
+      "first": "Tye",
+      "last": "Kartye",
+      "name": "Tye Kartye",
+      "pos": "LW",
+      "teamCode": "NYR",
+      "age": 25,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481789.png",
+      "score": 55,
+      "stats": {
+        "gp": 27,
+        "g": 7,
+        "a": 7,
+        "p": 14,
+        "pm": -4,
+        "toi": 17.3,
+        "shots": 52
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        55
+      ],
+      "legendScore": 46.7
+    },
+    {
       "id": 8482159,
       "first": "Tyson",
       "last": "Foerster",
@@ -12350,13 +12484,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482159.png",
       "score": 55,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 6,
-        "a": 8,
-        "p": 14,
-        "pm": 0,
-        "toi": 17.3,
-        "shots": 55
+        "a": 9,
+        "p": 15,
+        "pm": -1,
+        "toi": 17.2,
+        "shots": 57
       },
       "trajectory": [
         40,
@@ -12503,6 +12637,40 @@ window.NHL_DATA = {
       "legendScore": 46.2
     },
     {
+      "id": 8485391,
+      "first": "Anton",
+      "last": "Frondell",
+      "name": "Anton Frondell",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 19,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8485391.png",
+      "score": 54,
+      "stats": {
+        "gp": 27,
+        "g": 5,
+        "a": 9,
+        "p": 14,
+        "pm": -7,
+        "toi": 16.3,
+        "shots": 47
+      },
+      "trajectory": [
+        40,
+        43,
+        45,
+        47,
+        54
+      ],
+      "legendScore": 51.2
+    },
+    {
       "id": 8481668,
       "first": "Arturs",
       "last": "Silovs",
@@ -12567,40 +12735,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8481546,
-      "first": "Cam",
-      "last": "York",
-      "name": "Cam York",
-      "pos": "D",
-      "teamCode": "PHI",
-      "age": 25,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481546.png",
-      "score": 54,
-      "stats": {
-        "gp": 21,
-        "g": 3,
-        "a": 3,
-        "p": 6,
-        "pm": -9,
-        "toi": 19.8,
-        "shots": 24
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        54
-      ],
-      "legendScore": 46.2
-    },
-    {
       "id": 8478435,
       "first": "Dan",
       "last": "Vladar",
@@ -12617,10 +12751,10 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478435.png",
       "score": 54,
       "stats": {
-        "gp": 14,
+        "gp": 15,
         "w": 5,
-        "svpct": 0.878,
-        "gaa": 3.2,
+        "svpct": 0.88,
+        "gaa": 3.19,
         "so": 0
       },
       "trajectory": [
@@ -12630,73 +12764,6 @@ window.NHL_DATA = {
         60,
         54
       ]
-    },
-    {
-      "id": 8482110,
-      "first": "Dawson",
-      "last": "Mercer",
-      "name": "Dawson Mercer",
-      "pos": "C",
-      "teamCode": "NJD",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8482110.png",
-      "score": 54,
-      "stats": {
-        "gp": 10,
-        "g": 0,
-        "a": 4,
-        "p": 4,
-        "pm": -2,
-        "toi": 15.1,
-        "shots": 22
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        54
-      ]
-    },
-    {
-      "id": 8482110,
-      "first": "Dawson",
-      "last": "Mercer",
-      "name": "Dawson Mercer",
-      "pos": "C",
-      "teamCode": "WPG",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482110.png",
-      "score": 54,
-      "stats": {
-        "gp": 18,
-        "g": 5,
-        "a": 4,
-        "p": 9,
-        "pm": -1,
-        "toi": 16.1,
-        "shots": 28
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        54
-      ],
-      "legendScore": 46.2
     },
     {
       "id": 8478542,
@@ -12924,6 +12991,39 @@ window.NHL_DATA = {
         54,
         57,
         60,
+        54
+      ]
+    },
+    {
+      "id": 8476921,
+      "first": "Jordan",
+      "last": "Martinook",
+      "name": "Jordan Martinook",
+      "pos": "LW",
+      "teamCode": "CAR",
+      "age": 34,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476921.png",
+      "score": 54,
+      "stats": {
+        "gp": 27,
+        "g": 5,
+        "a": 8,
+        "p": 13,
+        "pm": 9,
+        "toi": 14.6,
+        "shots": 40
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         54
       ]
     },
@@ -13196,72 +13296,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8480434,
-      "first": "Sean",
-      "last": "Durzi",
-      "name": "Sean Durzi",
-      "pos": "D",
-      "teamCode": "NYR",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480434.png",
-      "score": 54,
-      "stats": {
-        "gp": 18,
-        "g": 2,
-        "a": 3,
-        "p": 5,
-        "pm": -2,
-        "toi": 20.2,
-        "shots": 16
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        54
-      ]
-    },
-    {
-      "id": 8479442,
-      "first": "Troy",
-      "last": "Stecher",
-      "name": "Troy Stecher",
-      "pos": "D",
-      "teamCode": "TOR",
-      "age": 32,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479442.png",
-      "score": 54,
-      "stats": {
-        "gp": 28,
-        "g": 2,
-        "a": 6,
-        "p": 8,
-        "pm": 6,
-        "toi": 18.9,
-        "shots": 30
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        54
-      ]
-    },
-    {
       "id": 8475726,
       "first": "Tyler",
       "last": "Toffoli",
@@ -13377,13 +13411,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8477478.png",
       "score": 54,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 1,
         "a": 14,
         "p": 15,
         "pm": 5,
-        "toi": 13.1,
-        "shots": 40
+        "toi": 13.0,
+        "shots": 42
       },
       "trajectory": [
         40,
@@ -13423,40 +13457,6 @@ window.NHL_DATA = {
         40,
         42,
         44,
-        54
-      ],
-      "legendScore": 46.2
-    },
-    {
-      "id": 8482176,
-      "first": "Wyatt",
-      "last": "Kaiser",
-      "name": "Wyatt Kaiser",
-      "pos": "D",
-      "teamCode": "CHI",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482176.png",
-      "score": 54,
-      "stats": {
-        "gp": 24,
-        "g": 3,
-        "a": 5,
-        "p": 8,
-        "pm": -17,
-        "toi": 19.4,
-        "shots": 20
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
         54
       ],
       "legendScore": 46.2
@@ -13511,13 +13511,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8481568.png",
       "score": 53,
       "stats": {
-        "gp": 27,
+        "gp": 28,
         "g": 0,
         "a": 6,
         "p": 6,
-        "pm": -4,
+        "pm": -5,
         "toi": 22.2,
-        "shots": 29
+        "shots": 31
       },
       "trajectory": [
         38,
@@ -13562,40 +13562,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8485391,
-      "first": "Anton",
-      "last": "Frondell",
-      "name": "Anton Frondell",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 19,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8485391.png",
-      "score": 53,
-      "stats": {
-        "gp": 26,
-        "g": 4,
-        "a": 8,
-        "p": 12,
-        "pm": -9,
-        "toi": 16.3,
-        "shots": 46
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        53
-      ],
-      "legendScore": 50.7
-    },
-    {
       "id": 8481524,
       "first": "Bowen",
       "last": "Byram",
@@ -13625,6 +13591,40 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        53
+      ],
+      "legendScore": 45.6
+    },
+    {
+      "id": 8481546,
+      "first": "Cam",
+      "last": "York",
+      "name": "Cam York",
+      "pos": "D",
+      "teamCode": "PHI",
+      "age": 25,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481546.png",
+      "score": 53,
+      "stats": {
+        "gp": 22,
+        "g": 3,
+        "a": 3,
+        "p": 6,
+        "pm": -8,
+        "toi": 19.9,
+        "shots": 24
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         53
       ],
       "legendScore": 45.6
@@ -13797,35 +13797,35 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8480829,
-      "first": "Jesperi",
-      "last": "Kotkaniemi",
-      "name": "Jesperi Kotkaniemi",
-      "pos": "C",
-      "teamCode": "CAR",
-      "age": 26,
-      "country": "Finland",
-      "birthCountry": "FIN",
+      "id": 8476931,
+      "first": "Jake",
+      "last": "McCabe",
+      "name": "Jake McCabe",
+      "pos": "D",
+      "teamCode": "TOR",
+      "age": 33,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
+        "primary": "#00205b",
+        "secondary": "#ffffff"
       },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480829.png",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476931.png",
       "score": 53,
       "stats": {
-        "gp": 21,
-        "g": 5,
+        "gp": 29,
+        "g": 1,
         "a": 6,
-        "p": 11,
-        "pm": 10,
-        "toi": 11.6,
-        "shots": 20
+        "p": 7,
+        "pm": -4,
+        "toi": 20.3,
+        "shots": 32
       },
       "trajectory": [
-        39,
-        42,
-        44,
-        46,
+        38,
+        41,
+        43,
+        45,
         53
       ]
     },
@@ -13853,39 +13853,6 @@ window.NHL_DATA = {
         "pm": 1,
         "toi": 14.1,
         "shots": 37
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        53
-      ]
-    },
-    {
-      "id": 8476921,
-      "first": "Jordan",
-      "last": "Martinook",
-      "name": "Jordan Martinook",
-      "pos": "LW",
-      "teamCode": "CAR",
-      "age": 34,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8476921.png",
-      "score": 53,
-      "stats": {
-        "gp": 26,
-        "g": 5,
-        "a": 7,
-        "p": 12,
-        "pm": 8,
-        "toi": 14.6,
-        "shots": 39
       },
       "trajectory": [
         39,
@@ -14009,13 +13976,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480289.png",
       "score": 53,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 6,
         "a": 7,
         "p": 13,
-        "pm": 1,
+        "pm": 2,
         "toi": 14.8,
-        "shots": 47
+        "shots": 48
       },
       "trajectory": [
         39,
@@ -14193,6 +14160,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8480434,
+      "first": "Sean",
+      "last": "Durzi",
+      "name": "Sean Durzi",
+      "pos": "D",
+      "teamCode": "NYR",
+      "age": 28,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480434.png",
+      "score": 53,
+      "stats": {
+        "gp": 19,
+        "g": 2,
+        "a": 3,
+        "p": 5,
+        "pm": -3,
+        "toi": 20.1,
+        "shots": 17
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        53
+      ]
+    },
+    {
       "id": 8482657,
       "first": "Sebastian",
       "last": "Cossa",
@@ -14220,6 +14220,39 @@ window.NHL_DATA = {
         54,
         57,
         60,
+        53
+      ]
+    },
+    {
+      "id": 8476882,
+      "first": "Teuvo",
+      "last": "Teravainen",
+      "name": "Teuvo Teravainen",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 32,
+      "country": "Finland",
+      "birthCountry": "FIN",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476882.png",
+      "score": 53,
+      "stats": {
+        "gp": 24,
+        "g": 4,
+        "a": 8,
+        "p": 12,
+        "pm": -5,
+        "toi": 15.0,
+        "shots": 19
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         53
       ]
     },
@@ -14338,13 +14371,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482157.png",
       "score": 53,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 6,
         "a": 5,
         "p": 11,
-        "pm": -3,
+        "pm": -4,
         "toi": 16.9,
-        "shots": 58
+        "shots": 59
       },
       "trajectory": [
         39,
@@ -14733,13 +14766,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480762.png",
       "score": 52,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "g": 4,
         "a": 8,
         "p": 12,
         "pm": 11,
-        "toi": 11.9,
-        "shots": 35
+        "toi": 12.0,
+        "shots": 36
       },
       "trajectory": [
         39,
@@ -14816,39 +14849,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8476931,
-      "first": "Jake",
-      "last": "McCabe",
-      "name": "Jake McCabe",
-      "pos": "D",
-      "teamCode": "TOR",
-      "age": 33,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476931.png",
-      "score": 52,
-      "stats": {
-        "gp": 28,
-        "g": 1,
-        "a": 5,
-        "p": 6,
-        "pm": -4,
-        "toi": 20.2,
-        "shots": 31
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        52
-      ]
-    },
-    {
       "id": 8476467,
       "first": "Jamie",
       "last": "Oleksiak",
@@ -14878,6 +14878,39 @@ window.NHL_DATA = {
         41,
         43,
         45,
+        52
+      ]
+    },
+    {
+      "id": 8480829,
+      "first": "Jesperi",
+      "last": "Kotkaniemi",
+      "name": "Jesperi Kotkaniemi",
+      "pos": "C",
+      "teamCode": "CAR",
+      "age": 26,
+      "country": "Finland",
+      "birthCountry": "FIN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8480829.png",
+      "score": 52,
+      "stats": {
+        "gp": 22,
+        "g": 5,
+        "a": 6,
+        "p": 11,
+        "pm": 10,
+        "toi": 11.7,
+        "shots": 21
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         52
       ]
     },
@@ -15082,39 +15115,6 @@ window.NHL_DATA = {
       "legendScore": 45.1
     },
     {
-      "id": 8477969,
-      "first": "Marcus",
-      "last": "Pettersson",
-      "name": "Marcus Pettersson",
-      "pos": "D",
-      "teamCode": "NYR",
-      "age": 30,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477969.png",
-      "score": 52,
-      "stats": {
-        "gp": 26,
-        "g": 0,
-        "a": 5,
-        "p": 5,
-        "pm": 2,
-        "toi": 21.1,
-        "shots": 16
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        52
-      ]
-    },
-    {
       "id": 8475692,
       "first": "Mats",
       "last": "Zuccarello",
@@ -15314,39 +15314,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8476372,
-      "first": "Nick",
-      "last": "Seeler",
-      "name": "Nick Seeler",
-      "pos": "D",
-      "teamCode": "PHI",
-      "age": 33,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476372.png",
-      "score": 52,
-      "stats": {
-        "gp": 29,
-        "g": 0,
-        "a": 8,
-        "p": 8,
-        "pm": 1,
-        "toi": 17.8,
-        "shots": 21
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        52
-      ]
-    },
-    {
       "id": 8479980,
       "first": "Nicolas",
       "last": "Hague",
@@ -15429,12 +15396,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8484148.png",
       "score": 52,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "g": 1,
         "a": 6,
         "p": 7,
-        "pm": -14,
-        "toi": 17.5,
+        "pm": -15,
+        "toi": 17.4,
         "shots": 23
       },
       "trajectory": [
@@ -15445,39 +15412,6 @@ window.NHL_DATA = {
         52
       ],
       "legendScore": 48.1
-    },
-    {
-      "id": 8480015,
-      "first": "Owen",
-      "last": "Tippett",
-      "name": "Owen Tippett",
-      "pos": "RW",
-      "teamCode": "PHI",
-      "age": 27,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480015.png",
-      "score": 52,
-      "stats": {
-        "gp": 21,
-        "g": 4,
-        "a": 5,
-        "p": 9,
-        "pm": -6,
-        "toi": 15.0,
-        "shots": 48
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        52
-      ]
     },
     {
       "id": 8480448,
@@ -15573,39 +15507,6 @@ window.NHL_DATA = {
         54,
         57,
         60,
-        52
-      ]
-    },
-    {
-      "id": 8476882,
-      "first": "Teuvo",
-      "last": "Teravainen",
-      "name": "Teuvo Teravainen",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 32,
-      "country": "Finland",
-      "birthCountry": "FIN",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476882.png",
-      "score": 52,
-      "stats": {
-        "gp": 23,
-        "g": 4,
-        "a": 7,
-        "p": 11,
-        "pm": -7,
-        "toi": 14.9,
-        "shots": 18
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
         52
       ]
     },
@@ -16473,6 +16374,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8477969,
+      "first": "Marcus",
+      "last": "Pettersson",
+      "name": "Marcus Pettersson",
+      "pos": "D",
+      "teamCode": "NYR",
+      "age": 30,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477969.png",
+      "score": 51,
+      "stats": {
+        "gp": 27,
+        "g": 0,
+        "a": 5,
+        "p": 5,
+        "pm": 0,
+        "toi": 21.0,
+        "shots": 16
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        51
+      ]
+    },
+    {
       "id": 8482145,
       "first": "Mavrik",
       "last": "Bourque",
@@ -16573,6 +16507,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8476372,
+      "first": "Nick",
+      "last": "Seeler",
+      "name": "Nick Seeler",
+      "pos": "D",
+      "teamCode": "PHI",
+      "age": 33,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476372.png",
+      "score": 51,
+      "stats": {
+        "gp": 30,
+        "g": 0,
+        "a": 8,
+        "p": 8,
+        "pm": 0,
+        "toi": 17.7,
+        "shots": 21
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        51
+      ]
+    },
+    {
       "id": 8481535,
       "first": "Nils",
       "last": "Hoglander",
@@ -16639,6 +16606,39 @@ window.NHL_DATA = {
         51
       ],
       "legendScore": 44.9
+    },
+    {
+      "id": 8480015,
+      "first": "Owen",
+      "last": "Tippett",
+      "name": "Owen Tippett",
+      "pos": "RW",
+      "teamCode": "PHI",
+      "age": 27,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#f74902",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480015.png",
+      "score": 51,
+      "stats": {
+        "gp": 22,
+        "g": 4,
+        "a": 5,
+        "p": 9,
+        "pm": -6,
+        "toi": 15.0,
+        "shots": 49
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        51
+      ]
     },
     {
       "id": 8476479,
@@ -16953,13 +16953,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476392.png",
       "score": 50,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 3,
         "a": 7,
         "p": 10,
-        "pm": 3,
+        "pm": 2,
         "toi": 15.1,
-        "shots": 27
+        "shots": 29
       },
       "trajectory": [
         39,
@@ -17219,13 +17219,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476925.png",
       "score": 50,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "g": 3,
         "a": 5,
         "p": 8,
         "pm": 2,
         "toi": 14.7,
-        "shots": 20
+        "shots": 21
       },
       "trajectory": [
         38,
@@ -17700,39 +17700,6 @@ window.NHL_DATA = {
       "legendScore": 46.4
     },
     {
-      "id": 8479983,
-      "first": "Mario",
-      "last": "Ferraro",
-      "name": "Mario Ferraro",
-      "pos": "D",
-      "teamCode": "WPG",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479983.png",
-      "score": 50,
-      "stats": {
-        "gp": 28,
-        "g": 2,
-        "a": 2,
-        "p": 4,
-        "pm": -1,
-        "toi": 19.8,
-        "shots": 32
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        50
-      ]
-    },
-    {
       "id": 8481028,
       "first": "Martin",
       "last": "Pospisil",
@@ -17755,6 +17722,39 @@ window.NHL_DATA = {
         "p": 10,
         "pm": -2,
         "toi": 13.2,
+        "shots": 36
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        50
+      ]
+    },
+    {
+      "id": 8477426,
+      "first": "Nick",
+      "last": "Paul",
+      "name": "Nick Paul",
+      "pos": "LW",
+      "teamCode": "TOR",
+      "age": 31,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477426.png",
+      "score": 50,
+      "stats": {
+        "gp": 29,
+        "g": 3,
+        "a": 7,
+        "p": 10,
+        "pm": -4,
+        "toi": 16.2,
         "shots": 36
       },
       "trajectory": [
@@ -17882,13 +17882,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8485406.png",
       "score": 50,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "g": 4,
         "a": 7,
         "p": 11,
         "pm": -4,
-        "toi": 14.3,
-        "shots": 43
+        "toi": 14.2,
+        "shots": 46
       },
       "trajectory": [
         39,
@@ -17983,13 +17983,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8476461.png",
       "score": 50,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "g": 2,
         "a": 8,
         "p": 10,
         "pm": -2,
         "toi": 16.1,
-        "shots": 39
+        "shots": 40
       },
       "trajectory": [
         39,
@@ -18223,6 +18223,39 @@ window.NHL_DATA = {
         "pm": 2,
         "toi": 16.9,
         "shots": 20
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        49
+      ]
+    },
+    {
+      "id": 8478233,
+      "first": "Andrew",
+      "last": "Mangiapane",
+      "name": "Andrew Mangiapane",
+      "pos": "LW",
+      "teamCode": "CHI",
+      "age": 30,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8478233.png",
+      "score": 49,
+      "stats": {
+        "gp": 15,
+        "g": 3,
+        "a": 3,
+        "p": 6,
+        "pm": -2,
+        "toi": 11.6,
+        "shots": 14
       },
       "trajectory": [
         38,
@@ -18691,6 +18724,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8473533,
+      "first": "Jordan",
+      "last": "Staal",
+      "name": "Jordan Staal",
+      "pos": "C",
+      "teamCode": "CAR",
+      "age": 38,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cc0000",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8473533.png",
+      "score": 49,
+      "stats": {
+        "gp": 13,
+        "g": 1,
+        "a": 3,
+        "p": 4,
+        "pm": 3,
+        "toi": 15.3,
+        "shots": 17
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        49
+      ]
+    },
+    {
       "id": 8480064,
       "first": "Josh",
       "last": "Norris",
@@ -18751,6 +18817,39 @@ window.NHL_DATA = {
         54,
         57,
         60,
+        49
+      ]
+    },
+    {
+      "id": 8479983,
+      "first": "Mario",
+      "last": "Ferraro",
+      "name": "Mario Ferraro",
+      "pos": "D",
+      "teamCode": "WPG",
+      "age": 28,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479983.png",
+      "score": 49,
+      "stats": {
+        "gp": 29,
+        "g": 2,
+        "a": 2,
+        "p": 4,
+        "pm": -2,
+        "toi": 19.6,
+        "shots": 32
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         49
       ]
     },
@@ -18850,72 +18949,6 @@ window.NHL_DATA = {
         41,
         43,
         45,
-        49
-      ]
-    },
-    {
-      "id": 8477426,
-      "first": "Nick",
-      "last": "Paul",
-      "name": "Nick Paul",
-      "pos": "LW",
-      "teamCode": "TOR",
-      "age": 31,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477426.png",
-      "score": 49,
-      "stats": {
-        "gp": 28,
-        "g": 2,
-        "a": 7,
-        "p": 9,
-        "pm": -4,
-        "toi": 16.1,
-        "shots": 33
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        49
-      ]
-    },
-    {
-      "id": 8480220,
-      "first": "Noah",
-      "last": "Cates",
-      "name": "Noah Cates",
-      "pos": "LW",
-      "teamCode": "PHI",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#f74902",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480220.png",
-      "score": 49,
-      "stats": {
-        "gp": 29,
-        "g": 5,
-        "a": 5,
-        "p": 10,
-        "pm": -5,
-        "toi": 13.6,
-        "shots": 31
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
         49
       ]
     },
@@ -19382,39 +19415,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8478233,
-      "first": "Andrew",
-      "last": "Mangiapane",
-      "name": "Andrew Mangiapane",
-      "pos": "LW",
-      "teamCode": "CHI",
-      "age": 30,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8478233.png",
-      "score": 48,
-      "stats": {
-        "gp": 14,
-        "g": 2,
-        "a": 3,
-        "p": 5,
-        "pm": -1,
-        "toi": 11.2,
-        "shots": 12
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        48
-      ]
-    },
-    {
       "id": 8483679,
       "first": "Anton",
       "last": "Johansson",
@@ -19464,12 +19464,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484783.png",
       "score": 48,
       "stats": {
-        "gp": 27,
+        "gp": 28,
         "g": 1,
         "a": 2,
         "p": 3,
         "pm": -12,
-        "toi": 20.0,
+        "toi": 19.9,
         "shots": 33
       },
       "trajectory": [
@@ -19877,29 +19877,29 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8477987,
-      "first": "Ryan",
-      "last": "Donato",
-      "name": "Ryan Donato",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 30,
+      "id": 8480220,
+      "first": "Noah",
+      "last": "Cates",
+      "name": "Noah Cates",
+      "pos": "LW",
+      "teamCode": "PHI",
+      "age": 27,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
-        "primary": "#cf0a2c",
+        "primary": "#f74902",
         "secondary": "#111111"
       },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8477987.png",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8480220.png",
       "score": 48,
       "stats": {
-        "gp": 27,
-        "g": 4,
+        "gp": 30,
+        "g": 5,
         "a": 5,
-        "p": 9,
-        "pm": -7,
-        "toi": 12.7,
-        "shots": 32
+        "p": 10,
+        "pm": -4,
+        "toi": 13.6,
+        "shots": 31
       },
       "trajectory": [
         39,
@@ -20124,11 +20124,11 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480113.png",
       "score": 47,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 4,
         "a": 4,
         "p": 8,
-        "pm": -3,
+        "pm": -4,
         "toi": 13.6,
         "shots": 31
       },
@@ -20373,39 +20373,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482062,
-      "first": "Cole",
-      "last": "Smith",
-      "name": "Cole Smith",
-      "pos": "RW",
-      "teamCode": "CHI",
-      "age": 31,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482062.png",
-      "score": 47,
-      "stats": {
-        "gp": 27,
-        "g": 3,
-        "a": 4,
-        "p": 7,
-        "pm": -7,
-        "toi": 14.1,
-        "shots": 28
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        47
-      ]
-    },
-    {
       "id": 8480980,
       "first": "Connor",
       "last": "Dewar",
@@ -20521,52 +20488,19 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483510.png",
       "score": 47,
       "stats": {
-        "gp": 11,
+        "gp": 12,
         "g": 0,
         "a": 1,
         "p": 1,
-        "pm": -3,
-        "toi": 18.3,
-        "shots": 18
+        "pm": -2,
+        "toi": 18.5,
+        "shots": 20
       },
       "trajectory": [
         37,
         40,
         42,
         44,
-        47
-      ]
-    },
-    {
-      "id": 8482807,
-      "first": "Ethan",
-      "last": "Del Mastro",
-      "name": "Ethan Del Mastro",
-      "pos": "D",
-      "teamCode": "CHI",
-      "age": 23,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482807.png",
-      "score": 47,
-      "stats": {
-        "gp": 17,
-        "g": 0,
-        "a": 4,
-        "p": 4,
-        "pm": -6,
-        "toi": 13.8,
-        "shots": 11
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
         47
       ]
     },
@@ -20835,39 +20769,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8473533,
-      "first": "Jordan",
-      "last": "Staal",
-      "name": "Jordan Staal",
-      "pos": "C",
-      "teamCode": "CAR",
-      "age": 38,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cc0000",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8473533.png",
-      "score": 47,
-      "stats": {
-        "gp": 12,
-        "g": 0,
-        "a": 3,
-        "p": 3,
-        "pm": 2,
-        "toi": 15.3,
-        "shots": 11
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        47
-      ]
-    },
-    {
       "id": 8479372,
       "first": "Josh",
       "last": "Mahura",
@@ -21049,13 +20950,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8484136.png",
       "score": 47,
       "stats": {
-        "gp": 4,
+        "gp": 5,
         "g": 0,
         "a": 0,
         "p": 0,
         "pm": -1,
-        "toi": 12.6,
-        "shots": 4
+        "toi": 11.9,
+        "shots": 5
       },
       "trajectory": [
         37,
@@ -21148,13 +21049,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8483690.png",
       "score": 47,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 1,
         "a": 6,
         "p": 7,
-        "pm": -2,
-        "toi": 14.5,
-        "shots": 25
+        "pm": -4,
+        "toi": 14.4,
+        "shots": 27
       },
       "trajectory": [
         38,
@@ -21181,12 +21082,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484197.png",
       "score": 47,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 3,
         "a": 5,
         "p": 8,
-        "pm": -6,
-        "toi": 12.6,
+        "pm": -7,
+        "toi": 12.7,
         "shots": 39
       },
       "trajectory": [
@@ -21260,6 +21161,39 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        47
+      ]
+    },
+    {
+      "id": 8477987,
+      "first": "Ryan",
+      "last": "Donato",
+      "name": "Ryan Donato",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 30,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8477987.png",
+      "score": 47,
+      "stats": {
+        "gp": 28,
+        "g": 4,
+        "a": 5,
+        "p": 9,
+        "pm": -8,
+        "toi": 12.7,
+        "shots": 33
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
         47
       ]
     },
@@ -21363,39 +21297,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482666,
-      "first": "Scott",
-      "last": "Morrow",
-      "name": "Scott Morrow",
-      "pos": "D",
-      "teamCode": "NYR",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482666.png",
-      "score": 47,
-      "stats": {
-        "gp": 12,
-        "g": 1,
-        "a": 1,
-        "p": 2,
-        "pm": 0,
-        "toi": 13.7,
-        "shots": 23
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        47
-      ]
-    },
-    {
       "id": 8477845,
       "first": "Trevor",
       "last": "van Riemsdyk",
@@ -21425,39 +21326,6 @@ window.NHL_DATA = {
         40,
         42,
         44,
-        47
-      ]
-    },
-    {
-      "id": 8486025,
-      "first": "Viggo",
-      "last": "Björck",
-      "name": "Viggo Björck",
-      "pos": "C",
-      "teamCode": "WPG",
-      "age": 18,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486025.png",
-      "score": 47,
-      "stats": {
-        "gp": 28,
-        "g": 2,
-        "a": 5,
-        "p": 7,
-        "pm": -2,
-        "toi": 14.5,
-        "shots": 23
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
         47
       ]
     },
@@ -21742,13 +21610,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482073.png",
       "score": 46,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 0,
         "a": 2,
         "p": 2,
-        "pm": -6,
+        "pm": -7,
         "toi": 18.1,
-        "shots": 38
+        "shots": 39
       },
       "trajectory": [
         37,
@@ -21825,6 +21693,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8482062,
+      "first": "Cole",
+      "last": "Smith",
+      "name": "Cole Smith",
+      "pos": "RW",
+      "teamCode": "CHI",
+      "age": 31,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482062.png",
+      "score": 46,
+      "stats": {
+        "gp": 28,
+        "g": 3,
+        "a": 4,
+        "p": 7,
+        "pm": -8,
+        "toi": 14.2,
+        "shots": 29
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        46
+      ]
+    },
+    {
       "id": 8483447,
       "first": "Conor",
       "last": "Geekie",
@@ -21848,39 +21749,6 @@ window.NHL_DATA = {
         "pm": -1,
         "toi": 11.4,
         "shots": 27
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        46
-      ]
-    },
-    {
-      "id": 8478057,
-      "first": "Dakota",
-      "last": "Joshua",
-      "name": "Dakota Joshua",
-      "pos": "C",
-      "teamCode": "TOR",
-      "age": 30,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478057.png",
-      "score": 46,
-      "stats": {
-        "gp": 11,
-        "g": 2,
-        "a": 1,
-        "p": 3,
-        "pm": 0,
-        "toi": 11.2,
-        "shots": 11
       },
       "trajectory": [
         38,
@@ -22006,13 +21874,46 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480009.png",
       "score": 46,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "g": 4,
         "a": 2,
         "p": 6,
-        "pm": 6,
-        "toi": 12.3,
+        "pm": 4,
+        "toi": 12.2,
         "shots": 30
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        46
+      ]
+    },
+    {
+      "id": 8482807,
+      "first": "Ethan",
+      "last": "Del Mastro",
+      "name": "Ethan Del Mastro",
+      "pos": "D",
+      "teamCode": "CHI",
+      "age": 23,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8482807.png",
+      "score": 46,
+      "stats": {
+        "gp": 18,
+        "g": 0,
+        "a": 4,
+        "p": 4,
+        "pm": -7,
+        "toi": 13.5,
+        "shots": 11
       },
       "trajectory": [
         38,
@@ -22105,12 +22006,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8474013.png",
       "score": 46,
       "stats": {
-        "gp": 27,
+        "gp": 28,
         "g": 0,
         "a": 1,
         "p": 1,
-        "pm": 0,
-        "toi": 19.9,
+        "pm": 1,
+        "toi": 20.0,
         "shots": 20
       },
       "trajectory": [
@@ -22452,6 +22353,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8482666,
+      "first": "Scott",
+      "last": "Morrow",
+      "name": "Scott Morrow",
+      "pos": "D",
+      "teamCode": "NYR",
+      "age": 24,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482666.png",
+      "score": 46,
+      "stats": {
+        "gp": 13,
+        "g": 1,
+        "a": 1,
+        "p": 2,
+        "pm": 0,
+        "toi": 14.0,
+        "shots": 24
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        46
+      ]
+    },
+    {
       "id": 8476474,
       "first": "Stefan",
       "last": "Noesen",
@@ -22534,13 +22468,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8476927.png",
       "score": 46,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 4,
         "a": 3,
         "p": 7,
         "pm": -6,
         "toi": 13.2,
-        "shots": 30
+        "shots": 34
       },
       "trajectory": [
         38,
@@ -22646,6 +22580,39 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        46
+      ]
+    },
+    {
+      "id": 8486025,
+      "first": "Viggo",
+      "last": "Björck",
+      "name": "Viggo Björck",
+      "pos": "C",
+      "teamCode": "WPG",
+      "age": 18,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8486025.png",
+      "score": 46,
+      "stats": {
+        "gp": 29,
+        "g": 2,
+        "a": 5,
+        "p": 7,
+        "pm": -3,
+        "toi": 14.5,
+        "shots": 26
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         46
       ]
     },
@@ -23013,6 +22980,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8478057,
+      "first": "Dakota",
+      "last": "Joshua",
+      "name": "Dakota Joshua",
+      "pos": "C",
+      "teamCode": "TOR",
+      "age": 30,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8478057.png",
+      "score": 45,
+      "stats": {
+        "gp": 12,
+        "g": 2,
+        "a": 1,
+        "p": 3,
+        "pm": 0,
+        "toi": 11.2,
+        "shots": 12
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        45
+      ]
+    },
+    {
       "id": 8482055,
       "first": "Drew",
       "last": "O'Connor",
@@ -23326,13 +23326,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8475235.png",
       "score": 45,
       "stats": {
-        "gp": 13,
+        "gp": 14,
         "g": 3,
         "a": 1,
         "p": 4,
         "pm": 1,
-        "toi": 8.6,
-        "shots": 11
+        "toi": 8.8,
+        "shots": 12
       },
       "trajectory": [
         38,
@@ -23392,11 +23392,11 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475171.png",
       "score": 45,
       "stats": {
-        "gp": 27,
+        "gp": 28,
         "g": 0,
         "a": 1,
         "p": 1,
-        "pm": -6,
+        "pm": -7,
         "toi": 18.8,
         "shots": 26
       },
@@ -23465,6 +23465,39 @@ window.NHL_DATA = {
         "pm": -9,
         "toi": 12.5,
         "shots": 29
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        45
+      ]
+    },
+    {
+      "id": 8483450,
+      "first": "Ryan",
+      "last": "Greene",
+      "name": "Ryan Greene",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 23,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483450.png",
+      "score": 45,
+      "stats": {
+        "gp": 28,
+        "g": 2,
+        "a": 3,
+        "p": 5,
+        "pm": -7,
+        "toi": 14.5,
+        "shots": 26
       },
       "trajectory": [
         38,
@@ -23854,13 +23887,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8477541.png",
       "score": 44,
       "stats": {
-        "gp": 9,
+        "gp": 10,
         "g": 0,
         "a": 1,
         "p": 1,
-        "pm": 1,
-        "toi": 13.7,
-        "shots": 7
+        "pm": 2,
+        "toi": 13.6,
+        "shots": 8
       },
       "trajectory": [
         37,
@@ -23999,39 +24032,6 @@ window.NHL_DATA = {
         40,
         42,
         44,
-        44
-      ]
-    },
-    {
-      "id": 8478413,
-      "first": "Jordan",
-      "last": "Greenway",
-      "name": "Jordan Greenway",
-      "pos": "LW",
-      "teamCode": "CHI",
-      "age": 29,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8478413.png",
-      "score": 44,
-      "stats": {
-        "gp": 19,
-        "g": 1,
-        "a": 2,
-        "p": 3,
-        "pm": -4,
-        "toi": 13.0,
-        "shots": 22
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
         44
       ]
     },
@@ -24184,12 +24184,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478569.png",
       "score": 44,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "g": 3,
         "a": 2,
         "p": 5,
         "pm": -4,
-        "toi": 13.0,
+        "toi": 13.1,
         "shots": 27
       },
       "trajectory": [
@@ -24290,39 +24290,6 @@ window.NHL_DATA = {
         "pm": 2,
         "toi": 11.0,
         "shots": 19
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        44
-      ]
-    },
-    {
-      "id": 8483450,
-      "first": "Ryan",
-      "last": "Greene",
-      "name": "Ryan Greene",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 23,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483450.png",
-      "score": 44,
-      "stats": {
-        "gp": 27,
-        "g": 2,
-        "a": 2,
-        "p": 4,
-        "pm": -7,
-        "toi": 14.5,
-        "shots": 24
       },
       "trajectory": [
         38,
@@ -24580,7 +24547,7 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479520.png",
       "score": 43,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "g": 1,
         "a": 4,
         "p": 5,
@@ -24593,39 +24560,6 @@ window.NHL_DATA = {
         41,
         43,
         45,
-        43
-      ]
-    },
-    {
-      "id": 8484242,
-      "first": "Brayden",
-      "last": "Yager",
-      "name": "Brayden Yager",
-      "pos": "C",
-      "teamCode": "WPG",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png",
-      "score": 43,
-      "stats": {
-        "gp": 13,
-        "g": 1,
-        "a": 1,
-        "p": 2,
-        "pm": -1,
-        "toi": 11.3,
-        "shots": 13
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
         43
       ]
     },
@@ -24960,6 +24894,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8478413,
+      "first": "Jordan",
+      "last": "Greenway",
+      "name": "Jordan Greenway",
+      "pos": "LW",
+      "teamCode": "CHI",
+      "age": 29,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8478413.png",
+      "score": 43,
+      "stats": {
+        "gp": 20,
+        "g": 1,
+        "a": 2,
+        "p": 3,
+        "pm": -4,
+        "toi": 12.9,
+        "shots": 23
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        43
+      ]
+    },
+    {
       "id": 8483425,
       "first": "Lian",
       "last": "Bichsel",
@@ -25115,39 +25082,6 @@ window.NHL_DATA = {
         "pm": -8,
         "toi": 14.8,
         "shots": 15
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        43
-      ]
-    },
-    {
-      "id": 8479390,
-      "first": "Taylor",
-      "last": "Raddysh",
-      "name": "Taylor Raddysh",
-      "pos": "RW",
-      "teamCode": "NYR",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479390.png",
-      "score": 43,
-      "stats": {
-        "gp": 9,
-        "g": 0,
-        "a": 2,
-        "p": 2,
-        "pm": 1,
-        "toi": 9.0,
-        "shots": 3
       },
       "trajectory": [
         37,
@@ -25389,6 +25323,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8484242,
+      "first": "Brayden",
+      "last": "Yager",
+      "name": "Brayden Yager",
+      "pos": "C",
+      "teamCode": "WPG",
+      "age": 21,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8484242.png",
+      "score": 42,
+      "stats": {
+        "gp": 14,
+        "g": 1,
+        "a": 1,
+        "p": 2,
+        "pm": -1,
+        "toi": 11.1,
+        "shots": 14
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        42
+      ]
+    },
+    {
       "id": 8481043,
       "first": "Cole",
       "last": "Koepke",
@@ -25405,13 +25372,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8481043.png",
       "score": 42,
       "stats": {
-        "gp": 22,
+        "gp": 23,
         "g": 3,
         "a": 1,
         "p": 4,
         "pm": -5,
-        "toi": 9.2,
-        "shots": 21
+        "toi": 9.3,
+        "shots": 23
       },
       "trajectory": [
         38,
@@ -25587,39 +25554,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482877,
-      "first": "Jaroslav",
-      "last": "Chmelar",
-      "name": "Jaroslav Chmelar",
-      "pos": "RW",
-      "teamCode": "NYR",
-      "age": 23,
-      "country": "Czechia",
-      "birthCountry": "CZE",
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482877.png",
-      "score": 42,
-      "stats": {
-        "gp": 18,
-        "g": 2,
-        "a": 1,
-        "p": 3,
-        "pm": -2,
-        "toi": 8.9,
-        "shots": 14
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        42
-      ]
-    },
-    {
       "id": 8475413,
       "first": "Justin",
       "last": "Dowling",
@@ -25766,13 +25700,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8478047.png",
       "score": 42,
       "stats": {
-        "gp": 14,
+        "gp": 15,
         "g": 1,
         "a": 1,
         "p": 2,
         "pm": -7,
-        "toi": 11.4,
-        "shots": 19
+        "toi": 11.5,
+        "shots": 23
       },
       "trajectory": [
         37,
@@ -26037,6 +25971,39 @@ window.NHL_DATA = {
         "pm": -1,
         "toi": 15.4,
         "shots": 1
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        42
+      ]
+    },
+    {
+      "id": 8479390,
+      "first": "Taylor",
+      "last": "Raddysh",
+      "name": "Taylor Raddysh",
+      "pos": "RW",
+      "teamCode": "NYR",
+      "age": 28,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479390.png",
+      "score": 42,
+      "stats": {
+        "gp": 10,
+        "g": 0,
+        "a": 2,
+        "p": 2,
+        "pm": 1,
+        "toi": 9.3,
+        "shots": 4
       },
       "trajectory": [
         37,
@@ -26525,12 +26492,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8481567.png",
       "score": 41,
       "stats": {
-        "gp": 7,
+        "gp": 8,
         "g": 0,
         "a": 0,
         "p": 0,
-        "pm": -1,
-        "toi": 15.0,
+        "pm": -2,
+        "toi": 14.3,
         "shots": 3
       },
       "trajectory": [
@@ -26604,6 +26571,39 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        41
+      ]
+    },
+    {
+      "id": 8482877,
+      "first": "Jaroslav",
+      "last": "Chmelar",
+      "name": "Jaroslav Chmelar",
+      "pos": "RW",
+      "teamCode": "NYR",
+      "age": 23,
+      "country": "Czechia",
+      "birthCountry": "CZE",
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482877.png",
+      "score": 41,
+      "stats": {
+        "gp": 19,
+        "g": 2,
+        "a": 1,
+        "p": 3,
+        "pm": -4,
+        "toi": 9.0,
+        "shots": 19
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         41
       ]
     },
@@ -26763,6 +26763,72 @@ window.NHL_DATA = {
         "pm": -2,
         "toi": 12.4,
         "shots": 17
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        41
+      ]
+    },
+    {
+      "id": 8476822,
+      "first": "Luke",
+      "last": "Glendening",
+      "name": "Luke Glendening",
+      "pos": "C",
+      "teamCode": "NYR",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
+      "colors": {
+        "primary": "#0038a8",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476822.png",
+      "score": 41,
+      "stats": {
+        "gp": 4,
+        "g": 0,
+        "a": 0,
+        "p": 0,
+        "pm": -2,
+        "toi": 6.2,
+        "shots": 2
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        41
+      ]
+    },
+    {
+      "id": 8476822,
+      "first": "Luke",
+      "last": "Glendening",
+      "name": "Luke Glendening",
+      "pos": "C",
+      "teamCode": "CHI",
+      "age": 37,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#cf0a2c",
+        "secondary": "#111111"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476822.png",
+      "score": 41,
+      "stats": {
+        "gp": 4,
+        "g": 0,
+        "a": 0,
+        "p": 0,
+        "pm": 1,
+        "toi": 14.6,
+        "shots": 0
       },
       "trajectory": [
         37,
@@ -27499,72 +27565,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8476822,
-      "first": "Luke",
-      "last": "Glendening",
-      "name": "Luke Glendening",
-      "pos": "C",
-      "teamCode": "NYR",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
-      "colors": {
-        "primary": "#0038a8",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8476822.png",
-      "score": 40,
-      "stats": {
-        "gp": 4,
-        "g": 0,
-        "a": 0,
-        "p": 0,
-        "pm": -2,
-        "toi": 6.2,
-        "shots": 2
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        40
-      ]
-    },
-    {
-      "id": 8476822,
-      "first": "Luke",
-      "last": "Glendening",
-      "name": "Luke Glendening",
-      "pos": "C",
-      "teamCode": "CHI",
-      "age": 37,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#cf0a2c",
-        "secondary": "#111111"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8476822.png",
-      "score": 40,
-      "stats": {
-        "gp": 3,
-        "g": 0,
-        "a": 0,
-        "p": 0,
-        "pm": 2,
-        "toi": 14.2,
-        "shots": 0
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        40
-      ]
-    },
-    {
       "id": 8482160,
       "first": "Martin",
       "last": "Chromiak",
@@ -27819,39 +27819,6 @@ window.NHL_DATA = {
         "pm": -5,
         "toi": 14.7,
         "shots": 3
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        40
-      ]
-    },
-    {
-      "id": 8482459,
-      "first": "Tyrel",
-      "last": "Bauer",
-      "name": "Tyrel Bauer",
-      "pos": "D",
-      "teamCode": "WPG",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
-      "score": 40,
-      "stats": {
-        "gp": 21,
-        "g": 1,
-        "a": 1,
-        "p": 2,
-        "pm": -4,
-        "toi": 8.7,
-        "shots": 9
       },
       "trajectory": [
         37,
@@ -28644,6 +28611,39 @@ window.NHL_DATA = {
         "pm": -1,
         "toi": 10.8,
         "shots": 6
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        39
+      ]
+    },
+    {
+      "id": 8482459,
+      "first": "Tyrel",
+      "last": "Bauer",
+      "name": "Tyrel Bauer",
+      "pos": "D",
+      "teamCode": "WPG",
+      "age": 24,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#7b303e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8482459.png",
+      "score": 39,
+      "stats": {
+        "gp": 22,
+        "g": 1,
+        "a": 1,
+        "p": 2,
+        "pm": -4,
+        "toi": 8.5,
+        "shots": 9
       },
       "trajectory": [
         37,
@@ -29462,12 +29462,12 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8485554.png",
       "score": 37,
       "stats": {
-        "gp": 7,
+        "gp": 8,
         "g": 0,
         "a": 0,
         "p": 0,
         "pm": -1,
-        "toi": 8.1,
+        "toi": 8.0,
         "shots": 2
       },
       "trajectory": [
@@ -30023,13 +30023,13 @@ window.NHL_DATA = {
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482460.png",
       "score": 36,
       "stats": {
-        "gp": 9,
+        "gp": 10,
         "g": 0,
         "a": 0,
         "p": 0,
         "pm": -1,
-        "toi": 7.0,
-        "shots": 5
+        "toi": 7.2,
+        "shots": 6
       },
       "trajectory": [
         37,
@@ -34018,7 +34018,7 @@ window.NHL_DATA = {
       "birthCountry": "USA",
       "birthDate": "1997-09-17",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8479318.png",
-      "currentScore": 76,
+      "currentScore": 77,
       "legendScore": null,
       "colors": {
         "primary": "#00205b",
@@ -34161,11 +34161,11 @@ window.NHL_DATA = {
           "age": 29,
           "team": "Maple Leafs",
           "teamName": "Toronto Maple Leafs",
-          "gp": 28,
+          "gp": 29,
           "g": 14,
-          "a": 20,
-          "p": 34,
-          "pm": 11,
+          "a": 22,
+          "p": 36,
+          "pm": 12,
           "score": 66
         }
       ],
@@ -35551,7 +35551,7 @@ window.NHL_DATA = {
       "birthCountry": "USA",
       "birthDate": "1996-12-09",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8478398.png",
-      "currentScore": 81,
+      "currentScore": 80,
       "legendScore": null,
       "colors": {
         "primary": "#041e42",
@@ -35694,12 +35694,12 @@ window.NHL_DATA = {
           "age": 29,
           "team": "Jets",
           "teamName": "Winnipeg Jets",
-          "gp": 28,
+          "gp": 29,
           "g": 22,
           "a": 16,
           "p": 38,
-          "pm": 8,
-          "score": 69
+          "pm": 9,
+          "score": 68
         }
       ],
       "bestSeason": {
@@ -35708,12 +35708,12 @@ window.NHL_DATA = {
         "age": 29,
         "team": "Jets",
         "teamName": "Winnipeg Jets",
-        "gp": 28,
+        "gp": 29,
         "g": 22,
         "a": 16,
         "p": 38,
-        "pm": 8,
-        "score": 69
+        "pm": 9,
+        "score": 68
       },
       "age22Season": {
         "season": "2019-20",
@@ -36103,12 +36103,12 @@ window.NHL_DATA = {
           "age": 29,
           "team": "Hurricanes",
           "teamName": "Carolina Hurricanes",
-          "gp": 26,
-          "g": 14,
+          "gp": 27,
+          "g": 15,
           "a": 21,
-          "p": 35,
+          "p": 36,
           "pm": 14,
-          "score": 69
+          "score": 68
         }
       ],
       "bestSeason": {
@@ -36117,12 +36117,12 @@ window.NHL_DATA = {
         "age": 29,
         "team": "Hurricanes",
         "teamName": "Carolina Hurricanes",
-        "gp": 26,
-        "g": 14,
+        "gp": 27,
+        "g": 15,
         "a": 21,
-        "p": 35,
+        "p": 36,
         "pm": 14,
-        "score": 69
+        "score": 68
       },
       "age22Season": {
         "season": "2019-20",
@@ -36148,7 +36148,7 @@ window.NHL_DATA = {
       "birthCountry": "USA",
       "birthDate": "1998-02-17",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8479323.png",
-      "currentScore": 80,
+      "currentScore": 79,
       "legendScore": null,
       "colors": {
         "primary": "#0038a8",
@@ -36252,12 +36252,12 @@ window.NHL_DATA = {
           "age": 28,
           "team": "Rangers",
           "teamName": "New York Rangers",
-          "gp": 26,
+          "gp": 27,
           "g": 2,
           "a": 26,
           "p": 28,
-          "pm": 2,
-          "score": 60
+          "pm": 1,
+          "score": 59
         }
       ],
       "bestSeason": {
@@ -36381,7 +36381,7 @@ window.NHL_DATA = {
       "birthCountry": "CAN",
       "birthDate": "1993-03-15",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476460.png",
-      "currentScore": 76,
+      "currentScore": 75,
       "legendScore": null,
       "colors": {
         "primary": "#041e42",
@@ -36563,10 +36563,10 @@ window.NHL_DATA = {
           "age": 33,
           "team": "Jets",
           "teamName": "Winnipeg Jets",
-          "gp": 28,
+          "gp": 29,
           "g": 9,
-          "a": 25,
-          "p": 34,
+          "a": 26,
+          "p": 35,
           "pm": 13,
           "score": 65
         }
@@ -36577,10 +36577,10 @@ window.NHL_DATA = {
         "age": 33,
         "team": "Jets",
         "teamName": "Winnipeg Jets",
-        "gp": 28,
+        "gp": 29,
         "g": 9,
-        "a": 25,
-        "p": 34,
+        "a": 26,
+        "p": 35,
         "pm": 13,
         "score": 65
       },
@@ -37069,6 +37069,194 @@ window.NHL_DATA = {
         "p": 66,
         "pm": 9,
         "score": 56
+      }
+    },
+    {
+      "id": 8479314,
+      "name": "Matthew Tkachuk",
+      "pos": "LW",
+      "active": true,
+      "teamCode": "FLA",
+      "country": "United States",
+      "birthCountry": "USA",
+      "birthDate": "1997-12-11",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8479314.png",
+      "currentScore": 75,
+      "legendScore": null,
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#c8102e"
+      },
+      "seasons": [
+        {
+          "season": "2016-17",
+          "seasonId": 20162017,
+          "age": 18,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 76,
+          "g": 13,
+          "a": 35,
+          "p": 48,
+          "pm": 14,
+          "score": 50
+        },
+        {
+          "season": "2017-18",
+          "seasonId": 20172018,
+          "age": 19,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 68,
+          "g": 24,
+          "a": 25,
+          "p": 49,
+          "pm": -1,
+          "score": 52
+        },
+        {
+          "season": "2018-19",
+          "seasonId": 20182019,
+          "age": 20,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 80,
+          "g": 34,
+          "a": 43,
+          "p": 77,
+          "pm": 14,
+          "score": 58
+        },
+        {
+          "season": "2019-20",
+          "seasonId": 20192020,
+          "age": 21,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 69,
+          "g": 23,
+          "a": 38,
+          "p": 61,
+          "pm": -5,
+          "score": 56
+        },
+        {
+          "season": "2020-21",
+          "seasonId": 20202021,
+          "age": 22,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 56,
+          "g": 16,
+          "a": 27,
+          "p": 43,
+          "pm": 6,
+          "score": 54
+        },
+        {
+          "season": "2021-22",
+          "seasonId": 20212022,
+          "age": 23,
+          "team": "Flames",
+          "teamName": "Calgary Flames",
+          "gp": 82,
+          "g": 42,
+          "a": 62,
+          "p": 104,
+          "pm": 57,
+          "score": 67
+        },
+        {
+          "season": "2022-23",
+          "seasonId": 20222023,
+          "age": 24,
+          "team": "Panthers",
+          "teamName": "Florida Panthers",
+          "gp": 79,
+          "g": 40,
+          "a": 69,
+          "p": 109,
+          "pm": 29,
+          "score": 69
+        },
+        {
+          "season": "2023-24",
+          "seasonId": 20232024,
+          "age": 25,
+          "team": "Panthers",
+          "teamName": "Florida Panthers",
+          "gp": 80,
+          "g": 26,
+          "a": 62,
+          "p": 88,
+          "pm": 19,
+          "score": 62
+        },
+        {
+          "season": "2024-25",
+          "seasonId": 20242025,
+          "age": 26,
+          "team": "Panthers",
+          "teamName": "Florida Panthers",
+          "gp": 52,
+          "g": 22,
+          "a": 35,
+          "p": 57,
+          "pm": -3,
+          "score": 61
+        },
+        {
+          "season": "2025-26",
+          "seasonId": 20252026,
+          "age": 27,
+          "team": "Panthers",
+          "teamName": "Florida Panthers",
+          "gp": 31,
+          "g": 13,
+          "a": 21,
+          "p": 34,
+          "pm": -6,
+          "score": 60
+        },
+        {
+          "season": "2026-27",
+          "seasonId": 20262027,
+          "age": 28,
+          "team": "Panthers",
+          "teamName": "Florida Panthers",
+          "gp": 27,
+          "g": 7,
+          "a": 28,
+          "p": 35,
+          "pm": 3,
+          "score": 65
+        }
+      ],
+      "bestSeason": {
+        "season": "2022-23",
+        "seasonId": 20222023,
+        "age": 24,
+        "team": "Panthers",
+        "teamName": "Florida Panthers",
+        "gp": 79,
+        "g": 40,
+        "a": 69,
+        "p": 109,
+        "pm": 29,
+        "score": 69
+      },
+      "age22Season": {
+        "season": "2020-21",
+        "seasonId": 20202021,
+        "age": 22,
+        "team": "Flames",
+        "teamName": "Calgary Flames",
+        "gp": 56,
+        "g": 16,
+        "a": 27,
+        "p": 43,
+        "pm": 6,
+        "score": 54
       }
     },
     {
@@ -38443,194 +38631,6 @@ window.NHL_DATA = {
         "p": 40,
         "pm": 5,
         "score": 47
-      }
-    },
-    {
-      "id": 8477504,
-      "name": "Josh Morrissey",
-      "pos": "D",
-      "active": true,
-      "teamCode": "WPG",
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "birthDate": "1995-03-28",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8477504.png",
-      "currentScore": 76,
-      "legendScore": null,
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#7b303e"
-      },
-      "seasons": [
-        {
-          "season": "2016-17",
-          "seasonId": 20162017,
-          "age": 21,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 82,
-          "g": 6,
-          "a": 14,
-          "p": 20,
-          "pm": 6,
-          "score": 42
-        },
-        {
-          "season": "2017-18",
-          "seasonId": 20172018,
-          "age": 22,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 81,
-          "g": 7,
-          "a": 19,
-          "p": 26,
-          "pm": 15,
-          "score": 44
-        },
-        {
-          "season": "2018-19",
-          "seasonId": 20182019,
-          "age": 23,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 59,
-          "g": 6,
-          "a": 25,
-          "p": 31,
-          "pm": 9,
-          "score": 49
-        },
-        {
-          "season": "2019-20",
-          "seasonId": 20192020,
-          "age": 24,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 65,
-          "g": 5,
-          "a": 26,
-          "p": 31,
-          "pm": 1,
-          "score": 47
-        },
-        {
-          "season": "2020-21",
-          "seasonId": 20202021,
-          "age": 25,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 56,
-          "g": 4,
-          "a": 17,
-          "p": 21,
-          "pm": -1,
-          "score": 45
-        },
-        {
-          "season": "2021-22",
-          "seasonId": 20212022,
-          "age": 26,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 79,
-          "g": 12,
-          "a": 25,
-          "p": 37,
-          "pm": -3,
-          "score": 47
-        },
-        {
-          "season": "2022-23",
-          "seasonId": 20222023,
-          "age": 27,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 78,
-          "g": 16,
-          "a": 60,
-          "p": 76,
-          "pm": 2,
-          "score": 58
-        },
-        {
-          "season": "2023-24",
-          "seasonId": 20232024,
-          "age": 28,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 81,
-          "g": 10,
-          "a": 59,
-          "p": 69,
-          "pm": 34,
-          "score": 57
-        },
-        {
-          "season": "2024-25",
-          "seasonId": 20242025,
-          "age": 29,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 80,
-          "g": 14,
-          "a": 48,
-          "p": 62,
-          "pm": 17,
-          "score": 55
-        },
-        {
-          "season": "2025-26",
-          "seasonId": 20252026,
-          "age": 30,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 77,
-          "g": 14,
-          "a": 41,
-          "p": 55,
-          "pm": 6,
-          "score": 53
-        },
-        {
-          "season": "2026-27",
-          "seasonId": 20262027,
-          "age": 31,
-          "team": "Jets",
-          "teamName": "Winnipeg Jets",
-          "gp": 13,
-          "g": 2,
-          "a": 9,
-          "p": 11,
-          "pm": 13,
-          "score": 60
-        }
-      ],
-      "bestSeason": {
-        "season": "2026-27",
-        "seasonId": 20262027,
-        "age": 31,
-        "team": "Jets",
-        "teamName": "Winnipeg Jets",
-        "gp": 13,
-        "g": 2,
-        "a": 9,
-        "p": 11,
-        "pm": 13,
-        "score": 60
-      },
-      "age22Season": {
-        "season": "2017-18",
-        "seasonId": 20172018,
-        "age": 22,
-        "team": "Jets",
-        "teamName": "Winnipeg Jets",
-        "gp": 81,
-        "g": 7,
-        "a": 19,
-        "p": 26,
-        "pm": 15,
-        "score": 44
       }
     },
     {
@@ -40552,10 +40552,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-12-01 03:09 UTC",
+  "LAST_UPDATE": "2026-12-01 04:09 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-01T03:09:00Z"
+    "standingsDateTimeUtc": "2026-12-01T04:09:00Z"
   }
 };

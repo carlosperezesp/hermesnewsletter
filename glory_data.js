@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-01 03:12 UTC",
+  "UPDATED": "2026-12-01 04:11 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -336,8 +336,8 @@ window.GLORY_DATA = {
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
-      "San Antonio Spurs",
       "Boston Celtics",
+      "San Antonio Spurs",
       "Minnesota Timberwolves",
       "Oklahoma City Thunder",
       "Denver Nuggets",

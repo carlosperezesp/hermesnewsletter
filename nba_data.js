@@ -8,14 +8,14 @@ window.NBA_DATA = {
       "shortName": "San Antonio",
       "commonName": "Spurs",
       "conf": "W",
-      "gp": 21,
+      "gp": 22,
       "w": 17,
-      "l": 4,
-      "winPct": 0.81,
-      "gf": 2453,
-      "ga": 2215,
-      "gd": 238,
-      "score": 87,
+      "l": 5,
+      "winPct": 0.773,
+      "gf": 2578,
+      "ga": 2347,
+      "gd": 231,
+      "score": 82,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
       "colors": {
         "primary": "#c4ced4",
@@ -143,6 +143,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "BOS",
+      "city": "Boston Celtics",
+      "shortName": "Boston",
+      "commonName": "Celtics",
+      "conf": "E",
+      "gp": 21,
+      "w": 13,
+      "l": 8,
+      "winPct": 0.619,
+      "gf": 2338,
+      "ga": 2166,
+      "gd": 172,
+      "score": 66,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      }
+    },
+    {
       "code": "DET",
       "city": "Detroit Pistons",
       "shortName": "Detroit",
@@ -183,26 +203,6 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "BOS",
-      "city": "Boston Celtics",
-      "shortName": "Boston",
-      "commonName": "Celtics",
-      "conf": "E",
-      "gp": 20,
-      "w": 12,
-      "l": 8,
-      "winPct": 0.6,
-      "gf": 2213,
-      "ga": 2065,
-      "gd": 148,
-      "score": 63,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
-      }
-    },
-    {
       "code": "NY",
       "city": "New York Knicks",
       "shortName": "New York",
@@ -223,26 +223,6 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "DAL",
-      "city": "Dallas Mavericks",
-      "shortName": "Dallas",
-      "commonName": "Mavericks",
-      "conf": "W",
-      "gp": 19,
-      "w": 12,
-      "l": 7,
-      "winPct": 0.632,
-      "gf": 2144,
-      "ga": 2122,
-      "gd": 22,
-      "score": 54,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-      "colors": {
-        "primary": "#00538c",
-        "secondary": "#002b5e"
-      }
-    },
-    {
       "code": "MIA",
       "city": "Miami Heat",
       "shortName": "Miami",
@@ -260,6 +240,26 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#98002e",
         "secondary": "#f9a01b"
+      }
+    },
+    {
+      "code": "DAL",
+      "city": "Dallas Mavericks",
+      "shortName": "Dallas",
+      "commonName": "Mavericks",
+      "conf": "W",
+      "gp": 20,
+      "w": 12,
+      "l": 8,
+      "winPct": 0.6,
+      "gf": 2245,
+      "ga": 2247,
+      "gd": -2,
+      "score": 49,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "colors": {
+        "primary": "#00538c",
+        "secondary": "#002b5e"
       }
     },
     {
@@ -568,13 +568,13 @@ window.NBA_DATA = {
       "shortName": "Milwaukee",
       "commonName": "Bucks",
       "conf": "E",
-      "gp": 21,
-      "w": 3,
+      "gp": 22,
+      "w": 4,
       "l": 18,
-      "winPct": 0.143,
-      "gf": 2289,
-      "ga": 2508,
-      "gd": -219,
+      "winPct": 0.182,
+      "gf": 2421,
+      "ga": 2633,
+      "gd": -212,
       "score": 0,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "colors": {
@@ -9193,29 +9193,13 @@ window.NBA_DATA = {
         "prevRank": 1
       },
       {
-        "teamCode": "SA",
-        "city": "San Antonio Spurs",
-        "era": "2023–present",
-        "rings": 0,
-        "dynastyScore": 57.9,
-        "threshold": 89.4,
-        "gap": 31.5,
-        "note": "Wembanyama era · generational rebuild underway",
-        "needs": "Needs at least one title + sustained dominance",
-        "colors": {
-          "primary": "#c4ced4",
-          "secondary": "#000000"
-        },
-        "prevRank": 2
-      },
-      {
         "teamCode": "BOS",
         "city": "Boston Celtics",
         "era": "2022–present",
         "rings": 1,
-        "dynastyScore": 56.7,
+        "dynastyScore": 58.3,
         "threshold": 89.4,
-        "gap": 32.7,
+        "gap": 31.1,
         "note": "2024 Champions · Tatum/Brown core",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9223,6 +9207,22 @@ window.NBA_DATA = {
           "secondary": "#ba9653"
         },
         "prevRank": 3
+      },
+      {
+        "teamCode": "SA",
+        "city": "San Antonio Spurs",
+        "era": "2023–present",
+        "rings": 0,
+        "dynastyScore": 55.1,
+        "threshold": 89.4,
+        "gap": 34.3,
+        "note": "Wembanyama era · generational rebuild underway",
+        "needs": "Needs at least one title + sustained dominance",
+        "colors": {
+          "primary": "#c4ced4",
+          "secondary": "#000000"
+        },
+        "prevRank": 2
       },
       {
         "teamCode": "MIN",
@@ -9254,7 +9254,7 @@ window.NBA_DATA = {
           "primary": "#007ac1",
           "secondary": "#ef3b24"
         },
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "teamCode": "DEN",
@@ -9270,7 +9270,7 @@ window.NBA_DATA = {
           "primary": "#0e2240",
           "secondary": "#fec524"
         },
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "teamCode": "GS",
@@ -9551,7 +9551,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-01 03:09 UTC",
+  "LAST_UPDATE": "2026-12-01 04:09 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
