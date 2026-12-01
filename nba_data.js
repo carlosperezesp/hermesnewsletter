@@ -23,19 +23,39 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "HOU",
+      "city": "Houston Rockets",
+      "shortName": "Houston",
+      "commonName": "Rockets",
+      "conf": "W",
+      "gp": 21,
+      "w": 16,
+      "l": 5,
+      "winPct": 0.762,
+      "gf": 2483,
+      "ga": 2286,
+      "gd": 197,
+      "score": 79,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "colors": {
+        "primary": "#ce1141",
+        "secondary": "#c4cdd2"
+      }
+    },
+    {
       "code": "LAL",
       "city": "Los Angeles Lakers",
       "shortName": "Los Angeles",
       "commonName": "Lakers",
       "conf": "W",
-      "gp": 20,
+      "gp": 21,
       "w": 16,
-      "l": 4,
-      "winPct": 0.8,
-      "gf": 2348,
-      "ga": 2223,
-      "gd": 125,
-      "score": 77,
+      "l": 5,
+      "winPct": 0.762,
+      "gf": 2453,
+      "ga": 2333,
+      "gd": 120,
+      "score": 73,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "colors": {
         "primary": "#552583",
@@ -83,26 +103,6 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "HOU",
-      "city": "Houston Rockets",
-      "shortName": "Houston",
-      "commonName": "Rockets",
-      "conf": "W",
-      "gp": 20,
-      "w": 15,
-      "l": 5,
-      "winPct": 0.75,
-      "gf": 2373,
-      "ga": 2181,
-      "gd": 192,
-      "score": 79,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#c4cdd2"
-      }
-    },
-    {
       "code": "MEM",
       "city": "Memphis Grizzlies",
       "shortName": "Memphis",
@@ -143,6 +143,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "DET",
+      "city": "Detroit Pistons",
+      "shortName": "Detroit",
+      "commonName": "Pistons",
+      "conf": "E",
+      "gp": 20,
+      "w": 13,
+      "l": 7,
+      "winPct": 0.65,
+      "gf": 2244,
+      "ga": 2128,
+      "gd": 116,
+      "score": 64,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "colors": {
+        "primary": "#c8102e",
+        "secondary": "#006bb6"
+      }
+    },
+    {
       "code": "ATL",
       "city": "Atlanta Hawks",
       "shortName": "Atlanta",
@@ -180,26 +200,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#007a33",
         "secondary": "#ba9653"
-      }
-    },
-    {
-      "code": "DET",
-      "city": "Detroit Pistons",
-      "shortName": "Detroit",
-      "commonName": "Pistons",
-      "conf": "E",
-      "gp": 19,
-      "w": 12,
-      "l": 7,
-      "winPct": 0.632,
-      "gf": 2132,
-      "ga": 2029,
-      "gd": 103,
-      "score": 62,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-      "colors": {
-        "primary": "#c8102e",
-        "secondary": "#006bb6"
       }
     },
     {
@@ -263,19 +263,39 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "OKC",
+      "city": "Oklahoma City Thunder",
+      "shortName": "Oklahoma City",
+      "commonName": "Thunder",
+      "conf": "W",
+      "gp": 21,
+      "w": 11,
+      "l": 10,
+      "winPct": 0.524,
+      "gf": 2367,
+      "ga": 2317,
+      "gd": 50,
+      "score": 47,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "colors": {
+        "primary": "#007ac1",
+        "secondary": "#ef3b24"
+      }
+    },
+    {
       "code": "DEN",
       "city": "Denver Nuggets",
       "shortName": "Denver",
       "commonName": "Nuggets",
       "conf": "W",
-      "gp": 18,
+      "gp": 19,
       "w": 11,
-      "l": 7,
-      "winPct": 0.611,
-      "gf": 2081,
-      "ga": 2073,
-      "gd": 8,
-      "score": 51,
+      "l": 8,
+      "winPct": 0.579,
+      "gf": 2180,
+      "ga": 2185,
+      "gd": -5,
+      "score": 47,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "colors": {
         "primary": "#0e2240",
@@ -300,26 +320,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#1d428a",
         "secondary": "#ffc72c"
-      }
-    },
-    {
-      "code": "OKC",
-      "city": "Oklahoma City Thunder",
-      "shortName": "Oklahoma City",
-      "commonName": "Thunder",
-      "conf": "W",
-      "gp": 20,
-      "w": 10,
-      "l": 10,
-      "winPct": 0.5,
-      "gf": 2258,
-      "ga": 2216,
-      "gd": 42,
-      "score": 45,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-      "colors": {
-        "primary": "#007ac1",
-        "secondary": "#ef3b24"
       }
     },
     {
@@ -428,14 +428,14 @@ window.NBA_DATA = {
       "shortName": "Washington",
       "commonName": "Wizards",
       "conf": "E",
-      "gp": 20,
+      "gp": 21,
       "w": 7,
-      "l": 13,
-      "winPct": 0.35,
-      "gf": 2193,
-      "ga": 2324,
-      "gd": -131,
-      "score": 17,
+      "l": 14,
+      "winPct": 0.333,
+      "gf": 2296,
+      "ga": 2439,
+      "gd": -143,
+      "score": 15,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "colors": {
         "primary": "#002b5e",
@@ -483,19 +483,39 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "BKN",
-      "city": "Brooklyn Nets",
-      "shortName": "Brooklyn",
-      "commonName": "Nets",
+      "code": "CHA",
+      "city": "Charlotte Hornets",
+      "shortName": "Charlotte",
+      "commonName": "Hornets",
       "conf": "E",
       "gp": 19,
       "w": 5,
       "l": 14,
       "winPct": 0.263,
-      "gf": 2101,
-      "ga": 2261,
-      "gd": -160,
-      "score": 6,
+      "gf": 1946,
+      "ga": 2102,
+      "gd": -156,
+      "score": 7,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+      "colors": {
+        "primary": "#1d1160",
+        "secondary": "#00788c"
+      }
+    },
+    {
+      "code": "BKN",
+      "city": "Brooklyn Nets",
+      "shortName": "Brooklyn",
+      "commonName": "Nets",
+      "conf": "E",
+      "gp": 20,
+      "w": 5,
+      "l": 15,
+      "winPct": 0.25,
+      "gf": 2202,
+      "ga": 2370,
+      "gd": -168,
+      "score": 5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "colors": {
         "primary": "#000000",
@@ -540,26 +560,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#002b5e",
         "secondary": "#00471b"
-      }
-    },
-    {
-      "code": "CHA",
-      "city": "Charlotte Hornets",
-      "shortName": "Charlotte",
-      "commonName": "Hornets",
-      "conf": "E",
-      "gp": 18,
-      "w": 4,
-      "l": 14,
-      "winPct": 0.222,
-      "gf": 1831,
-      "ga": 1999,
-      "gd": -168,
-      "score": 1,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "colors": {
-        "primary": "#1d1160",
-        "secondary": "#00788c"
       }
     },
     {
@@ -9181,9 +9181,9 @@ window.NBA_DATA = {
         "city": "Los Angeles Lakers",
         "era": "2020–present",
         "rings": 1,
-        "dynastyScore": 64.3,
+        "dynastyScore": 62.2,
         "threshold": 89.4,
-        "gap": 25.1,
+        "gap": 27.2,
         "note": "2020 Bubble Champions · LeBron/AD · finals ambitions",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9241,29 +9241,13 @@ window.NBA_DATA = {
         "prevRank": 4
       },
       {
-        "teamCode": "DEN",
-        "city": "Denver Nuggets",
-        "era": "2019–present",
-        "rings": 1,
-        "dynastyScore": 50.0,
-        "threshold": 89.4,
-        "gap": 39.4,
-        "note": "2023 Champions · Jokic 3× MVP era",
-        "needs": "2–3 more titles + another dominant era needed",
-        "colors": {
-          "primary": "#0e2240",
-          "secondary": "#fec524"
-        },
-        "prevRank": 5
-      },
-      {
         "teamCode": "OKC",
         "city": "Oklahoma City Thunder",
         "era": "2023–present",
         "rings": 1,
-        "dynastyScore": 46.8,
+        "dynastyScore": 47.9,
         "threshold": 89.4,
-        "gap": 42.6,
+        "gap": 41.5,
         "note": "2025 Champions · SGA Finals MVP · dynasty begins",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9271,6 +9255,22 @@ window.NBA_DATA = {
           "secondary": "#ef3b24"
         },
         "prevRank": 6
+      },
+      {
+        "teamCode": "DEN",
+        "city": "Denver Nuggets",
+        "era": "2019–present",
+        "rings": 1,
+        "dynastyScore": 47.9,
+        "threshold": 89.4,
+        "gap": 41.5,
+        "note": "2023 Champions · Jokic 3× MVP era",
+        "needs": "2–3 more titles + another dominant era needed",
+        "colors": {
+          "primary": "#0e2240",
+          "secondary": "#fec524"
+        },
+        "prevRank": 5
       },
       {
         "teamCode": "GS",
@@ -9551,7 +9551,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-11-30 19:30 UTC",
+  "LAST_UPDATE": "2026-12-01 03:09 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

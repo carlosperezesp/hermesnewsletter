@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-11-30 19:33 UTC",
+  "UPDATED": "2026-12-01 03:12 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -339,8 +339,8 @@ window.GLORY_DATA = {
       "San Antonio Spurs",
       "Boston Celtics",
       "Minnesota Timberwolves",
-      "Denver Nuggets",
       "Oklahoma City Thunder",
+      "Denver Nuggets",
       "Golden State Warriors",
       "New York Knicks",
       "Milwaukee Bucks",
@@ -636,8 +636,8 @@ window.GLORY_DATA = {
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",
-      "M Jansen",
       "JJ Bumrah",
+      "M Jansen",
       "JC Archer",
       "JC Tongue",
       "MJ Henry",

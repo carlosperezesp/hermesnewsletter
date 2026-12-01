@@ -1,6 +1,6 @@
-// Auto-generated 2026-11-30 19:31 UTC
+// Auto-generated 2026-12-01 03:10 UTC
 window.MOTOGP_DATA = {
-  "UPDATED": "2026-11-30 19:31 UTC",
+  "UPDATED": "2026-12-01 03:10 UTC",
   "SEASON": "2026",
   "ROUND": 3,
   "TOTAL_ROUNDS": 22,
@@ -296,6 +296,14 @@ window.MOTOGP_DATA = {
         "logo": "https://flagcdn.com/24x18/it.png",
         "bike": "Aprilia",
         "primary": "#003366"
+      },
+      {
+        "pos": 2,
+        "name": "Marc Márquez",
+        "country": "SPA",
+        "logo": "https://flagcdn.com/24x18/es.png",
+        "bike": "Ducati",
+        "primary": "#CC0000"
       }
     ]
   },
