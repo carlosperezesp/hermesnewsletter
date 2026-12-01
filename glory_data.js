@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-01 10:01 UTC",
+  "UPDATED": "2026-12-01 23:56 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -326,8 +326,8 @@ window.GLORY_DATA = {
       "LeBron James",
       "Giannis Antetokounmpo",
       "Nikola Jokic",
-      "Luka Doncic",
       "Shai Gilgeous-Alexander",
+      "Luka Doncic",
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",

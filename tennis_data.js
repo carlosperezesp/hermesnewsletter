@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-01 10:01 UTC
+// Auto-generated 2026-12-01 23:56 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-01 10:01 UTC",
+  "UPDATED": "2026-12-01 23:56 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -5752,9 +5752,9 @@ window.TENNIS_DATA = {
       "prevListRank": 44,
       "tournamentStatus": {
         "tournament": "Quito Open",
-        "state": "alive",
+        "state": "out",
         "round": "R128",
-        "reason": ""
+        "reason": "Eliminado en R128"
       },
       "prevActiveScore": 63.8
     },
@@ -7047,7 +7047,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Quito Open",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 52.4
@@ -7423,7 +7423,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 50.9
@@ -7732,9 +7732,9 @@ window.TENNIS_DATA = {
       "prevListRank": 102,
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
+        "state": "out",
         "round": "R128",
-        "reason": ""
+        "reason": "Eliminado en R128"
       },
       "prevActiveScore": 49.3
     },
@@ -8117,7 +8117,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 45.8
@@ -8223,7 +8223,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Quito Open",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 44.4
@@ -10155,15 +10155,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "R128",
-          "w": "Alice Tubello",
+          "w": "Oceane Dodin",
           "w_logo": "",
-          "l": "Oceane Dodin",
+          "l": "Alice Tubello",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-3",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 49.3,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 49.3,
           "match_score": 49.3
         },
         {
@@ -10172,22 +10172,22 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Liv Boulard",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 45.8,
           "l_score": null,
           "match_score": 45.8
         },
         {
           "round": "R128",
-          "w": "Alice Soulie",
+          "w": "Aliona Falei",
           "w_logo": "",
-          "l": "Aliona Falei",
+          "l": "Alice Soulie",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10198,9 +10198,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Clervie Ngounoue",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 4-6 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10211,9 +10211,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Lidia Encheva",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10224,7 +10224,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Samira De Stefano",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-3 6-2",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10237,9 +10237,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Rositsa Dencheva",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10253,15 +10253,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "R128",
-          "w": "Laura Samson",
+          "w": "Anastasia Zolotareva",
           "w_logo": "",
-          "l": "Anastasia Zolotareva",
+          "l": "Laura Samson",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "1-6 7-6 (7-5) 3-1 ret",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 63.8,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 63.8,
           "match_score": 63.8
         },
         {
@@ -10270,9 +10270,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Sol Ailin Larraya Guidi",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "7-5 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 52.7,
           "l_score": null,
           "match_score": 52.7
@@ -10283,9 +10283,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Justina Gonzalez Daniele",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 44.4,
           "l_score": null,
           "match_score": 44.4
@@ -10296,48 +10296,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Varvara Lepchenko",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-2 6-2",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        },
-        {
-          "round": "R128",
-          "w": "Alexandra Osborne",
-          "w_logo": "",
-          "l": "Mell Reasco Gonzalez",
-          "l_logo": "",
-          "score": "por jugar",
-          "day": "hoy",
-          "scheduled": true,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        },
-        {
-          "round": "R128",
-          "w": "Bianca Jolie Fernandez",
-          "w_logo": "",
-          "l": "Ipek Oz",
-          "l_logo": "",
-          "score": "por jugar",
-          "day": "hoy",
-          "scheduled": true,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        },
-        {
-          "round": "R128",
-          "w": "Camila Romero",
-          "w_logo": "",
-          "l": "Marie Vogt",
-          "l_logo": "",
-          "score": "por jugar",
-          "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10348,9 +10309,48 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Daria Egorova",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-7 (6-8) 6-3 6-3",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": null,
+          "match_score": 0.0
+        },
+        {
+          "round": "R128",
+          "w": "Diletta Cherubini",
+          "w_logo": "",
+          "l": "Ayana Akli",
+          "l_logo": "",
+          "score": "6-2 6-7 (3-7) 6-2",
+          "day": "hoy",
+          "scheduled": false,
+          "w_score": null,
+          "l_score": null,
+          "match_score": 0.0
+        },
+        {
+          "round": "R128",
+          "w": "Fernanda Labrana",
+          "w_logo": "",
+          "l": "Lourdes Ayala",
+          "l_logo": "",
+          "score": "4-6 6-2 6-2",
+          "day": "hoy",
+          "scheduled": false,
+          "w_score": null,
+          "l_score": null,
+          "match_score": 0.0
+        },
+        {
+          "round": "R128",
+          "w": "Ipek Oz",
+          "w_logo": "",
+          "l": "Bianca Jolie Fernandez",
+          "l_logo": "",
+          "score": "6-2 6-1",
+          "day": "hoy",
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10378,20 +10378,11 @@ window.TENNIS_DATA = {
     ],
     "alive": [
       "Abigail Rencheli",
-      "Alexandra Osborne",
-      "Alice Soulie",
-      "Alice Tubello",
       "Aliona Falei",
       "Anastasia Zolotareva",
-      "Ayana Akli",
-      "Bianca Jolie Fernandez",
-      "Camila Romero",
       "Carolina Alves",
       "Clara Burel",
-      "Clervie Ngounoue",
-      "Daria Egorova",
       "Darja Semenistaja",
-      "Despina Papamichail",
       "Diana Martynov",
       "Diletta Cherubini",
       "Elena Pridankina",
@@ -10401,14 +10392,9 @@ window.TENNIS_DATA = {
       "Ipek Oz",
       "Jessika Ponchet",
       "Julia Riera",
-      "Justina Gonzalez Daniele",
       "Katarina Zavatska",
       "Laura Pigossi",
-      "Laura Samson",
-      "Lidia Encheva",
       "Lisa Pigato",
-      "Liv Boulard",
-      "Lourdes Ayala",
       "Mariam Bolkvadze",
       "Marie Vogt",
       "Mell Reasco Gonzalez",
@@ -10416,36 +10402,50 @@ window.TENNIS_DATA = {
       "Miriana Tona",
       "Oceane Dodin",
       "Polona Hercog",
-      "Rositsa Dencheva",
-      "Samira De Stefano",
       "Sarah Iliev",
-      "Sol Ailin Larraya Guidi",
       "Sonay Kartal",
       "Tatjana Maria",
       "Teodora Kostovic",
       "Valeriya Strakhova",
-      "Varvara Lepchenko",
       "Veronika Podrez",
-      "Vivian Wolff",
       "Weronika Falkowska",
       "Zhang Shuai",
       "Zhibek Kulambayeva"
     ],
     "out": [
+      "Alexandra Osborne",
+      "Alice Soulie",
+      "Alice Tubello",
       "Anna-Lena Friedsam",
       "Aran Teixido Garcia",
+      "Ayana Akli",
       "Barbora Palicova",
+      "Bianca Jolie Fernandez",
+      "Camila Romero",
+      "Clervie Ngounoue",
+      "Daria Egorova",
       "Darya Astakhova",
       "Darya Khamutsianskaya",
+      "Despina Papamichail",
       "Jenny Lim",
+      "Justina Gonzalez Daniele",
+      "Laura Samson",
       "Lea Ma",
+      "Lidia Encheva",
+      "Liv Boulard",
+      "Lourdes Ayala",
       "Manon Leonard",
       "Martina Colmegna",
+      "Rositsa Dencheva",
+      "Samira De Stefano",
+      "Sol Ailin Larraya Guidi",
       "Valentina Ryser",
-      "Valentina Vargas"
+      "Valentina Vargas",
+      "Varvara Lepchenko",
+      "Vivian Wolff"
     ],
-    "aliveCount": 53,
-    "matchesSeen": 35
+    "aliveCount": 34,
+    "matchesSeen": 46
   },
   "ATP_SCORE_LOG": {
     "206173": [

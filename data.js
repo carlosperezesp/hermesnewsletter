@@ -2676,7 +2676,7 @@ window.NHL_DATA = {
         "g": 3,
         "a": 19,
         "p": 22,
-        "pm": -12,
+        "pm": -13,
         "toi": 23.3,
         "shots": 58
       },
@@ -9446,7 +9446,7 @@ window.NHL_DATA = {
         "g": 9,
         "a": 6,
         "p": 15,
-        "pm": -12,
+        "pm": -11,
         "toi": 19.7,
         "shots": 68
       },
@@ -10300,7 +10300,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 19,
         "w": 9,
-        "svpct": 0.876,
+        "svpct": 0.877,
         "gaa": 3.04,
         "so": 3
       },
@@ -18651,7 +18651,7 @@ window.NHL_DATA = {
         "p": 6,
         "pm": -7,
         "toi": 14.0,
-        "shots": 29
+        "shots": 30
       },
       "trajectory": [
         38,
@@ -22276,7 +22276,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": 1,
         "toi": 14.9,
-        "shots": 20
+        "shots": 21
       },
       "trajectory": [
         38,
@@ -23431,7 +23431,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": 1,
         "toi": 8.9,
-        "shots": 13
+        "shots": 14
       },
       "trajectory": [
         38,
@@ -26284,9 +26284,9 @@ window.NHL_DATA = {
       "name": "Cole McWard",
       "pos": "D",
       "teamCode": "TOR",
-      "age": 25,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#00205b",
         "secondary": "#ffffff"
@@ -26564,7 +26564,7 @@ window.NHL_DATA = {
         "p": 3,
         "pm": -4,
         "toi": 9.0,
-        "shots": 19
+        "shots": 18
       },
       "trajectory": [
         38,
@@ -28066,9 +28066,9 @@ window.NHL_DATA = {
       "name": "Jagger Firkus",
       "pos": "RW",
       "teamCode": "SEA",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#001628",
         "secondary": "#99d9d9"
@@ -28957,9 +28957,9 @@ window.NHL_DATA = {
       "name": "Jani Nyman",
       "pos": "RW",
       "teamCode": "SEA",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Finland",
+      "birthCountry": "FIN",
       "colors": {
         "primary": "#001628",
         "secondary": "#99d9d9"
@@ -29881,9 +29881,9 @@ window.NHL_DATA = {
       "name": "Ben McCartney",
       "pos": "LW",
       "teamCode": "UTA",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
@@ -40552,10 +40552,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-12-01 09:59 UTC",
+  "LAST_UPDATE": "2026-12-01 23:53 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-01T09:58:45Z"
+    "standingsDateTimeUtc": "2026-12-01T23:52:30Z"
   }
 };
