@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-01 04:11 UTC",
+  "UPDATED": "2026-12-01 09:24 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -314,8 +314,8 @@ window.GLORY_DATA = {
       "Matthew Schaefer",
       "Macklin Celebrini",
       "Beckett Sennecke",
-      "Lane Hutson",
       "Cutter Gauthier",
+      "Lane Hutson",
       "Connor Bedard",
       "Cole Hutson",
       "Leo Carlsson",

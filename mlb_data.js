@@ -2281,7 +2281,7 @@ window.MLB_DATA = {
       "last": "Lile",
       "pos": "LF",
       "teamCode": "WSH",
-      "age": 23,
+      "age": 24,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4917889.png",
       "colors": {
         "primary": "#ab0003",
@@ -2297,7 +2297,7 @@ window.MLB_DATA = {
         "sb": 15,
         "ops": 0.725
       },
-      "legendScore": 37.2,
+      "legendScore": 38.0,
       "currentScore": 65,
       "battingScore": 65,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-01 04:09 UTC",
+  "LAST_UPDATE": "2026-12-01 09:23 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

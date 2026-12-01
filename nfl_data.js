@@ -325,6 +325,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "CAR",
+      "city": "Carolina Panthers",
+      "shortName": "Carolina",
+      "commonName": "Panthers",
+      "conf": "NFC",
+      "div": "NFC South",
+      "gp": 11,
+      "w": 6,
+      "l": 5,
+      "t": 0,
+      "winPct": 0.545,
+      "pf": 292,
+      "pa": 289,
+      "pd": 3,
+      "seed": 4,
+      "score": 44,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "colors": {
+        "primary": "#0085ca",
+        "secondary": "#101820"
+      }
+    },
+    {
       "code": "GB",
       "city": "Green Bay Packers",
       "shortName": "Green Bay",
@@ -414,29 +437,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#003594",
         "secondary": "#869397"
-      }
-    },
-    {
-      "code": "CAR",
-      "city": "Carolina Panthers",
-      "shortName": "Carolina",
-      "commonName": "Panthers",
-      "conf": "NFC",
-      "div": "NFC South",
-      "gp": 10,
-      "w": 5,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.5,
-      "pf": 254,
-      "pa": 269,
-      "pd": -15,
-      "seed": 4,
-      "score": 39,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-      "colors": {
-        "primary": "#0085ca",
-        "secondary": "#101820"
       }
     },
     {
@@ -561,16 +561,16 @@ window.NFL_DATA = {
       "commonName": "Buccaneers",
       "conf": "NFC",
       "div": "NFC South",
-      "gp": 10,
+      "gp": 11,
       "w": 3,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "winPct": 0.3,
-      "pf": 223,
-      "pa": 209,
-      "pd": 14,
+      "winPct": 0.273,
+      "pf": 243,
+      "pa": 247,
+      "pd": -4,
       "seed": 13,
-      "score": 25,
+      "score": 22,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
       "colors": {
         "primary": "#d50a0a",
@@ -949,6 +949,32 @@ window.NFL_DATA = {
       "prevRank": 8
     },
     {
+      "id": 4685720,
+      "name": "Bryce Young",
+      "pos": "QB",
+      "teamCode": "CAR",
+      "age": 25,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+      "colors": {
+        "primary": "#0085ca",
+        "secondary": "#101820"
+      },
+      "score": 82,
+      "stats": {
+        "type": "passing",
+        "cmp": 247,
+        "att": 397,
+        "pct": 62.2,
+        "yds": 2955,
+        "ypa": 7.4,
+        "td": 20,
+        "int": 7,
+        "rushYds": 46,
+        "rushTd": 0
+      },
+      "prevRank": 11
+    },
+    {
       "id": 14880,
       "name": "Kirk Cousins",
       "pos": "QB",
@@ -996,32 +1022,6 @@ window.NFL_DATA = {
         "td": 16,
         "int": 3,
         "rushYds": 56,
-        "rushTd": 0
-      },
-      "prevRank": 10
-    },
-    {
-      "id": 4685720,
-      "name": "Bryce Young",
-      "pos": "QB",
-      "teamCode": "CAR",
-      "age": 25,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
-      "colors": {
-        "primary": "#0085ca",
-        "secondary": "#101820"
-      },
-      "score": 77,
-      "stats": {
-        "type": "passing",
-        "cmp": 225,
-        "att": 368,
-        "pct": 61.1,
-        "yds": 2651,
-        "ypa": 7.2,
-        "td": 18,
-        "int": 7,
-        "rushYds": 46,
         "rushTd": 0
       }
     },
@@ -1426,6 +1426,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 3052587,
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "teamCode": "TB",
+      "age": 31,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
+      "colors": {
+        "primary": "#d50a0a",
+        "secondary": "#ff7900"
+      },
+      "score": 50,
+      "stats": {
+        "type": "passing",
+        "cmp": 137,
+        "att": 221,
+        "pct": 62.0,
+        "yds": 1432,
+        "ypa": 6.5,
+        "td": 6,
+        "int": 6,
+        "rushYds": 136,
+        "rushTd": 0
+      }
+    },
+    {
       "id": 4040715,
       "name": "Jalen Hurts",
       "pos": "QB",
@@ -1573,31 +1598,6 @@ window.NFL_DATA = {
         "int": 3,
         "rushYds": 167,
         "rushTd": 2
-      }
-    },
-    {
-      "id": 3052587,
-      "name": "Baker Mayfield",
-      "pos": "QB",
-      "teamCode": "TB",
-      "age": 31,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
-      "colors": {
-        "primary": "#d50a0a",
-        "secondary": "#ff7900"
-      },
-      "score": 47,
-      "stats": {
-        "type": "passing",
-        "cmp": 106,
-        "att": 175,
-        "pct": 60.6,
-        "yds": 1109,
-        "ypa": 6.3,
-        "td": 5,
-        "int": 4,
-        "rushYds": 116,
-        "rushTd": 0
       }
     },
     {
@@ -2165,11 +2165,11 @@ window.NFL_DATA = {
           "secondary": "#101820"
         },
         "age": 25,
-        "currentScore": 77,
-        "projectedScore": 71.1,
+        "currentScore": 82,
+        "projectedScore": 74.4,
         "threshold": 90.0,
-        "gap": 18.9,
-        "note": "Joven con pedigrí — salto a elite pendiente",
+        "gap": 15.6,
+        "note": "De los mejores de su generación",
         "prevRank": 2
       },
       {
@@ -2255,7 +2255,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-01 04:09 UTC",
+  "LAST_UPDATE": "2026-12-01 09:23 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
