@@ -1529,13 +1529,13 @@ window.NBA_DATA = {
       },
       "score": 73,
       "stats": {
-        "gp": 20,
-        "pts": 19.3,
+        "gp": 21,
+        "pts": 19.4,
         "reb": 7.4,
         "ast": 3.6,
         "stl": 1.1,
         "blk": 0.8,
-        "min": 32.0
+        "min": 32.1
       },
       "legendScore": 46.9
     },
@@ -2479,10 +2479,10 @@ window.NBA_DATA = {
       },
       "score": 65,
       "stats": {
-        "gp": 20,
-        "pts": 13.7,
-        "reb": 6.2,
-        "ast": 4.5,
+        "gp": 21,
+        "pts": 13.5,
+        "reb": 6.1,
+        "ast": 4.6,
         "stl": 1.6,
         "blk": 0.4,
         "min": 34.1
@@ -4479,40 +4479,15 @@ window.NBA_DATA = {
       },
       "score": 55,
       "stats": {
-        "gp": 21,
-        "pts": 11.5,
-        "reb": 3.2,
+        "gp": 22,
+        "pts": 11.2,
+        "reb": 3.3,
         "ast": 1.2,
         "stl": 0.8,
         "blk": 0.1,
         "min": 26.3
       },
       "legendScore": 35.8
-    },
-    {
-      "id": 5254165,
-      "name": "Keaton Wagler",
-      "first": "Keaton",
-      "last": "Wagler",
-      "pos": "G",
-      "teamCode": "LAC",
-      "age": 19,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
-      "colors": {
-        "primary": "#c8102e",
-        "secondary": "#1d428a"
-      },
-      "score": 55,
-      "stats": {
-        "gp": 19,
-        "pts": 10.5,
-        "reb": 3.4,
-        "ast": 2.7,
-        "stl": 0.7,
-        "blk": 0.1,
-        "min": 21.2
-      },
-      "legendScore": 31.8
     },
     {
       "id": 4066372,
@@ -4813,6 +4788,31 @@ window.NBA_DATA = {
         "min": 22.3
       },
       "legendScore": 44.2
+    },
+    {
+      "id": 5254165,
+      "name": "Keaton Wagler",
+      "first": "Keaton",
+      "last": "Wagler",
+      "pos": "G",
+      "teamCode": "LAC",
+      "age": 19,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+      "colors": {
+        "primary": "#c8102e",
+        "secondary": "#1d428a"
+      },
+      "score": 54,
+      "stats": {
+        "gp": 20,
+        "pts": 10.4,
+        "reb": 3.3,
+        "ast": 2.6,
+        "stl": 0.7,
+        "blk": 0.1,
+        "min": 20.9
+      },
+      "legendScore": 31.2
     },
     {
       "id": 4395723,
@@ -5246,7 +5246,7 @@ window.NBA_DATA = {
       "last": "Williams",
       "pos": "G",
       "teamCode": "OKC",
-      "age": 31,
+      "age": 32,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png",
       "colors": {
         "primary": "#007ac1",
@@ -5262,7 +5262,7 @@ window.NBA_DATA = {
         "blk": 0.3,
         "min": 21.6
       },
-      "legendScore": 42.1
+      "legendScore": 43.1
     },
     {
       "id": 3150844,
@@ -5479,13 +5479,13 @@ window.NBA_DATA = {
       },
       "score": 51,
       "stats": {
-        "gp": 19,
-        "pts": 7.8,
-        "reb": 5.6,
+        "gp": 20,
+        "pts": 7.7,
+        "reb": 5.8,
         "ast": 0.8,
-        "stl": 0.4,
+        "stl": 0.3,
         "blk": 0.9,
-        "min": 18.6
+        "min": 18.4
       },
       "legendScore": 30.5
     },
@@ -5504,13 +5504,13 @@ window.NBA_DATA = {
       },
       "score": 51,
       "stats": {
-        "gp": 15,
-        "pts": 7.3,
-        "reb": 2.7,
-        "ast": 4.3,
+        "gp": 16,
+        "pts": 6.9,
+        "reb": 2.8,
+        "ast": 4.2,
         "stl": 0.7,
-        "blk": 0.3,
-        "min": 22.7
+        "blk": 0.2,
+        "min": 22.6
       },
       "legendScore": 29.5
     },
@@ -6404,13 +6404,13 @@ window.NBA_DATA = {
       },
       "score": 48,
       "stats": {
-        "gp": 17,
-        "pts": 7.4,
-        "reb": 1.8,
+        "gp": 18,
+        "pts": 7.2,
+        "reb": 2.0,
         "ast": 1.4,
         "stl": 0.8,
         "blk": 0.1,
-        "min": 18.6
+        "min": 18.9
       },
       "legendScore": 30.9
     },
@@ -6504,13 +6504,13 @@ window.NBA_DATA = {
       },
       "score": 47,
       "stats": {
-        "gp": 19,
-        "pts": 5.9,
-        "reb": 3.5,
+        "gp": 20,
+        "pts": 6.2,
+        "reb": 3.6,
         "ast": 0.8,
-        "stl": 0.7,
-        "blk": 0.4,
-        "min": 18.1
+        "stl": 0.8,
+        "blk": 0.3,
+        "min": 18.6
       },
       "legendScore": 28.3
     },
@@ -6629,12 +6629,12 @@ window.NBA_DATA = {
       },
       "score": 47,
       "stats": {
-        "gp": 21,
-        "pts": 4.5,
+        "gp": 22,
+        "pts": 4.7,
         "reb": 6.0,
         "ast": 0.5,
         "stl": 0.5,
-        "blk": 1.4,
+        "blk": 1.5,
         "min": 17.0
       },
       "legendScore": 28.3
@@ -7140,6 +7140,31 @@ window.NBA_DATA = {
       "legendScore": 34.2
     },
     {
+      "id": 5242496,
+      "name": "Noa Essengue",
+      "first": "Noa",
+      "last": "Essengue",
+      "pos": "F",
+      "teamCode": "CHI",
+      "age": 19,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5242496.png",
+      "colors": {
+        "primary": "#ce1141",
+        "secondary": "#000000"
+      },
+      "score": 45,
+      "stats": {
+        "gp": 19,
+        "pts": 5.6,
+        "reb": 3.0,
+        "ast": 0.6,
+        "stl": 0.5,
+        "blk": 0.2,
+        "min": 12.5
+      },
+      "legendScore": 26.2
+    },
+    {
       "id": 2583632,
       "name": "Royce O'Neale",
       "first": "Royce",
@@ -7246,7 +7271,7 @@ window.NBA_DATA = {
       "last": "Payton II",
       "pos": "G",
       "teamCode": "GS",
-      "age": 33,
+      "age": 34,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
       "colors": {
         "primary": "#1d428a",
@@ -7465,31 +7490,6 @@ window.NBA_DATA = {
       "legendScore": 39.6
     },
     {
-      "id": 5242496,
-      "name": "Noa Essengue",
-      "first": "Noa",
-      "last": "Essengue",
-      "pos": "F",
-      "teamCode": "CHI",
-      "age": 19,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5242496.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#000000"
-      },
-      "score": 44,
-      "stats": {
-        "gp": 18,
-        "pts": 5.3,
-        "reb": 2.9,
-        "ast": 0.6,
-        "stl": 0.6,
-        "blk": 0.2,
-        "min": 12.3
-      },
-      "legendScore": 25.6
-    },
-    {
       "id": 4595400,
       "name": "Olivier-Maxence Prosper",
       "first": "Olivier-Maxence",
@@ -7579,10 +7579,10 @@ window.NBA_DATA = {
       },
       "score": 44,
       "stats": {
-        "gp": 13,
-        "pts": 4.8,
-        "reb": 3.0,
-        "ast": 1.2,
+        "gp": 14,
+        "pts": 4.9,
+        "reb": 3.1,
+        "ast": 1.1,
         "stl": 0.4,
         "blk": 0.3,
         "min": 13.1
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-02 11:58 UTC",
+  "LAST_UPDATE": "2026-12-02 16:06 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

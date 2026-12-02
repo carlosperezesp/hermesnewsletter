@@ -3324,9 +3324,9 @@ window.NHL_DATA = {
       "name": "Lenni Hameenaho",
       "pos": "RW",
       "teamCode": "NJD",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Finland",
+      "birthCountry": "FIN",
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
@@ -3348,7 +3348,8 @@ window.NHL_DATA = {
         43,
         45,
         69
-      ]
+      ],
+      "legendScore": 56.8
     },
     {
       "id": 8480018,
@@ -7417,7 +7418,7 @@ window.NHL_DATA = {
         "p": 20,
         "pm": 6,
         "toi": 15.6,
-        "shots": 68
+        "shots": 67
       },
       "trajectory": [
         41,
@@ -18336,9 +18337,9 @@ window.NHL_DATA = {
       "name": "Cole Knuble",
       "pos": "RW",
       "teamCode": "PHI",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
@@ -18806,7 +18807,7 @@ window.NHL_DATA = {
         "p": 2,
         "pm": -3,
         "toi": 17.6,
-        "shots": 23
+        "shots": 24
       },
       "trajectory": [
         37,
@@ -23873,9 +23874,9 @@ window.NHL_DATA = {
       "name": "Brett Berard",
       "pos": "LW",
       "teamCode": "MTL",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#af1e2d",
         "secondary": "#192168"
@@ -40362,10 +40363,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-12-02 11:58 UTC",
+  "LAST_UPDATE": "2026-12-02 16:06 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-02T11:57:45Z"
+    "standingsDateTimeUtc": "2026-12-02T16:06:15Z"
   }
 };

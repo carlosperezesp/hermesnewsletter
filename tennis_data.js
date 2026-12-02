@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-02 12:00 UTC
+// Auto-generated 2026-12-02 16:08 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-02 12:00 UTC",
+  "UPDATED": "2026-12-02 16:08 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10211,24 +10211,24 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Jessika Ponchet",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "7-6 (8-6) 3-6 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 51.9,
           "l_score": null,
           "match_score": 51.9
         },
         {
           "round": "R64",
-          "w": "Sonay Kartal",
+          "w": "Greet Minnen",
           "w_logo": "",
-          "l": "Greet Minnen",
+          "l": "Sonay Kartal",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 50.9,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 50.9,
           "match_score": 50.9
         },
         {
@@ -10246,11 +10246,11 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R128",
-          "w": "Diana Martynov",
+          "w": "Katarina Zavatska",
           "w_logo": "",
-          "l": "Katarina Zavatska",
+          "l": "Diana Martynov",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-4 6-1",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10309,9 +10309,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Zhibek Kulambayeva",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10322,9 +10322,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Ipek Oz",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10357,7 +10357,6 @@ window.TENNIS_DATA = {
       "Carolina Alves",
       "Clara Burel",
       "Darja Semenistaja",
-      "Diana Martynov",
       "Diletta Cherubini",
       "Elena Pridankina",
       "Elsa Jacquemot",
@@ -10400,6 +10399,7 @@ window.TENNIS_DATA = {
       "Darya Astakhova",
       "Darya Khamutsianskaya",
       "Despina Papamichail",
+      "Diana Martynov",
       "Jenny Lim",
       "Justina Gonzalez Daniele",
       "Laura Samson",
@@ -10418,7 +10418,7 @@ window.TENNIS_DATA = {
       "Varvara Lepchenko",
       "Vivian Wolff"
     ],
-    "aliveCount": 33,
+    "aliveCount": 32,
     "matchesSeen": 46
   },
   "ATP_SCORE_LOG": {
