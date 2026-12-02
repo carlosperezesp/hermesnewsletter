@@ -881,7 +881,7 @@ window.NHL_DATA = {
         88
       ],
       "legendScore": 58.9,
-      "prevRank": 6
+      "prevRank": 5
     },
     {
       "id": 8478864,
@@ -916,7 +916,7 @@ window.NHL_DATA = {
         88
       ],
       "legendScore": 58.8,
-      "prevRank": 5
+      "prevRank": 6
     },
     {
       "id": 8478460,
@@ -951,7 +951,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 54.0,
-      "prevRank": 9
+      "prevRank": 7
     },
     {
       "id": 8476999,
@@ -983,7 +983,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 8477492,
@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 71.9,
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 8479979,
@@ -39969,7 +39969,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -40187,7 +40187,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 29.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": null
+        "prevRank": 3
       },
       {
         "id": 8484762,
@@ -40205,7 +40205,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 30.1,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 3
+        "prevRank": 4
       },
       {
         "id": 8484873,
@@ -40223,7 +40223,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.4,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 8483457,
@@ -40241,7 +40241,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.5,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 8484144,
@@ -40259,7 +40259,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.7,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 8483445,
@@ -40277,7 +40277,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 4
+        "prevRank": 8
       },
       {
         "id": 8484153,
@@ -40295,7 +40295,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 8481605,
@@ -40313,7 +40313,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.4,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -40362,10 +40362,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 5.0,
-  "LAST_UPDATE": "2026-12-02 11:17 UTC",
+  "LAST_UPDATE": "2026-12-02 11:58 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-02T11:17:30Z"
+    "standingsDateTimeUtc": "2026-12-02T11:57:45Z"
   }
 };
