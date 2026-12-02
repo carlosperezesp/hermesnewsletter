@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-02 03:07 UTC
+// Auto-generated 2026-12-02 11:20 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-02 03:07 UTC",
+  "UPDATED": "2026-12-02 11:20 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10237,9 +10237,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Mariam Bolkvadze",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "7-5 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 49.0,
           "l_score": null,
           "match_score": 49.0
@@ -10369,7 +10369,6 @@ window.TENNIS_DATA = {
       "Katarina Zavatska",
       "Laura Pigossi",
       "Lisa Pigato",
-      "Mariam Bolkvadze",
       "Marie Vogt",
       "Mell Reasco Gonzalez",
       "Mina Hodzic",
@@ -10409,6 +10408,7 @@ window.TENNIS_DATA = {
       "Liv Boulard",
       "Lourdes Ayala",
       "Manon Leonard",
+      "Mariam Bolkvadze",
       "Martina Colmegna",
       "Rositsa Dencheva",
       "Samira De Stefano",
@@ -10418,7 +10418,7 @@ window.TENNIS_DATA = {
       "Varvara Lepchenko",
       "Vivian Wolff"
     ],
-    "aliveCount": 34,
+    "aliveCount": 33,
     "matchesSeen": 46
   },
   "ATP_SCORE_LOG": {
