@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-01 23:56 UTC",
+  "UPDATED": "2026-12-02 03:07 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -78,6 +78,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:BA Stokes",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "BA Stokes entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
       "sport": "nba",
       "detail": "NBA",
@@ -137,15 +146,6 @@ window.GLORY_DATA = {
       "detail": "NHL",
       "anchor": "nhl-jovenes-promesas",
       "text": "Cole Hutson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:MJ Henry",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "MJ Henry entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-11-26"
     },
@@ -343,8 +343,8 @@ window.GLORY_DATA = {
       "Denver Nuggets",
       "Golden State Warriors",
       "New York Knicks",
-      "Milwaukee Bucks",
-      "Indiana Pacers"
+      "Indiana Pacers",
+      "Milwaukee Bucks"
     ],
     "nba:ROAD_TO_GLORY.youngProspects": [
       "Victor Wembanyama",
@@ -640,10 +640,10 @@ window.GLORY_DATA = {
       "M Jansen",
       "JC Archer",
       "JC Tongue",
-      "MJ Henry",
       "PJ Cummins",
       "Taijul Islam",
       "SR Harmer",
+      "BA Stokes",
       "SM Boland"
     ],
     "athletics:allTime:100m_m": [

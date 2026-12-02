@@ -1,23 +1,23 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-01 23:55 UTC",
+  "UPDATED": "2026-12-02 03:07 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1662,
+    "matches": 1657,
     "archives": [
       {
         "name": "Tests",
-        "matches": 78
+        "matches": 77
       },
       {
         "name": "ODIs",
-        "matches": 172
+        "matches": 171
       },
       {
         "name": "T20Is",
-        "matches": 964
+        "matches": 961
       },
       {
         "name": "IPL",
@@ -70,7 +70,7 @@ window.CRICKET_DATA = {
           "bowling": 100.0
         },
         "t20": {
-          "overall": 92.4,
+          "overall": 93.8,
           "batting": 16.5,
           "bowling": 100.0
         },
@@ -115,7 +115,7 @@ window.CRICKET_DATA = {
           "bowling": 75.3
         },
         "t20": {
-          "overall": 76.7,
+          "overall": 77.8,
           "batting": 15.1,
           "bowling": 75.2
         },
@@ -160,7 +160,7 @@ window.CRICKET_DATA = {
           "bowling": 75.6
         },
         "t20": {
-          "overall": 55.2,
+          "overall": 56.0,
           "batting": 7.5,
           "bowling": 78.5
         },
@@ -205,7 +205,7 @@ window.CRICKET_DATA = {
           "bowling": 60.8
         },
         "t20": {
-          "overall": 97.8,
+          "overall": 99.3,
           "batting": 27.2,
           "bowling": 68.0
         },
@@ -250,7 +250,7 @@ window.CRICKET_DATA = {
           "bowling": 69.6
         },
         "t20": {
-          "overall": 50.2,
+          "overall": 50.9,
           "batting": 5.8,
           "bowling": 83.8
         },
@@ -295,7 +295,7 @@ window.CRICKET_DATA = {
           "bowling": 70.6
         },
         "t20": {
-          "overall": 82.6,
+          "overall": 83.8,
           "batting": 18.7,
           "bowling": 70.5
         },
@@ -340,7 +340,7 @@ window.CRICKET_DATA = {
           "bowling": 59.3
         },
         "t20": {
-          "overall": 73.4,
+          "overall": 74.5,
           "batting": 13.5,
           "bowling": 77.2
         },
@@ -357,51 +357,6 @@ window.CRICKET_DATA = {
         "secondary": "#ffffff"
       },
       "logo": "https://flagcdn.com/24x18/gb-eng.png"
-    },
-    {
-      "id": "mj-henry",
-      "name": "MJ Henry",
-      "role": "Bowler",
-      "score": 67.8,
-      "legendScore": 55.7,
-      "stats": {
-        "test": 62.7,
-        "odi": 68.2,
-        "t20": 75.0,
-        "franchise": 65.4,
-        "runs": 91,
-        "wickets": 88,
-        "matches": 39
-      },
-      "formatScores": {
-        "test": {
-          "overall": 44.5,
-          "batting": 5.7,
-          "bowling": 64.6
-        },
-        "odi": {
-          "overall": 44.2,
-          "batting": 5.5,
-          "bowling": 70.6
-        },
-        "t20": {
-          "overall": 50.0,
-          "batting": 6.2,
-          "bowling": 77.9
-        },
-        "franchise": {
-          "overall": 48.1,
-          "batting": 7.3,
-          "bowling": 65.9
-        }
-      },
-      "country": "New Zealand",
-      "teamCode": "NZ",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#d8d8d8"
-      },
-      "logo": "https://flagcdn.com/24x18/nz.png"
     },
     {
       "id": "pj-cummins",
@@ -430,7 +385,7 @@ window.CRICKET_DATA = {
           "bowling": 63.4
         },
         "t20": {
-          "overall": 83.1,
+          "overall": 84.4,
           "batting": 21.1,
           "bowling": 63.3
         },
@@ -475,7 +430,7 @@ window.CRICKET_DATA = {
           "bowling": 68.7
         },
         "t20": {
-          "overall": 64.2,
+          "overall": 65.1,
           "batting": 11.6,
           "bowling": 68.6
         },
@@ -492,6 +447,51 @@ window.CRICKET_DATA = {
         "secondary": "#006341"
       },
       "logo": "https://flagcdn.com/24x18/au.png"
+    },
+    {
+      "id": "ba-stokes",
+      "name": "BA Stokes",
+      "role": "All-rounder",
+      "score": 66.0,
+      "legendScore": 49.8,
+      "stats": {
+        "test": 65.9,
+        "odi": 67.9,
+        "t20": 68.0,
+        "franchise": 58.7,
+        "runs": 632,
+        "wickets": 49,
+        "matches": 14
+      },
+      "formatScores": {
+        "test": {
+          "overall": 92.5,
+          "batting": 28.8,
+          "bowling": 55.2
+        },
+        "odi": {
+          "overall": 96.3,
+          "batting": 32.5,
+          "bowling": 56.7
+        },
+        "t20": {
+          "overall": 100.0,
+          "batting": 33.2,
+          "bowling": 56.5
+        },
+        "franchise": {
+          "overall": 94.2,
+          "batting": 38.9,
+          "bowling": 47.4
+        }
+      },
+      "country": "England",
+      "teamCode": "ENG",
+      "colors": {
+        "primary": "#c8102e",
+        "secondary": "#ffffff"
+      },
+      "logo": "https://flagcdn.com/24x18/gb-eng.png"
     }
   ],
   "FORMAT_KINGS": {
@@ -562,11 +562,11 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 93.9,
-          "batting": 30.4,
-          "bowling": 53.9,
-          "overall": 93.9,
-          "runs": 712,
+          "score": 92.5,
+          "batting": 28.8,
+          "bowling": 55.2,
+          "overall": 92.5,
+          "runs": 632,
           "wickets": 49
         },
         {
@@ -638,8 +638,8 @@ window.CRICKET_DATA = {
           "batting": 25.2,
           "bowling": 52.2,
           "overall": 84.1,
-          "runs": 764,
-          "wickets": 75
+          "runs": 763,
+          "wickets": 73
         },
         {
           "id": "ar-mcbrine",
@@ -802,7 +802,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.5,
           "overall": 24.1,
-          "runs": 1903,
+          "runs": 1878,
           "wickets": 1
         },
         {
@@ -970,24 +970,6 @@ window.CRICKET_DATA = {
           "wickets": 52
         },
         {
-          "id": "mj-henry",
-          "name": "MJ Henry",
-          "role": "Bowler",
-          "country": "New Zealand",
-          "teamCode": "NZ",
-          "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
-          },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 64.6,
-          "batting": 5.7,
-          "bowling": 64.6,
-          "overall": 44.5,
-          "runs": 91,
-          "wickets": 88
-        },
-        {
           "id": "mohammed-siraj",
           "name": "Mohammed Siraj",
           "role": "Bowler",
@@ -1040,6 +1022,24 @@ window.CRICKET_DATA = {
           "overall": 63.8,
           "runs": 132,
           "wickets": 49
+        },
+        {
+          "id": "nauman-ali",
+          "name": "Nauman Ali",
+          "role": "Bowler",
+          "country": "Pakistan",
+          "teamCode": "PAK",
+          "colors": {
+            "primary": "#115740",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/pk.png",
+          "score": 62.3,
+          "batting": 5.8,
+          "bowling": 62.3,
+          "overall": 44.1,
+          "runs": 38,
+          "wickets": 34
         }
       ]
     },
@@ -1074,11 +1074,11 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 97.9,
-          "batting": 34.4,
-          "bowling": 55.4,
-          "overall": 97.9,
-          "runs": 712,
+          "score": 96.3,
+          "batting": 32.5,
+          "bowling": 56.7,
+          "overall": 96.3,
+          "runs": 632,
           "wickets": 49
         },
         {
@@ -1482,24 +1482,6 @@ window.CRICKET_DATA = {
           "wickets": 51
         },
         {
-          "id": "mj-henry",
-          "name": "MJ Henry",
-          "role": "Bowler",
-          "country": "New Zealand",
-          "teamCode": "NZ",
-          "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
-          },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 70.6,
-          "batting": 5.5,
-          "bowling": 70.6,
-          "overall": 44.2,
-          "runs": 91,
-          "wickets": 88
-        },
-        {
           "id": "jj-bumrah",
           "name": "JJ Bumrah",
           "role": "Bowler",
@@ -1528,12 +1510,12 @@ window.CRICKET_DATA = {
             "secondary": "#f6c344"
           },
           "logo": "",
-          "score": 69.3,
-          "batting": 8.2,
-          "bowling": 69.3,
-          "overall": 53.5,
+          "score": 68.8,
+          "batting": 8.3,
+          "bowling": 68.8,
+          "overall": 53.6,
           "runs": 197,
-          "wickets": 95
+          "wickets": 94
         },
         {
           "id": "sm-boland",
@@ -1572,6 +1554,24 @@ window.CRICKET_DATA = {
           "wickets": 71
         },
         {
+          "id": "mj-henry",
+          "name": "MJ Henry",
+          "role": "Bowler",
+          "country": "New Zealand",
+          "teamCode": "NZ",
+          "colors": {
+            "primary": "#111111",
+            "secondary": "#d8d8d8"
+          },
+          "logo": "https://flagcdn.com/24x18/nz.png",
+          "score": 66.6,
+          "batting": 4.6,
+          "bowling": 66.6,
+          "overall": 39.3,
+          "runs": 72,
+          "wickets": 83
+        },
+        {
           "id": "mohammed-siraj",
           "name": "Mohammed Siraj",
           "role": "Bowler",
@@ -1605,10 +1605,10 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
           "score": 100.0,
-          "batting": 35.0,
-          "bowling": 55.2,
+          "batting": 33.2,
+          "bowling": 56.5,
           "overall": 100.0,
-          "runs": 712,
+          "runs": 632,
           "wickets": 49
         },
         {
@@ -1622,10 +1622,10 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 97.8,
+          "score": 99.3,
           "batting": 27.2,
           "bowling": 68.0,
-          "overall": 97.8,
+          "overall": 99.3,
           "runs": 915,
           "wickets": 103
         },
@@ -1640,10 +1640,10 @@ window.CRICKET_DATA = {
             "secondary": "#006341"
           },
           "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 92.4,
+          "score": 93.8,
           "batting": 16.5,
           "bowling": 100.0,
-          "overall": 92.4,
+          "overall": 93.8,
           "runs": 437,
           "wickets": 137
         },
@@ -1658,10 +1658,10 @@ window.CRICKET_DATA = {
             "secondary": "#ff9933"
           },
           "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 91.5,
+          "score": 92.8,
           "batting": 40.3,
           "bowling": 40.1,
-          "overall": 91.5,
+          "overall": 92.8,
           "runs": 1591,
           "wickets": 60
         },
@@ -1676,10 +1676,10 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 90.3,
+          "score": 91.6,
           "batting": 31.1,
           "bowling": 50.6,
-          "overall": 90.3,
+          "overall": 91.6,
           "runs": 866,
           "wickets": 56
         },
@@ -1694,10 +1694,10 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 89.1,
+          "score": 90.4,
           "batting": 42.1,
           "bowling": 36.4,
-          "overall": 89.1,
+          "overall": 90.4,
           "runs": 1234,
           "wickets": 40
         },
@@ -1712,30 +1712,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 83.8,
+          "score": 85.1,
           "batting": 23.4,
           "bowling": 58.0,
-          "overall": 83.8,
+          "overall": 85.1,
           "runs": 816,
           "wickets": 91
-        },
-        {
-          "id": "bilal-zalmai",
-          "name": "Bilal Zalmai",
-          "role": "All-rounder",
-          "country": "Austria",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 83.4,
-          "batting": 28.7,
-          "bowling": 46.8,
-          "overall": 83.4,
-          "runs": 1098,
-          "wickets": 55
         },
         {
           "id": "pj-cummins",
@@ -1748,10 +1730,10 @@ window.CRICKET_DATA = {
             "secondary": "#006341"
           },
           "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 83.1,
+          "score": 84.4,
           "batting": 21.1,
           "bowling": 63.3,
-          "overall": 83.1,
+          "overall": 84.4,
           "runs": 519,
           "wickets": 80
         },
@@ -1766,12 +1748,30 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 82.9,
+          "score": 84.2,
           "batting": 42.2,
           "bowling": 31.5,
-          "overall": 82.9,
+          "overall": 84.2,
           "runs": 50,
           "wickets": 5
+        },
+        {
+          "id": "sr-harmer",
+          "name": "SR Harmer",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 83.8,
+          "batting": 18.7,
+          "bowling": 70.5,
+          "overall": 83.8,
+          "runs": 171,
+          "wickets": 51
         }
       ],
       "batting": [
@@ -1789,7 +1789,7 @@ window.CRICKET_DATA = {
           "score": 100.0,
           "batting": 100.0,
           "bowling": 0.3,
-          "overall": 12.5,
+          "overall": 12.6,
           "runs": 1119,
           "wickets": 0
         },
@@ -1807,7 +1807,7 @@ window.CRICKET_DATA = {
           "score": 91.4,
           "batting": 91.4,
           "bowling": 0.1,
-          "overall": 6.9,
+          "overall": 7.0,
           "runs": 278,
           "wickets": 0
         },
@@ -1825,7 +1825,7 @@ window.CRICKET_DATA = {
           "score": 85.4,
           "batting": 85.4,
           "bowling": 0.3,
-          "overall": 11.5,
+          "overall": 11.7,
           "runs": 470,
           "wickets": 0
         },
@@ -1843,7 +1843,7 @@ window.CRICKET_DATA = {
           "score": 77.6,
           "batting": 77.6,
           "bowling": 0.8,
-          "overall": 17.9,
+          "overall": 18.2,
           "runs": 395,
           "wickets": 2
         },
@@ -1861,7 +1861,7 @@ window.CRICKET_DATA = {
           "score": 73.1,
           "batting": 73.1,
           "bowling": 10.1,
-          "overall": 61.8,
+          "overall": 62.7,
           "runs": 701,
           "wickets": 7
         },
@@ -1879,7 +1879,7 @@ window.CRICKET_DATA = {
           "score": 59.9,
           "batting": 59.9,
           "bowling": 3.2,
-          "overall": 31.5,
+          "overall": 32.0,
           "runs": 293,
           "wickets": 3
         },
@@ -1897,7 +1897,7 @@ window.CRICKET_DATA = {
           "score": 59.5,
           "batting": 59.5,
           "bowling": 4.6,
-          "overall": 37.6,
+          "overall": 38.2,
           "runs": 93,
           "wickets": 3
         },
@@ -1915,7 +1915,7 @@ window.CRICKET_DATA = {
           "score": 58.5,
           "batting": 58.5,
           "bowling": 0.3,
-          "overall": 9.5,
+          "overall": 9.7,
           "runs": 165,
           "wickets": 0
         },
@@ -1933,7 +1933,7 @@ window.CRICKET_DATA = {
           "score": 57.6,
           "batting": 57.6,
           "bowling": 0.5,
-          "overall": 12.2,
+          "overall": 12.4,
           "runs": 1623,
           "wickets": 0
         },
@@ -1951,7 +1951,7 @@ window.CRICKET_DATA = {
           "score": 55.7,
           "batting": 55.7,
           "bowling": 0.4,
-          "overall": 10.7,
+          "overall": 10.9,
           "runs": 215,
           "wickets": 0
         }
@@ -1971,7 +1971,7 @@ window.CRICKET_DATA = {
           "score": 100.0,
           "batting": 16.5,
           "bowling": 100.0,
-          "overall": 92.4,
+          "overall": 93.8,
           "runs": 437,
           "wickets": 137
         },
@@ -1989,7 +1989,7 @@ window.CRICKET_DATA = {
           "score": 83.8,
           "batting": 5.8,
           "bowling": 83.8,
-          "overall": 50.2,
+          "overall": 50.9,
           "runs": 88,
           "wickets": 116
         },
@@ -2007,27 +2007,9 @@ window.CRICKET_DATA = {
           "score": 78.5,
           "batting": 7.5,
           "bowling": 78.5,
-          "overall": 55.2,
+          "overall": 56.0,
           "runs": 114,
           "wickets": 79
-        },
-        {
-          "id": "mj-henry",
-          "name": "MJ Henry",
-          "role": "Bowler",
-          "country": "New Zealand",
-          "teamCode": "NZ",
-          "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
-          },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 77.9,
-          "batting": 6.2,
-          "bowling": 77.9,
-          "overall": 50.0,
-          "runs": 91,
-          "wickets": 88
         },
         {
           "id": "jc-archer",
@@ -2043,7 +2025,7 @@ window.CRICKET_DATA = {
           "score": 77.2,
           "batting": 13.5,
           "bowling": 77.2,
-          "overall": 73.4,
+          "overall": 74.5,
           "runs": 460,
           "wickets": 123
         },
@@ -2061,9 +2043,27 @@ window.CRICKET_DATA = {
           "score": 75.2,
           "batting": 15.1,
           "bowling": 75.2,
-          "overall": 76.7,
+          "overall": 77.8,
           "runs": 244,
           "wickets": 65
+        },
+        {
+          "id": "mj-henry",
+          "name": "MJ Henry",
+          "role": "Bowler",
+          "country": "New Zealand",
+          "teamCode": "NZ",
+          "colors": {
+            "primary": "#111111",
+            "secondary": "#d8d8d8"
+          },
+          "logo": "https://flagcdn.com/24x18/nz.png",
+          "score": 73.7,
+          "batting": 5.8,
+          "bowling": 73.7,
+          "overall": 47.7,
+          "runs": 72,
+          "wickets": 83
         },
         {
           "id": "ja-duffy",
@@ -2079,7 +2079,7 @@ window.CRICKET_DATA = {
           "score": 72.1,
           "batting": 10.0,
           "bowling": 72.1,
-          "overall": 61.1,
+          "overall": 62.0,
           "runs": 134,
           "wickets": 92
         },
@@ -2097,7 +2097,7 @@ window.CRICKET_DATA = {
           "score": 72.1,
           "batting": 6.6,
           "bowling": 72.1,
-          "overall": 49.6,
+          "overall": 50.4,
           "runs": 54,
           "wickets": 83
         },
@@ -2112,12 +2112,12 @@ window.CRICKET_DATA = {
             "secondary": "#f6c344"
           },
           "logo": "",
-          "score": 71.9,
-          "batting": 8.4,
-          "bowling": 71.9,
-          "overall": 55.9,
+          "score": 71.3,
+          "batting": 8.5,
+          "bowling": 71.3,
+          "overall": 56.8,
           "runs": 197,
-          "wickets": 95
+          "wickets": 94
         },
         {
           "id": "sr-harmer",
@@ -2133,7 +2133,7 @@ window.CRICKET_DATA = {
           "score": 70.5,
           "batting": 18.7,
           "bowling": 70.5,
-          "overall": 82.6,
+          "overall": 83.8,
           "runs": 171,
           "wickets": 51
         }
@@ -2170,11 +2170,11 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 95.5,
-          "batting": 41.0,
-          "bowling": 46.2,
-          "overall": 95.5,
-          "runs": 712,
+          "score": 94.2,
+          "batting": 38.9,
+          "bowling": 47.4,
+          "overall": 94.2,
+          "runs": 632,
           "wickets": 49
         },
         {
@@ -2261,29 +2261,11 @@ window.CRICKET_DATA = {
           },
           "logo": "",
           "score": 83.9,
-          "batting": 26.5,
-          "bowling": 55.2,
+          "batting": 26.8,
+          "bowling": 54.6,
           "overall": 83.9,
           "runs": 1713,
-          "wickets": 81
-        },
-        {
-          "id": "shadab-khan",
-          "name": "Shadab Khan",
-          "role": "Bowler",
-          "country": "Pakistan",
-          "teamCode": "PAK",
-          "colors": {
-            "primary": "#115740",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/pk.png",
-          "score": 83.5,
-          "batting": 31.8,
-          "bowling": 45.6,
-          "overall": 83.5,
-          "runs": 1014,
-          "wickets": 65
+          "wickets": 80
         },
         {
           "id": "ma-starc",
@@ -2302,6 +2284,24 @@ window.CRICKET_DATA = {
           "overall": 83.2,
           "runs": 437,
           "wickets": 137
+        },
+        {
+          "id": "shadab-khan",
+          "name": "Shadab Khan",
+          "role": "Bowler",
+          "country": "Pakistan",
+          "teamCode": "PAK",
+          "colors": {
+            "primary": "#115740",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/pk.png",
+          "score": 83.2,
+          "batting": 32.0,
+          "bowling": 45.0,
+          "overall": 83.2,
+          "runs": 1014,
+          "wickets": 64
         },
         {
           "id": "pwa-mulder",
@@ -2468,24 +2468,6 @@ window.CRICKET_DATA = {
           "wickets": 0
         },
         {
-          "id": "je-root",
-          "name": "JE Root",
-          "role": "Batter",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 59.1,
-          "batting": 59.1,
-          "bowling": 5.1,
-          "overall": 38.1,
-          "runs": 2709,
-          "wickets": 8
-        },
-        {
           "id": "ham-shah",
           "name": "HAM Shah",
           "role": "All-rounder",
@@ -2502,6 +2484,24 @@ window.CRICKET_DATA = {
           "overall": 48.8,
           "runs": 622,
           "wickets": 10
+        },
+        {
+          "id": "muhammad-atif",
+          "name": "Muhammad Atif",
+          "role": "All-rounder",
+          "country": "Saudi Arabia",
+          "teamCode": "SAU",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 58.6,
+          "batting": 58.6,
+          "bowling": 8.1,
+          "overall": 47.8,
+          "runs": 100,
+          "wickets": 5
         }
       ],
       "bowling": [
@@ -3338,7 +3338,7 @@ window.CRICKET_DATA = {
             "bowling": 100.0
           },
           "t20": {
-            "overall": 92.4,
+            "overall": 93.8,
             "batting": 16.5,
             "bowling": 100.0
           },
@@ -3383,7 +3383,7 @@ window.CRICKET_DATA = {
             "bowling": 69.6
           },
           "t20": {
-            "overall": 50.2,
+            "overall": 50.9,
             "batting": 5.8,
             "bowling": 83.8
           },
@@ -3428,7 +3428,7 @@ window.CRICKET_DATA = {
             "bowling": 60.8
           },
           "t20": {
-            "overall": 97.8,
+            "overall": 99.3,
             "batting": 27.2,
             "bowling": 68.0
           },
@@ -3473,7 +3473,7 @@ window.CRICKET_DATA = {
             "bowling": 59.3
           },
           "t20": {
-            "overall": 73.4,
+            "overall": 74.5,
             "batting": 13.5,
             "bowling": 77.2
           },
@@ -3518,7 +3518,7 @@ window.CRICKET_DATA = {
             "bowling": 75.6
           },
           "t20": {
-            "overall": 55.2,
+            "overall": 56.0,
             "batting": 7.5,
             "bowling": 78.5
           },
@@ -3535,51 +3535,6 @@ window.CRICKET_DATA = {
           "secondary": "#ffffff"
         },
         "logo": "https://flagcdn.com/24x18/gb-eng.png"
-      },
-      {
-        "id": "mj-henry",
-        "name": "MJ Henry",
-        "role": "Bowler",
-        "score": 67.8,
-        "legendScore": 55.7,
-        "stats": {
-          "test": 62.7,
-          "odi": 68.2,
-          "t20": 75.0,
-          "franchise": 65.4,
-          "runs": 91,
-          "wickets": 88,
-          "matches": 39
-        },
-        "formatScores": {
-          "test": {
-            "overall": 44.5,
-            "batting": 5.7,
-            "bowling": 64.6
-          },
-          "odi": {
-            "overall": 44.2,
-            "batting": 5.5,
-            "bowling": 70.6
-          },
-          "t20": {
-            "overall": 50.0,
-            "batting": 6.2,
-            "bowling": 77.9
-          },
-          "franchise": {
-            "overall": 48.1,
-            "batting": 7.3,
-            "bowling": 65.9
-          }
-        },
-        "country": "New Zealand",
-        "teamCode": "NZ",
-        "colors": {
-          "primary": "#111111",
-          "secondary": "#d8d8d8"
-        },
-        "logo": "https://flagcdn.com/24x18/nz.png"
       },
       {
         "id": "pj-cummins",
@@ -3608,7 +3563,7 @@ window.CRICKET_DATA = {
             "bowling": 63.4
           },
           "t20": {
-            "overall": 83.1,
+            "overall": 84.4,
             "batting": 21.1,
             "bowling": 63.3
           },
@@ -3653,7 +3608,7 @@ window.CRICKET_DATA = {
             "bowling": 75.3
           },
           "t20": {
-            "overall": 76.7,
+            "overall": 77.8,
             "batting": 15.1,
             "bowling": 75.2
           },
@@ -3698,7 +3653,7 @@ window.CRICKET_DATA = {
             "bowling": 70.6
           },
           "t20": {
-            "overall": 82.6,
+            "overall": 83.8,
             "batting": 18.7,
             "bowling": 70.5
           },
@@ -3715,6 +3670,51 @@ window.CRICKET_DATA = {
           "secondary": "#ffb81c"
         },
         "logo": "https://flagcdn.com/24x18/za.png"
+      },
+      {
+        "id": "ba-stokes",
+        "name": "BA Stokes",
+        "role": "All-rounder",
+        "score": 66.0,
+        "legendScore": 49.8,
+        "stats": {
+          "test": 65.9,
+          "odi": 67.9,
+          "t20": 68.0,
+          "franchise": 58.7,
+          "runs": 632,
+          "wickets": 49,
+          "matches": 14
+        },
+        "formatScores": {
+          "test": {
+            "overall": 92.5,
+            "batting": 28.8,
+            "bowling": 55.2
+          },
+          "odi": {
+            "overall": 96.3,
+            "batting": 32.5,
+            "bowling": 56.7
+          },
+          "t20": {
+            "overall": 100.0,
+            "batting": 33.2,
+            "bowling": 56.5
+          },
+          "franchise": {
+            "overall": 94.2,
+            "batting": 38.9,
+            "bowling": 47.4
+          }
+        },
+        "country": "England",
+        "teamCode": "ENG",
+        "colors": {
+          "primary": "#c8102e",
+          "secondary": "#ffffff"
+        },
+        "logo": "https://flagcdn.com/24x18/gb-eng.png"
       },
       {
         "id": "sm-boland",
@@ -3743,7 +3743,7 @@ window.CRICKET_DATA = {
             "bowling": 68.7
           },
           "t20": {
-            "overall": 64.2,
+            "overall": 65.1,
             "batting": 11.6,
             "bowling": 68.6
           },

@@ -5279,7 +5279,7 @@ window.MLB_DATA = {
       "name": "Luis Arraez",
       "first": "Luis",
       "last": "Arraez",
-      "pos": "2B",
+      "pos": "1B",
       "teamCode": "PHI",
       "age": 29,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/39572.png",
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-01 23:53 UTC",
+  "LAST_UPDATE": "2026-12-02 03:05 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

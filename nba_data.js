@@ -23,6 +23,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "PHI",
+      "city": "Philadelphia 76ers",
+      "shortName": "Philadelphia",
+      "commonName": "76ers",
+      "conf": "E",
+      "gp": 22,
+      "w": 17,
+      "l": 5,
+      "winPct": 0.773,
+      "gf": 2493,
+      "ga": 2461,
+      "gd": 32,
+      "score": 66,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "colors": {
+        "primary": "#006bb6",
+        "secondary": "#ed174c"
+      }
+    },
+    {
       "code": "HOU",
       "city": "Houston Rockets",
       "shortName": "Houston",
@@ -63,26 +83,6 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "PHI",
-      "city": "Philadelphia 76ers",
-      "shortName": "Philadelphia",
-      "commonName": "76ers",
-      "conf": "E",
-      "gp": 21,
-      "w": 16,
-      "l": 5,
-      "winPct": 0.762,
-      "gf": 2390,
-      "ga": 2364,
-      "gd": 26,
-      "score": 65,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-      "colors": {
-        "primary": "#006bb6",
-        "secondary": "#ed174c"
-      }
-    },
-    {
       "code": "MIN",
       "city": "Minnesota Timberwolves",
       "shortName": "Minnesota",
@@ -108,14 +108,14 @@ window.NBA_DATA = {
       "shortName": "Memphis",
       "commonName": "Grizzlies",
       "conf": "W",
-      "gp": 21,
+      "gp": 22,
       "w": 15,
-      "l": 6,
-      "winPct": 0.714,
-      "gf": 2490,
-      "ga": 2315,
-      "gd": 175,
-      "score": 74,
+      "l": 7,
+      "winPct": 0.682,
+      "gf": 2587,
+      "ga": 2418,
+      "gd": 169,
+      "score": 70,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "colors": {
         "primary": "#5d76a9",
@@ -328,14 +328,14 @@ window.NBA_DATA = {
       "shortName": "Cleveland",
       "commonName": "Cavaliers",
       "conf": "E",
-      "gp": 20,
+      "gp": 21,
       "w": 9,
-      "l": 11,
-      "winPct": 0.45,
-      "gf": 2349,
-      "ga": 2347,
-      "gd": 2,
-      "score": 37,
+      "l": 12,
+      "winPct": 0.429,
+      "gf": 2456,
+      "ga": 2471,
+      "gd": -15,
+      "score": 34,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "colors": {
         "primary": "#860038",
@@ -403,6 +403,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "IND",
+      "city": "Indiana Pacers",
+      "shortName": "Indiana",
+      "commonName": "Pacers",
+      "conf": "E",
+      "gp": 21,
+      "w": 7,
+      "l": 14,
+      "winPct": 0.333,
+      "gf": 2341,
+      "ga": 2409,
+      "gd": -68,
+      "score": 22,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "colors": {
+        "primary": "#002d62",
+        "secondary": "#fdbb30"
+      }
+    },
+    {
       "code": "CHI",
       "city": "Chicago Bulls",
       "shortName": "Chicago",
@@ -460,26 +480,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0c2340",
         "secondary": "#85714d"
-      }
-    },
-    {
-      "code": "IND",
-      "city": "Indiana Pacers",
-      "shortName": "Indiana",
-      "commonName": "Pacers",
-      "conf": "E",
-      "gp": 20,
-      "w": 6,
-      "l": 14,
-      "winPct": 0.3,
-      "gf": 2217,
-      "ga": 2302,
-      "gd": -85,
-      "score": 17,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "colors": {
-        "primary": "#002d62",
-        "secondary": "#fdbb30"
       }
     },
     {
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 36.2
       },
       "legendScore": 54.0,
-      "prevRank": 10
+      "prevRank": 8
     },
     {
       "id": 6583,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 34.2
       },
       "legendScore": 61.5,
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 4432166,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 34.8
       },
       "legendScore": 53.5,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 5041939,
@@ -8995,7 +8995,7 @@ window.NBA_DATA = {
         "gap": 26.7,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "id": 3945274,
@@ -9012,7 +9012,7 @@ window.NBA_DATA = {
         "gap": 27.1,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "id": 4065648,
@@ -9230,6 +9230,22 @@ window.NBA_DATA = {
         "prevRank": 8
       },
       {
+        "teamCode": "IND",
+        "city": "Indiana Pacers",
+        "era": "2024–present",
+        "rings": 0,
+        "dynastyScore": 22.1,
+        "threshold": 89.4,
+        "gap": 67.3,
+        "note": "2025 NBA Finals · Haliburton era",
+        "needs": "Needs at least one title + sustained dominance",
+        "colors": {
+          "primary": "#002d62",
+          "secondary": "#fdbb30"
+        },
+        "prevRank": 10
+      },
+      {
         "teamCode": "MIL",
         "city": "Milwaukee Bucks",
         "era": "2019–present",
@@ -9244,22 +9260,6 @@ window.NBA_DATA = {
           "secondary": "#eee1c6"
         },
         "prevRank": 9
-      },
-      {
-        "teamCode": "IND",
-        "city": "Indiana Pacers",
-        "era": "2024–present",
-        "rings": 0,
-        "dynastyScore": 19.4,
-        "threshold": 89.4,
-        "gap": 70.0,
-        "note": "2025 NBA Finals · Haliburton era",
-        "needs": "Needs at least one title + sustained dominance",
-        "colors": {
-          "primary": "#002d62",
-          "secondary": "#fdbb30"
-        },
-        "prevRank": 10
       }
     ],
     "youngProspects": [
@@ -9476,7 +9476,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-01 23:53 UTC",
+  "LAST_UPDATE": "2026-12-02 03:05 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
