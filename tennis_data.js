@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-03 15:19 UTC
+// Auto-generated 2026-12-03 16:04 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-03 15:19 UTC",
+  "UPDATED": "2026-12-03 16:04 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7285,7 +7285,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
         "state": "alive",
-        "round": "R64",
+        "round": "Quarterfinal",
         "reason": ""
       },
       "prevActiveScore": 51.9
@@ -10328,7 +10328,7 @@ window.TENNIS_DATA = {
       "Vivian Wolff"
     ],
     "aliveCount": 32,
-    "matchesSeen": 49
+    "matchesSeen": 51
   },
   "ATP_SCORE_LOG": {
     "206173": [

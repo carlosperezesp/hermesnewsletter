@@ -784,7 +784,7 @@ window.NBA_DATA = {
         "min": 34.0
       },
       "legendScore": 47.5,
-      "prevRank": 11
+      "prevRank": 7
     },
     {
       "id": 4065648,
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 34.6
       },
       "legendScore": 61.5,
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 6583,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 36.2
       },
       "legendScore": 52.9,
-      "prevRank": 8
+      "prevRank": 10
     },
     {
       "id": 3936299,
@@ -8895,7 +8895,7 @@ window.NBA_DATA = {
         "gap": 27.1,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "id": 4278073,
@@ -8912,7 +8912,7 @@ window.NBA_DATA = {
         "gap": 27.3,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "id": 4065648,
@@ -8980,7 +8980,7 @@ window.NBA_DATA = {
         "gap": 34.9,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 3136195,
@@ -8997,7 +8997,7 @@ window.NBA_DATA = {
         "gap": 34.9,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9280,7 +9280,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 4432166,
@@ -9297,7 +9297,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.4,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 5142718,
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-03 15:17 UTC",
+  "LAST_UPDATE": "2026-12-03 16:01 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
