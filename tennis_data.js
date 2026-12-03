@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-03 20:34 UTC
+// Auto-generated 2026-12-03 21:03 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-03 20:34 UTC",
+  "UPDATED": "2026-12-03 21:03 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7047,7 +7047,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Quito Open",
         "state": "alive",
-        "round": "R64",
+        "round": "R128",
         "reason": ""
       },
       "prevActiveScore": 52.4
@@ -10179,7 +10179,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Tatjana Maria",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-4 6-2",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,

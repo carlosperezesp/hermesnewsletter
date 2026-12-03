@@ -23151,9 +23151,9 @@ window.NHL_DATA = {
       "name": "Gregor Biber",
       "pos": "D",
       "teamCode": "UTA",
-      "age": 20,
-      "country": "Austria",
-      "birthCountry": "AUT",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
@@ -40374,10 +40374,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-03 20:32 UTC",
+  "LAST_UPDATE": "2026-12-03 21:01 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-03T20:32:15Z"
+    "standingsDateTimeUtc": "2026-12-03T21:01:15Z"
   }
 };
