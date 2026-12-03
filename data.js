@@ -1814,7 +1814,7 @@ window.NHL_DATA = {
         "p": 25,
         "pm": 1,
         "toi": 25.5,
-        "shots": 63
+        "shots": 62
       },
       "trajectory": [
         42,
@@ -2283,7 +2283,7 @@ window.NHL_DATA = {
         "p": 35,
         "pm": 11,
         "toi": 21.7,
-        "shots": 65
+        "shots": 66
       },
       "trajectory": [
         43,
@@ -12565,7 +12565,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": 1,
         "toi": 14.3,
-        "shots": 63
+        "shots": 64
       },
       "trajectory": [
         40,
@@ -14529,9 +14529,9 @@ window.NHL_DATA = {
       "name": "Alexander Holtz",
       "pos": "RW",
       "teamCode": "VGK",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "Sweden",
+      "birthCountry": "SWE",
       "colors": {
         "primary": "#b4975a",
         "secondary": "#333f48"
@@ -14553,7 +14553,8 @@ window.NHL_DATA = {
         42,
         44,
         52
-      ]
+      ],
+      "legendScore": 45.1
     },
     {
       "id": 8477505,
@@ -18405,9 +18406,9 @@ window.NHL_DATA = {
       "name": "Cole Knuble",
       "pos": "RW",
       "teamCode": "PHI",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
@@ -25443,7 +25444,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": -6,
         "toi": 9.2,
-        "shots": 24
+        "shots": 25
       },
       "trajectory": [
         38,
@@ -29253,9 +29254,9 @@ window.NHL_DATA = {
       "name": "Nick Abruzzese",
       "pos": "C",
       "teamCode": "TBL",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -39373,8 +39374,8 @@ window.NHL_DATA = {
           "seriesScore": "0-0"
         },
         {
-          "hi": "FLA",
-          "lo": "TBL",
+          "hi": "TBL",
+          "lo": "FLA",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -39418,7 +39419,7 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "UTA",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -39430,7 +39431,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "EDM",
-          "lo": "NSH",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40373,10 +40374,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-03 16:01 UTC",
+  "LAST_UPDATE": "2026-12-03 20:32 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-03T16:01:30Z"
+    "standingsDateTimeUtc": "2026-12-03T20:32:15Z"
   }
 };
