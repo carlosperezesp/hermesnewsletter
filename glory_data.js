@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-03 07:54 UTC",
+  "UPDATED": "2026-12-03 15:19 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -277,13 +277,13 @@ window.GLORY_DATA = {
       "LeBron James",
       "Giannis Antetokounmpo",
       "Nikola Jokic",
-      "Shai Gilgeous-Alexander",
       "Luka Doncic",
+      "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",
-      "Karl-Anthony Towns",
-      "Victor Wembanyama"
+      "Victor Wembanyama",
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
@@ -304,8 +304,8 @@ window.GLORY_DATA = {
       "Scottie Barnes",
       "Cameron Boozer",
       "Franz Wagner",
-      "Cade Cunningham",
       "Dylan Harper",
+      "Cade Cunningham",
       "AJ Dybantsa",
       "Alperen Sengun"
     ],
