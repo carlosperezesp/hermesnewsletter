@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-02 16:54 UTC",
+  "UPDATED": "2026-12-03 05:04 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -186,24 +186,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Scottie Barnes",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Scottie Barnes entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-18"
-    },
-    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:JNT Seales",
       "sport": "cricket",
       "detail": "Cricket",
@@ -231,38 +213,7 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-23"
     }
   ],
-  "REPORTS": [
-    {
-      "id": "sumo:basho:202611",
-      "sport": "sumo",
-      "competition": "Sumo",
-      "champion": "Onosato conquista el basho",
-      "scopeLabel": "Cabeza del banzuke",
-      "top5": [
-        {
-          "name": "Onosato",
-          "sub": "Yokozuna 1 East"
-        },
-        {
-          "name": "Hoshoryu",
-          "sub": "Yokozuna 1 West"
-        },
-        {
-          "name": "Aonishiki",
-          "sub": "Ozeki 1 East"
-        },
-        {
-          "name": "Kotozakura",
-          "sub": "Ozeki 1 West"
-        },
-        {
-          "name": "Kirishima",
-          "sub": "Ozeki 2 East"
-        }
-      ],
-      "firstSeen": "2026-11-22"
-    }
-  ],
+  "REPORTS": [],
   "REPORT_SEEN": [
     {
       "id": "sumo:basho:202611",
