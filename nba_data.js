@@ -43,6 +43,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "MIN",
+      "city": "Minnesota Timberwolves",
+      "shortName": "Minnesota",
+      "commonName": "Timberwolves",
+      "conf": "W",
+      "gp": 23,
+      "w": 17,
+      "l": 6,
+      "winPct": 0.739,
+      "gf": 2670,
+      "ga": 2448,
+      "gd": 222,
+      "score": 78,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "colors": {
+        "primary": "#0c2340",
+        "secondary": "#236192"
+      }
+    },
+    {
       "code": "HOU",
       "city": "Houston Rockets",
       "shortName": "Houston",
@@ -80,26 +100,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#552583",
         "secondary": "#fdb927"
-      }
-    },
-    {
-      "code": "MIN",
-      "city": "Minnesota Timberwolves",
-      "shortName": "Minnesota",
-      "commonName": "Timberwolves",
-      "conf": "W",
-      "gp": 22,
-      "w": 16,
-      "l": 6,
-      "winPct": 0.727,
-      "gf": 2546,
-      "ga": 2326,
-      "gd": 220,
-      "score": 78,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "colors": {
-        "primary": "#0c2340",
-        "secondary": "#236192"
       }
     },
     {
@@ -508,14 +508,14 @@ window.NBA_DATA = {
       "shortName": "LA",
       "commonName": "Clippers",
       "conf": "W",
-      "gp": 20,
+      "gp": 21,
       "w": 5,
-      "l": 15,
-      "winPct": 0.25,
-      "gf": 2179,
-      "ga": 2299,
-      "gd": -120,
-      "score": 10,
+      "l": 16,
+      "winPct": 0.238,
+      "gf": 2301,
+      "ga": 2423,
+      "gd": -122,
+      "score": 9,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "colors": {
         "primary": "#c8102e",
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-03 05:01 UTC",
+  "LAST_UPDATE": "2026-12-03 07:51 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

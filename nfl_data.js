@@ -1080,7 +1080,7 @@ window.NFL_DATA = {
       "name": "Aaron Rodgers",
       "pos": "QB",
       "teamCode": "PIT",
-      "age": 42,
+      "age": 43,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/8439.png",
       "colors": {
         "primary": "#101820",
@@ -2255,7 +2255,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-03 05:01 UTC",
+  "LAST_UPDATE": "2026-12-03 07:51 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

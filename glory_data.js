@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-03 05:04 UTC",
+  "UPDATED": "2026-12-03 07:54 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -78,13 +78,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Cale Makar",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mikko Rantanen",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
-      "text": "Cale Makar entra en el top-10 · Road to Glory",
+      "text": "Mikko Rantanen entra en el top-10 · Road to Glory",
       "weight": 84,
-      "firstSeen": "2026-12-02"
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Stian Solberg",
@@ -244,10 +244,10 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "David Pastrnak",
       "Artemi Panarin",
+      "Mikko Rantanen",
       "Auston Matthews",
       "Jake Guentzel",
-      "Roman Josi",
-      "Cale Makar"
+      "Roman Josi"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
