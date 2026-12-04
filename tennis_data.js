@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-04 15:06 UTC
+// Auto-generated 2026-12-04 21:14 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-04 15:06 UTC",
+  "UPDATED": "2026-12-04 21:14 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7423,7 +7423,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 50.9
@@ -8223,7 +8223,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Quito Open",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 44.4
@@ -10120,35 +10120,35 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Weronika Falkowska",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 51.9,
           "l_score": null,
           "match_score": 51.9
         },
         {
           "round": "Quarterfinal",
-          "w": "Sonay Kartal",
+          "w": "Clara Burel",
           "w_logo": "",
-          "l": "Clara Burel",
+          "l": "Sonay Kartal",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-6 6-3 6-3",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 50.9,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 50.9,
           "match_score": 50.9
         },
         {
           "round": "Quarterfinal",
-          "w": "Elena Pridankina",
+          "w": "Aliona Falei",
           "w_logo": "",
-          "l": "Aliona Falei",
+          "l": "Elena Pridankina",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 5-7 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10175,15 +10175,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Quarterfinal",
-          "w": "Julia Riera",
+          "w": "Ipek Oz",
           "w_logo": "",
-          "l": "Ipek Oz",
+          "l": "Julia Riera",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-3 6-2",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 44.4,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 44.4,
           "match_score": 44.4
         },
         {
@@ -10192,9 +10192,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Valeriya Strakhova",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-6 7-5 7-5",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10205,22 +10205,22 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Diletta Cherubini",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-3 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
         },
         {
           "round": "Quarterfinal",
-          "w": "Marie Vogt",
+          "w": "Laura Pigossi",
           "w_logo": "",
-          "l": "Laura Pigossi",
+          "l": "Marie Vogt",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-3 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10315,7 +10315,7 @@ window.TENNIS_DATA = {
       "Vivian Wolff"
     ],
     "aliveCount": 32,
-    "matchesSeen": 56
+    "matchesSeen": 59
   },
   "ATP_SCORE_LOG": {
     "206173": [

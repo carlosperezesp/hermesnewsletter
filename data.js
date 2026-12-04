@@ -4486,7 +4486,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": -6,
         "toi": 25.8,
-        "shots": 51
+        "shots": 52
       },
       "trajectory": [
         40,
@@ -5769,7 +5769,7 @@ window.NHL_DATA = {
         "p": 14,
         "pm": 24,
         "toi": 20.7,
-        "shots": 38
+        "shots": 39
       },
       "trajectory": [
         40,
@@ -6694,7 +6694,7 @@ window.NHL_DATA = {
         "p": 24,
         "pm": 4,
         "toi": 15.8,
-        "shots": 75
+        "shots": 74
       },
       "trajectory": [
         41,
@@ -10108,7 +10108,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": -2,
         "toi": 17.2,
-        "shots": 55
+        "shots": 56
       },
       "trajectory": [
         40,
@@ -11760,7 +11760,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 16,
         "w": 5,
-        "svpct": 0.887,
+        "svpct": 0.888,
         "gaa": 3.21,
         "so": 0
       },
@@ -11863,7 +11863,7 @@ window.NHL_DATA = {
         "p": 17,
         "pm": -3,
         "toi": 15.0,
-        "shots": 44
+        "shots": 43
       },
       "trajectory": [
         40,
@@ -15434,7 +15434,7 @@ window.NHL_DATA = {
         "p": 7,
         "pm": 3,
         "toi": 18.1,
-        "shots": 35
+        "shots": 34
       },
       "trajectory": [
         38,
@@ -15579,6 +15579,37 @@ window.NHL_DATA = {
       "legendScore": 46.9
     },
     {
+      "id": 8477968,
+      "first": "Alex",
+      "last": "Nedeljkovic",
+      "name": "Alex Nedeljkovic",
+      "pos": "G",
+      "teamCode": "SJS",
+      "age": 30,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#006d75",
+        "secondary": "#ea7200"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477968.png",
+      "score": 51,
+      "stats": {
+        "gp": 12,
+        "w": 5,
+        "svpct": 0.871,
+        "gaa": 4.01,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        51
+      ]
+    },
+    {
       "id": 8482125,
       "first": "Alexander",
       "last": "Holtz",
@@ -15721,9 +15752,9 @@ window.NHL_DATA = {
       "name": "Eric Pohlkamp",
       "pos": "D",
       "teamCode": "SJS",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#006d75",
         "secondary": "#ea7200"
@@ -15745,8 +15776,7 @@ window.NHL_DATA = {
         43,
         45,
         51
-      ],
-      "legendScore": 46.9
+      ]
     },
     {
       "id": 8480762,
@@ -16546,37 +16576,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8482657,
-      "first": "Sebastian",
-      "last": "Cossa",
-      "name": "Sebastian Cossa",
-      "pos": "G",
-      "teamCode": "UTA",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#69b3e7",
-        "secondary": "#010101"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8482657.png",
-      "score": 51,
-      "stats": {
-        "gp": 13,
-        "w": 6,
-        "svpct": 0.869,
-        "gaa": 3.51,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        51
-      ]
-    },
-    {
       "id": 8475683,
       "first": "Sergei",
       "last": "Bobrovsky",
@@ -16796,44 +16795,13 @@ window.NHL_DATA = {
         "p": 4,
         "pm": -4,
         "toi": 20.2,
-        "shots": 35
+        "shots": 36
       },
       "trajectory": [
         38,
         41,
         43,
         45,
-        50
-      ]
-    },
-    {
-      "id": 8477968,
-      "first": "Alex",
-      "last": "Nedeljkovic",
-      "name": "Alex Nedeljkovic",
-      "pos": "G",
-      "teamCode": "SJS",
-      "age": 30,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#006d75",
-        "secondary": "#ea7200"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477968.png",
-      "score": 50,
-      "stats": {
-        "gp": 12,
-        "w": 5,
-        "svpct": 0.87,
-        "gaa": 4.01,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
         50
       ]
     },
@@ -17594,7 +17562,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": -5,
         "toi": 16.4,
-        "shots": 16
+        "shots": 17
       },
       "trajectory": [
         38,
@@ -17735,6 +17703,37 @@ window.NHL_DATA = {
         41,
         43,
         45,
+        50
+      ]
+    },
+    {
+      "id": 8482657,
+      "first": "Sebastian",
+      "last": "Cossa",
+      "name": "Sebastian Cossa",
+      "pos": "G",
+      "teamCode": "UTA",
+      "age": 24,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#69b3e7",
+        "secondary": "#010101"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8482657.png",
+      "score": 50,
+      "stats": {
+        "gp": 13,
+        "w": 6,
+        "svpct": 0.868,
+        "gaa": 3.51,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
         50
       ]
     },
@@ -18057,7 +18056,7 @@ window.NHL_DATA = {
         "p": 8,
         "pm": 0,
         "toi": 14.0,
-        "shots": 44
+        "shots": 43
       },
       "trajectory": [
         38,
@@ -20522,7 +20521,7 @@ window.NHL_DATA = {
         "p": 8,
         "pm": 5,
         "toi": 12.2,
-        "shots": 34
+        "shots": 35
       },
       "trajectory": [
         38,
@@ -21612,7 +21611,7 @@ window.NHL_DATA = {
         "p": 2,
         "pm": -4,
         "toi": 18.1,
-        "shots": 40
+        "shots": 41
       },
       "trajectory": [
         37,
@@ -25176,7 +25175,7 @@ window.NHL_DATA = {
         "p": 5,
         "pm": -5,
         "toi": 9.9,
-        "shots": 21
+        "shots": 22
       },
       "trajectory": [
         38,
@@ -27303,9 +27302,9 @@ window.NHL_DATA = {
       "name": "Avery Hayes",
       "pos": "RW",
       "teamCode": "PIT",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#111111",
         "secondary": "#cfc493"
@@ -39456,8 +39455,8 @@ window.NHL_DATA = {
           "seriesScore": "0-0"
         },
         {
-          "hi": "TBL",
-          "lo": "FLA",
+          "hi": "FLA",
+          "lo": "TBL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -39501,19 +39500,19 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "NSH",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "COL",
-          "lo": "DAL",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "EDM",
-          "lo": "UTA",
+          "lo": "DAL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40456,10 +40455,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-04 15:05 UTC",
+  "LAST_UPDATE": "2026-12-04 21:11 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-04T15:04:45Z"
+    "standingsDateTimeUtc": "2026-12-04T21:10:30Z"
   }
 };
