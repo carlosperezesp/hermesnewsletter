@@ -123,6 +123,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "POR",
+      "city": "Portland Trail Blazers",
+      "shortName": "Portland",
+      "commonName": "Trail Blazers",
+      "conf": "W",
+      "gp": 22,
+      "w": 15,
+      "l": 7,
+      "winPct": 0.682,
+      "gf": 2552,
+      "ga": 2412,
+      "gd": 140,
+      "score": 67,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#000000"
+      }
+    },
+    {
       "code": "BOS",
       "city": "Boston Celtics",
       "shortName": "Boston",
@@ -140,26 +160,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#007a33",
         "secondary": "#ba9653"
-      }
-    },
-    {
-      "code": "POR",
-      "city": "Portland Trail Blazers",
-      "shortName": "Portland",
-      "commonName": "Trail Blazers",
-      "conf": "W",
-      "gp": 21,
-      "w": 14,
-      "l": 7,
-      "winPct": 0.667,
-      "gf": 2434,
-      "ga": 2303,
-      "gd": 131,
-      "score": 66,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#000000"
       }
     },
     {
@@ -183,6 +183,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "MIA",
+      "city": "Miami Heat",
+      "shortName": "Miami",
+      "commonName": "Heat",
+      "conf": "E",
+      "gp": 21,
+      "w": 14,
+      "l": 7,
+      "winPct": 0.667,
+      "gf": 2497,
+      "ga": 2467,
+      "gd": 30,
+      "score": 57,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "colors": {
+        "primary": "#98002e",
+        "secondary": "#f9a01b"
+      }
+    },
+    {
       "code": "ATL",
       "city": "Atlanta Hawks",
       "shortName": "Atlanta",
@@ -200,26 +220,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#e03a3e",
         "secondary": "#c1d32f"
-      }
-    },
-    {
-      "code": "MIA",
-      "city": "Miami Heat",
-      "shortName": "Miami",
-      "commonName": "Heat",
-      "conf": "E",
-      "gp": 20,
-      "w": 13,
-      "l": 7,
-      "winPct": 0.65,
-      "gf": 2372,
-      "ga": 2346,
-      "gd": 26,
-      "score": 56,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-      "colors": {
-        "primary": "#98002e",
-        "secondary": "#f9a01b"
       }
     },
     {
@@ -323,6 +323,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "CLE",
+      "city": "Cleveland Cavaliers",
+      "shortName": "Cleveland",
+      "commonName": "Cavaliers",
+      "conf": "E",
+      "gp": 22,
+      "w": 10,
+      "l": 12,
+      "winPct": 0.455,
+      "gf": 2572,
+      "ga": 2575,
+      "gd": -3,
+      "score": 37,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "colors": {
+        "primary": "#860038",
+        "secondary": "#fdbb30"
+      }
+    },
+    {
       "code": "PHX",
       "city": "Phoenix Suns",
       "shortName": "Phoenix",
@@ -360,26 +380,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0077c0",
         "secondary": "#c4ced4"
-      }
-    },
-    {
-      "code": "CLE",
-      "city": "Cleveland Cavaliers",
-      "shortName": "Cleveland",
-      "commonName": "Cavaliers",
-      "conf": "E",
-      "gp": 21,
-      "w": 9,
-      "l": 12,
-      "winPct": 0.429,
-      "gf": 2456,
-      "ga": 2471,
-      "gd": -15,
-      "score": 34,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "colors": {
-        "primary": "#860038",
-        "secondary": "#fdbb30"
       }
     },
     {
@@ -428,14 +428,14 @@ window.NBA_DATA = {
       "shortName": "Chicago",
       "commonName": "Bulls",
       "conf": "E",
-      "gp": 20,
+      "gp": 21,
       "w": 8,
-      "l": 12,
-      "winPct": 0.4,
-      "gf": 2326,
-      "ga": 2430,
-      "gd": -104,
-      "score": 23,
+      "l": 13,
+      "winPct": 0.381,
+      "gf": 2430,
+      "ga": 2546,
+      "gd": -116,
+      "score": 21,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "colors": {
         "primary": "#ce1141",
@@ -448,14 +448,14 @@ window.NBA_DATA = {
       "shortName": "Washington",
       "commonName": "Wizards",
       "conf": "E",
-      "gp": 21,
+      "gp": 22,
       "w": 7,
-      "l": 14,
-      "winPct": 0.333,
-      "gf": 2296,
-      "ga": 2439,
-      "gd": -143,
-      "score": 15,
+      "l": 15,
+      "winPct": 0.318,
+      "gf": 2417,
+      "ga": 2564,
+      "gd": -147,
+      "score": 14,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "colors": {
         "primary": "#002b5e",
@@ -528,14 +528,14 @@ window.NBA_DATA = {
       "shortName": "Utah",
       "commonName": "Jazz",
       "conf": "W",
-      "gp": 22,
+      "gp": 23,
       "w": 5,
-      "l": 17,
-      "winPct": 0.227,
-      "gf": 2382,
-      "ga": 2527,
-      "gd": -145,
-      "score": 7,
+      "l": 18,
+      "winPct": 0.217,
+      "gf": 2491,
+      "ga": 2645,
+      "gd": -154,
+      "score": 6,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "colors": {
         "primary": "#002b5e",
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-03 21:01 UTC",
+  "LAST_UPDATE": "2026-12-04 05:57 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

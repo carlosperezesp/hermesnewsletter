@@ -49,6 +49,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "KC",
+      "city": "Kansas City Chiefs",
+      "shortName": "Kansas City",
+      "commonName": "Chiefs",
+      "conf": "AFC",
+      "div": "AFC West",
+      "gp": 12,
+      "w": 9,
+      "l": 3,
+      "t": 0,
+      "winPct": 0.75,
+      "pf": 298,
+      "pa": 186,
+      "pd": 112,
+      "seed": 2,
+      "score": 67,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "colors": {
+        "primary": "#e31837",
+        "secondary": "#ffb612"
+      }
+    },
+    {
       "code": "CHI",
       "city": "Chicago Bears",
       "shortName": "Chicago",
@@ -86,35 +109,12 @@ window.NFL_DATA = {
       "pf": 324,
       "pa": 187,
       "pd": 137,
-      "seed": 2,
+      "seed": 3,
       "score": 68,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
       "colors": {
         "primary": "#006778",
         "secondary": "#9f792c"
-      }
-    },
-    {
-      "code": "KC",
-      "city": "Kansas City Chiefs",
-      "shortName": "Kansas City",
-      "commonName": "Chiefs",
-      "conf": "AFC",
-      "div": "AFC West",
-      "gp": 11,
-      "w": 8,
-      "l": 3,
-      "t": 0,
-      "winPct": 0.727,
-      "pf": 281,
-      "pa": 176,
-      "pd": 105,
-      "seed": 5,
-      "score": 66,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-      "colors": {
-        "primary": "#e31837",
-        "secondary": "#ffb612"
       }
     },
     {
@@ -132,7 +132,7 @@ window.NFL_DATA = {
       "pf": 317,
       "pa": 224,
       "pd": 93,
-      "seed": 3,
+      "seed": 4,
       "score": 65,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
       "colors": {
@@ -201,7 +201,7 @@ window.NFL_DATA = {
       "pf": 241,
       "pa": 237,
       "pd": 4,
-      "seed": 4,
+      "seed": 5,
       "score": 58,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
       "colors": {
@@ -216,16 +216,16 @@ window.NFL_DATA = {
       "commonName": "Rams",
       "conf": "NFC",
       "div": "NFC West",
-      "gp": 11,
+      "gp": 12,
       "w": 7,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "winPct": 0.636,
-      "pf": 274,
-      "pa": 200,
-      "pd": 74,
+      "winPct": 0.583,
+      "pf": 284,
+      "pa": 217,
+      "pd": 67,
       "seed": 7,
-      "score": 56,
+      "score": 51,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "colors": {
         "primary": "#003594",
@@ -2255,7 +2255,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-03 21:01 UTC",
+  "LAST_UPDATE": "2026-12-04 05:57 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

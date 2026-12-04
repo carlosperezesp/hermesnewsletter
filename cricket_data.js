@@ -1,19 +1,19 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-03 21:03 UTC",
+  "UPDATED": "2026-12-04 06:00 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1661,
+    "matches": 1659,
     "archives": [
       {
         "name": "Tests",
-        "matches": 78
+        "matches": 77
       },
       {
         "name": "ODIs",
-        "matches": 171
+        "matches": 170
       },
       {
         "name": "T20Is",
@@ -87,51 +87,6 @@ window.CRICKET_DATA = {
         "secondary": "#006341"
       },
       "logo": "https://flagcdn.com/24x18/au.png"
-    },
-    {
-      "id": "taijul-islam",
-      "name": "Taijul Islam",
-      "role": "Bowler",
-      "score": 74.4,
-      "legendScore": 54.5,
-      "stats": {
-        "test": 74.3,
-        "odi": 76.6,
-        "t20": 76.6,
-        "franchise": 66.2,
-        "runs": 244,
-        "wickets": 65,
-        "matches": 14
-      },
-      "formatScores": {
-        "test": {
-          "overall": 70.7,
-          "batting": 12.7,
-          "bowling": 73.3
-        },
-        "odi": {
-          "overall": 73.7,
-          "batting": 15.6,
-          "bowling": 75.3
-        },
-        "t20": {
-          "overall": 77.9,
-          "batting": 16.5,
-          "bowling": 75.2
-        },
-        "franchise": {
-          "overall": 73.3,
-          "batting": 17.7,
-          "bowling": 63.1
-        }
-      },
-      "country": "Bangladesh",
-      "teamCode": "BAN",
-      "colors": {
-        "primary": "#006a4e",
-        "secondary": "#f42a41"
-      },
-      "logo": "https://flagcdn.com/24x18/bd.png"
     },
     {
       "id": "jc-tongue",
@@ -312,6 +267,51 @@ window.CRICKET_DATA = {
         "secondary": "#ffb81c"
       },
       "logo": "https://flagcdn.com/24x18/za.png"
+    },
+    {
+      "id": "taijul-islam",
+      "name": "Taijul Islam",
+      "role": "Bowler",
+      "score": 69.5,
+      "legendScore": 51.4,
+      "stats": {
+        "test": 69.5,
+        "odi": 71.6,
+        "t20": 71.6,
+        "franchise": 61.9,
+        "runs": 214,
+        "wickets": 59,
+        "matches": 13
+      },
+      "formatScores": {
+        "test": {
+          "overall": 66.9,
+          "batting": 12.2,
+          "bowling": 68.3
+        },
+        "odi": {
+          "overall": 70.0,
+          "batting": 15.1,
+          "bowling": 70.2
+        },
+        "t20": {
+          "overall": 74.1,
+          "batting": 16.0,
+          "bowling": 70.1
+        },
+        "franchise": {
+          "overall": 69.7,
+          "batting": 17.2,
+          "bowling": 58.7
+        }
+      },
+      "country": "Bangladesh",
+      "teamCode": "BAN",
+      "colors": {
+        "primary": "#006a4e",
+        "secondary": "#f42a41"
+      },
+      "logo": "https://flagcdn.com/24x18/bd.png"
     },
     {
       "id": "jc-archer",
@@ -634,12 +634,12 @@ window.CRICKET_DATA = {
             "secondary": "#f42a41"
           },
           "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 84.1,
-          "batting": 25.2,
-          "bowling": 52.2,
-          "overall": 84.1,
-          "runs": 809,
-          "wickets": 74
+          "score": 81.2,
+          "batting": 23.3,
+          "bowling": 52.6,
+          "overall": 81.2,
+          "runs": 731,
+          "wickets": 73
         },
         {
           "id": "ar-mcbrine",
@@ -898,24 +898,6 @@ window.CRICKET_DATA = {
           "wickets": 79
         },
         {
-          "id": "taijul-islam",
-          "name": "Taijul Islam",
-          "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 73.3,
-          "batting": 12.7,
-          "bowling": 73.3,
-          "overall": 70.7,
-          "runs": 244,
-          "wickets": 65
-        },
-        {
           "id": "jj-bumrah",
           "name": "JJ Bumrah",
           "role": "Bowler",
@@ -950,6 +932,24 @@ window.CRICKET_DATA = {
           "overall": 76.4,
           "runs": 171,
           "wickets": 51
+        },
+        {
+          "id": "taijul-islam",
+          "name": "Taijul Islam",
+          "role": "Bowler",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 68.3,
+          "batting": 12.2,
+          "bowling": 68.3,
+          "overall": 66.9,
+          "runs": 214,
+          "wickets": 59
         },
         {
           "id": "sm-boland",
@@ -1208,22 +1208,22 @@ window.CRICKET_DATA = {
           "wickets": 80
         },
         {
-          "id": "mehedi-hasan-miraz",
-          "name": "Mehedi Hasan Miraz",
+          "id": "sr-harmer",
+          "name": "SR Harmer",
           "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
+          "country": "South Africa",
+          "teamCode": "SA",
           "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
           },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 79.9,
-          "batting": 23.4,
-          "bowling": 59.1,
-          "overall": 79.9,
-          "runs": 809,
-          "wickets": 74
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 79.5,
+          "batting": 19.4,
+          "bowling": 70.6,
+          "overall": 79.5,
+          "runs": 171,
+          "wickets": 51
         }
       ],
       "batting": [
@@ -1446,24 +1446,6 @@ window.CRICKET_DATA = {
           "wickets": 79
         },
         {
-          "id": "taijul-islam",
-          "name": "Taijul Islam",
-          "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 75.3,
-          "batting": 15.6,
-          "bowling": 75.3,
-          "overall": 73.7,
-          "runs": 244,
-          "wickets": 65
-        },
-        {
           "id": "sr-harmer",
           "name": "SR Harmer",
           "role": "Bowler",
@@ -1500,22 +1482,22 @@ window.CRICKET_DATA = {
           "wickets": 118
         },
         {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
+          "id": "taijul-islam",
+          "name": "Taijul Islam",
           "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
           "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
           },
-          "logo": "",
-          "score": 68.8,
-          "batting": 9.0,
-          "bowling": 68.8,
-          "overall": 53.5,
-          "runs": 197,
-          "wickets": 94
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 70.2,
+          "batting": 15.1,
+          "bowling": 70.2,
+          "overall": 70.0,
+          "runs": 214,
+          "wickets": 59
         },
         {
           "id": "sm-boland",
@@ -1588,6 +1570,24 @@ window.CRICKET_DATA = {
           "overall": 41.7,
           "runs": 86,
           "wickets": 104
+        },
+        {
+          "id": "jnt-seales",
+          "name": "JNT Seales",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 65.0,
+          "batting": 8.9,
+          "bowling": 65.0,
+          "overall": 51.7,
+          "runs": 188,
+          "wickets": 89
         }
       ]
     },
@@ -2030,24 +2030,6 @@ window.CRICKET_DATA = {
           "wickets": 123
         },
         {
-          "id": "taijul-islam",
-          "name": "Taijul Islam",
-          "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 75.2,
-          "batting": 16.5,
-          "bowling": 75.2,
-          "overall": 77.9,
-          "runs": 244,
-          "wickets": 65
-        },
-        {
           "id": "mj-henry",
           "name": "MJ Henry",
           "role": "Bowler",
@@ -2102,24 +2084,6 @@ window.CRICKET_DATA = {
           "wickets": 82
         },
         {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 71.3,
-          "batting": 9.3,
-          "bowling": 71.3,
-          "overall": 56.9,
-          "runs": 197,
-          "wickets": 94
-        },
-        {
           "id": "sr-harmer",
           "name": "SR Harmer",
           "role": "Bowler",
@@ -2136,6 +2100,42 @@ window.CRICKET_DATA = {
           "overall": 83.6,
           "runs": 171,
           "wickets": 51
+        },
+        {
+          "id": "taijul-islam",
+          "name": "Taijul Islam",
+          "role": "Bowler",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 70.1,
+          "batting": 16.0,
+          "bowling": 70.1,
+          "overall": 74.1,
+          "runs": 214,
+          "wickets": 59
+        },
+        {
+          "id": "sm-boland",
+          "name": "SM Boland",
+          "role": "Bowler",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 68.6,
+          "batting": 12.6,
+          "bowling": 68.6,
+          "overall": 65.0,
+          "runs": 120,
+          "wickets": 52
         }
       ]
     },
@@ -2260,12 +2260,12 @@ window.CRICKET_DATA = {
             "secondary": "#f6c344"
           },
           "logo": "",
-          "score": 83.9,
-          "batting": 26.8,
-          "bowling": 54.6,
-          "overall": 83.9,
+          "score": 83.8,
+          "batting": 27.1,
+          "bowling": 53.9,
+          "overall": 83.8,
           "runs": 1713,
-          "wickets": 80
+          "wickets": 79
         },
         {
           "id": "ma-starc",
@@ -2668,22 +2668,22 @@ window.CRICKET_DATA = {
           "wickets": 103
         },
         {
-          "id": "s-joseph",
-          "name": "S Joseph",
+          "id": "jr-hazlewood",
+          "name": "JR Hazlewood",
           "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
+          "country": "Australia",
+          "teamCode": "AUS",
           "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
+            "primary": "#ffcd00",
+            "secondary": "#006341"
           },
-          "logo": "",
-          "score": 68.8,
-          "batting": 17.1,
-          "bowling": 68.8,
-          "overall": 75.2,
-          "runs": 342,
-          "wickets": 96
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 67.6,
+          "batting": 7.4,
+          "bowling": 67.6,
+          "overall": 49.1,
+          "runs": 82,
+          "wickets": 94
         }
       ]
     }
@@ -3585,37 +3585,37 @@ window.CRICKET_DATA = {
         "id": "taijul-islam",
         "name": "Taijul Islam",
         "role": "Bowler",
-        "score": 74.4,
-        "legendScore": 54.5,
+        "score": 69.5,
+        "legendScore": 51.4,
         "stats": {
-          "test": 74.3,
-          "odi": 76.6,
-          "t20": 76.6,
-          "franchise": 66.2,
-          "runs": 244,
-          "wickets": 65,
-          "matches": 14
+          "test": 69.5,
+          "odi": 71.6,
+          "t20": 71.6,
+          "franchise": 61.9,
+          "runs": 214,
+          "wickets": 59,
+          "matches": 13
         },
         "formatScores": {
           "test": {
-            "overall": 70.7,
-            "batting": 12.7,
-            "bowling": 73.3
+            "overall": 66.9,
+            "batting": 12.2,
+            "bowling": 68.3
           },
           "odi": {
-            "overall": 73.7,
-            "batting": 15.6,
-            "bowling": 75.3
+            "overall": 70.0,
+            "batting": 15.1,
+            "bowling": 70.2
           },
           "t20": {
-            "overall": 77.9,
-            "batting": 16.5,
-            "bowling": 75.2
+            "overall": 74.1,
+            "batting": 16.0,
+            "bowling": 70.1
           },
           "franchise": {
-            "overall": 73.3,
-            "batting": 17.7,
-            "bowling": 63.1
+            "overall": 69.7,
+            "batting": 17.2,
+            "bowling": 58.7
           }
         },
         "country": "Bangladesh",
