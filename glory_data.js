@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-04 06:00 UTC",
+  "UPDATED": "2026-12-04 10:43 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -78,11 +78,11 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Cale Makar",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
-      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
+      "text": "Cale Makar entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-04"
     },
@@ -229,7 +229,7 @@ window.GLORY_DATA = {
       "Auston Matthews",
       "Jake Guentzel",
       "Roman Josi",
-      "Kirill Kaprizov"
+      "Cale Makar"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -330,9 +330,9 @@ window.GLORY_DATA = {
     "nfl:ROAD_TO_GLORY.players": [
       "Dak Prescott",
       "Joe Burrow",
+      "Matthew Stafford",
       "Jared Goff",
       "Kirk Cousins",
-      "Matthew Stafford",
       "Geno Smith",
       "C.J. Stroud",
       "Jordan Love",

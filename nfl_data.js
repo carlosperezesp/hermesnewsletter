@@ -829,17 +829,17 @@ window.NFL_DATA = {
         "primary": "#e31837",
         "secondary": "#ffb612"
       },
-      "score": 88,
+      "score": 89,
       "stats": {
         "type": "passing",
-        "cmp": 242,
-        "att": 366,
-        "pct": 66.1,
-        "yds": 2883,
-        "ypa": 7.9,
+        "cmp": 270,
+        "att": 409,
+        "pct": 66.0,
+        "yds": 3198,
+        "ypa": 7.8,
         "td": 22,
-        "int": 4,
-        "rushYds": 102,
+        "int": 6,
+        "rushYds": 128,
         "rushTd": 0
       },
       "prevRank": 4
@@ -1036,17 +1036,17 @@ window.NFL_DATA = {
         "primary": "#003594",
         "secondary": "#ffd100"
       },
-      "score": 75,
+      "score": 78,
       "stats": {
         "type": "passing",
-        "cmp": 264,
-        "att": 395,
-        "pct": 66.8,
-        "yds": 2763,
-        "ypa": 7.0,
-        "td": 19,
+        "cmp": 278,
+        "att": 417,
+        "pct": 66.7,
+        "yds": 2889,
+        "ypa": 6.9,
+        "td": 20,
         "int": 11,
-        "rushYds": 17,
+        "rushYds": 29,
         "rushTd": 0
       }
     },
@@ -2001,6 +2001,23 @@ window.NFL_DATA = {
         "prevRank": 2
       },
       {
+        "id": 12483,
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "teamCode": "LAR",
+        "colors": {
+          "primary": "#003594",
+          "secondary": "#ffd100"
+        },
+        "age": 38,
+        "careerScore": 73.0,
+        "threshold": 90.0,
+        "gap": 17.0,
+        "rings": 1,
+        "note": "2–3 años de pico + varios anillos",
+        "prevRank": 5
+      },
+      {
         "id": 3046779,
         "name": "Jared Goff",
         "pos": "QB",
@@ -2033,23 +2050,6 @@ window.NFL_DATA = {
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
         "prevRank": 4
-      },
-      {
-        "id": 12483,
-        "name": "Matthew Stafford",
-        "pos": "QB",
-        "teamCode": "LAR",
-        "colors": {
-          "primary": "#003594",
-          "secondary": "#ffd100"
-        },
-        "age": 38,
-        "careerScore": 71.0,
-        "threshold": 90.0,
-        "gap": 19.0,
-        "rings": 1,
-        "note": "2–3 años de pico + varios anillos",
-        "prevRank": 5
       },
       {
         "id": 15864,
@@ -2255,7 +2255,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-04 05:57 UTC",
+  "LAST_UPDATE": "2026-12-04 10:41 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
