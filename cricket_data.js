@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-04 21:13 UTC",
+  "UPDATED": "2026-12-04 21:40 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1659,
+    "matches": 1663,
     "archives": [
       {
         "name": "Tests",
@@ -13,11 +13,11 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 170
+        "matches": 173
       },
       {
         "name": "T20Is",
-        "matches": 964
+        "matches": 965
       },
       {
         "name": "IPL",
@@ -584,8 +584,8 @@ window.CRICKET_DATA = {
           "batting": 45.2,
           "bowling": 33.5,
           "overall": 90.2,
-          "runs": 816,
-          "wickets": 91
+          "runs": 826,
+          "wickets": 93
         },
         {
           "id": "ma-starc",
@@ -638,7 +638,7 @@ window.CRICKET_DATA = {
           "batting": 23.3,
           "bowling": 52.6,
           "overall": 81.2,
-          "runs": 731,
+          "runs": 765,
           "wickets": 73
         },
         {
@@ -766,7 +766,7 @@ window.CRICKET_DATA = {
           "batting": 74.6,
           "bowling": 0.2,
           "overall": 9.0,
-          "runs": 1333,
+          "runs": 1457,
           "wickets": 0
         },
         {
@@ -784,7 +784,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.5,
           "overall": 24.1,
-          "runs": 1946,
+          "runs": 1950,
           "wickets": 1
         },
         {
@@ -1300,24 +1300,6 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
-          "id": "j-hermann",
-          "name": "J Hermann",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 75.0,
-          "batting": 75.0,
-          "bowling": 0.3,
-          "overall": 10.2,
-          "runs": 356,
-          "wickets": 0
-        },
-        {
           "id": "c-esterhuizen",
           "name": "C Esterhuizen",
           "role": "Batter",
@@ -1354,6 +1336,24 @@ window.CRICKET_DATA = {
           "wickets": 22
         },
         {
+          "id": "lg-pretorius",
+          "name": "LG Pretorius",
+          "role": "Batter",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 69.3,
+          "batting": 69.3,
+          "bowling": 0.4,
+          "overall": 11.3,
+          "runs": 1457,
+          "wickets": 0
+        },
+        {
           "id": "da-miller",
           "name": "DA Miller",
           "role": "Batter",
@@ -1369,24 +1369,6 @@ window.CRICKET_DATA = {
           "bowling": 0.2,
           "overall": 8.0,
           "runs": 708,
-          "wickets": 0
-        },
-        {
-          "id": "lg-pretorius",
-          "name": "LG Pretorius",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 62.7,
-          "batting": 62.7,
-          "bowling": 0.4,
-          "overall": 10.8,
-          "runs": 1333,
           "wickets": 0
         },
         {
@@ -1406,6 +1388,24 @@ window.CRICKET_DATA = {
           "overall": 29.6,
           "runs": 1014,
           "wickets": 64
+        },
+        {
+          "id": "spd-smith",
+          "name": "SPD Smith",
+          "role": "Batter",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 59.8,
+          "batting": 59.8,
+          "bowling": 0.6,
+          "overall": 12.9,
+          "runs": 2552,
+          "wickets": 1
         }
       ],
       "bowling": [
@@ -1702,6 +1702,24 @@ window.CRICKET_DATA = {
           "wickets": 40
         },
         {
+          "id": "c-bosch",
+          "name": "C Bosch",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 84.8,
+          "batting": 24.8,
+          "bowling": 59.3,
+          "overall": 84.8,
+          "runs": 826,
+          "wickets": 93
+        },
+        {
           "id": "pj-cummins",
           "name": "PJ Cummins",
           "role": "Bowler",
@@ -1718,24 +1736,6 @@ window.CRICKET_DATA = {
           "overall": 84.4,
           "runs": 519,
           "wickets": 80
-        },
-        {
-          "id": "c-bosch",
-          "name": "C Bosch",
-          "role": "Bowler",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 84.3,
-          "batting": 25.2,
-          "bowling": 57.7,
-          "overall": 84.3,
-          "runs": 816,
-          "wickets": 91
         },
         {
           "id": "md-fisher",
@@ -2076,12 +2076,12 @@ window.CRICKET_DATA = {
             "secondary": "#003893"
           },
           "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 71.4,
+          "score": 73.0,
           "batting": 7.1,
-          "bowling": 71.4,
-          "overall": 49.8,
-          "runs": 49,
-          "wickets": 82
+          "bowling": 73.0,
+          "overall": 50.3,
+          "runs": 53,
+          "wickets": 84
         },
         {
           "id": "sr-harmer",
@@ -2224,12 +2224,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 89.5,
-          "batting": 26.0,
-          "bowling": 64.1,
-          "overall": 89.5,
-          "runs": 816,
-          "wickets": 91
+          "score": 89.9,
+          "batting": 25.7,
+          "bowling": 65.4,
+          "overall": 89.9,
+          "runs": 826,
+          "wickets": 93
         },
         {
           "id": "virandeep-singh",
