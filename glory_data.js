@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-04 10:43 UTC",
+  "UPDATED": "2026-12-04 15:06 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -78,6 +78,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Cale Makar",
       "sport": "nhl",
       "detail": "NHL",
@@ -110,15 +119,6 @@ window.GLORY_DATA = {
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
       "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Alperen Sengun entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-30"
     },
@@ -289,7 +289,7 @@ window.GLORY_DATA = {
       "Dylan Harper",
       "Cade Cunningham",
       "AJ Dybantsa",
-      "Alperen Sengun"
+      "Deni Avdija"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

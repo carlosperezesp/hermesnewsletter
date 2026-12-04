@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-04 10:43 UTC
+// Auto-generated 2026-12-04 15:06 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-04 10:43 UTC",
+  "UPDATED": "2026-12-04 15:06 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10159,9 +10159,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Mina Hodzic",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-4",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0

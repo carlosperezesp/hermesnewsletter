@@ -1,5 +1,5 @@
 window.NASCAR_DATA = {
-  "UPDATED": "2026-12-04 10:42 UTC",
+  "UPDATED": "2026-12-04 15:05 UTC",
   "SEASON": 2026,
   "ROUND": 40,
   "TOTAL_ROUNDS": 36,
@@ -660,7 +660,7 @@ window.NASCAR_DATA = {
       "playoffScore": 0.0,
       "score": 30.1,
       "legendScore": 0.0,
-      "age": 33
+      "age": 34
     },
     {
       "id": "brad_keselowski",
