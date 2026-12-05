@@ -295,15 +295,15 @@ window.NHL_DATA = {
       "commonName": "Islanders",
       "conf": "E",
       "div": "Metro",
-      "gp": 28,
+      "gp": 29,
       "w": 14,
-      "l": 9,
+      "l": 10,
       "ot": 5,
       "pts": 33,
-      "gf": 85,
-      "ga": 81,
-      "gd": 4,
-      "score": 55,
+      "gf": 87,
+      "ga": 84,
+      "gd": 3,
+      "score": 54,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
       "colors": {
         "primary": "#00539b",
@@ -443,6 +443,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "SJS",
+      "city": "San Jose Sharks",
+      "shortName": "San Jose",
+      "commonName": "Sharks",
+      "conf": "W",
+      "div": "Pacific",
+      "gp": 32,
+      "w": 13,
+      "l": 17,
+      "ot": 2,
+      "pts": 28,
+      "gf": 86,
+      "ga": 125,
+      "gd": -39,
+      "score": 42,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+      "colors": {
+        "primary": "#006d75",
+        "secondary": "#ea7200"
+      }
+    },
+    {
       "code": "ANA",
       "city": "Anaheim Ducks",
       "shortName": "Anaheim",
@@ -572,28 +594,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#cf0a2c",
         "secondary": "#111111"
-      }
-    },
-    {
-      "code": "SJS",
-      "city": "San Jose Sharks",
-      "shortName": "San Jose",
-      "commonName": "Sharks",
-      "conf": "W",
-      "div": "Pacific",
-      "gp": 31,
-      "w": 12,
-      "l": 17,
-      "ot": 2,
-      "pts": 26,
-      "gf": 83,
-      "ga": 123,
-      "gd": -40,
-      "score": 41,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "colors": {
-        "primary": "#006d75",
-        "secondary": "#ea7200"
       }
     },
     {
@@ -40455,10 +40455,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-05 02:26 UTC",
+  "LAST_UPDATE": "2026-12-05 02:56 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-05T02:26:15Z"
+    "standingsDateTimeUtc": "2026-12-05T02:56:30Z"
   }
 };

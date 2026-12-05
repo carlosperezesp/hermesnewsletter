@@ -28,14 +28,14 @@ window.NBA_DATA = {
       "shortName": "Philadelphia",
       "commonName": "76ers",
       "conf": "E",
-      "gp": 23,
+      "gp": 24,
       "w": 18,
-      "l": 5,
-      "winPct": 0.783,
-      "gf": 2612,
-      "ga": 2564,
-      "gd": 48,
-      "score": 68,
+      "l": 6,
+      "winPct": 0.75,
+      "gf": 2710,
+      "ga": 2671,
+      "gd": 39,
+      "score": 64,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
       "colors": {
         "primary": "#006bb6",
@@ -183,6 +183,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "ATL",
+      "city": "Atlanta Hawks",
+      "shortName": "Atlanta",
+      "commonName": "Hawks",
+      "conf": "E",
+      "gp": 22,
+      "w": 14,
+      "l": 8,
+      "winPct": 0.636,
+      "gf": 2529,
+      "ga": 2455,
+      "gd": 74,
+      "score": 58,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#c1d32f"
+      }
+    },
+    {
       "code": "MIA",
       "city": "Miami Heat",
       "shortName": "Miami",
@@ -200,26 +220,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#98002e",
         "secondary": "#f9a01b"
-      }
-    },
-    {
-      "code": "ATL",
-      "city": "Atlanta Hawks",
-      "shortName": "Atlanta",
-      "commonName": "Hawks",
-      "conf": "E",
-      "gp": 21,
-      "w": 13,
-      "l": 8,
-      "winPct": 0.619,
-      "gf": 2422,
-      "ga": 2357,
-      "gd": 65,
-      "score": 56,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#c1d32f"
       }
     },
     {
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-05 02:26 UTC",
+  "LAST_UPDATE": "2026-12-05 02:56 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
