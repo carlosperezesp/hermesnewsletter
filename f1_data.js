@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-04 21:37 UTC
+// Auto-generated 2026-12-05 02:27 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-12-04 21:37 UTC",
+  "UPDATED": "2026-12-05 02:27 UTC",
   "SEASON": "2026",
   "ROUND": 21,
   "TOTAL_ROUNDS": 25,
@@ -561,32 +561,32 @@ window.F1_DATA = {
     "includesSprint": false
   },
   "LAST_RACE": {
-    "name": "Qatar Airways Qatar Grand Prix",
-    "date": "2026-11-27",
-    "circuit": "Lusail International Circuit",
+    "name": "Etihad Airways Abu Dhabi Grand Prix",
+    "date": "2026-12-04",
+    "circuit": "Yas Marina Circuit",
     "round": 0,
     "state": "post",
     "podium": [
       {
         "position": 1,
-        "name": "Kimi Antonelli",
-        "team": "mercedes",
+        "name": "Max Verstappen",
+        "team": "red_bull",
         "time": "",
-        "primary": "#00D2BE"
+        "primary": "#3671C6"
       },
       {
         "position": 2,
-        "name": "George Russell",
-        "team": "mercedes",
+        "name": "Charles Leclerc",
+        "team": "ferrari",
         "time": "",
-        "primary": "#00D2BE"
+        "primary": "#E8002D"
       },
       {
         "position": 3,
-        "name": "Isack Hadjar",
-        "team": "rb",
+        "name": "Lewis Hamilton",
+        "team": "ferrari",
         "time": "",
-        "primary": "#6692FF"
+        "primary": "#E8002D"
       }
     ]
   },

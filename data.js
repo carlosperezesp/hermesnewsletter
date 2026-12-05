@@ -14492,7 +14492,7 @@ window.NHL_DATA = {
       "name": "Cam Fowler",
       "pos": "D",
       "teamCode": "STL",
-      "age": 34,
+      "age": 35,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -15087,7 +15087,7 @@ window.NHL_DATA = {
       "name": "Nicolas Hague",
       "pos": "D",
       "teamCode": "NSH",
-      "age": 27,
+      "age": 28,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -40455,10 +40455,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-04 21:36 UTC",
+  "LAST_UPDATE": "2026-12-05 02:26 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-04T21:36:15Z"
+    "standingsDateTimeUtc": "2026-12-05T02:26:15Z"
   }
 };

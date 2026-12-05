@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-04 21:37 UTC
+// Auto-generated 2026-12-05 02:26 UTC
 window.SUMO_DATA = {
-  "UPDATED": "2026-12-04 21:37 UTC",
+  "UPDATED": "2026-12-05 02:26 UTC",
   "LEGENDS": [
     {
       "id": "hakuho",
@@ -461,7 +461,7 @@ window.SUMO_DATA = {
       "rankShort": "Maegashira 2",
       "yusho": 0,
       "legendScore": 0.0,
-      "age": 28,
+      "age": 29,
       "country": "JPN",
       "logo": "https://flagcdn.com/24x18/jp.png",
       "primary": "#BC002D"

@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-04 21:40 UTC",
+  "UPDATED": "2026-12-05 02:28 UTC",
   "EVENTS": [
+    {
+      "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
+      "sport": "f1",
+      "detail": "F1",
+      "text": "Max Verstappen ganó el Etihad Airways Abu Dhabi Grand Prix",
+      "weight": 100,
+      "firstSeen": "2026-12-05"
+    },
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
       "sport": "indycar",
@@ -41,14 +49,6 @@ window.GLORY_DATA = {
       "text": "Marco Bezzecchi ganó el Portuguese motorcycle Grand Prix",
       "weight": 100,
       "firstSeen": "2026-11-22"
-    },
-    {
-      "id": "f1:win:Heineken Las Vegas Grand Prix:Sergio Pérez",
-      "sport": "f1",
-      "detail": "F1",
-      "text": "Sergio Pérez ganó el Heineken Las Vegas Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-11-20"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:new1:LeBron James",

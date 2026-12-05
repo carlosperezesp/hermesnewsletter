@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-04 21:40 UTC",
+  "UPDATED": "2026-12-05 02:28 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1663,
+    "matches": 1662,
     "archives": [
       {
         "name": "Tests",
@@ -13,7 +13,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 173
+        "matches": 172
       },
       {
         "name": "T20Is",
@@ -2076,12 +2076,12 @@ window.CRICKET_DATA = {
             "secondary": "#003893"
           },
           "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 73.0,
+          "score": 71.4,
           "batting": 7.1,
-          "bowling": 73.0,
-          "overall": 50.3,
+          "bowling": 71.4,
+          "overall": 49.8,
           "runs": 53,
-          "wickets": 84
+          "wickets": 82
         },
         {
           "id": "sr-harmer",
