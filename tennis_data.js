@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-05 15:49 UTC
+// Auto-generated 2026-12-05 20:55 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-05 15:49 UTC",
+  "UPDATED": "2026-12-05 20:55 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7285,7 +7285,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open Angers Loire Trélazé",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "Quarterfinal",
         "reason": ""
       },
       "prevActiveScore": 51.9
@@ -10103,24 +10103,24 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Semifinal",
-          "w": "Teodora Kostovic",
+          "w": "Clara Burel",
           "w_logo": "",
-          "l": "Clara Burel",
+          "l": "Teodora Kostovic",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "5-7 6-4 7-6 (7-4)",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 51.9,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 51.9,
           "match_score": 51.9
         },
         {
           "round": "Semifinal",
-          "w": "Zhang Shuai",
+          "w": "Aliona Falei",
           "w_logo": "",
-          "l": "Aliona Falei",
+          "l": "Zhang Shuai",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "7-5 6-3",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10136,13 +10136,13 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Semifinal",
-          "w": "Anastasia Zolotareva",
+          "w": "Darja Semenistaja",
           "w_logo": "",
-          "l": "Darja Semenistaja",
+          "l": "Anastasia Zolotareva",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-2 7-5",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10153,7 +10153,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Laura Pigossi",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-3 6-2",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10250,7 +10250,7 @@ window.TENNIS_DATA = {
       "Vivian Wolff"
     ],
     "aliveCount": 32,
-    "matchesSeen": 60
+    "matchesSeen": 62
   },
   "ATP_SCORE_LOG": {
     "206173": [

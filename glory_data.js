@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-05 15:49 UTC",
+  "UPDATED": "2026-12-05 20:55 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -239,8 +239,8 @@ window.GLORY_DATA = {
       "Carolina Hurricanes",
       "Minnesota Wild",
       "Edmonton Oilers",
-      "Dallas Stars",
       "Boston Bruins",
+      "Dallas Stars",
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [

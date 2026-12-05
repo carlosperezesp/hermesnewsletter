@@ -163,15 +163,15 @@ window.NHL_DATA = {
       "commonName": "Panthers",
       "conf": "E",
       "div": "Atlantic",
-      "gp": 29,
+      "gp": 30,
       "w": 17,
-      "l": 9,
+      "l": 10,
       "ot": 3,
       "pts": 37,
-      "gf": 93,
-      "ga": 82,
-      "gd": 11,
-      "score": 59,
+      "gf": 95,
+      "ga": 86,
+      "gd": 9,
+      "score": 58,
       "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
       "colors": {
         "primary": "#041e42",
@@ -245,6 +245,50 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "BOS",
+      "city": "Boston Bruins",
+      "shortName": "Boston",
+      "commonName": "Bruins",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 28,
+      "w": 17,
+      "l": 10,
+      "ot": 1,
+      "pts": 35,
+      "gf": 99,
+      "ga": 80,
+      "gd": 19,
+      "score": 59,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+      "colors": {
+        "primary": "#ffb81c",
+        "secondary": "#111111"
+      }
+    },
+    {
+      "code": "MTL",
+      "city": "Montréal Canadiens",
+      "shortName": "Montréal",
+      "commonName": "Canadiens",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 30,
+      "w": 15,
+      "l": 10,
+      "ot": 5,
+      "pts": 35,
+      "gf": 85,
+      "ga": 90,
+      "gd": -5,
+      "score": 54,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+      "colors": {
+        "primary": "#af1e2d",
+        "secondary": "#192168"
+      }
+    },
+    {
       "code": "UTA",
       "city": "Utah Mammoth",
       "shortName": "Utah",
@@ -264,28 +308,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
-      }
-    },
-    {
-      "code": "BOS",
-      "city": "Boston Bruins",
-      "shortName": "Boston",
-      "commonName": "Bruins",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 27,
-      "w": 16,
-      "l": 10,
-      "ot": 1,
-      "pts": 33,
-      "gf": 93,
-      "ga": 77,
-      "gd": 16,
-      "score": 58,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-      "colors": {
-        "primary": "#ffb81c",
-        "secondary": "#111111"
       }
     },
     {
@@ -352,28 +374,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#041e42",
         "secondary": "#7b303e"
-      }
-    },
-    {
-      "code": "MTL",
-      "city": "Montréal Canadiens",
-      "shortName": "Montréal",
-      "commonName": "Canadiens",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 29,
-      "w": 14,
-      "l": 10,
-      "ot": 5,
-      "pts": 33,
-      "gf": 81,
-      "ga": 88,
-      "gd": -7,
-      "score": 53,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "colors": {
-        "primary": "#af1e2d",
-        "secondary": "#192168"
       }
     },
     {
@@ -619,28 +619,6 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "DET",
-      "city": "Detroit Red Wings",
-      "shortName": "Detroit",
-      "commonName": "Red Wings",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 28,
-      "w": 10,
-      "l": 15,
-      "ot": 3,
-      "pts": 23,
-      "gf": 70,
-      "ga": 82,
-      "gd": -12,
-      "score": 43,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#ffffff"
-      }
-    },
-    {
       "code": "CBJ",
       "city": "Columbus Blue Jackets",
       "shortName": "Columbus",
@@ -660,6 +638,28 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#002654",
         "secondary": "#ce1126"
+      }
+    },
+    {
+      "code": "DET",
+      "city": "Detroit Red Wings",
+      "shortName": "Detroit",
+      "commonName": "Red Wings",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 29,
+      "w": 10,
+      "l": 16,
+      "ot": 3,
+      "pts": 23,
+      "gf": 73,
+      "ga": 88,
+      "gd": -15,
+      "score": 43,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#ffffff"
       }
     },
     {
@@ -14841,7 +14841,7 @@ window.NHL_DATA = {
         "p": 9,
         "pm": -4,
         "toi": 17.4,
-        "shots": 18
+        "shots": 19
       },
       "trajectory": [
         39,
@@ -28591,9 +28591,9 @@ window.NHL_DATA = {
       "name": "Riley Duran",
       "pos": "C",
       "teamCode": "BOS",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ffb81c",
         "secondary": "#111111"
@@ -40151,9 +40151,9 @@ window.NHL_DATA = {
         "city": "Florida Panthers",
         "era": "2022–present",
         "cups": 1,
-        "dynastyScore": 57.5,
+        "dynastyScore": 56.9,
         "threshold": 89.7,
-        "gap": 32.2,
+        "gap": 32.8,
         "note": "2024 Cup · 2022–present contender",
         "needs": "2–3 more Cups + another dominant era",
         "colors": {
@@ -40227,6 +40227,22 @@ window.NHL_DATA = {
         "prevRank": 7
       },
       {
+        "teamCode": "BOS",
+        "city": "Boston Bruins",
+        "era": "2019–present",
+        "cups": 0,
+        "dynastyScore": 44.5,
+        "threshold": 89.7,
+        "gap": 45.2,
+        "note": "Consistent 100+ point seasons",
+        "needs": "Needs at least one Cup + years of dominance",
+        "colors": {
+          "primary": "#ffb81c",
+          "secondary": "#111111"
+        },
+        "prevRank": 9
+      },
+      {
         "teamCode": "DAL",
         "city": "Dallas Stars",
         "era": "2022–present",
@@ -40241,22 +40257,6 @@ window.NHL_DATA = {
           "secondary": "#8f8f8c"
         },
         "prevRank": 8
-      },
-      {
-        "teamCode": "BOS",
-        "city": "Boston Bruins",
-        "era": "2019–present",
-        "cups": 0,
-        "dynastyScore": 43.9,
-        "threshold": 89.7,
-        "gap": 45.8,
-        "note": "Consistent 100+ point seasons",
-        "needs": "Needs at least one Cup + years of dominance",
-        "colors": {
-          "primary": "#ffb81c",
-          "secondary": "#111111"
-        },
-        "prevRank": 9
       },
       {
         "teamCode": "NYR",
@@ -40503,10 +40503,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-05 15:47 UTC",
+  "LAST_UPDATE": "2026-12-05 20:53 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-05T15:47:00Z"
+    "standingsDateTimeUtc": "2026-12-05T20:52:30Z"
   }
 };
