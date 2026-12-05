@@ -906,7 +906,7 @@ window.NHL_DATA = {
         "p": 29,
         "pm": 10,
         "toi": 23.0,
-        "shots": 65
+        "shots": 66
       },
       "trajectory": [
         42,
@@ -1015,7 +1015,7 @@ window.NHL_DATA = {
         60,
         81
       ],
-      "prevRank": 20
+      "prevRank": 9
     },
     {
       "id": 8477492,
@@ -1050,7 +1050,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 71.9,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 8484859,
@@ -2674,7 +2674,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 13,
         "w": 4,
-        "svpct": 0.92,
+        "svpct": 0.921,
         "gaa": 2.07,
         "so": 2
       },
@@ -25689,9 +25689,9 @@ window.NHL_DATA = {
       "name": "Ilya Lyubushkin",
       "pos": "D",
       "teamCode": "NSH",
-      "age": 32,
-      "country": "Russia",
-      "birthCountry": "RUS",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ffb81c",
         "secondary": "#041e42"
@@ -25953,9 +25953,9 @@ window.NHL_DATA = {
       "name": "Nate Danielson",
       "pos": "C",
       "teamCode": "DET",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#ce1126",
         "secondary": "#ffffff"
@@ -28525,9 +28525,9 @@ window.NHL_DATA = {
       "name": "Nino Niederreiter",
       "pos": "RW",
       "teamCode": "WPG",
-      "age": 34,
-      "country": "Switzerland",
-      "birthCountry": "CHE",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#041e42",
         "secondary": "#7b303e"
@@ -40292,7 +40292,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 26.8,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
+        "prevRank": 1
       },
       {
         "id": 8485366,
@@ -40310,7 +40310,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 1
+        "prevRank": 2
       },
       {
         "id": 8484801,
@@ -40328,7 +40328,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 29.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8484762,
@@ -40400,7 +40400,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.9,
         "note": "Elite current form — needs sustained peak + Cups",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 8483445,
@@ -40418,7 +40418,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8484144,
@@ -40436,7 +40436,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 7
+        "prevRank": 9
       },
       {
         "id": 8484153,
@@ -40503,10 +40503,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-05 14:22 UTC",
+  "LAST_UPDATE": "2026-12-05 15:47 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-05T14:21:45Z"
+    "standingsDateTimeUtc": "2026-12-05T15:47:00Z"
   }
 };
