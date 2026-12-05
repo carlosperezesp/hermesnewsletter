@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-05 02:58 UTC",
+  "UPDATED": "2026-12-05 14:24 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -51,6 +51,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Stian Solberg",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Stian Solberg es nuevo nº1 · jóvenes promesas",
+      "weight": 92,
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:new1:LeBron James",
       "sport": "nba",
       "detail": "NBA",
@@ -94,15 +103,6 @@ window.GLORY_DATA = {
       "text": "Cale Makar entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Stian Solberg",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Stian Solberg entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-02"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:BA Stokes",
@@ -244,15 +244,15 @@ window.GLORY_DATA = {
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
+      "Stian Solberg",
       "Matthew Schaefer",
       "Macklin Celebrini",
-      "Stian Solberg",
       "Beckett Sennecke",
       "Cole Hutson",
       "Lane Hutson",
-      "Connor Bedard",
       "Jackson LaCombe",
       "Cutter Gauthier",
+      "Connor Bedard",
       "Leo Carlsson"
     ],
     "nba:ROAD_TO_GLORY.players": [
@@ -285,8 +285,8 @@ window.GLORY_DATA = {
       "Darius Acuff Jr.",
       "Scottie Barnes",
       "Cameron Boozer",
-      "Franz Wagner",
       "Dylan Harper",
+      "Franz Wagner",
       "Cade Cunningham",
       "AJ Dybantsa",
       "Deni Avdija"
