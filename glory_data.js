@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-05 21:29 UTC",
+  "UPDATED": "2026-12-06 01:43 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -87,6 +87,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-22"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Jack Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Jack Hughes entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-06"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
       "sport": "nba",
       "detail": "NBA",
@@ -168,6 +177,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-25"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Leo Carlsson",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Leo Carlsson cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-06"
+    },
+    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:JNT Seales",
       "sport": "cricket",
       "detail": "Cricket",
@@ -247,13 +265,13 @@ window.GLORY_DATA = {
       "Stian Solberg",
       "Matthew Schaefer",
       "Macklin Celebrini",
-      "Beckett Sennecke",
       "Cole Hutson",
+      "Beckett Sennecke",
       "Lane Hutson",
+      "Jack Hughes",
       "Jackson LaCombe",
       "Cutter Gauthier",
-      "Connor Bedard",
-      "Leo Carlsson"
+      "Connor Bedard"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
