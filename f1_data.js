@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-06 15:49 UTC
+// Auto-generated 2026-12-06 20:55 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-12-06 15:49 UTC",
+  "UPDATED": "2026-12-06 20:55 UTC",
   "SEASON": "2026",
   "ROUND": 22,
   "TOTAL_ROUNDS": 25,
@@ -71,12 +71,12 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 292.0,
-      "lastWeekendPoints": 10.0,
+      "points": 294.0,
+      "lastWeekendPoints": 12.0,
       "wins": 0,
-      "score": 46.7,
+      "score": 47.0,
       "stats": {
-        "pts": 292.0,
+        "pts": 294.0,
         "wins": 0
       },
       "prevRank": 3,
@@ -96,15 +96,15 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 286.0,
-      "lastWeekendPoints": 12.0,
+      "points": 284.0,
+      "lastWeekendPoints": 10.0,
       "wins": 0,
-      "score": 45.8,
+      "score": 45.4,
       "stats": {
-        "pts": 286.0,
+        "pts": 284.0,
         "wins": 0
       },
-      "prevRank": 5,
+      "prevRank": 4,
       "age": 27
     },
     {
@@ -129,7 +129,7 @@ window.F1_DATA = {
         "pts": 283.0,
         "wins": 0
       },
-      "prevRank": 4,
+      "prevRank": 5,
       "age": 41
     },
     {
@@ -519,7 +519,7 @@ window.F1_DATA = {
       "id": "mercedes",
       "primary": "#00D2BE",
       "secondary": "#000000",
-      "points": 734.0
+      "points": 736.0
     },
     {
       "position": 2,
@@ -531,19 +531,19 @@ window.F1_DATA = {
     },
     {
       "position": 3,
-      "name": "McLaren",
-      "id": "mclaren",
-      "primary": "#FF8700",
-      "secondary": "#000000",
-      "points": 486.0
-    },
-    {
-      "position": 4,
       "name": "Red Bull",
       "id": "red_bull",
       "primary": "#00327D",
       "secondary": "#CC1E4A",
       "points": 485.0
+    },
+    {
+      "position": 4,
+      "name": "McLaren",
+      "id": "mclaren",
+      "primary": "#FF8700",
+      "secondary": "#000000",
+      "points": 484.0
     },
     {
       "position": 5,

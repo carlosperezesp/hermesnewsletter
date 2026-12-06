@@ -20411,9 +20411,9 @@ window.NHL_DATA = {
       "name": "Alexander Holtz",
       "pos": "RW",
       "teamCode": "VGK",
-      "age": 24,
-      "country": "Sweden",
-      "birthCountry": "SWE",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#b4975a",
         "secondary": "#333f48"
@@ -39463,13 +39463,13 @@ window.NHL_DATA = {
         },
         {
           "hi": "COL",
-          "lo": "NSH",
+          "lo": "DAL",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "EDM",
-          "lo": "DAL",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40412,10 +40412,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-06 15:49 UTC",
+  "LAST_UPDATE": "2026-12-06 20:55 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-06T15:48:45Z"
+    "standingsDateTimeUtc": "2026-12-06T20:54:45Z"
   }
 };

@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-06 15:53 UTC
+// Auto-generated 2026-12-06 21:00 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-06 15:53 UTC",
+  "UPDATED": "2026-12-06 21:00 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10051,11 +10051,11 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "F",
-          "w": "Aliona Falei",
+          "w": "Clara Burel",
           "w_logo": "",
-          "l": "Clara Burel",
+          "l": "Aliona Falei",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-7 (4-7) 7-6 (7-2) 6-4",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10071,13 +10071,13 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "F",
-          "w": "Darja Semenistaja",
+          "w": "Ipek Oz",
           "w_logo": "",
-          "l": "Ipek Oz",
+          "l": "Darja Semenistaja",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-0",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
