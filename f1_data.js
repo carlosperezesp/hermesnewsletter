@@ -1,8 +1,8 @@
-// Auto-generated 2026-12-06 14:26 UTC
+// Auto-generated 2026-12-06 15:49 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-12-06 14:26 UTC",
+  "UPDATED": "2026-12-06 15:49 UTC",
   "SEASON": "2026",
-  "ROUND": 21,
+  "ROUND": 22,
   "TOTAL_ROUNDS": 25,
   "MAX_SEASON_PTS": 625,
   "IMPORTANCE": 7.0,
@@ -21,12 +21,12 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 427.0,
-      "lastWeekendPoints": 0.0,
+      "points": 442.0,
+      "lastWeekendPoints": 15.0,
       "wins": 0,
-      "score": 68.3,
+      "score": 70.7,
       "stats": {
-        "pts": 427.0,
+        "pts": 442.0,
         "wins": 0
       },
       "prevRank": 1,
@@ -46,12 +46,12 @@ window.F1_DATA = {
         "secondary": "#CC1E4A"
       },
       "team": "",
-      "points": 316.0,
-      "lastWeekendPoints": 0.0,
+      "points": 341.0,
+      "lastWeekendPoints": 25.0,
       "wins": 0,
-      "score": 50.6,
+      "score": 54.6,
       "stats": {
-        "pts": 316.0,
+        "pts": 341.0,
         "wins": 0
       },
       "prevRank": 2,
@@ -71,12 +71,12 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 282.0,
-      "lastWeekendPoints": 0.0,
+      "points": 292.0,
+      "lastWeekendPoints": 10.0,
       "wins": 0,
-      "score": 45.1,
+      "score": 46.7,
       "stats": {
-        "pts": 282.0,
+        "pts": 292.0,
         "wins": 0
       },
       "prevRank": 3,
@@ -84,31 +84,6 @@ window.F1_DATA = {
     },
     {
       "position": 4,
-      "name": "Lewis Hamilton",
-      "nationality": "",
-      "country": "GBR",
-      "teamCode": "ferrari",
-      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "primary": "#DC0000",
-      "secondary": "#FFFFFF",
-      "colors": {
-        "primary": "#DC0000",
-        "secondary": "#FFFFFF"
-      },
-      "team": "",
-      "points": 275.0,
-      "lastWeekendPoints": 0.0,
-      "wins": 0,
-      "score": 44.0,
-      "stats": {
-        "pts": 275.0,
-        "wins": 0
-      },
-      "prevRank": 4,
-      "age": 41
-    },
-    {
-      "position": 5,
       "name": "Lando Norris",
       "nationality": "",
       "country": "GBR",
@@ -121,16 +96,41 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 274.0,
-      "lastWeekendPoints": 0.0,
+      "points": 286.0,
+      "lastWeekendPoints": 12.0,
       "wins": 0,
-      "score": 43.8,
+      "score": 45.8,
       "stats": {
-        "pts": 274.0,
+        "pts": 286.0,
         "wins": 0
       },
       "prevRank": 5,
       "age": 27
+    },
+    {
+      "position": 5,
+      "name": "Lewis Hamilton",
+      "nationality": "",
+      "country": "GBR",
+      "teamCode": "ferrari",
+      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
+      "primary": "#DC0000",
+      "secondary": "#FFFFFF",
+      "colors": {
+        "primary": "#DC0000",
+        "secondary": "#FFFFFF"
+      },
+      "team": "",
+      "points": 283.0,
+      "lastWeekendPoints": 8.0,
+      "wins": 0,
+      "score": 45.3,
+      "stats": {
+        "pts": 283.0,
+        "wins": 0
+      },
+      "prevRank": 4,
+      "age": 41
     },
     {
       "position": 6,
@@ -146,12 +146,12 @@ window.F1_DATA = {
         "secondary": "#FFFFFF"
       },
       "team": "",
-      "points": 256.0,
-      "lastWeekendPoints": 0.0,
+      "points": 262.0,
+      "lastWeekendPoints": 6.0,
       "wins": 0,
-      "score": 41.0,
+      "score": 41.9,
       "stats": {
-        "pts": 256.0,
+        "pts": 262.0,
         "wins": 0
       },
       "prevRank": 6,
@@ -171,12 +171,12 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "points": 182.0,
-      "lastWeekendPoints": 0.0,
+      "points": 200.0,
+      "lastWeekendPoints": 18.0,
       "wins": 0,
-      "score": 29.1,
+      "score": 32.0,
       "stats": {
-        "pts": 182.0,
+        "pts": 200.0,
         "wins": 0
       },
       "prevRank": 7,
@@ -196,12 +196,12 @@ window.F1_DATA = {
         "secondary": "#FFFFFF"
       },
       "team": "",
-      "points": 126.0,
-      "lastWeekendPoints": 0.0,
+      "points": 130.0,
+      "lastWeekendPoints": 4.0,
       "wins": 0,
-      "score": 20.2,
+      "score": 20.8,
       "stats": {
-        "pts": 126.0,
+        "pts": 130.0,
         "wins": 0
       },
       "prevRank": 8,
@@ -246,12 +246,12 @@ window.F1_DATA = {
         "secondary": "#FF0000"
       },
       "team": "",
-      "points": 52.0,
-      "lastWeekendPoints": 0.0,
+      "points": 54.0,
+      "lastWeekendPoints": 2.0,
       "wins": 0,
-      "score": 8.3,
+      "score": 8.6,
       "stats": {
-        "pts": 52.0,
+        "pts": 54.0,
         "wins": 0
       },
       "prevRank": 10,
@@ -270,7 +270,7 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "score": 68.3,
+      "score": 70.7,
       "position": 1,
       "age": 20,
       "note": "Líder del campeonato a los 20"
@@ -286,7 +286,7 @@ window.F1_DATA = {
         "secondary": "#000000"
       },
       "team": "",
-      "score": 29.1,
+      "score": 32.0,
       "position": 7,
       "age": 25,
       "note": "Irrumpe a los 25 (P7)"
@@ -302,7 +302,7 @@ window.F1_DATA = {
         "secondary": "#FFFFFF"
       },
       "team": "",
-      "score": 20.2,
+      "score": 20.8,
       "position": 8,
       "age": 22,
       "note": "Irrumpe a los 22 (P8)"
@@ -350,7 +350,7 @@ window.F1_DATA = {
         "secondary": "#E8002D"
       },
       "team": "",
-      "score": 3.7,
+      "score": 3.8,
       "position": 13,
       "age": 21,
       "note": "Irrumpe a los 21 (P13)"
@@ -519,7 +519,7 @@ window.F1_DATA = {
       "id": "mercedes",
       "primary": "#00D2BE",
       "secondary": "#000000",
-      "points": 709.0
+      "points": 734.0
     },
     {
       "position": 2,
@@ -527,23 +527,23 @@ window.F1_DATA = {
       "id": "ferrari",
       "primary": "#DC0000",
       "secondary": "#FFFFFF",
-      "points": 531.0
+      "points": 545.0
     },
     {
       "position": 3,
-      "name": "Red Bull",
-      "id": "red_bull",
-      "primary": "#00327D",
-      "secondary": "#CC1E4A",
-      "points": 456.0
-    },
-    {
-      "position": 4,
       "name": "McLaren",
       "id": "mclaren",
       "primary": "#FF8700",
       "secondary": "#000000",
-      "points": 456.0
+      "points": 486.0
+    },
+    {
+      "position": 4,
+      "name": "Red Bull",
+      "id": "red_bull",
+      "primary": "#00327D",
+      "secondary": "#CC1E4A",
+      "points": 485.0
     },
     {
       "position": 5,

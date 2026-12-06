@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-06 14:29 UTC",
+  "UPDATED": "2026-12-06 15:53 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -523,8 +523,8 @@ window.GLORY_DATA = {
       "Kimi Antonelli",
       "Max Verstappen",
       "George Russell",
-      "Lewis Hamilton",
       "Lando Norris",
+      "Lewis Hamilton",
       "Charles Leclerc",
       "Oscar Piastri",
       "Isack Hadjar",

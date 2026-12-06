@@ -948,7 +948,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 15
+      "prevRank": 7
     },
     {
       "id": 8478460,
@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 71.9,
-      "prevRank": 10
+      "prevRank": 9
     },
     {
       "id": 8484859,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 66.3,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 8479323,
@@ -28193,9 +28193,9 @@ window.NHL_DATA = {
       "name": "Dylan Duke",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": 23,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -39962,7 +39962,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 7
       },
       {
         "id": 8479318,
@@ -39981,7 +39981,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 8474600,
@@ -40149,7 +40149,7 @@ window.NHL_DATA = {
           "primary": "#006847",
           "secondary": "#8f8f8c"
         },
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "teamCode": "BOS",
@@ -40165,7 +40165,7 @@ window.NHL_DATA = {
           "primary": "#ffb81c",
           "secondary": "#111111"
         },
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "teamCode": "NYR",
@@ -40412,10 +40412,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-06 14:25 UTC",
+  "LAST_UPDATE": "2026-12-06 15:49 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-06T14:25:00Z"
+    "standingsDateTimeUtc": "2026-12-06T15:48:45Z"
   }
 };
