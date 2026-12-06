@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-06 02:28 UTC",
+  "UPDATED": "2026-12-06 14:29 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -85,6 +85,15 @@ window.GLORY_DATA = {
       "text": "Los Angeles Lakers es nuevo nº1 · dinastías",
       "weight": 92,
       "firstSeen": "2026-11-22"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mikko Rantanen",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Mikko Rantanen entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-06"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Jack Hughes",
@@ -177,6 +186,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-25"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:out:Jake Guentzel",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Jake Guentzel cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-06"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Leo Carlsson",
       "sport": "nhl",
       "detail": "NHL",
@@ -244,8 +262,8 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "David Pastrnak",
       "Artemi Panarin",
+      "Mikko Rantanen",
       "Auston Matthews",
-      "Jake Guentzel",
       "Roman Josi",
       "Cale Makar"
     ],
@@ -257,8 +275,8 @@ window.GLORY_DATA = {
       "Carolina Hurricanes",
       "Minnesota Wild",
       "Edmonton Oilers",
-      "Boston Bruins",
       "Dallas Stars",
+      "Boston Bruins",
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
