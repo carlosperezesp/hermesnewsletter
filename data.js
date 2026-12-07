@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 55.6,
-      "prevRank": 13
+      "prevRank": 9
     },
     {
       "id": 8477492,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 71.9,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 8474600,
@@ -3242,7 +3242,7 @@ window.NHL_DATA = {
         "p": 22,
         "pm": -10,
         "toi": 23.8,
-        "shots": 82
+        "shots": 81
       },
       "trajectory": [
         41,
@@ -6194,7 +6194,7 @@ window.NHL_DATA = {
         "p": 23,
         "pm": -9,
         "toi": 16.4,
-        "shots": 55
+        "shots": 54
       },
       "trajectory": [
         41,
@@ -9870,9 +9870,9 @@ window.NHL_DATA = {
       "name": "Laurent Brossoit",
       "pos": "G",
       "teamCode": "ANA",
-      "age": 33,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#f47a38",
         "secondary": "#b9975b"
@@ -11830,7 +11830,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": 1,
         "toi": 14.1,
-        "shots": 52
+        "shots": 51
       },
       "trajectory": [
         40,
@@ -11897,7 +11897,7 @@ window.NHL_DATA = {
         "p": 12,
         "pm": -14,
         "toi": 16.8,
-        "shots": 45
+        "shots": 46
       },
       "trajectory": [
         39,
@@ -12856,7 +12856,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 13,
         "w": 8,
-        "svpct": 0.875,
+        "svpct": 0.876,
         "gaa": 3.34,
         "so": 0
       },
@@ -14015,7 +14015,7 @@ window.NHL_DATA = {
         "p": 11,
         "pm": -2,
         "toi": 17.7,
-        "shots": 48
+        "shots": 49
       },
       "trajectory": [
         39,
@@ -14708,7 +14708,7 @@ window.NHL_DATA = {
         "p": 12,
         "pm": -1,
         "toi": 15.6,
-        "shots": 39
+        "shots": 40
       },
       "trajectory": [
         39,
@@ -16347,6 +16347,40 @@ window.NHL_DATA = {
       "legendScore": 44.5
     },
     {
+      "id": 8483487,
+      "first": "Rutger",
+      "last": "McGroarty",
+      "name": "Rutger McGroarty",
+      "pos": "RW",
+      "teamCode": "PIT",
+      "age": 22,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#cfc493"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483487.png",
+      "score": 51,
+      "stats": {
+        "gp": 14,
+        "g": 3,
+        "a": 3,
+        "p": 6,
+        "pm": 2,
+        "toi": 12.6,
+        "shots": 20
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
+        51
+      ],
+      "legendScore": 46.9
+    },
+    {
       "id": 8474151,
       "first": "Ryan",
       "last": "McDonagh",
@@ -17770,40 +17804,6 @@ window.NHL_DATA = {
         46,
         50
       ]
-    },
-    {
-      "id": 8483487,
-      "first": "Rutger",
-      "last": "McGroarty",
-      "name": "Rutger McGroarty",
-      "pos": "RW",
-      "teamCode": "PIT",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#cfc493"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483487.png",
-      "score": 50,
-      "stats": {
-        "gp": 14,
-        "g": 3,
-        "a": 3,
-        "p": 6,
-        "pm": 2,
-        "toi": 12.6,
-        "shots": 19
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        50
-      ],
-      "legendScore": 46.4
     },
     {
       "id": 8482751,
@@ -23907,9 +23907,9 @@ window.NHL_DATA = {
       "name": "Andreas Englund",
       "pos": "D",
       "teamCode": "DET",
-      "age": 30,
-      "country": "Sweden",
-      "birthCountry": "SWE",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#ffffff"
@@ -39530,7 +39530,7 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "UTA",
+          "lo": "STL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40364,7 +40364,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.4,
         "note": "Elite current form — needs sustained peak + Cups",
-        "prevRank": 7
+        "prevRank": 6
       },
       {
         "id": 8483457,
@@ -40382,7 +40382,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.5,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 8481605,
@@ -40485,10 +40485,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-07 16:59 UTC",
+  "LAST_UPDATE": "2026-12-07 19:56 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-07T16:59:31Z"
+    "standingsDateTimeUtc": "2026-12-07T19:56:00Z"
   }
 };

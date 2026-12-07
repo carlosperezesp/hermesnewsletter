@@ -784,7 +784,7 @@ window.NBA_DATA = {
         "min": 34.3
       },
       "legendScore": 48.0,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 4566434,
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 36.3
       },
       "legendScore": 54.0,
-      "prevRank": 10
+      "prevRank": 8
     },
     {
       "id": 4065648,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 34.7
       },
       "legendScore": 62.0,
-      "prevRank": 7
+      "prevRank": 9
     },
     {
       "id": 6583,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 34.6
       },
       "legendScore": 61.5,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 4432166,
@@ -9055,7 +9055,7 @@ window.NBA_DATA = {
         "gap": 34.3,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 5104157,
@@ -9072,7 +9072,7 @@ window.NBA_DATA = {
         "gap": 34.4,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9321,7 +9321,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 28.7,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 5041935,
@@ -9338,7 +9338,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 5037871,
@@ -9355,7 +9355,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 4432166,
@@ -9406,7 +9406,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.4,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-07 17:00 UTC",
+  "LAST_UPDATE": "2026-12-07 19:56 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

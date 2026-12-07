@@ -6619,7 +6619,7 @@ window.MLB_DATA = {
         "gap": 36.9,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -6834,7 +6834,7 @@ window.MLB_DATA = {
         "threshold": 92.5,
         "gap": 26.4,
         "note": "Among the best players of their generation",
-        "prevRank": 4
+        "prevRank": 3
       },
       {
         "id": 4905921,
@@ -6851,7 +6851,7 @@ window.MLB_DATA = {
         "threshold": 92.5,
         "gap": 28.7,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "id": 5080771,
@@ -6868,7 +6868,7 @@ window.MLB_DATA = {
         "threshold": 92.5,
         "gap": 29.3,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
+        "prevRank": 5
       },
       {
         "id": 4684778,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-07 17:00 UTC",
+  "LAST_UPDATE": "2026-12-07 19:56 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
