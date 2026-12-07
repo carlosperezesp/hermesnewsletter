@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-07 02:41 UTC
+// Auto-generated 2026-12-07 17:00 UTC
 window.GOLF_DATA = {
-  "UPDATED": "2026-12-07 02:41 UTC",
+  "UPDATED": "2026-12-07 17:00 UTC",
   "SEASON": 2026,
   "CURRENT_MAJOR": {
     "name": "The Open Championship",
@@ -122,7 +122,7 @@ window.GOLF_DATA = {
       "country": "New Zealand",
       "score": "-10",
       "today": "-2",
-      "nivel": 76,
+      "nivel": 77,
       "legend": 5.7
     },
     "podium": [
@@ -133,7 +133,7 @@ window.GOLF_DATA = {
         "country": "New Zealand",
         "score": "-10",
         "today": "-2",
-        "nivel": 76,
+        "nivel": 77,
         "legend": 5.7
       },
       {
@@ -470,7 +470,7 @@ window.GOLF_DATA = {
         "primary": "#B22234",
         "secondary": "#FFFFFF"
       },
-      "activeScore": 88,
+      "activeScore": 89,
       "age": 24,
       "note": "Ya entre la élite a los 24"
     },
@@ -486,7 +486,7 @@ window.GOLF_DATA = {
         "primary": "#003478",
         "secondary": "#FFFFFF"
       },
-      "activeScore": 77,
+      "activeScore": 78,
       "age": 24,
       "note": "Top del circuito a los 24"
     },
@@ -502,7 +502,7 @@ window.GOLF_DATA = {
         "primary": "#C60C30",
         "secondary": "#FFFFFF"
       },
-      "activeScore": 72,
+      "activeScore": 73,
       "age": 25,
       "note": "Top del circuito a los 25"
     },
@@ -1072,7 +1072,7 @@ window.GOLF_DATA = {
         "primary": "#00247D",
         "secondary": "#FFFFFF"
       },
-      "activeScore": 76,
+      "activeScore": 77,
       "legendScore": 5.7,
       "stats": {
         "majors": 1,

@@ -827,7 +827,7 @@ window.MLB_DATA = {
       "last": "Alonso",
       "pos": "1B",
       "teamCode": "BAL",
-      "age": 31,
+      "age": 32,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/37498.png",
       "colors": {
         "primary": "#df4601",
@@ -843,7 +843,7 @@ window.MLB_DATA = {
         "sb": 5,
         "ops": 0.884
       },
-      "legendScore": 54.7,
+      "legendScore": 55.6,
       "currentScore": 85,
       "battingScore": 85,
       "pitchingScore": null,
@@ -982,7 +982,7 @@ window.MLB_DATA = {
       "last": "Stewart",
       "pos": "1B",
       "teamCode": "CIN",
-      "age": 22,
+      "age": 23,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/5080771.png",
       "colors": {
         "primary": "#c6011f",
@@ -998,7 +998,7 @@ window.MLB_DATA = {
         "sb": 15,
         "ops": 0.787
       },
-      "legendScore": 44.5,
+      "legendScore": 45.3,
       "currentScore": 80,
       "battingScore": 80,
       "pitchingScore": null,
@@ -6600,26 +6600,26 @@ window.MLB_DATA = {
         "prevRank": 9
       },
       {
-        "id": 42359,
-        "name": "Cristopher Sanchez",
-        "pos": "SP",
-        "teamCode": "PHI",
+        "id": 37498,
+        "name": "Pete Alonso",
+        "pos": "1B",
+        "teamCode": "BAL",
         "colors": {
-          "primary": "#e81828",
-          "secondary": "#002d72"
+          "primary": "#df4601",
+          "secondary": "#000000"
         },
-        "age": 29,
-        "careerScore": 54.7,
-        "legendScore": 54.7,
-        "currentScore": 88,
-        "battingScore": null,
-        "pitchingScore": 88,
+        "age": 32,
+        "careerScore": 55.6,
+        "legendScore": 55.6,
+        "currentScore": 85,
+        "battingScore": 85,
+        "pitchingScore": null,
         "twoWayBonus": 0,
         "threshold": 92.5,
-        "gap": 37.8,
+        "gap": 36.9,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 10
+        "prevRank": null
       }
     ],
     "teams": [
@@ -6820,23 +6820,6 @@ window.MLB_DATA = {
         "prevRank": 2
       },
       {
-        "id": 5080771,
-        "name": "Sal Stewart",
-        "pos": "1B",
-        "teamCode": "CIN",
-        "colors": {
-          "primary": "#c6011f",
-          "secondary": "#000000"
-        },
-        "age": 22,
-        "currentScore": 80,
-        "projectedScore": 67.2,
-        "threshold": 92.5,
-        "gap": 25.3,
-        "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
-      },
-      {
         "id": 5134581,
         "name": "Cam Schlittler",
         "pos": "SP",
@@ -6869,6 +6852,23 @@ window.MLB_DATA = {
         "gap": 28.7,
         "note": "Elite start to career — ceiling is very high",
         "prevRank": 5
+      },
+      {
+        "id": 5080771,
+        "name": "Sal Stewart",
+        "pos": "1B",
+        "teamCode": "CIN",
+        "colors": {
+          "primary": "#c6011f",
+          "secondary": "#000000"
+        },
+        "age": 23,
+        "currentScore": 80,
+        "projectedScore": 63.2,
+        "threshold": 92.5,
+        "gap": 29.3,
+        "note": "Elite start to career — ceiling is very high",
+        "prevRank": 3
       },
       {
         "id": 4684778,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-07 02:41 UTC",
+  "LAST_UPDATE": "2026-12-07 17:00 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

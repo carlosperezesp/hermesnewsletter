@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-07 02:43 UTC",
+  "UPDATED": "2026-12-07 17:02 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -70,6 +70,42 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-23"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Alperen Sengun entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "rank:mlb:ROAD_TO_GLORY.players:in:Pete Alonso",
+      "sport": "mlb",
+      "detail": "MLB",
+      "anchor": "mlb-road-to-glory",
+      "text": "Pete Alonso entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.players:in:Bryce Young",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-road-to-glory",
+      "text": "Bryce Young entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:J.J. McCarthy",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-jovenes-promesas",
+      "text": "J.J. McCarthy entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mikko Rantanen",
       "sport": "nhl",
       "detail": "NHL",
@@ -86,15 +122,6 @@ window.GLORY_DATA = {
       "text": "Jack Hughes entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-04"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Cale Makar",
@@ -167,6 +194,24 @@ window.GLORY_DATA = {
       "text": "AJ Dybantsa entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "rank:mlb:ROAD_TO_GLORY.players:out:Cristopher Sanchez",
+      "sport": "mlb",
+      "detail": "MLB",
+      "anchor": "mlb-road-to-glory",
+      "text": "Cristopher Sanchez cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.players:out:Trevor Lawrence",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-road-to-glory",
+      "text": "Trevor Lawrence cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:out:Jake Guentzel",
@@ -268,8 +313,8 @@ window.GLORY_DATA = {
       "Macklin Celebrini",
       "Cole Hutson",
       "Beckett Sennecke",
-      "Lane Hutson",
       "Jack Hughes",
+      "Lane Hutson",
       "Jackson LaCombe",
       "Cutter Gauthier",
       "Connor Bedard"
@@ -283,8 +328,8 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",
-      "Victor Wembanyama",
-      "Karl-Anthony Towns"
+      "Karl-Anthony Towns",
+      "Victor Wembanyama"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",
@@ -303,12 +348,12 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Scottie Barnes",
+      "Franz Wagner",
       "Cameron Boozer",
       "Dylan Harper",
-      "Franz Wagner",
       "Cade Cunningham",
       "AJ Dybantsa",
-      "Deni Avdija"
+      "Alperen Sengun"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",
@@ -320,7 +365,7 @@ window.GLORY_DATA = {
       "Jacob Misiorowski",
       "Pete Crow-Armstrong",
       "Chris Sale",
-      "Cristopher Sanchez"
+      "Pete Alonso"
     ],
     "mlb:ROAD_TO_GLORY.teams": [
       "Los Angeles Dodgers",
@@ -337,9 +382,9 @@ window.GLORY_DATA = {
     "mlb:ROAD_TO_GLORY.youngProspects": [
       "Jacob Misiorowski",
       "Pete Crow-Armstrong",
-      "Sal Stewart",
       "Cam Schlittler",
       "Junior Caminero",
+      "Sal Stewart",
       "Jordan Walker",
       "Elly De La Cruz",
       "Jackson Chourio",
@@ -349,22 +394,23 @@ window.GLORY_DATA = {
     "nfl:ROAD_TO_GLORY.players": [
       "Dak Prescott",
       "Joe Burrow",
-      "Matthew Stafford",
-      "Jared Goff",
       "Kirk Cousins",
-      "Geno Smith",
-      "C.J. Stroud",
-      "Jordan Love",
+      "Jared Goff",
+      "Matthew Stafford",
       "Brock Purdy",
-      "Trevor Lawrence"
+      "Geno Smith",
+      "Jordan Love",
+      "C.J. Stroud",
+      "Bryce Young"
     ],
     "nfl:ROAD_TO_GLORY.youngProspects": [
       "C.J. Stroud",
       "Bryce Young",
-      "Drake Maye",
       "Cam Ward",
+      "Drake Maye",
       "Caleb Williams",
-      "Jayden Daniels"
+      "Jayden Daniels",
+      "J.J. McCarthy"
     ],
     "tennis:ATP": [
       "Jannik Sinner",

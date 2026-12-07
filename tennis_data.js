@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-07 02:43 UTC
+// Auto-generated 2026-12-07 17:02 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-07 02:43 UTC",
+  "UPDATED": "2026-12-07 17:02 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -764,7 +764,7 @@ window.TENNIS_DATA = {
       "id": "209860",
       "name": "Ignacio Buse",
       "rank": 32,
-      "prevRank": 33,
+      "prevRank": 32,
       "country": "PER",
       "logo": "https://flagcdn.com/24x18/pe.png",
       "teamCode": "PER",
@@ -792,7 +792,7 @@ window.TENNIS_DATA = {
       "id": "126610",
       "name": "Matteo Berrettini",
       "rank": 42,
-      "prevRank": 43,
+      "prevRank": 42,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
@@ -904,7 +904,7 @@ window.TENNIS_DATA = {
       "id": "209414",
       "name": "Luca Van Assche",
       "rank": 33,
-      "prevRank": 34,
+      "prevRank": 33,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -988,7 +988,7 @@ window.TENNIS_DATA = {
       "id": "207830",
       "name": "Tomas Machac",
       "rank": 58,
-      "prevRank": 59,
+      "prevRank": 58,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
@@ -1326,7 +1326,7 @@ window.TENNIS_DATA = {
       "id": "209226",
       "name": "Adolfo Daniel Vallejo",
       "rank": 60,
-      "prevRank": 61,
+      "prevRank": 60,
       "country": "PAR",
       "logo": "https://flagcdn.com/24x18/py.png",
       "teamCode": "PAR",
@@ -1466,7 +1466,7 @@ window.TENNIS_DATA = {
       "id": "105870",
       "name": "Yannick Hanfmann",
       "rank": 66,
-      "prevRank": 67,
+      "prevRank": 66,
       "country": "GER",
       "logo": "https://flagcdn.com/24x18/de.png",
       "teamCode": "GER",
@@ -1550,7 +1550,7 @@ window.TENNIS_DATA = {
       "id": "120770",
       "name": "Jose Merida",
       "rank": 43,
-      "prevRank": 42,
+      "prevRank": 43,
       "country": "CHI",
       "logo": "https://flagcdn.com/24x18/cl.png",
       "teamCode": "CHI",
@@ -1606,7 +1606,7 @@ window.TENNIS_DATA = {
       "id": "200240",
       "name": "Vit Kopriva",
       "rank": 68,
-      "prevRank": 69,
+      "prevRank": 68,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
@@ -1690,7 +1690,7 @@ window.TENNIS_DATA = {
       "id": "206681",
       "name": "Fabian Marozsan",
       "rank": 62,
-      "prevRank": 63,
+      "prevRank": 62,
       "country": "HUN",
       "logo": "https://flagcdn.com/24x18/hu.png",
       "teamCode": "HUN",
@@ -2026,7 +2026,7 @@ window.TENNIS_DATA = {
       "id": "200175",
       "name": "Miomir Kecmanovic",
       "rank": 63,
-      "prevRank": 64,
+      "prevRank": 63,
       "country": "SRB",
       "logo": "https://flagcdn.com/24x18/rs.png",
       "teamCode": "SRB",
@@ -2082,7 +2082,7 @@ window.TENNIS_DATA = {
       "id": "209976",
       "name": "Dino Prizmic",
       "rank": 88,
-      "prevRank": 89,
+      "prevRank": 88,
       "country": "CRO",
       "logo": "https://flagcdn.com/24x18/hr.png",
       "teamCode": "CRO",
@@ -2222,7 +2222,7 @@ window.TENNIS_DATA = {
       "id": "126952",
       "name": "Soon Woo Kwon",
       "rank": 140,
-      "prevRank": 139,
+      "prevRank": 140,
       "country": "KOR",
       "logo": "https://flagcdn.com/24x18/kr.png",
       "teamCode": "KOR",
@@ -2278,7 +2278,7 @@ window.TENNIS_DATA = {
       "id": "208597",
       "name": "Chak Lam Coleman Wong",
       "rank": 85,
-      "prevRank": 86,
+      "prevRank": 85,
       "country": "HKG",
       "logo": "",
       "teamCode": "HKG",
@@ -2334,7 +2334,7 @@ window.TENNIS_DATA = {
       "id": "208233",
       "name": "Mattia Bellucci",
       "rank": 61,
-      "prevRank": 62,
+      "prevRank": 61,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
@@ -2362,7 +2362,7 @@ window.TENNIS_DATA = {
       "id": "213608",
       "name": "Moise Kouame",
       "rank": 135,
-      "prevRank": 134,
+      "prevRank": 135,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -2418,7 +2418,7 @@ window.TENNIS_DATA = {
       "id": "200615",
       "name": "Alexei Popyrin",
       "rank": 128,
-      "prevRank": 129,
+      "prevRank": 128,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -2446,7 +2446,7 @@ window.TENNIS_DATA = {
       "id": "209147",
       "name": "Vilius Gaubas",
       "rank": 149,
-      "prevRank": 151,
+      "prevRank": 149,
       "country": "LTU",
       "logo": "https://flagcdn.com/24x18/lt.png",
       "teamCode": "LTU",
@@ -2502,7 +2502,7 @@ window.TENNIS_DATA = {
       "id": "208024",
       "name": "Max Alcala Gurri",
       "rank": 132,
-      "prevRank": 131,
+      "prevRank": 132,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -2586,7 +2586,7 @@ window.TENNIS_DATA = {
       "id": "207663",
       "name": "Nikolas Sanchez Izquierdo",
       "rank": 133,
-      "prevRank": 132,
+      "prevRank": 133,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -2642,7 +2642,7 @@ window.TENNIS_DATA = {
       "id": "105173",
       "name": "Adrian Mannarino",
       "rank": 59,
-      "prevRank": 60,
+      "prevRank": 59,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -2698,7 +2698,7 @@ window.TENNIS_DATA = {
       "id": "207680",
       "name": "Facundo Diaz Acosta",
       "rank": 69,
-      "prevRank": 66,
+      "prevRank": 69,
       "country": "ARG",
       "logo": "https://flagcdn.com/24x18/ar.png",
       "teamCode": "ARG",
@@ -2754,7 +2754,7 @@ window.TENNIS_DATA = {
       "id": "105932",
       "name": "Nikoloz Basilashvili",
       "rank": 82,
-      "prevRank": 84,
+      "prevRank": 82,
       "country": "GEO",
       "logo": "https://flagcdn.com/24x18/ge.png",
       "teamCode": "GEO",
@@ -2782,7 +2782,7 @@ window.TENNIS_DATA = {
       "id": "206499",
       "name": "Aleksandar Kovacevic",
       "rank": 84,
-      "prevRank": 85,
+      "prevRank": 84,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -2810,7 +2810,7 @@ window.TENNIS_DATA = {
       "id": "105777",
       "name": "Grigor Dimitrov",
       "rank": 137,
-      "prevRank": 136,
+      "prevRank": 137,
       "country": "BUL",
       "logo": "https://flagcdn.com/24x18/bg.png",
       "teamCode": "BUL",
@@ -2868,7 +2868,7 @@ window.TENNIS_DATA = {
       "id": "208014",
       "name": "Rinky Hijikata",
       "rank": 64,
-      "prevRank": 58,
+      "prevRank": 64,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -3010,7 +3010,7 @@ window.TENNIS_DATA = {
       "id": "210319",
       "name": "Ethan Quinn",
       "rank": 67,
-      "prevRank": 68,
+      "prevRank": 67,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -3096,7 +3096,7 @@ window.TENNIS_DATA = {
       "id": "207681",
       "name": "Francisco Comesana",
       "rank": 138,
-      "prevRank": 137,
+      "prevRank": 138,
       "country": "ARG",
       "logo": "https://flagcdn.com/24x18/ar.png",
       "teamCode": "ARG",
@@ -3124,7 +3124,7 @@ window.TENNIS_DATA = {
       "id": "207182",
       "name": "Emilio Nava",
       "rank": 123,
-      "prevRank": 124,
+      "prevRank": 123,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -3152,7 +3152,7 @@ window.TENNIS_DATA = {
       "id": "209259",
       "name": "Arthur Fery",
       "rank": 34,
-      "prevRank": 32,
+      "prevRank": 34,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
@@ -3182,7 +3182,7 @@ window.TENNIS_DATA = {
       "id": "208021",
       "name": "Kyrian Jacquet",
       "rank": 86,
-      "prevRank": 87,
+      "prevRank": 86,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -3266,7 +3266,7 @@ window.TENNIS_DATA = {
       "id": "210389",
       "name": "Toby Samuel",
       "rank": 89,
-      "prevRank": 82,
+      "prevRank": 89,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
@@ -3294,7 +3294,7 @@ window.TENNIS_DATA = {
       "id": "208659",
       "name": "Giovanni Mpetshi Perricard",
       "rank": 143,
-      "prevRank": 142,
+      "prevRank": 143,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -3406,7 +3406,7 @@ window.TENNIS_DATA = {
       "id": "111513",
       "name": "Laslo Djere",
       "rank": 127,
-      "prevRank": 128,
+      "prevRank": 127,
       "country": "SRB",
       "logo": "https://flagcdn.com/24x18/rs.png",
       "teamCode": "SRB",
@@ -3434,7 +3434,7 @@ window.TENNIS_DATA = {
       "id": "126846",
       "name": "Aleksandar Vukic",
       "rank": 141,
-      "prevRank": 140,
+      "prevRank": 141,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -3462,7 +3462,7 @@ window.TENNIS_DATA = {
       "id": "210012",
       "name": "Henrique Rocha",
       "rank": 116,
-      "prevRank": 115,
+      "prevRank": 116,
       "country": "POR",
       "logo": "https://flagcdn.com/24x18/pt.png",
       "teamCode": "POR",
@@ -3634,7 +3634,7 @@ window.TENNIS_DATA = {
       "id": "210748",
       "name": "Federico Cina",
       "rank": 142,
-      "prevRank": 141,
+      "prevRank": 142,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
@@ -3692,7 +3692,7 @@ window.TENNIS_DATA = {
       "id": "208852",
       "name": "Stefanos Sakellaridis",
       "rank": 134,
-      "prevRank": 133,
+      "prevRank": 134,
       "country": "GRE",
       "logo": "https://flagcdn.com/24x18/gr.png",
       "teamCode": "GRE",
@@ -3752,7 +3752,7 @@ window.TENNIS_DATA = {
       "id": "205734",
       "name": "Thiago Seyboth Wild",
       "rank": 87,
-      "prevRank": 88,
+      "prevRank": 87,
       "country": "BRA",
       "logo": "https://flagcdn.com/24x18/br.png",
       "teamCode": "BRA",
@@ -3842,7 +3842,7 @@ window.TENNIS_DATA = {
       "id": "206889",
       "name": "Clement Chidekh",
       "rank": 114,
-      "prevRank": 116,
+      "prevRank": 114,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -3872,7 +3872,7 @@ window.TENNIS_DATA = {
       "id": "123828",
       "name": "Jan Choinski",
       "rank": 115,
-      "prevRank": 114,
+      "prevRank": 115,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
@@ -3902,7 +3902,7 @@ window.TENNIS_DATA = {
       "id": "208013",
       "name": "Dane Sweeny",
       "rank": 117,
-      "prevRank": 123,
+      "prevRank": 117,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -3962,7 +3962,7 @@ window.TENNIS_DATA = {
       "id": "127339",
       "name": "Borna Gojo",
       "rank": 124,
-      "prevRank": 125,
+      "prevRank": 124,
       "country": "CRO",
       "logo": "https://flagcdn.com/24x18/hr.png",
       "teamCode": "CRO",
@@ -3992,7 +3992,7 @@ window.TENNIS_DATA = {
       "id": "208859",
       "name": "Francesco Passaro",
       "rank": 125,
-      "prevRank": 126,
+      "prevRank": 125,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
@@ -4022,7 +4022,7 @@ window.TENNIS_DATA = {
       "id": "200647",
       "name": "Sho Shimabukuro",
       "rank": 126,
-      "prevRank": 127,
+      "prevRank": 126,
       "country": "JPN",
       "logo": "https://flagcdn.com/24x18/jp.png",
       "teamCode": "JPN",
@@ -4052,7 +4052,7 @@ window.TENNIS_DATA = {
       "id": "200711",
       "name": "Nicolas Mejia",
       "rank": 129,
-      "prevRank": 117,
+      "prevRank": 129,
       "country": "COL",
       "logo": "https://flagcdn.com/24x18/co.png",
       "teamCode": "COL",
@@ -4082,7 +4082,7 @@ window.TENNIS_DATA = {
       "id": "209262",
       "name": "Tristan Schoolkate",
       "rank": 130,
-      "prevRank": 143,
+      "prevRank": 130,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -4112,7 +4112,7 @@ window.TENNIS_DATA = {
       "id": "208278",
       "name": "Shintaro Mochizuki",
       "rank": 131,
-      "prevRank": 130,
+      "prevRank": 131,
       "country": "JPN",
       "logo": "https://flagcdn.com/24x18/jp.png",
       "teamCode": "JPN",
@@ -4142,7 +4142,7 @@ window.TENNIS_DATA = {
       "id": "208361",
       "name": "Gustavo Heide",
       "rank": 136,
-      "prevRank": 135,
+      "prevRank": 136,
       "country": "BRA",
       "logo": "https://flagcdn.com/24x18/br.png",
       "teamCode": "BRA",
@@ -4172,7 +4172,7 @@ window.TENNIS_DATA = {
       "id": "210536",
       "name": "Rei Sakamoto",
       "rank": 139,
-      "prevRank": 138,
+      "prevRank": 139,
       "country": "JPN",
       "logo": "https://flagcdn.com/24x18/jp.png",
       "teamCode": "JPN",
@@ -4232,7 +4232,7 @@ window.TENNIS_DATA = {
       "id": "210464",
       "name": "Darwin Blanch",
       "rank": 150,
-      "prevRank": 152,
+      "prevRank": 150,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -5075,14 +5075,14 @@ window.TENNIS_DATA = {
     {
       "id": "206252",
       "name": "Barbora Krejcikova",
-      "rank": 49,
+      "rank": 48,
       "prevRank": 49,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
       "primary": "#D7141A",
       "secondary": "#FFFFFF",
-      "activeScore": 69.5,
+      "activeScore": 69.6,
       "legendScore": 51.5,
       "age": 30,
       "surface": {
@@ -5159,14 +5159,14 @@ window.TENNIS_DATA = {
     {
       "id": "221024",
       "name": "Hailey Baptiste",
-      "rank": 46,
+      "rank": 45,
       "prevRank": 46,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
       "primary": "#B22234",
       "secondary": "#FFFFFF",
-      "activeScore": 68.2,
+      "activeScore": 68.4,
       "legendScore": 31.6,
       "age": 25,
       "surface": {
@@ -5327,14 +5327,14 @@ window.TENNIS_DATA = {
     {
       "id": "211107",
       "name": "Katie Boulter",
-      "rank": 50,
+      "rank": 49,
       "prevRank": 50,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
       "primary": "#012169",
       "secondary": "#FFFFFF",
-      "activeScore": 65.6,
+      "activeScore": 65.8,
       "legendScore": 30.7,
       "age": 30,
       "surface": {
@@ -5383,14 +5383,14 @@ window.TENNIS_DATA = {
     {
       "id": "215785",
       "name": "Camila Osorio",
-      "rank": 69,
-      "prevRank": 70,
+      "rank": 68,
+      "prevRank": 69,
       "country": "COL",
       "logo": "https://flagcdn.com/24x18/co.png",
       "teamCode": "COL",
       "primary": "#FCD116",
       "secondary": "#FFFFFF",
-      "activeScore": 64.5,
+      "activeScore": 64.7,
       "legendScore": 22.7,
       "age": 24,
       "surface": {
@@ -5467,7 +5467,7 @@ window.TENNIS_DATA = {
     {
       "id": "266671",
       "name": "Laura Samson",
-      "rank": 110,
+      "rank": 114,
       "prevRank": 110,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
@@ -5523,44 +5523,16 @@ window.TENNIS_DATA = {
       "prevActiveScore": 62.8
     },
     {
-      "id": "211713",
-      "name": "Jaqueline Cristian",
-      "rank": 82,
-      "prevRank": 82,
-      "country": "ROU",
-      "logo": "https://flagcdn.com/24x18/ro.png",
-      "teamCode": "ROU",
-      "primary": "#002B7F",
-      "secondary": "#FFFFFF",
-      "activeScore": 62.4,
-      "legendScore": 22.4,
-      "age": 28,
-      "surface": {
-        "hard": 0.511,
-        "clay": 0.586,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 1
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 46,
-      "prevActiveScore": 62.4
-    },
-    {
       "id": "220704",
       "name": "Clara Tauson",
-      "rank": 58,
+      "rank": 57,
       "prevRank": 58,
       "country": "DEN",
       "logo": "https://flagcdn.com/24x18/dk.png",
       "teamCode": "DEN",
       "primary": "#C60C30",
       "secondary": "#FFFFFF",
-      "activeScore": 62.3,
+      "activeScore": 62.5,
       "legendScore": 31.9,
       "age": 23,
       "surface": {
@@ -5575,20 +5547,48 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 47,
+      "prevListRank": 46,
       "prevActiveScore": 62.3
+    },
+    {
+      "id": "211713",
+      "name": "Jaqueline Cristian",
+      "rank": 81,
+      "prevRank": 82,
+      "country": "ROU",
+      "logo": "https://flagcdn.com/24x18/ro.png",
+      "teamCode": "ROU",
+      "primary": "#002B7F",
+      "secondary": "#FFFFFF",
+      "activeScore": 62.5,
+      "legendScore": 22.4,
+      "age": 28,
+      "surface": {
+        "hard": 0.511,
+        "clay": 0.586,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 1
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 47,
+      "prevActiveScore": 62.4
     },
     {
       "id": "211701",
       "name": "Katerina Siniakova",
-      "rank": 47,
+      "rank": 46,
       "prevRank": 47,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
       "primary": "#D7141A",
       "secondary": "#FFFFFF",
-      "activeScore": 62.0,
+      "activeScore": 62.1,
       "legendScore": 27.6,
       "age": 30,
       "surface": {
@@ -5609,8 +5609,8 @@ window.TENNIS_DATA = {
     {
       "id": "214119",
       "name": "Rebeka Masarova",
-      "rank": 133,
-      "prevRank": 131,
+      "rank": 134,
+      "prevRank": 133,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -5637,14 +5637,14 @@ window.TENNIS_DATA = {
     {
       "id": "220714",
       "name": "Elisabetta Cocciaretto",
-      "rank": 72,
-      "prevRank": 73,
+      "rank": 71,
+      "prevRank": 72,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
       "primary": "#009246",
       "secondary": "#FFFFFF",
-      "activeScore": 61.2,
+      "activeScore": 61.4,
       "legendScore": 26.4,
       "age": 25,
       "surface": {
@@ -5661,6 +5661,34 @@ window.TENNIS_DATA = {
       "leyendaScore": 0.0,
       "prevListRank": 50,
       "prevActiveScore": 61.2
+    },
+    {
+      "id": "211843",
+      "name": "Anhelina Kalinina",
+      "rank": 55,
+      "prevRank": 56,
+      "country": "UKR",
+      "logo": "https://flagcdn.com/24x18/ua.png",
+      "teamCode": "UKR",
+      "primary": "#005BBB",
+      "secondary": "#FFFFFF",
+      "activeScore": 61.2,
+      "legendScore": 23.9,
+      "age": 29,
+      "surface": {
+        "hard": 0.412,
+        "clay": 0.562,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 5
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 51,
+      "prevActiveScore": 61.0
     },
     {
       "id": "221909",
@@ -5687,41 +5715,13 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 51,
-      "prevActiveScore": 61.1
-    },
-    {
-      "id": "211843",
-      "name": "Anhelina Kalinina",
-      "rank": 56,
-      "prevRank": 56,
-      "country": "UKR",
-      "logo": "https://flagcdn.com/24x18/ua.png",
-      "teamCode": "UKR",
-      "primary": "#005BBB",
-      "secondary": "#FFFFFF",
-      "activeScore": 61.0,
-      "legendScore": 23.9,
-      "age": 29,
-      "surface": {
-        "hard": 0.412,
-        "clay": 0.562,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 5
-      },
-      "leyendaScore": 0.0,
       "prevListRank": 52,
-      "prevActiveScore": 61.0
+      "prevActiveScore": 61.1
     },
     {
       "id": "260172",
       "name": "Lilli Tagger",
-      "rank": 54,
+      "rank": 53,
       "prevRank": 54,
       "country": "AUT",
       "logo": "https://flagcdn.com/24x18/at.png",
@@ -5749,7 +5749,7 @@ window.TENNIS_DATA = {
     {
       "id": "263857",
       "name": "Yuliia Starodubtseva",
-      "rank": 55,
+      "rank": 54,
       "prevRank": 55,
       "country": "UKR",
       "logo": "https://flagcdn.com/24x18/ua.png",
@@ -5775,38 +5775,10 @@ window.TENNIS_DATA = {
       "prevActiveScore": 60.7
     },
     {
-      "id": "211337",
-      "name": "Tamara Korpatsch",
-      "rank": 66,
-      "prevRank": 66,
-      "country": "GER",
-      "logo": "https://flagcdn.com/24x18/de.png",
-      "teamCode": "GER",
-      "primary": "#000000",
-      "secondary": "#FFFFFF",
-      "activeScore": 60.4,
-      "legendScore": 20.2,
-      "age": 31,
-      "surface": {
-        "hard": 0.75,
-        "clay": 0.4,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 1,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 55,
-      "prevActiveScore": 60.4
-    },
-    {
       "id": "203501",
       "name": "Taylor Townsend",
       "rank": 90,
-      "prevRank": 92,
+      "prevRank": 90,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -5827,14 +5799,14 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 56,
+      "prevListRank": 55,
       "prevActiveScore": 60.4
     },
     {
       "id": "216083",
       "name": "Caty Mcnally",
       "rank": 64,
-      "prevRank": 65,
+      "prevRank": 64,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -5855,13 +5827,13 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 57,
+      "prevListRank": 56,
       "prevActiveScore": 60.3
     },
     {
       "id": "220520",
       "name": "Mccartney Kessler",
-      "rank": 109,
+      "rank": 108,
       "prevRank": 109,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
@@ -5883,8 +5855,36 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 58,
+      "prevListRank": 57,
       "prevActiveScore": 60.3
+    },
+    {
+      "id": "220716",
+      "name": "Oleksandra Oliynykova",
+      "rank": 78,
+      "prevRank": 79,
+      "country": "UKR",
+      "logo": "https://flagcdn.com/24x18/ua.png",
+      "teamCode": "UKR",
+      "primary": "#005BBB",
+      "secondary": "#FFFFFF",
+      "activeScore": 60.0,
+      "legendScore": 30.7,
+      "age": 25,
+      "surface": {
+        "hard": 0.6,
+        "clay": 0.5,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 58,
+      "prevActiveScore": 59.9
     },
     {
       "id": "230319",
@@ -5915,32 +5915,32 @@ window.TENNIS_DATA = {
       "prevActiveScore": 59.9
     },
     {
-      "id": "220716",
-      "name": "Oleksandra Oliynykova",
-      "rank": 79,
-      "prevRank": 79,
-      "country": "UKR",
-      "logo": "https://flagcdn.com/24x18/ua.png",
-      "teamCode": "UKR",
-      "primary": "#005BBB",
+      "id": "211337",
+      "name": "Tamara Korpatsch",
+      "rank": 72,
+      "prevRank": 66,
+      "country": "GER",
+      "logo": "https://flagcdn.com/24x18/de.png",
+      "teamCode": "GER",
+      "primary": "#000000",
       "secondary": "#FFFFFF",
-      "activeScore": 59.9,
-      "legendScore": 30.7,
-      "age": 25,
+      "activeScore": 59.6,
+      "legendScore": 20.2,
+      "age": 31,
       "surface": {
-        "hard": 0.6,
-        "clay": 0.5,
+        "hard": 0.75,
+        "clay": 0.4,
         "grass": null
       },
       "stats": {
         "gs": 0,
-        "titles": 0,
+        "titles": 1,
         "weeks_no1": 0,
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
       "prevListRank": 60,
-      "prevActiveScore": 59.9
+      "prevActiveScore": 60.4
     },
     {
       "id": "202499",
@@ -6001,14 +6001,14 @@ window.TENNIS_DATA = {
     {
       "id": "211817",
       "name": "Elena Gabriela Ruse",
-      "rank": 68,
-      "prevRank": 61,
+      "rank": 67,
+      "prevRank": 68,
       "country": "ROU",
       "logo": "https://flagcdn.com/24x18/ro.png",
       "teamCode": "ROU",
       "primary": "#002B7F",
       "secondary": "#FFFFFF",
-      "activeScore": 58.5,
+      "activeScore": 58.6,
       "legendScore": 20.9,
       "age": 29,
       "surface": {
@@ -6030,7 +6030,7 @@ window.TENNIS_DATA = {
       "id": "233741",
       "name": "Maya Joint",
       "rank": 89,
-      "prevRank": 91,
+      "prevRank": 89,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -6058,7 +6058,7 @@ window.TENNIS_DATA = {
       "id": "214388",
       "name": "Anna Bondar",
       "rank": 74,
-      "prevRank": 75,
+      "prevRank": 74,
       "country": "HUN",
       "logo": "https://flagcdn.com/24x18/hu.png",
       "teamCode": "HUN",
@@ -6083,44 +6083,16 @@ window.TENNIS_DATA = {
       "prevActiveScore": 57.8
     },
     {
-      "id": "222045",
-      "name": "Antonia Ruzic",
-      "rank": 77,
-      "prevRank": 77,
-      "country": "CRO",
-      "logo": "https://flagcdn.com/24x18/hr.png",
-      "teamCode": "CRO",
-      "primary": "#FF0000",
-      "secondary": "#FFFFFF",
-      "activeScore": 57.5,
-      "legendScore": 15.3,
-      "age": 23,
-      "surface": {
-        "hard": 0.5,
-        "clay": 0.375,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 1
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 66,
-      "prevActiveScore": 57.5
-    },
-    {
       "id": "214040",
       "name": "Kimberly Birrell",
-      "rank": 48,
+      "rank": 47,
       "prevRank": 48,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
       "primary": "#00008B",
       "secondary": "#FFFFFF",
-      "activeScore": 57.2,
+      "activeScore": 57.4,
       "legendScore": 14.4,
       "age": 28,
       "surface": {
@@ -6135,14 +6107,14 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 67,
+      "prevListRank": 66,
       "prevActiveScore": 57.2
     },
     {
       "id": "220309",
       "name": "Zeynep Sonmez",
       "rank": 61,
-      "prevRank": 62,
+      "prevRank": 61,
       "country": "TUR",
       "logo": "https://flagcdn.com/24x18/tr.png",
       "teamCode": "TUR",
@@ -6163,20 +6135,20 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 68,
+      "prevListRank": 67,
       "prevActiveScore": 57.2
     },
     {
       "id": "238184",
       "name": "Tereza Valentova",
-      "rank": 86,
+      "rank": 85,
       "prevRank": 86,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
       "primary": "#D7141A",
       "secondary": "#FFFFFF",
-      "activeScore": 57.1,
+      "activeScore": 57.2,
       "legendScore": 30.7,
       "age": 19,
       "surface": {
@@ -6191,13 +6163,43 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 69,
+      "prevListRank": 68,
       "prevActiveScore": 57.1
+    },
+    {
+      "id": "211651",
+      "name": "Paula Badosa",
+      "rank": 56,
+      "prevRank": 57,
+      "country": "ESP",
+      "logo": "https://flagcdn.com/24x18/es.png",
+      "teamCode": "ESP",
+      "primary": "#AA151B",
+      "secondary": "#FFFFFF",
+      "activeScore": 57.1,
+      "legendScore": 42.3,
+      "age": 29,
+      "surface": {
+        "hard": 0.531,
+        "clay": 0.455,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 4,
+        "weeks_no1": 0,
+        "top10_wins": 15
+      },
+      "inactiveWeeks": 5,
+      "inactivePenalty": 3.7,
+      "leyendaScore": 0.0,
+      "prevListRank": 69,
+      "prevActiveScore": 57.0
     },
     {
       "id": "221054",
       "name": "Emma Raducanu",
-      "rank": 108,
+      "rank": 107,
       "prevRank": 108,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
@@ -6223,46 +6225,16 @@ window.TENNIS_DATA = {
       "prevActiveScore": 57.1
     },
     {
-      "id": "211651",
-      "name": "Paula Badosa",
-      "rank": 57,
-      "prevRank": 57,
-      "country": "ESP",
-      "logo": "https://flagcdn.com/24x18/es.png",
-      "teamCode": "ESP",
-      "primary": "#AA151B",
-      "secondary": "#FFFFFF",
-      "activeScore": 57.0,
-      "legendScore": 42.3,
-      "age": 29,
-      "surface": {
-        "hard": 0.531,
-        "clay": 0.455,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 4,
-        "weeks_no1": 0,
-        "top10_wins": 15
-      },
-      "inactiveWeeks": 5,
-      "inactivePenalty": 3.7,
-      "leyendaScore": 0.0,
-      "prevListRank": 71,
-      "prevActiveScore": 57.0
-    },
-    {
       "id": "219917",
       "name": "Alycia Parks",
-      "rank": 59,
+      "rank": 58,
       "prevRank": 59,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
       "primary": "#B22234",
       "secondary": "#FFFFFF",
-      "activeScore": 56.8,
+      "activeScore": 57.0,
       "legendScore": 22.1,
       "age": 25,
       "surface": {
@@ -6277,14 +6249,42 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 72,
+      "prevListRank": 71,
       "prevActiveScore": 56.8
+    },
+    {
+      "id": "222045",
+      "name": "Antonia Ruzic",
+      "rank": 83,
+      "prevRank": 77,
+      "country": "CRO",
+      "logo": "https://flagcdn.com/24x18/hr.png",
+      "teamCode": "CRO",
+      "primary": "#FF0000",
+      "secondary": "#FFFFFF",
+      "activeScore": 56.7,
+      "legendScore": 15.3,
+      "age": 23,
+      "surface": {
+        "hard": 0.5,
+        "clay": 0.375,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 1
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 72,
+      "prevActiveScore": 57.5
     },
     {
       "id": "215035",
       "name": "Dayana Yastremska",
       "rank": 100,
-      "prevRank": 102,
+      "prevRank": 100,
       "country": "UKR",
       "logo": "https://flagcdn.com/24x18/ua.png",
       "teamCode": "UKR",
@@ -6312,7 +6312,7 @@ window.TENNIS_DATA = {
       "id": "214082",
       "name": "Daria Kasatkina",
       "rank": 73,
-      "prevRank": 74,
+      "prevRank": 73,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -6395,7 +6395,7 @@ window.TENNIS_DATA = {
     {
       "id": "221333",
       "name": "Solana Sierra",
-      "rank": 106,
+      "rank": 104,
       "prevRank": 106,
       "country": "ARG",
       "logo": "https://flagcdn.com/24x18/ar.png",
@@ -6424,7 +6424,7 @@ window.TENNIS_DATA = {
       "id": "201709",
       "name": "Yulia Putintseva",
       "rank": 62,
-      "prevRank": 63,
+      "prevRank": 62,
       "country": "KAZ",
       "logo": "https://flagcdn.com/24x18/kz.png",
       "teamCode": "KAZ",
@@ -6449,44 +6449,16 @@ window.TENNIS_DATA = {
       "prevActiveScore": 54.6
     },
     {
-      "id": "215872",
-      "name": "Kamilla Rakhimova",
-      "rank": 45,
-      "prevRank": 45,
-      "country": "UZB",
-      "logo": "https://flagcdn.com/24x18/uz.png",
-      "teamCode": "UZB",
-      "primary": "#1EB53A",
-      "secondary": "#FFFFFF",
-      "activeScore": 54.4,
-      "legendScore": 23.0,
-      "age": 25,
-      "surface": {
-        "hard": 0.259,
-        "clay": 0.364,
-        "grass": 0.571
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 1
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 79,
-      "prevActiveScore": 54.4
-    },
-    {
       "id": "252499",
       "name": "Alina Korneeva",
-      "rank": 78,
+      "rank": 77,
       "prevRank": 78,
       "country": "RUS",
       "logo": "https://flagcdn.com/24x18/ru.png",
       "teamCode": "RUS",
       "primary": "#003DA5",
       "secondary": "#FFFFFF",
-      "activeScore": 53.6,
+      "activeScore": 53.8,
       "legendScore": 30.7,
       "age": 19,
       "surface": {
@@ -6501,14 +6473,14 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 80,
+      "prevListRank": 79,
       "prevActiveScore": 53.6
     },
     {
       "id": "203530",
       "name": "Viktorija Golubic",
       "rank": 91,
-      "prevRank": 93,
+      "prevRank": 91,
       "country": "SUI",
       "logo": "https://flagcdn.com/24x18/ch.png",
       "teamCode": "SUI",
@@ -6529,14 +6501,14 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 81,
+      "prevListRank": 80,
       "prevActiveScore": 53.2
     },
     {
       "id": "213583",
       "name": "Tatjana Maria",
       "rank": 65,
-      "prevRank": 67,
+      "prevRank": 65,
       "country": "GER",
       "logo": "https://flagcdn.com/24x18/de.png",
       "teamCode": "GER",
@@ -6557,7 +6529,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 82,
+      "prevListRank": 81,
       "prevActiveScore": 52.7
     },
     {
@@ -6585,13 +6557,41 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 83,
+      "prevListRank": 82,
       "prevActiveScore": 52.6
+    },
+    {
+      "id": "215872",
+      "name": "Kamilla Rakhimova",
+      "rank": 59,
+      "prevRank": 45,
+      "country": "UZB",
+      "logo": "https://flagcdn.com/24x18/uz.png",
+      "teamCode": "UZB",
+      "primary": "#1EB53A",
+      "secondary": "#FFFFFF",
+      "activeScore": 52.5,
+      "legendScore": 23.0,
+      "age": 25,
+      "surface": {
+        "hard": 0.259,
+        "clay": 0.364,
+        "grass": 0.571
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 1
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 83,
+      "prevActiveScore": 54.4
     },
     {
       "id": "221354",
       "name": "Lisa Pigato",
-      "rank": 117,
+      "rank": 115,
       "prevRank": 117,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
@@ -6617,9 +6617,37 @@ window.TENNIS_DATA = {
       "prevActiveScore": 52.5
     },
     {
+      "id": "201533",
+      "name": "Shuai Zhang",
+      "rank": 95,
+      "prevRank": 104,
+      "country": "CHN",
+      "logo": "https://flagcdn.com/24x18/cn.png",
+      "teamCode": "CHN",
+      "primary": "#DE2910",
+      "secondary": "#FFFFFF",
+      "activeScore": 52.1,
+      "legendScore": 29.4,
+      "age": 37,
+      "surface": {
+        "hard": 0.52,
+        "clay": 0.333,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 3,
+        "weeks_no1": 0,
+        "top10_wins": 8
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 85,
+      "prevActiveScore": 51.4
+    },
+    {
       "id": "269714",
       "name": "Kristina Liutova",
-      "rank": 107,
+      "rank": 105,
       "prevRank": 107,
       "country": "RUS",
       "logo": "https://flagcdn.com/24x18/ru.png",
@@ -6641,7 +6669,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 85,
+      "prevListRank": 86,
       "prevActiveScore": 51.9
     },
     {
@@ -6669,70 +6697,14 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 86,
-      "prevActiveScore": 51.9
-    },
-    {
-      "id": "259871",
-      "name": "Jeline Vandromme",
-      "rank": 142,
-      "prevRank": 134,
-      "country": "BEL",
-      "logo": "https://flagcdn.com/24x18/be.png",
-      "teamCode": "BEL",
-      "primary": "#000000",
-      "secondary": "#FFFFFF",
-      "activeScore": 51.9,
-      "legendScore": 0.0,
-      "age": 19,
-      "surface": {
-        "hard": null,
-        "clay": null,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
       "prevListRank": 87,
-      "prevActiveScore": 51.9
-    },
-    {
-      "id": "221803",
-      "name": "Carol Young Suh Lee",
-      "rank": 144,
-      "prevRank": 143,
-      "country": "POC",
-      "logo": "",
-      "teamCode": "POC",
-      "primary": "#555555",
-      "secondary": "#FFFFFF",
-      "activeScore": 51.9,
-      "legendScore": 0.0,
-      "age": 24,
-      "surface": {
-        "hard": null,
-        "clay": null,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 88,
       "prevActiveScore": 51.9
     },
     {
       "id": "267020",
       "name": "Teodora Kostovic",
-      "rank": 150,
-      "prevRank": 149,
+      "rank": 141,
+      "prevRank": 150,
       "country": "SRB",
       "logo": "https://flagcdn.com/24x18/rs.png",
       "teamCode": "SRB",
@@ -6753,7 +6725,63 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
+      "prevListRank": 88,
+      "prevActiveScore": 51.9
+    },
+    {
+      "id": "259871",
+      "name": "Jeline Vandromme",
+      "rank": 143,
+      "prevRank": 142,
+      "country": "BEL",
+      "logo": "https://flagcdn.com/24x18/be.png",
+      "teamCode": "BEL",
+      "primary": "#000000",
+      "secondary": "#FFFFFF",
+      "activeScore": 51.9,
+      "legendScore": 0.0,
+      "age": 19,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
       "prevListRank": 89,
+      "prevActiveScore": 51.9
+    },
+    {
+      "id": "221803",
+      "name": "Carol Young Suh Lee",
+      "rank": 145,
+      "prevRank": 144,
+      "country": "POC",
+      "logo": "",
+      "teamCode": "POC",
+      "primary": "#555555",
+      "secondary": "#FFFFFF",
+      "activeScore": 51.9,
+      "legendScore": 0.0,
+      "age": 24,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 90,
       "prevActiveScore": 51.9
     },
     {
@@ -6781,42 +6809,14 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 3.7,
-      "prevListRank": 90,
-      "prevActiveScore": 51.8
-    },
-    {
-      "id": "201533",
-      "name": "Shuai Zhang",
-      "rank": 104,
-      "prevRank": 98,
-      "country": "CHN",
-      "logo": "https://flagcdn.com/24x18/cn.png",
-      "teamCode": "CHN",
-      "primary": "#DE2910",
-      "secondary": "#FFFFFF",
-      "activeScore": 51.4,
-      "legendScore": 29.4,
-      "age": 37,
-      "surface": {
-        "hard": 0.52,
-        "clay": 0.333,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 3,
-        "weeks_no1": 0,
-        "top10_wins": 8
-      },
-      "leyendaScore": 0.0,
       "prevListRank": 91,
-      "prevActiveScore": 51.4
+      "prevActiveScore": 51.8
     },
     {
       "id": "215910",
       "name": "Panna Udvardy",
-      "rank": 105,
-      "prevRank": 88,
+      "rank": 103,
+      "prevRank": 105,
       "country": "HUN",
       "logo": "https://flagcdn.com/24x18/hu.png",
       "teamCode": "HUN",
@@ -6843,14 +6843,14 @@ window.TENNIS_DATA = {
     {
       "id": "222661",
       "name": "Sonay Kartal",
-      "rank": 53,
+      "rank": 50,
       "prevRank": 53,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
       "primary": "#012169",
       "secondary": "#FFFFFF",
-      "activeScore": 50.9,
+      "activeScore": 51.2,
       "legendScore": 26.4,
       "age": 25,
       "surface": {
@@ -6871,10 +6871,38 @@ window.TENNIS_DATA = {
       "prevActiveScore": 50.9
     },
     {
+      "id": "259733",
+      "name": "Kaitlin Quevedo",
+      "rank": 69,
+      "prevRank": 70,
+      "country": "ESP",
+      "logo": "https://flagcdn.com/24x18/es.png",
+      "teamCode": "ESP",
+      "primary": "#AA151B",
+      "secondary": "#FFFFFF",
+      "activeScore": 50.7,
+      "legendScore": 30.7,
+      "age": 20,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 94,
+      "prevActiveScore": 50.6
+    },
+    {
       "id": "222601",
       "name": "Jessica Bouzas Maneiro",
       "rank": 101,
-      "prevRank": 103,
+      "prevRank": 101,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -6895,48 +6923,20 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 94,
-      "prevActiveScore": 50.7
-    },
-    {
-      "id": "259733",
-      "name": "Kaitlin Quevedo",
-      "rank": 70,
-      "prevRank": 71,
-      "country": "ESP",
-      "logo": "https://flagcdn.com/24x18/es.png",
-      "teamCode": "ESP",
-      "primary": "#AA151B",
-      "secondary": "#FFFFFF",
-      "activeScore": 50.6,
-      "legendScore": 30.7,
-      "age": 20,
-      "surface": {
-        "hard": null,
-        "clay": null,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
       "prevListRank": 95,
-      "prevActiveScore": 50.6
+      "prevActiveScore": 50.7
     },
     {
       "id": "238075",
       "name": "Petra Marcinko",
-      "rank": 96,
-      "prevRank": 89,
+      "rank": 109,
+      "prevRank": 96,
       "country": "CRO",
       "logo": "https://flagcdn.com/24x18/hr.png",
       "teamCode": "CRO",
       "primary": "#FF0000",
       "secondary": "#FFFFFF",
-      "activeScore": 50.5,
+      "activeScore": 50.1,
       "legendScore": 20.2,
       "age": 21,
       "surface": {
@@ -6955,38 +6955,10 @@ window.TENNIS_DATA = {
       "prevActiveScore": 50.5
     },
     {
-      "id": "201548",
-      "name": "Ajla Tomljanovic",
-      "rank": 149,
-      "prevRank": 148,
-      "country": "AUS",
-      "logo": "https://flagcdn.com/24x18/au.png",
-      "teamCode": "AUS",
-      "primary": "#00008B",
-      "secondary": "#FFFFFF",
-      "activeScore": 50.1,
-      "legendScore": 29.8,
-      "age": 33,
-      "surface": {
-        "hard": 0.487,
-        "clay": 0.375,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 6
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 97,
-      "prevActiveScore": 50.1
-    },
-    {
       "id": "222966",
       "name": "Dominika Salkova",
-      "rank": 131,
-      "prevRank": 130,
+      "rank": 137,
+      "prevRank": 131,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
@@ -7009,14 +6981,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 98,
+      "prevListRank": 97,
       "prevActiveScore": 49.9
     },
     {
       "id": "215453",
       "name": "Marina Bassols Ribera",
-      "rank": 130,
-      "prevRank": 129,
+      "rank": 133,
+      "prevRank": 130,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -7037,20 +7009,20 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 99,
+      "prevListRank": 98,
       "prevActiveScore": 49.8
     },
     {
       "id": "214906",
       "name": "Claire Liu",
-      "rank": 67,
-      "prevRank": 68,
+      "rank": 66,
+      "prevRank": 67,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
       "primary": "#B22234",
       "secondary": "#FFFFFF",
-      "activeScore": 49.6,
+      "activeScore": 49.7,
       "legendScore": 18.1,
       "age": 26,
       "surface": {
@@ -7065,7 +7037,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 100,
+      "prevListRank": 99,
       "prevActiveScore": 49.6
     },
     {
@@ -7095,14 +7067,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 101,
+      "prevListRank": 100,
       "prevActiveScore": 49.3
     },
     {
       "id": "220554",
       "name": "Alice Tubello",
-      "rank": 143,
-      "prevRank": 142,
+      "rank": 144,
+      "prevRank": 143,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -7123,13 +7095,13 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 102,
+      "prevListRank": 101,
       "prevActiveScore": 49.3
     },
     {
       "id": "203514",
       "name": "Katarzyna Kawa",
-      "rank": 118,
+      "rank": 117,
       "prevRank": 118,
       "country": "POL",
       "logo": "https://flagcdn.com/24x18/pl.png",
@@ -7153,13 +7125,13 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 103,
+      "prevListRank": 102,
       "prevActiveScore": 49.0
     },
     {
       "id": "247669",
       "name": "Veronika Podrez",
-      "rank": 120,
+      "rank": 121,
       "prevRank": 120,
       "country": "UKR",
       "logo": "https://flagcdn.com/24x18/ua.png",
@@ -7183,14 +7155,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 104,
+      "prevListRank": 103,
       "prevActiveScore": 49.0
     },
     {
       "id": "210622",
       "name": "Andrea Lazaro Garcia",
-      "rank": 138,
-      "prevRank": 137,
+      "rank": 139,
+      "prevRank": 138,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -7213,14 +7185,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 105,
+      "prevListRank": 104,
       "prevActiveScore": 48.8
     },
     {
       "id": "215020",
       "name": "Anna Blinkova",
       "rank": 98,
-      "prevRank": 100,
+      "prevRank": 98,
       "country": "RUS",
       "logo": "https://flagcdn.com/24x18/ru.png",
       "teamCode": "RUS",
@@ -7241,13 +7213,13 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 106,
+      "prevListRank": 105,
       "prevActiveScore": 48.4
     },
     {
       "id": "213887",
       "name": "Renata Zarazua",
-      "rank": 115,
+      "rank": 113,
       "prevRank": 115,
       "country": "MEX",
       "logo": "https://flagcdn.com/24x18/mx.png",
@@ -7269,7 +7241,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 107,
+      "prevListRank": 106,
       "prevActiveScore": 48.2
     },
     {
@@ -7297,20 +7269,20 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 108,
+      "prevListRank": 107,
       "prevActiveScore": 47.2
     },
     {
       "id": "220465",
       "name": "Katie Volynets",
-      "rank": 81,
+      "rank": 80,
       "prevRank": 81,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
       "primary": "#B22234",
       "secondary": "#FFFFFF",
-      "activeScore": 47.0,
+      "activeScore": 47.1,
       "legendScore": 16.9,
       "age": 24,
       "surface": {
@@ -7325,6 +7297,34 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
+      "prevListRank": 108,
+      "prevActiveScore": 47.0
+    },
+    {
+      "id": "216262",
+      "name": "Clara Burel",
+      "rank": 124,
+      "prevRank": 152,
+      "country": "FRA",
+      "logo": "https://flagcdn.com/24x18/fr.png",
+      "teamCode": "FRA",
+      "primary": "#002395",
+      "secondary": "#FFFFFF",
+      "activeScore": 47.0,
+      "legendScore": 24.5,
+      "age": 25,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 1
+      },
+      "leyendaScore": 0.0,
       "prevListRank": 109,
       "prevActiveScore": 47.0
     },
@@ -7332,7 +7332,7 @@ window.TENNIS_DATA = {
       "id": "221905",
       "name": "Robin Montgomery",
       "rank": 136,
-      "prevRank": 133,
+      "prevRank": 136,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
       "teamCode": "USA",
@@ -7361,7 +7361,7 @@ window.TENNIS_DATA = {
     {
       "id": "243420",
       "name": "Hanne Vandewinkel",
-      "rank": 113,
+      "rank": 111,
       "prevRank": 113,
       "country": "BEL",
       "logo": "https://flagcdn.com/24x18/be.png",
@@ -7390,7 +7390,7 @@ window.TENNIS_DATA = {
       "id": "205925",
       "name": "Aliaksandra Sasnovich",
       "rank": 88,
-      "prevRank": 90,
+      "prevRank": 88,
       "country": "BLR",
       "logo": "https://flagcdn.com/24x18/by.png",
       "teamCode": "BLR",
@@ -7419,8 +7419,8 @@ window.TENNIS_DATA = {
     {
       "id": "221039",
       "name": "Elsa Jacquemot",
-      "rank": 134,
-      "prevRank": 132,
+      "rank": 132,
+      "prevRank": 134,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -7445,10 +7445,40 @@ window.TENNIS_DATA = {
       "prevActiveScore": 45.8
     },
     {
+      "id": "221237",
+      "name": "Maria Timofeeva",
+      "rank": 70,
+      "prevRank": 71,
+      "country": "UZB",
+      "logo": "https://flagcdn.com/24x18/uz.png",
+      "teamCode": "UZB",
+      "primary": "#1EB53A",
+      "secondary": "#FFFFFF",
+      "activeScore": 45.2,
+      "legendScore": 30.7,
+      "age": 23,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 1,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "inactiveWeeks": 6,
+      "inactivePenalty": 6.0,
+      "leyendaScore": 0.0,
+      "prevListRank": 114,
+      "prevActiveScore": 45.0
+    },
+    {
       "id": "263644",
       "name": "Emerson Jones",
-      "rank": 146,
-      "prevRank": 140,
+      "rank": 148,
+      "prevRank": 146,
       "country": "AUS",
       "logo": "https://flagcdn.com/24x18/au.png",
       "teamCode": "AUS",
@@ -7469,44 +7499,14 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 114,
-      "prevActiveScore": 45.1
-    },
-    {
-      "id": "221237",
-      "name": "Maria Timofeeva",
-      "rank": 71,
-      "prevRank": 72,
-      "country": "UZB",
-      "logo": "https://flagcdn.com/24x18/uz.png",
-      "teamCode": "UZB",
-      "primary": "#1EB53A",
-      "secondary": "#FFFFFF",
-      "activeScore": 45.0,
-      "legendScore": 30.7,
-      "age": 23,
-      "surface": {
-        "hard": null,
-        "clay": null,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 1,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "inactiveWeeks": 6,
-      "inactivePenalty": 6.0,
-      "leyendaScore": 0.0,
       "prevListRank": 115,
-      "prevActiveScore": 45.0
+      "prevActiveScore": 45.1
     },
     {
       "id": "220699",
       "name": "Julia Riera",
-      "rank": 132,
-      "prevRank": 139,
+      "rank": 130,
+      "prevRank": 132,
       "country": "ARG",
       "logo": "https://flagcdn.com/24x18/ar.png",
       "teamCode": "ARG",
@@ -7535,8 +7535,8 @@ window.TENNIS_DATA = {
     {
       "id": "215899",
       "name": "Simona Waltert",
-      "rank": 140,
-      "prevRank": 138,
+      "rank": 142,
+      "prevRank": 140,
       "country": "SUI",
       "logo": "https://flagcdn.com/24x18/ch.png",
       "teamCode": "SUI",
@@ -7564,7 +7564,7 @@ window.TENNIS_DATA = {
       "id": "220435",
       "name": "Anastasia Zakharova",
       "rank": 99,
-      "prevRank": 101,
+      "prevRank": 99,
       "country": "RUS",
       "logo": "https://flagcdn.com/24x18/ru.png",
       "teamCode": "RUS",
@@ -7589,44 +7589,16 @@ window.TENNIS_DATA = {
       "prevActiveScore": 43.9
     },
     {
-      "id": "211539",
-      "name": "Fiona Ferro",
-      "rank": 95,
-      "prevRank": 97,
-      "country": "FRA",
-      "logo": "https://flagcdn.com/24x18/fr.png",
-      "teamCode": "FRA",
-      "primary": "#002395",
-      "secondary": "#FFFFFF",
-      "activeScore": 43.6,
-      "legendScore": 20.9,
-      "age": 29,
-      "surface": {
-        "hard": null,
-        "clay": 0.333,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 2,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
-      "prevListRank": 119,
-      "prevActiveScore": 43.6
-    },
-    {
       "id": "216016",
       "name": "Xiyu Wang",
-      "rank": 83,
+      "rank": 82,
       "prevRank": 83,
       "country": "CHN",
       "logo": "https://flagcdn.com/24x18/cn.png",
       "teamCode": "CHN",
       "primary": "#DE2910",
       "secondary": "#FFFFFF",
-      "activeScore": 43.4,
+      "activeScore": 43.5,
       "legendScore": 22.1,
       "age": 25,
       "surface": {
@@ -7641,14 +7613,42 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 120,
+      "prevListRank": 119,
       "prevActiveScore": 43.4
+    },
+    {
+      "id": "211539",
+      "name": "Fiona Ferro",
+      "rank": 96,
+      "prevRank": 95,
+      "country": "FRA",
+      "logo": "https://flagcdn.com/24x18/fr.png",
+      "teamCode": "FRA",
+      "primary": "#002395",
+      "secondary": "#FFFFFF",
+      "activeScore": 43.5,
+      "legendScore": 20.9,
+      "age": 29,
+      "surface": {
+        "hard": null,
+        "clay": 0.333,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 2,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 120,
+      "prevActiveScore": 43.6
     },
     {
       "id": "221257",
       "name": "Sinja Kraus",
       "rank": 92,
-      "prevRank": 95,
+      "prevRank": 92,
       "country": "AUT",
       "logo": "https://flagcdn.com/24x18/at.png",
       "teamCode": "AUT",
@@ -7675,8 +7675,8 @@ window.TENNIS_DATA = {
     {
       "id": "214459",
       "name": "Lucia Bronzetti",
-      "rank": 129,
-      "prevRank": 128,
+      "rank": 131,
+      "prevRank": 129,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
       "teamCode": "ITA",
@@ -7703,7 +7703,7 @@ window.TENNIS_DATA = {
     {
       "id": "220722",
       "name": "Elvina Kalieva",
-      "rank": 124,
+      "rank": 127,
       "prevRank": 124,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
@@ -7764,7 +7764,7 @@ window.TENNIS_DATA = {
       "id": "215936",
       "name": "Francesca Jones",
       "rank": 97,
-      "prevRank": 99,
+      "prevRank": 97,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
@@ -7791,14 +7791,14 @@ window.TENNIS_DATA = {
     {
       "id": "216566",
       "name": "Mananchaya Sawangkaew",
-      "rank": 80,
+      "rank": 79,
       "prevRank": 80,
       "country": "THA",
       "logo": "https://flagcdn.com/24x18/th.png",
       "teamCode": "THA",
       "primary": "#A51931",
       "secondary": "#FFFFFF",
-      "activeScore": 40.9,
+      "activeScore": 41.0,
       "legendScore": 0.0,
       "age": 24,
       "surface": {
@@ -7821,7 +7821,7 @@ window.TENNIS_DATA = {
     {
       "id": "214593",
       "name": "Lucrezia Stefanini",
-      "rank": 111,
+      "rank": 110,
       "prevRank": 111,
       "country": "ITA",
       "logo": "https://flagcdn.com/24x18/it.png",
@@ -7850,7 +7850,7 @@ window.TENNIS_DATA = {
       "id": "222290",
       "name": "Lanlana Tararudee",
       "rank": 63,
-      "prevRank": 64,
+      "prevRank": 63,
       "country": "THA",
       "logo": "https://flagcdn.com/24x18/th.png",
       "teamCode": "THA",
@@ -7879,8 +7879,8 @@ window.TENNIS_DATA = {
     {
       "id": "260664",
       "name": "Elizara Yaneva",
-      "rank": 128,
-      "prevRank": 135,
+      "rank": 129,
+      "prevRank": 128,
       "country": "BUL",
       "logo": "https://flagcdn.com/24x18/bg.png",
       "teamCode": "BUL",
@@ -7937,8 +7937,8 @@ window.TENNIS_DATA = {
     {
       "id": "206417",
       "name": "Leolia Jeanjean",
-      "rank": 102,
-      "prevRank": 104,
+      "rank": 106,
+      "prevRank": 102,
       "country": "FRA",
       "logo": "https://flagcdn.com/24x18/fr.png",
       "teamCode": "FRA",
@@ -7963,10 +7963,40 @@ window.TENNIS_DATA = {
       "prevActiveScore": 39.5
     },
     {
+      "id": "221985",
+      "name": "Darja Semenistaja",
+      "rank": 146,
+      "prevRank": 164,
+      "country": "LAT",
+      "logo": "https://flagcdn.com/24x18/lv.png",
+      "teamCode": "LAT",
+      "primary": "#555555",
+      "secondary": "#FFFFFF",
+      "activeScore": 38.6,
+      "legendScore": 0.0,
+      "age": 24,
+      "surface": {
+        "hard": null,
+        "clay": null,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "inactiveWeeks": 8,
+      "inactivePenalty": 10.0,
+      "leyendaScore": 0.0,
+      "prevListRank": 132,
+      "prevActiveScore": 48.6
+    },
+    {
       "id": "220662",
       "name": "Veronika Erjavec",
-      "rank": 141,
-      "prevRank": 160,
+      "rank": 149,
+      "prevRank": 141,
       "country": "SLO",
       "logo": "https://flagcdn.com/24x18/si.png",
       "teamCode": "SLO",
@@ -7987,7 +8017,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 132,
+      "prevListRank": 133,
       "prevActiveScore": 37.6
     },
     {
@@ -8017,7 +8047,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 133,
+      "prevListRank": 134,
       "prevActiveScore": 37.4
     },
     {
@@ -8047,14 +8077,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 134,
+      "prevListRank": 135,
       "prevActiveScore": 37.1
     },
     {
       "id": "215571",
       "name": "Guiomar Maristany Zuleta De Reales",
       "rank": 135,
-      "prevRank": 147,
+      "prevRank": 135,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -8077,44 +8107,14 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 135,
-      "prevActiveScore": 36.7
-    },
-    {
-      "id": "221243",
-      "name": "Martyna Kubka",
-      "rank": 147,
-      "prevRank": 145,
-      "country": "POL",
-      "logo": "https://flagcdn.com/24x18/pl.png",
-      "teamCode": "POL",
-      "primary": "#DC143C",
-      "secondary": "#FFFFFF",
-      "activeScore": 36.5,
-      "legendScore": 0.0,
-      "age": 25,
-      "surface": {
-        "hard": null,
-        "clay": null,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "inactiveWeeks": 49,
-      "inactivePenalty": 15.0,
-      "leyendaScore": 0.0,
       "prevListRank": 136,
-      "prevActiveScore": 36.5
+      "prevActiveScore": 36.7
     },
     {
       "id": "220466",
       "name": "Joanna Garland",
-      "rank": 137,
-      "prevRank": 136,
+      "rank": 138,
+      "prevRank": 137,
       "country": "TPE",
       "logo": "https://flagcdn.com/24x18/tw.png",
       "teamCode": "TPE",
@@ -8143,8 +8143,8 @@ window.TENNIS_DATA = {
     {
       "id": "220742",
       "name": "Leyre Romero Gormaz",
-      "rank": 103,
-      "prevRank": 105,
+      "rank": 102,
+      "prevRank": 103,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
       "teamCode": "ESP",
@@ -8174,7 +8174,7 @@ window.TENNIS_DATA = {
       "id": "210886",
       "name": "Mayar Sherif",
       "rank": 75,
-      "prevRank": 69,
+      "prevRank": 75,
       "country": "EGY",
       "logo": "https://flagcdn.com/24x18/eg.png",
       "teamCode": "EGY",
@@ -8229,7 +8229,7 @@ window.TENNIS_DATA = {
     {
       "id": "211279",
       "name": "Harriet Dart",
-      "rank": 85,
+      "rank": 86,
       "prevRank": 85,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
@@ -8290,7 +8290,7 @@ window.TENNIS_DATA = {
       "id": "221307",
       "name": "Darja Vidmanova",
       "rank": 93,
-      "prevRank": 96,
+      "prevRank": 93,
       "country": "CZE",
       "logo": "https://flagcdn.com/24x18/cz.png",
       "teamCode": "CZE",
@@ -8317,9 +8317,37 @@ window.TENNIS_DATA = {
       "prevActiveScore": 35.0
     },
     {
+      "id": "211814",
+      "name": "Julia Grabher",
+      "rank": 112,
+      "prevRank": 114,
+      "country": "AUT",
+      "logo": "https://flagcdn.com/24x18/at.png",
+      "teamCode": "AUT",
+      "primary": "#ED2939",
+      "secondary": "#FFFFFF",
+      "activeScore": 35.0,
+      "legendScore": 18.1,
+      "age": 30,
+      "surface": {
+        "hard": 0.231,
+        "clay": 0.25,
+        "grass": null
+      },
+      "stats": {
+        "gs": 0,
+        "titles": 0,
+        "weeks_no1": 0,
+        "top10_wins": 0
+      },
+      "leyendaScore": 0.0,
+      "prevListRank": 144,
+      "prevActiveScore": 35.0
+    },
+    {
       "id": "223333",
       "name": "Noma Noha Akugue",
-      "rank": 112,
+      "rank": 118,
       "prevRank": 112,
       "country": "GER",
       "logo": "https://flagcdn.com/24x18/de.png",
@@ -8343,41 +8371,13 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 144,
-      "prevActiveScore": 35.0
-    },
-    {
-      "id": "211814",
-      "name": "Julia Grabher",
-      "rank": 114,
-      "prevRank": 114,
-      "country": "AUT",
-      "logo": "https://flagcdn.com/24x18/at.png",
-      "teamCode": "AUT",
-      "primary": "#ED2939",
-      "secondary": "#FFFFFF",
-      "activeScore": 35.0,
-      "legendScore": 18.1,
-      "age": 30,
-      "surface": {
-        "hard": 0.231,
-        "clay": 0.25,
-        "grass": null
-      },
-      "stats": {
-        "gs": 0,
-        "titles": 0,
-        "weeks_no1": 0,
-        "top10_wins": 0
-      },
-      "leyendaScore": 0.0,
       "prevListRank": 145,
       "prevActiveScore": 35.0
     },
     {
       "id": "236955",
       "name": "Tatiana Prozorova",
-      "rank": 121,
+      "rank": 120,
       "prevRank": 121,
       "country": "RUS",
       "logo": "https://flagcdn.com/24x18/ru.png",
@@ -8407,7 +8407,7 @@ window.TENNIS_DATA = {
     {
       "id": "223168",
       "name": "Mary Stoiana",
-      "rank": 127,
+      "rank": 128,
       "prevRank": 127,
       "country": "USA",
       "logo": "https://flagcdn.com/24x18/us.png",
@@ -8437,8 +8437,8 @@ window.TENNIS_DATA = {
     {
       "id": "215042",
       "name": "Katie Swan",
-      "rank": 139,
-      "prevRank": 157,
+      "rank": 140,
+      "prevRank": 139,
       "country": "GBR",
       "logo": "https://flagcdn.com/24x18/gb.png",
       "teamCode": "GBR",
@@ -8467,8 +8467,8 @@ window.TENNIS_DATA = {
     {
       "id": "222559",
       "name": "Han Shi",
-      "rank": 145,
-      "prevRank": 144,
+      "rank": 147,
+      "prevRank": 145,
       "country": "CHN",
       "logo": "https://flagcdn.com/24x18/cn.png",
       "teamCode": "CHN",
@@ -8497,8 +8497,8 @@ window.TENNIS_DATA = {
     {
       "id": "214461",
       "name": "Tamara Zidansek",
-      "rank": 148,
-      "prevRank": 146,
+      "rank": 150,
+      "prevRank": 148,
       "country": "SLO",
       "logo": "https://flagcdn.com/24x18/si.png",
       "teamCode": "SLO",
@@ -8529,13 +8529,13 @@ window.TENNIS_DATA = {
     "entered": [],
     "exited": [],
     "prev_date": "",
-    "curr_date": "20261126"
+    "curr_date": "20261203"
   },
   "WTA_CHANGES": {
     "entered": [],
     "exited": [],
     "prev_date": "",
-    "curr_date": "20261126"
+    "curr_date": "20261203"
   },
   "ATP_LEGENDS": [
     {
@@ -9090,9 +9090,9 @@ window.TENNIS_DATA = {
           "score": "6-7 (4-7) 7-6 (7-2) 6-4",
           "day": "ayer",
           "scheduled": false,
-          "w_score": null,
+          "w_score": 47.0,
           "l_score": null,
-          "match_score": 0.0
+          "match_score": 47.0
         }
       ]
     },
@@ -9111,8 +9111,8 @@ window.TENNIS_DATA = {
           "day": "ayer",
           "scheduled": false,
           "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
+          "l_score": 38.6,
+          "match_score": 38.6
         }
       ]
     }
@@ -21640,7 +21640,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        69.5
+        69.6
       ]
     ],
     "220548": [
@@ -21850,7 +21850,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        68.2
+        68.4
       ]
     ],
     "206420": [
@@ -22270,7 +22270,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        65.6
+        65.8
       ]
     ],
     "202663": [
@@ -22410,7 +22410,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        64.5
+        64.7
       ]
     ],
     "239383": [
@@ -22693,76 +22693,6 @@ window.TENNIS_DATA = {
         62.8
       ]
     ],
-    "211713": [
-      [
-        "20261121",
-        62.4
-      ],
-      [
-        "20261122",
-        62.4
-      ],
-      [
-        "20261123",
-        62.4
-      ],
-      [
-        "20261124",
-        62.4
-      ],
-      [
-        "20261125",
-        62.4
-      ],
-      [
-        "20261126",
-        62.4
-      ],
-      [
-        "20261127",
-        62.4
-      ],
-      [
-        "20261128",
-        62.4
-      ],
-      [
-        "20261129",
-        62.4
-      ],
-      [
-        "20261130",
-        62.4
-      ],
-      [
-        "20261201",
-        62.4
-      ],
-      [
-        "20261202",
-        62.4
-      ],
-      [
-        "20261203",
-        62.4
-      ],
-      [
-        "20261204",
-        62.4
-      ],
-      [
-        "20261205",
-        62.4
-      ],
-      [
-        "20261206",
-        62.4
-      ],
-      [
-        "20261207",
-        62.4
-      ]
-    ],
     "220704": [
       [
         "20261121",
@@ -22830,7 +22760,77 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        62.3
+        62.5
+      ]
+    ],
+    "211713": [
+      [
+        "20261121",
+        62.4
+      ],
+      [
+        "20261122",
+        62.4
+      ],
+      [
+        "20261123",
+        62.4
+      ],
+      [
+        "20261124",
+        62.4
+      ],
+      [
+        "20261125",
+        62.4
+      ],
+      [
+        "20261126",
+        62.4
+      ],
+      [
+        "20261127",
+        62.4
+      ],
+      [
+        "20261128",
+        62.4
+      ],
+      [
+        "20261129",
+        62.4
+      ],
+      [
+        "20261130",
+        62.4
+      ],
+      [
+        "20261201",
+        62.4
+      ],
+      [
+        "20261202",
+        62.4
+      ],
+      [
+        "20261203",
+        62.4
+      ],
+      [
+        "20261204",
+        62.4
+      ],
+      [
+        "20261205",
+        62.4
+      ],
+      [
+        "20261206",
+        62.4
+      ],
+      [
+        "20261207",
+        62.5
       ]
     ],
     "211701": [
@@ -22900,7 +22900,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        62.0
+        62.1
       ]
     ],
     "214119": [
@@ -23032,6 +23032,76 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
+        61.4
+      ]
+    ],
+    "211843": [
+      [
+        "20261121",
+        61.0
+      ],
+      [
+        "20261122",
+        61.0
+      ],
+      [
+        "20261123",
+        61.0
+      ],
+      [
+        "20261124",
+        61.0
+      ],
+      [
+        "20261125",
+        61.0
+      ],
+      [
+        "20261126",
+        61.0
+      ],
+      [
+        "20261127",
+        61.0
+      ],
+      [
+        "20261128",
+        61.0
+      ],
+      [
+        "20261129",
+        61.0
+      ],
+      [
+        "20261130",
+        61.0
+      ],
+      [
+        "20261201",
+        61.0
+      ],
+      [
+        "20261202",
+        61.0
+      ],
+      [
+        "20261203",
+        61.0
+      ],
+      [
+        "20261204",
+        61.0
+      ],
+      [
+        "20261205",
+        61.0
+      ],
+      [
+        "20261206",
+        61.0
+      ],
+      [
+        "20261207",
         61.2
       ]
     ],
@@ -23103,76 +23173,6 @@ window.TENNIS_DATA = {
       [
         "20261207",
         61.1
-      ]
-    ],
-    "211843": [
-      [
-        "20261121",
-        61.0
-      ],
-      [
-        "20261122",
-        61.0
-      ],
-      [
-        "20261123",
-        61.0
-      ],
-      [
-        "20261124",
-        61.0
-      ],
-      [
-        "20261125",
-        61.0
-      ],
-      [
-        "20261126",
-        61.0
-      ],
-      [
-        "20261127",
-        61.0
-      ],
-      [
-        "20261128",
-        61.0
-      ],
-      [
-        "20261129",
-        61.0
-      ],
-      [
-        "20261130",
-        61.0
-      ],
-      [
-        "20261201",
-        61.0
-      ],
-      [
-        "20261202",
-        61.0
-      ],
-      [
-        "20261203",
-        61.0
-      ],
-      [
-        "20261204",
-        61.0
-      ],
-      [
-        "20261205",
-        61.0
-      ],
-      [
-        "20261206",
-        61.0
-      ],
-      [
-        "20261207",
-        61.0
       ]
     ],
     "260172": [
@@ -23313,76 +23313,6 @@ window.TENNIS_DATA = {
       [
         "20261207",
         60.7
-      ]
-    ],
-    "211337": [
-      [
-        "20261121",
-        60.3
-      ],
-      [
-        "20261122",
-        60.3
-      ],
-      [
-        "20261123",
-        60.4
-      ],
-      [
-        "20261124",
-        60.4
-      ],
-      [
-        "20261125",
-        60.4
-      ],
-      [
-        "20261126",
-        60.4
-      ],
-      [
-        "20261127",
-        60.4
-      ],
-      [
-        "20261128",
-        60.4
-      ],
-      [
-        "20261129",
-        60.4
-      ],
-      [
-        "20261130",
-        60.4
-      ],
-      [
-        "20261201",
-        60.4
-      ],
-      [
-        "20261202",
-        60.4
-      ],
-      [
-        "20261203",
-        60.4
-      ],
-      [
-        "20261204",
-        60.4
-      ],
-      [
-        "20261205",
-        60.4
-      ],
-      [
-        "20261206",
-        60.4
-      ],
-      [
-        "20261207",
-        60.4
       ]
     ],
     "203501": [
@@ -23595,6 +23525,76 @@ window.TENNIS_DATA = {
         60.3
       ]
     ],
+    "220716": [
+      [
+        "20261121",
+        61.0
+      ],
+      [
+        "20261122",
+        61.0
+      ],
+      [
+        "20261123",
+        59.9
+      ],
+      [
+        "20261124",
+        59.9
+      ],
+      [
+        "20261125",
+        59.9
+      ],
+      [
+        "20261126",
+        59.9
+      ],
+      [
+        "20261127",
+        59.9
+      ],
+      [
+        "20261128",
+        59.9
+      ],
+      [
+        "20261129",
+        59.9
+      ],
+      [
+        "20261130",
+        59.9
+      ],
+      [
+        "20261201",
+        59.9
+      ],
+      [
+        "20261202",
+        59.9
+      ],
+      [
+        "20261203",
+        59.9
+      ],
+      [
+        "20261204",
+        59.9
+      ],
+      [
+        "20261205",
+        59.9
+      ],
+      [
+        "20261206",
+        59.9
+      ],
+      [
+        "20261207",
+        60.0
+      ]
+    ],
     "230319": [
       [
         "20261121",
@@ -23665,74 +23665,74 @@ window.TENNIS_DATA = {
         59.9
       ]
     ],
-    "220716": [
+    "211337": [
       [
         "20261121",
-        61.0
+        60.3
       ],
       [
         "20261122",
-        61.0
+        60.3
       ],
       [
         "20261123",
-        59.9
+        60.4
       ],
       [
         "20261124",
-        59.9
+        60.4
       ],
       [
         "20261125",
-        59.9
+        60.4
       ],
       [
         "20261126",
-        59.9
+        60.4
       ],
       [
         "20261127",
-        59.9
+        60.4
       ],
       [
         "20261128",
-        59.9
+        60.4
       ],
       [
         "20261129",
-        59.9
+        60.4
       ],
       [
         "20261130",
-        59.9
+        60.4
       ],
       [
         "20261201",
-        59.9
+        60.4
       ],
       [
         "20261202",
-        59.9
+        60.4
       ],
       [
         "20261203",
-        59.9
+        60.4
       ],
       [
         "20261204",
-        59.9
+        60.4
       ],
       [
         "20261205",
-        59.9
+        60.4
       ],
       [
         "20261206",
-        59.9
+        60.4
       ],
       [
         "20261207",
-        59.9
+        59.6
       ]
     ],
     "202499": [
@@ -23942,7 +23942,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        58.5
+        58.6
       ]
     ],
     "233741": [
@@ -24085,76 +24085,6 @@ window.TENNIS_DATA = {
         57.8
       ]
     ],
-    "222045": [
-      [
-        "20261121",
-        57.4
-      ],
-      [
-        "20261122",
-        57.4
-      ],
-      [
-        "20261123",
-        57.5
-      ],
-      [
-        "20261124",
-        57.5
-      ],
-      [
-        "20261125",
-        57.5
-      ],
-      [
-        "20261126",
-        57.5
-      ],
-      [
-        "20261127",
-        57.5
-      ],
-      [
-        "20261128",
-        57.5
-      ],
-      [
-        "20261129",
-        57.5
-      ],
-      [
-        "20261130",
-        57.5
-      ],
-      [
-        "20261201",
-        57.5
-      ],
-      [
-        "20261202",
-        57.5
-      ],
-      [
-        "20261203",
-        57.5
-      ],
-      [
-        "20261204",
-        57.5
-      ],
-      [
-        "20261205",
-        57.5
-      ],
-      [
-        "20261206",
-        57.5
-      ],
-      [
-        "20261207",
-        57.5
-      ]
-    ],
     "214040": [
       [
         "20261121",
@@ -24222,7 +24152,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        57.2
+        57.4
       ]
     ],
     "220309": [
@@ -24362,6 +24292,76 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
+        57.2
+      ]
+    ],
+    "211651": [
+      [
+        "20261121",
+        57.0
+      ],
+      [
+        "20261122",
+        57.0
+      ],
+      [
+        "20261123",
+        57.0
+      ],
+      [
+        "20261124",
+        57.0
+      ],
+      [
+        "20261125",
+        57.0
+      ],
+      [
+        "20261126",
+        57.0
+      ],
+      [
+        "20261127",
+        57.0
+      ],
+      [
+        "20261128",
+        57.0
+      ],
+      [
+        "20261129",
+        57.0
+      ],
+      [
+        "20261130",
+        57.0
+      ],
+      [
+        "20261201",
+        57.0
+      ],
+      [
+        "20261202",
+        57.0
+      ],
+      [
+        "20261203",
+        57.0
+      ],
+      [
+        "20261204",
+        57.0
+      ],
+      [
+        "20261205",
+        57.0
+      ],
+      [
+        "20261206",
+        57.0
+      ],
+      [
+        "20261207",
         57.1
       ]
     ],
@@ -24435,76 +24435,6 @@ window.TENNIS_DATA = {
         57.1
       ]
     ],
-    "211651": [
-      [
-        "20261121",
-        57.0
-      ],
-      [
-        "20261122",
-        57.0
-      ],
-      [
-        "20261123",
-        57.0
-      ],
-      [
-        "20261124",
-        57.0
-      ],
-      [
-        "20261125",
-        57.0
-      ],
-      [
-        "20261126",
-        57.0
-      ],
-      [
-        "20261127",
-        57.0
-      ],
-      [
-        "20261128",
-        57.0
-      ],
-      [
-        "20261129",
-        57.0
-      ],
-      [
-        "20261130",
-        57.0
-      ],
-      [
-        "20261201",
-        57.0
-      ],
-      [
-        "20261202",
-        57.0
-      ],
-      [
-        "20261203",
-        57.0
-      ],
-      [
-        "20261204",
-        57.0
-      ],
-      [
-        "20261205",
-        57.0
-      ],
-      [
-        "20261206",
-        57.0
-      ],
-      [
-        "20261207",
-        57.0
-      ]
-    ],
     "219917": [
       [
         "20261121",
@@ -24572,7 +24502,77 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        56.8
+        57.0
+      ]
+    ],
+    "222045": [
+      [
+        "20261121",
+        57.4
+      ],
+      [
+        "20261122",
+        57.4
+      ],
+      [
+        "20261123",
+        57.5
+      ],
+      [
+        "20261124",
+        57.5
+      ],
+      [
+        "20261125",
+        57.5
+      ],
+      [
+        "20261126",
+        57.5
+      ],
+      [
+        "20261127",
+        57.5
+      ],
+      [
+        "20261128",
+        57.5
+      ],
+      [
+        "20261129",
+        57.5
+      ],
+      [
+        "20261130",
+        57.5
+      ],
+      [
+        "20261201",
+        57.5
+      ],
+      [
+        "20261202",
+        57.5
+      ],
+      [
+        "20261203",
+        57.5
+      ],
+      [
+        "20261204",
+        57.5
+      ],
+      [
+        "20261205",
+        57.5
+      ],
+      [
+        "20261206",
+        57.5
+      ],
+      [
+        "20261207",
+        56.7
       ]
     ],
     "215035": [
@@ -24995,76 +24995,6 @@ window.TENNIS_DATA = {
         54.6
       ]
     ],
-    "215872": [
-      [
-        "20261121",
-        54.4
-      ],
-      [
-        "20261122",
-        54.4
-      ],
-      [
-        "20261123",
-        54.4
-      ],
-      [
-        "20261124",
-        54.4
-      ],
-      [
-        "20261125",
-        54.4
-      ],
-      [
-        "20261126",
-        54.4
-      ],
-      [
-        "20261127",
-        54.4
-      ],
-      [
-        "20261128",
-        54.4
-      ],
-      [
-        "20261129",
-        54.4
-      ],
-      [
-        "20261130",
-        54.4
-      ],
-      [
-        "20261201",
-        54.4
-      ],
-      [
-        "20261202",
-        54.4
-      ],
-      [
-        "20261203",
-        54.4
-      ],
-      [
-        "20261204",
-        54.4
-      ],
-      [
-        "20261205",
-        54.4
-      ],
-      [
-        "20261206",
-        54.4
-      ],
-      [
-        "20261207",
-        54.4
-      ]
-    ],
     "252499": [
       [
         "20261121",
@@ -25132,7 +25062,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        53.6
+        53.8
       ]
     ],
     "203530": [
@@ -25345,6 +25275,76 @@ window.TENNIS_DATA = {
         52.6
       ]
     ],
+    "215872": [
+      [
+        "20261121",
+        54.4
+      ],
+      [
+        "20261122",
+        54.4
+      ],
+      [
+        "20261123",
+        54.4
+      ],
+      [
+        "20261124",
+        54.4
+      ],
+      [
+        "20261125",
+        54.4
+      ],
+      [
+        "20261126",
+        54.4
+      ],
+      [
+        "20261127",
+        54.4
+      ],
+      [
+        "20261128",
+        54.4
+      ],
+      [
+        "20261129",
+        54.4
+      ],
+      [
+        "20261130",
+        54.4
+      ],
+      [
+        "20261201",
+        54.4
+      ],
+      [
+        "20261202",
+        54.4
+      ],
+      [
+        "20261203",
+        54.4
+      ],
+      [
+        "20261204",
+        54.4
+      ],
+      [
+        "20261205",
+        54.4
+      ],
+      [
+        "20261206",
+        54.4
+      ],
+      [
+        "20261207",
+        52.5
+      ]
+    ],
     "221354": [
       [
         "20261121",
@@ -25413,6 +25413,76 @@ window.TENNIS_DATA = {
       [
         "20261207",
         52.5
+      ]
+    ],
+    "201533": [
+      [
+        "20261121",
+        51.7
+      ],
+      [
+        "20261122",
+        51.7
+      ],
+      [
+        "20261123",
+        51.7
+      ],
+      [
+        "20261124",
+        51.7
+      ],
+      [
+        "20261125",
+        51.7
+      ],
+      [
+        "20261126",
+        51.7
+      ],
+      [
+        "20261127",
+        51.7
+      ],
+      [
+        "20261128",
+        51.7
+      ],
+      [
+        "20261129",
+        51.7
+      ],
+      [
+        "20261130",
+        51.4
+      ],
+      [
+        "20261201",
+        51.4
+      ],
+      [
+        "20261202",
+        51.4
+      ],
+      [
+        "20261203",
+        51.4
+      ],
+      [
+        "20261204",
+        51.4
+      ],
+      [
+        "20261205",
+        51.4
+      ],
+      [
+        "20261206",
+        51.4
+      ],
+      [
+        "20261207",
+        52.1
       ]
     ],
     "269714": [
@@ -25486,6 +25556,76 @@ window.TENNIS_DATA = {
       ]
     ],
     "260168": [
+      [
+        "20261121",
+        51.9
+      ],
+      [
+        "20261122",
+        51.9
+      ],
+      [
+        "20261123",
+        51.9
+      ],
+      [
+        "20261124",
+        51.9
+      ],
+      [
+        "20261125",
+        51.9
+      ],
+      [
+        "20261126",
+        51.9
+      ],
+      [
+        "20261127",
+        51.9
+      ],
+      [
+        "20261128",
+        51.9
+      ],
+      [
+        "20261129",
+        51.9
+      ],
+      [
+        "20261130",
+        51.9
+      ],
+      [
+        "20261201",
+        51.9
+      ],
+      [
+        "20261202",
+        51.9
+      ],
+      [
+        "20261203",
+        51.9
+      ],
+      [
+        "20261204",
+        51.9
+      ],
+      [
+        "20261205",
+        51.9
+      ],
+      [
+        "20261206",
+        51.9
+      ],
+      [
+        "20261207",
+        51.9
+      ]
+    ],
+    "267020": [
       [
         "20261121",
         51.9
@@ -25695,76 +25835,6 @@ window.TENNIS_DATA = {
         51.9
       ]
     ],
-    "267020": [
-      [
-        "20261121",
-        51.9
-      ],
-      [
-        "20261122",
-        51.9
-      ],
-      [
-        "20261123",
-        51.9
-      ],
-      [
-        "20261124",
-        51.9
-      ],
-      [
-        "20261125",
-        51.9
-      ],
-      [
-        "20261126",
-        51.9
-      ],
-      [
-        "20261127",
-        51.9
-      ],
-      [
-        "20261128",
-        51.9
-      ],
-      [
-        "20261129",
-        51.9
-      ],
-      [
-        "20261130",
-        51.9
-      ],
-      [
-        "20261201",
-        51.9
-      ],
-      [
-        "20261202",
-        51.9
-      ],
-      [
-        "20261203",
-        51.9
-      ],
-      [
-        "20261204",
-        51.9
-      ],
-      [
-        "20261205",
-        51.9
-      ],
-      [
-        "20261206",
-        51.9
-      ],
-      [
-        "20261207",
-        51.9
-      ]
-    ],
     "215370": [
       [
         "20261121",
@@ -25833,76 +25903,6 @@ window.TENNIS_DATA = {
       [
         "20261207",
         51.8
-      ]
-    ],
-    "201533": [
-      [
-        "20261121",
-        51.7
-      ],
-      [
-        "20261122",
-        51.7
-      ],
-      [
-        "20261123",
-        51.7
-      ],
-      [
-        "20261124",
-        51.7
-      ],
-      [
-        "20261125",
-        51.7
-      ],
-      [
-        "20261126",
-        51.7
-      ],
-      [
-        "20261127",
-        51.7
-      ],
-      [
-        "20261128",
-        51.7
-      ],
-      [
-        "20261129",
-        51.7
-      ],
-      [
-        "20261130",
-        51.4
-      ],
-      [
-        "20261201",
-        51.4
-      ],
-      [
-        "20261202",
-        51.4
-      ],
-      [
-        "20261203",
-        51.4
-      ],
-      [
-        "20261204",
-        51.4
-      ],
-      [
-        "20261205",
-        51.4
-      ],
-      [
-        "20261206",
-        51.4
-      ],
-      [
-        "20261207",
-        51.4
       ]
     ],
     "215910": [
@@ -26042,7 +26042,77 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        50.9
+        51.2
+      ]
+    ],
+    "259733": [
+      [
+        "20261121",
+        50.2
+      ],
+      [
+        "20261122",
+        50.2
+      ],
+      [
+        "20261123",
+        50.5
+      ],
+      [
+        "20261124",
+        50.5
+      ],
+      [
+        "20261125",
+        50.5
+      ],
+      [
+        "20261126",
+        50.5
+      ],
+      [
+        "20261127",
+        50.5
+      ],
+      [
+        "20261128",
+        50.5
+      ],
+      [
+        "20261129",
+        50.5
+      ],
+      [
+        "20261130",
+        50.6
+      ],
+      [
+        "20261201",
+        50.6
+      ],
+      [
+        "20261202",
+        50.6
+      ],
+      [
+        "20261203",
+        50.6
+      ],
+      [
+        "20261204",
+        50.6
+      ],
+      [
+        "20261205",
+        50.6
+      ],
+      [
+        "20261206",
+        50.6
+      ],
+      [
+        "20261207",
+        50.7
       ]
     ],
     "222601": [
@@ -26115,76 +26185,6 @@ window.TENNIS_DATA = {
         50.7
       ]
     ],
-    "259733": [
-      [
-        "20261121",
-        50.2
-      ],
-      [
-        "20261122",
-        50.2
-      ],
-      [
-        "20261123",
-        50.5
-      ],
-      [
-        "20261124",
-        50.5
-      ],
-      [
-        "20261125",
-        50.5
-      ],
-      [
-        "20261126",
-        50.5
-      ],
-      [
-        "20261127",
-        50.5
-      ],
-      [
-        "20261128",
-        50.5
-      ],
-      [
-        "20261129",
-        50.5
-      ],
-      [
-        "20261130",
-        50.6
-      ],
-      [
-        "20261201",
-        50.6
-      ],
-      [
-        "20261202",
-        50.6
-      ],
-      [
-        "20261203",
-        50.6
-      ],
-      [
-        "20261204",
-        50.6
-      ],
-      [
-        "20261205",
-        50.6
-      ],
-      [
-        "20261206",
-        50.6
-      ],
-      [
-        "20261207",
-        50.6
-      ]
-    ],
     "238075": [
       [
         "20261121",
@@ -26249,76 +26249,6 @@ window.TENNIS_DATA = {
       [
         "20261206",
         50.5
-      ],
-      [
-        "20261207",
-        50.5
-      ]
-    ],
-    "201548": [
-      [
-        "20261121",
-        50.1
-      ],
-      [
-        "20261122",
-        50.1
-      ],
-      [
-        "20261123",
-        50.1
-      ],
-      [
-        "20261124",
-        50.1
-      ],
-      [
-        "20261125",
-        50.1
-      ],
-      [
-        "20261126",
-        50.1
-      ],
-      [
-        "20261127",
-        50.1
-      ],
-      [
-        "20261128",
-        50.1
-      ],
-      [
-        "20261129",
-        50.1
-      ],
-      [
-        "20261130",
-        50.1
-      ],
-      [
-        "20261201",
-        50.1
-      ],
-      [
-        "20261202",
-        50.1
-      ],
-      [
-        "20261203",
-        50.1
-      ],
-      [
-        "20261204",
-        50.1
-      ],
-      [
-        "20261205",
-        50.1
-      ],
-      [
-        "20261206",
-        50.1
       ],
       [
         "20261207",
@@ -26532,7 +26462,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        49.6
+        49.7
       ]
     ],
     "223194": [
@@ -27162,6 +27092,16 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
+        47.1
+      ]
+    ],
+    "216262": [
+      [
+        "20261130",
+        47.0
+      ],
+      [
+        "20261207",
         47.0
       ]
     ],
@@ -27445,6 +27385,76 @@ window.TENNIS_DATA = {
         45.8
       ]
     ],
+    "221237": [
+      [
+        "20261121",
+        44.9
+      ],
+      [
+        "20261122",
+        44.9
+      ],
+      [
+        "20261123",
+        44.9
+      ],
+      [
+        "20261124",
+        44.9
+      ],
+      [
+        "20261125",
+        44.9
+      ],
+      [
+        "20261126",
+        44.9
+      ],
+      [
+        "20261127",
+        44.9
+      ],
+      [
+        "20261128",
+        44.9
+      ],
+      [
+        "20261129",
+        44.9
+      ],
+      [
+        "20261130",
+        45.0
+      ],
+      [
+        "20261201",
+        45.0
+      ],
+      [
+        "20261202",
+        45.0
+      ],
+      [
+        "20261203",
+        45.0
+      ],
+      [
+        "20261204",
+        45.0
+      ],
+      [
+        "20261205",
+        45.0
+      ],
+      [
+        "20261206",
+        45.0
+      ],
+      [
+        "20261207",
+        45.2
+      ]
+    ],
     "263644": [
       [
         "20261121",
@@ -27513,76 +27523,6 @@ window.TENNIS_DATA = {
       [
         "20261207",
         45.1
-      ]
-    ],
-    "221237": [
-      [
-        "20261121",
-        44.9
-      ],
-      [
-        "20261122",
-        44.9
-      ],
-      [
-        "20261123",
-        44.9
-      ],
-      [
-        "20261124",
-        44.9
-      ],
-      [
-        "20261125",
-        44.9
-      ],
-      [
-        "20261126",
-        44.9
-      ],
-      [
-        "20261127",
-        44.9
-      ],
-      [
-        "20261128",
-        44.9
-      ],
-      [
-        "20261129",
-        44.9
-      ],
-      [
-        "20261130",
-        45.0
-      ],
-      [
-        "20261201",
-        45.0
-      ],
-      [
-        "20261202",
-        45.0
-      ],
-      [
-        "20261203",
-        45.0
-      ],
-      [
-        "20261204",
-        45.0
-      ],
-      [
-        "20261205",
-        45.0
-      ],
-      [
-        "20261206",
-        45.0
-      ],
-      [
-        "20261207",
-        45.0
       ]
     ],
     "220699": [
@@ -27795,76 +27735,6 @@ window.TENNIS_DATA = {
         43.9
       ]
     ],
-    "211539": [
-      [
-        "20261121",
-        43.0
-      ],
-      [
-        "20261122",
-        43.0
-      ],
-      [
-        "20261123",
-        43.3
-      ],
-      [
-        "20261124",
-        43.3
-      ],
-      [
-        "20261125",
-        43.3
-      ],
-      [
-        "20261126",
-        43.3
-      ],
-      [
-        "20261127",
-        43.3
-      ],
-      [
-        "20261128",
-        43.3
-      ],
-      [
-        "20261129",
-        43.3
-      ],
-      [
-        "20261130",
-        43.6
-      ],
-      [
-        "20261201",
-        43.6
-      ],
-      [
-        "20261202",
-        43.6
-      ],
-      [
-        "20261203",
-        43.6
-      ],
-      [
-        "20261204",
-        43.6
-      ],
-      [
-        "20261205",
-        43.6
-      ],
-      [
-        "20261206",
-        43.6
-      ],
-      [
-        "20261207",
-        43.6
-      ]
-    ],
     "216016": [
       [
         "20261121",
@@ -27932,7 +27802,77 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        43.4
+        43.5
+      ]
+    ],
+    "211539": [
+      [
+        "20261121",
+        43.0
+      ],
+      [
+        "20261122",
+        43.0
+      ],
+      [
+        "20261123",
+        43.3
+      ],
+      [
+        "20261124",
+        43.3
+      ],
+      [
+        "20261125",
+        43.3
+      ],
+      [
+        "20261126",
+        43.3
+      ],
+      [
+        "20261127",
+        43.3
+      ],
+      [
+        "20261128",
+        43.3
+      ],
+      [
+        "20261129",
+        43.3
+      ],
+      [
+        "20261130",
+        43.6
+      ],
+      [
+        "20261201",
+        43.6
+      ],
+      [
+        "20261202",
+        43.6
+      ],
+      [
+        "20261203",
+        43.6
+      ],
+      [
+        "20261204",
+        43.6
+      ],
+      [
+        "20261205",
+        43.6
+      ],
+      [
+        "20261206",
+        43.6
+      ],
+      [
+        "20261207",
+        43.5
       ]
     ],
     "221257": [
@@ -28352,7 +28292,7 @@ window.TENNIS_DATA = {
       ],
       [
         "20261207",
-        40.9
+        41.0
       ]
     ],
     "214593": [
@@ -28705,6 +28645,16 @@ window.TENNIS_DATA = {
         39.5
       ]
     ],
+    "221985": [
+      [
+        "20261130",
+        48.6
+      ],
+      [
+        "20261207",
+        38.6
+      ]
+    ],
     "220662": [
       [
         "20261123",
@@ -28943,76 +28893,6 @@ window.TENNIS_DATA = {
       [
         "20261207",
         36.7
-      ]
-    ],
-    "221243": [
-      [
-        "20261121",
-        36.5
-      ],
-      [
-        "20261122",
-        36.5
-      ],
-      [
-        "20261123",
-        36.5
-      ],
-      [
-        "20261124",
-        36.5
-      ],
-      [
-        "20261125",
-        36.5
-      ],
-      [
-        "20261126",
-        36.5
-      ],
-      [
-        "20261127",
-        36.5
-      ],
-      [
-        "20261128",
-        36.5
-      ],
-      [
-        "20261129",
-        36.5
-      ],
-      [
-        "20261130",
-        36.5
-      ],
-      [
-        "20261201",
-        36.5
-      ],
-      [
-        "20261202",
-        36.5
-      ],
-      [
-        "20261203",
-        36.5
-      ],
-      [
-        "20261204",
-        36.5
-      ],
-      [
-        "20261205",
-        36.5
-      ],
-      [
-        "20261206",
-        36.5
-      ],
-      [
-        "20261207",
-        36.5
       ]
     ],
     "220466": [
@@ -29497,7 +29377,7 @@ window.TENNIS_DATA = {
         35.0
       ]
     ],
-    "223333": [
+    "211814": [
       [
         "20261121",
         35.0
@@ -29567,7 +29447,7 @@ window.TENNIS_DATA = {
         35.0
       ]
     ],
-    "211814": [
+    "223333": [
       [
         "20261121",
         35.0

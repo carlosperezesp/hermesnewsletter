@@ -201,12 +201,35 @@ window.NFL_DATA = {
       "pf": 327,
       "pa": 251,
       "pd": 76,
-      "seed": 4,
+      "seed": 6,
       "score": 58,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
       "colors": {
         "primary": "#fb4f14",
         "secondary": "#000000"
+      }
+    },
+    {
+      "code": "PIT",
+      "city": "Pittsburgh Steelers",
+      "shortName": "Pittsburgh",
+      "commonName": "Steelers",
+      "conf": "AFC",
+      "div": "AFC North",
+      "gp": 12,
+      "w": 8,
+      "l": 4,
+      "t": 0,
+      "winPct": 0.667,
+      "pf": 254,
+      "pa": 216,
+      "pd": 38,
+      "seed": 4,
+      "score": 56,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "colors": {
+        "primary": "#101820",
+        "secondary": "#ffb612"
       }
     },
     {
@@ -230,29 +253,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#003594",
         "secondary": "#ffd100"
-      }
-    },
-    {
-      "code": "PIT",
-      "city": "Pittsburgh Steelers",
-      "shortName": "Pittsburgh",
-      "commonName": "Steelers",
-      "conf": "AFC",
-      "div": "AFC North",
-      "gp": 11,
-      "w": 7,
-      "l": 4,
-      "t": 0,
-      "winPct": 0.636,
-      "pf": 241,
-      "pa": 206,
-      "pd": 35,
-      "seed": 6,
-      "score": 53,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-      "colors": {
-        "primary": "#101820",
-        "secondary": "#ffb612"
       }
     },
     {
@@ -400,16 +400,16 @@ window.NFL_DATA = {
       "commonName": "Texans",
       "conf": "AFC",
       "div": "AFC South",
-      "gp": 11,
+      "gp": 12,
       "w": 5,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "winPct": 0.455,
-      "pf": 285,
-      "pa": 245,
-      "pd": 40,
+      "winPct": 0.417,
+      "pf": 295,
+      "pa": 258,
+      "pd": 37,
       "seed": 9,
-      "score": 39,
+      "score": 36,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
       "colors": {
         "primary": "#03202f",
@@ -754,13 +754,13 @@ window.NFL_DATA = {
       "score": 100,
       "stats": {
         "type": "passing",
-        "cmp": 293,
-        "att": 399,
-        "pct": 73.4,
-        "yds": 3236,
-        "ypa": 8.1,
+        "cmp": 317,
+        "att": 445,
+        "pct": 71.2,
+        "yds": 3542,
+        "ypa": 8.0,
         "td": 30,
-        "int": 6,
+        "int": 7,
         "rushYds": 119,
         "rushTd": 0
       },
@@ -777,7 +777,7 @@ window.NFL_DATA = {
         "primary": "#003594",
         "secondary": "#869397"
       },
-      "score": 96,
+      "score": 94,
       "stats": {
         "type": "passing",
         "cmp": 295,
@@ -793,6 +793,32 @@ window.NFL_DATA = {
       "prevRank": 2
     },
     {
+      "id": 4361741,
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "teamCode": "SF",
+      "age": 26,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+      "colors": {
+        "primary": "#aa0000",
+        "secondary": "#b3995d"
+      },
+      "score": 92,
+      "stats": {
+        "type": "passing",
+        "cmp": 231,
+        "att": 324,
+        "pct": 71.3,
+        "yds": 2932,
+        "ypa": 9.0,
+        "td": 27,
+        "int": 5,
+        "rushYds": 232,
+        "rushTd": 1
+      },
+      "prevRank": 6
+    },
+    {
       "id": 4432577,
       "name": "C.J. Stroud",
       "pos": "QB",
@@ -803,20 +829,72 @@ window.NFL_DATA = {
         "primary": "#03202f",
         "secondary": "#a71930"
       },
-      "score": 91,
+      "score": 92,
       "stats": {
         "type": "passing",
-        "cmp": 248,
-        "att": 389,
+        "cmp": 273,
+        "att": 428,
         "pct": 63.8,
-        "yds": 3002,
-        "ypa": 7.7,
-        "td": 24,
-        "int": 4,
-        "rushYds": 174,
+        "yds": 3240,
+        "ypa": 7.6,
+        "td": 25,
+        "int": 5,
+        "rushYds": 177,
         "rushTd": 1
       },
       "prevRank": 3
+    },
+    {
+      "id": 3046779,
+      "name": "Jared Goff",
+      "pos": "QB",
+      "teamCode": "DET",
+      "age": 32,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
+      "colors": {
+        "primary": "#0076b6",
+        "secondary": "#b0b7bc"
+      },
+      "score": 89,
+      "stats": {
+        "type": "passing",
+        "cmp": 269,
+        "att": 397,
+        "pct": 67.8,
+        "yds": 3287,
+        "ypa": 8.3,
+        "td": 22,
+        "int": 5,
+        "rushYds": 55,
+        "rushTd": 0
+      },
+      "prevRank": 5
+    },
+    {
+      "id": 4036378,
+      "name": "Jordan Love",
+      "pos": "QB",
+      "teamCode": "GB",
+      "age": 28,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
+      "colors": {
+        "primary": "#203731",
+        "secondary": "#ffb612"
+      },
+      "score": 87,
+      "stats": {
+        "type": "passing",
+        "cmp": 268,
+        "att": 428,
+        "pct": 62.6,
+        "yds": 3380,
+        "ypa": 7.9,
+        "td": 24,
+        "int": 10,
+        "rushYds": 30,
+        "rushTd": 0
+      },
+      "prevRank": 8
     },
     {
       "id": 3139477,
@@ -829,7 +907,7 @@ window.NFL_DATA = {
         "primary": "#e31837",
         "secondary": "#ffb612"
       },
-      "score": 89,
+      "score": 87,
       "stats": {
         "type": "passing",
         "cmp": 270,
@@ -845,110 +923,6 @@ window.NFL_DATA = {
       "prevRank": 4
     },
     {
-      "id": 3046779,
-      "name": "Jared Goff",
-      "pos": "QB",
-      "teamCode": "DET",
-      "age": 32,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
-      "colors": {
-        "primary": "#0076b6",
-        "secondary": "#b0b7bc"
-      },
-      "score": 87,
-      "stats": {
-        "type": "passing",
-        "cmp": 250,
-        "att": 368,
-        "pct": 67.9,
-        "yds": 3029,
-        "ypa": 8.2,
-        "td": 21,
-        "int": 5,
-        "rushYds": 45,
-        "rushTd": 0
-      },
-      "prevRank": 5
-    },
-    {
-      "id": 4361741,
-      "name": "Brock Purdy",
-      "pos": "QB",
-      "teamCode": "SF",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
-      "colors": {
-        "primary": "#aa0000",
-        "secondary": "#b3995d"
-      },
-      "score": 86,
-      "stats": {
-        "type": "passing",
-        "cmp": 206,
-        "att": 290,
-        "pct": 71.0,
-        "yds": 2624,
-        "ypa": 9.0,
-        "td": 23,
-        "int": 5,
-        "rushYds": 222,
-        "rushTd": 1
-      },
-      "prevRank": 6
-    },
-    {
-      "id": 4360310,
-      "name": "Trevor Lawrence",
-      "pos": "QB",
-      "teamCode": "JAX",
-      "age": 27,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
-      "colors": {
-        "primary": "#006778",
-        "secondary": "#9f792c"
-      },
-      "score": 84,
-      "stats": {
-        "type": "passing",
-        "cmp": 221,
-        "att": 337,
-        "pct": 65.6,
-        "yds": 2843,
-        "ypa": 8.4,
-        "td": 22,
-        "int": 7,
-        "rushYds": 114,
-        "rushTd": 0
-      },
-      "prevRank": 7
-    },
-    {
-      "id": 4036378,
-      "name": "Jordan Love",
-      "pos": "QB",
-      "teamCode": "GB",
-      "age": 28,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
-      "colors": {
-        "primary": "#203731",
-        "secondary": "#ffb612"
-      },
-      "score": 83,
-      "stats": {
-        "type": "passing",
-        "cmp": 249,
-        "att": 397,
-        "pct": 62.7,
-        "yds": 3036,
-        "ypa": 7.6,
-        "td": 21,
-        "int": 9,
-        "rushYds": 30,
-        "rushTd": 0
-      },
-      "prevRank": 8
-    },
-    {
       "id": 4685720,
       "name": "Bryce Young",
       "pos": "QB",
@@ -959,15 +933,15 @@ window.NFL_DATA = {
         "primary": "#0085ca",
         "secondary": "#101820"
       },
-      "score": 82,
+      "score": 86,
       "stats": {
         "type": "passing",
-        "cmp": 247,
-        "att": 397,
-        "pct": 62.2,
-        "yds": 2955,
+        "cmp": 270,
+        "att": 435,
+        "pct": 62.1,
+        "yds": 3210,
         "ypa": 7.4,
-        "td": 20,
+        "td": 22,
         "int": 7,
         "rushYds": 46,
         "rushTd": 0
@@ -985,20 +959,46 @@ window.NFL_DATA = {
         "primary": "#000000",
         "secondary": "#a5acaf"
       },
-      "score": 82,
+      "score": 86,
       "stats": {
         "type": "passing",
-        "cmp": 268,
-        "att": 413,
-        "pct": 64.9,
-        "yds": 2968,
-        "ypa": 7.2,
-        "td": 23,
-        "int": 11,
-        "rushYds": 16,
+        "cmp": 296,
+        "att": 455,
+        "pct": 65.1,
+        "yds": 3350,
+        "ypa": 7.4,
+        "td": 25,
+        "int": 12,
+        "rushYds": 20,
         "rushTd": 0
       },
       "prevRank": 10
+    },
+    {
+      "id": 4360310,
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "teamCode": "JAX",
+      "age": 27,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360310.png",
+      "colors": {
+        "primary": "#006778",
+        "secondary": "#9f792c"
+      },
+      "score": 81,
+      "stats": {
+        "type": "passing",
+        "cmp": 239,
+        "att": 375,
+        "pct": 63.7,
+        "yds": 2992,
+        "ypa": 8.0,
+        "td": 22,
+        "int": 10,
+        "rushYds": 160,
+        "rushTd": 1
+      },
+      "prevRank": 7
     },
     {
       "id": 15864,
@@ -1011,7 +1011,7 @@ window.NFL_DATA = {
         "primary": "#125740",
         "secondary": "#000000"
       },
-      "score": 79,
+      "score": 77,
       "stats": {
         "type": "passing",
         "cmp": 227,
@@ -1036,7 +1036,7 @@ window.NFL_DATA = {
         "primary": "#003594",
         "secondary": "#ffd100"
       },
-      "score": 78,
+      "score": 77,
       "stats": {
         "type": "passing",
         "cmp": 278,
@@ -1061,7 +1061,7 @@ window.NFL_DATA = {
         "primary": "#d3bc8d",
         "secondary": "#101820"
       },
-      "score": 73,
+      "score": 72,
       "stats": {
         "type": "passing",
         "cmp": 274,
@@ -1086,7 +1086,7 @@ window.NFL_DATA = {
         "primary": "#101820",
         "secondary": "#ffb612"
       },
-      "score": 71,
+      "score": 70,
       "stats": {
         "type": "passing",
         "cmp": 220,
@@ -1101,28 +1101,28 @@ window.NFL_DATA = {
       }
     },
     {
-      "id": 4431452,
-      "name": "Drake Maye",
+      "id": 4431611,
+      "name": "Caleb Williams",
       "pos": "QB",
-      "teamCode": "NE",
-      "age": 24,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431452.png",
+      "teamCode": "CHI",
+      "age": 25,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
       "colors": {
-        "primary": "#002244",
-        "secondary": "#c60c30"
+        "primary": "#0b162a",
+        "secondary": "#c83803"
       },
       "score": 70,
       "stats": {
         "type": "passing",
-        "cmp": 181,
-        "att": 276,
-        "pct": 65.6,
-        "yds": 2330,
-        "ypa": 8.4,
-        "td": 18,
-        "int": 11,
-        "rushYds": 230,
-        "rushTd": 2
+        "cmp": 196,
+        "att": 296,
+        "pct": 66.2,
+        "yds": 2306,
+        "ypa": 7.8,
+        "td": 15,
+        "int": 6,
+        "rushYds": 169,
+        "rushTd": 1
       }
     },
     {
@@ -1136,67 +1136,42 @@ window.NFL_DATA = {
         "primary": "#00338d",
         "secondary": "#c60c30"
       },
-      "score": 67,
+      "score": 70,
       "stats": {
         "type": "passing",
-        "cmp": 204,
-        "att": 323,
-        "pct": 63.2,
-        "yds": 2608,
-        "ypa": 8.1,
-        "td": 14,
-        "int": 11,
-        "rushYds": 333,
-        "rushTd": 3
+        "cmp": 222,
+        "att": 354,
+        "pct": 62.7,
+        "yds": 2825,
+        "ypa": 8.0,
+        "td": 16,
+        "int": 12,
+        "rushYds": 403,
+        "rushTd": 4
       }
     },
     {
-      "id": 2578570,
-      "name": "Jacoby Brissett",
+      "id": 4426338,
+      "name": "Bo Nix",
       "pos": "QB",
-      "teamCode": "ARI",
-      "age": 33,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
+      "teamCode": "DEN",
+      "age": 26,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426338.png",
       "colors": {
-        "primary": "#97233f",
-        "secondary": "#ffb612"
+        "primary": "#fb4f14",
+        "secondary": "#002244"
       },
-      "score": 66,
+      "score": 69,
       "stats": {
         "type": "passing",
-        "cmp": 263,
-        "att": 418,
-        "pct": 62.9,
-        "yds": 2586,
-        "ypa": 6.2,
-        "td": 12,
-        "int": 9,
-        "rushYds": 100,
-        "rushTd": 0
-      }
-    },
-    {
-      "id": 4431611,
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "teamCode": "CHI",
-      "age": 25,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-      "colors": {
-        "primary": "#0b162a",
-        "secondary": "#c83803"
-      },
-      "score": 65,
-      "stats": {
-        "type": "passing",
-        "cmp": 179,
-        "att": 262,
-        "pct": 68.3,
-        "yds": 2072,
-        "ypa": 7.9,
-        "td": 12,
-        "int": 6,
-        "rushYds": 171,
+        "cmp": 238,
+        "att": 389,
+        "pct": 61.2,
+        "yds": 2382,
+        "ypa": 6.1,
+        "td": 15,
+        "int": 7,
+        "rushYds": 129,
         "rushTd": 1
       }
     },
@@ -1211,18 +1186,68 @@ window.NFL_DATA = {
         "primary": "#0c2340",
         "secondary": "#4b92db"
       },
+      "score": 69,
+      "stats": {
+        "type": "passing",
+        "cmp": 250,
+        "att": 378,
+        "pct": 66.1,
+        "yds": 2500,
+        "ypa": 6.6,
+        "td": 13,
+        "int": 6,
+        "rushYds": 204,
+        "rushTd": 2
+      }
+    },
+    {
+      "id": 4431452,
+      "name": "Drake Maye",
+      "pos": "QB",
+      "teamCode": "NE",
+      "age": 24,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431452.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
+      },
+      "score": 69,
+      "stats": {
+        "type": "passing",
+        "cmp": 181,
+        "att": 276,
+        "pct": 65.6,
+        "yds": 2330,
+        "ypa": 8.4,
+        "td": 18,
+        "int": 11,
+        "rushYds": 230,
+        "rushTd": 2
+      }
+    },
+    {
+      "id": 2578570,
+      "name": "Jacoby Brissett",
+      "pos": "QB",
+      "teamCode": "ARI",
+      "age": 33,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
+      "colors": {
+        "primary": "#97233f",
+        "secondary": "#ffb612"
+      },
       "score": 65,
       "stats": {
         "type": "passing",
-        "cmp": 231,
-        "att": 353,
-        "pct": 65.4,
-        "yds": 2215,
-        "ypa": 6.3,
-        "td": 11,
-        "int": 6,
-        "rushYds": 197,
-        "rushTd": 2
+        "cmp": 263,
+        "att": 418,
+        "pct": 62.9,
+        "yds": 2586,
+        "ypa": 6.2,
+        "td": 12,
+        "int": 9,
+        "rushYds": 100,
+        "rushTd": 0
       }
     },
     {
@@ -1261,43 +1286,18 @@ window.NFL_DATA = {
         "primary": "#5a1414",
         "secondary": "#ffb612"
       },
-      "score": 64,
-      "stats": {
-        "type": "passing",
-        "cmp": 182,
-        "att": 278,
-        "pct": 65.5,
-        "yds": 1948,
-        "ypa": 7.0,
-        "td": 10,
-        "int": 3,
-        "rushYds": 362,
-        "rushTd": 4
-      }
-    },
-    {
-      "id": 4426338,
-      "name": "Bo Nix",
-      "pos": "QB",
-      "teamCode": "DEN",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426338.png",
-      "colors": {
-        "primary": "#fb4f14",
-        "secondary": "#002244"
-      },
       "score": 63,
       "stats": {
         "type": "passing",
-        "cmp": 215,
-        "att": 362,
-        "pct": 59.4,
-        "yds": 2124,
-        "ypa": 5.9,
-        "td": 12,
-        "int": 7,
-        "rushYds": 128,
-        "rushTd": 1
+        "cmp": 182,
+        "att": 282,
+        "pct": 64.5,
+        "yds": 1948,
+        "ypa": 6.9,
+        "td": 10,
+        "int": 3,
+        "rushYds": 366,
+        "rushTd": 4
       }
     },
     {
@@ -1311,12 +1311,12 @@ window.NFL_DATA = {
         "primary": "#a71930",
         "secondary": "#000000"
       },
-      "score": 56,
+      "score": 55,
       "stats": {
         "type": "passing",
         "cmp": 161,
-        "att": 263,
-        "pct": 61.2,
+        "att": 264,
+        "pct": 61.0,
         "yds": 1905,
         "ypa": 7.2,
         "td": 10,
@@ -1336,7 +1336,7 @@ window.NFL_DATA = {
         "primary": "#002244",
         "secondary": "#69be28"
       },
-      "score": 55,
+      "score": 54,
       "stats": {
         "type": "passing",
         "cmp": 146,
@@ -1348,6 +1348,31 @@ window.NFL_DATA = {
         "int": 11,
         "rushYds": 98,
         "rushTd": 1
+      }
+    },
+    {
+      "id": 3052587,
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "teamCode": "TB",
+      "age": 31,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
+      "colors": {
+        "primary": "#d50a0a",
+        "secondary": "#ff7900"
+      },
+      "score": 52,
+      "stats": {
+        "type": "passing",
+        "cmp": 156,
+        "att": 248,
+        "pct": 62.9,
+        "yds": 1666,
+        "ypa": 6.7,
+        "td": 7,
+        "int": 7,
+        "rushYds": 156,
+        "rushTd": 0
       }
     },
     {
@@ -1376,6 +1401,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 4433970,
+      "name": "J.J. McCarthy",
+      "pos": "QB",
+      "teamCode": "NYG",
+      "age": 23,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
+      "colors": {
+        "primary": "#0b2265",
+        "secondary": "#a71930"
+      },
+      "score": 52,
+      "stats": {
+        "type": "passing",
+        "cmp": 116,
+        "att": 198,
+        "pct": 58.6,
+        "yds": 1594,
+        "ypa": 8.1,
+        "td": 6,
+        "int": 5,
+        "rushYds": 122,
+        "rushTd": 2
+      }
+    },
+    {
       "id": 4038941,
       "name": "Justin Herbert",
       "pos": "QB",
@@ -1386,68 +1436,18 @@ window.NFL_DATA = {
         "primary": "#0080c6",
         "secondary": "#ffb612"
       },
-      "score": 52,
-      "stats": {
-        "type": "passing",
-        "cmp": 171,
-        "att": 274,
-        "pct": 62.4,
-        "yds": 1851,
-        "ypa": 6.8,
-        "td": 8,
-        "int": 11,
-        "rushYds": 273,
-        "rushTd": 3
-      }
-    },
-    {
-      "id": 3916387,
-      "name": "Lamar Jackson",
-      "pos": "QB",
-      "teamCode": "BAL",
-      "age": 29,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916387.png",
-      "colors": {
-        "primary": "#241773",
-        "secondary": "#9e7c0c"
-      },
       "score": 51,
       "stats": {
         "type": "passing",
-        "cmp": 68,
-        "att": 97,
-        "pct": 70.1,
-        "yds": 967,
-        "ypa": 10.0,
-        "td": 6,
-        "int": 1,
-        "rushYds": 144,
-        "rushTd": 1
-      }
-    },
-    {
-      "id": 3052587,
-      "name": "Baker Mayfield",
-      "pos": "QB",
-      "teamCode": "TB",
-      "age": 31,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
-      "colors": {
-        "primary": "#d50a0a",
-        "secondary": "#ff7900"
-      },
-      "score": 50,
-      "stats": {
-        "type": "passing",
-        "cmp": 137,
-        "att": 221,
-        "pct": 62.0,
-        "yds": 1432,
-        "ypa": 6.5,
-        "td": 6,
-        "int": 6,
-        "rushYds": 136,
-        "rushTd": 0
+        "cmp": 188,
+        "att": 302,
+        "pct": 62.3,
+        "yds": 2040,
+        "ypa": 6.8,
+        "td": 8,
+        "int": 13,
+        "rushYds": 287,
+        "rushTd": 3
       }
     },
     {
@@ -1476,6 +1476,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 3916387,
+      "name": "Lamar Jackson",
+      "pos": "QB",
+      "teamCode": "BAL",
+      "age": 29,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3916387.png",
+      "colors": {
+        "primary": "#241773",
+        "secondary": "#9e7c0c"
+      },
+      "score": 50,
+      "stats": {
+        "type": "passing",
+        "cmp": 68,
+        "att": 97,
+        "pct": 70.1,
+        "yds": 967,
+        "ypa": 10.0,
+        "td": 6,
+        "int": 1,
+        "rushYds": 144,
+        "rushTd": 1
+      }
+    },
+    {
       "id": 3917792,
       "name": "Daniel Jones",
       "pos": "QB",
@@ -1501,31 +1526,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "id": 4433970,
-      "name": "J.J. McCarthy",
-      "pos": "QB",
-      "teamCode": "NYG",
-      "age": 23,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
-      "colors": {
-        "primary": "#0b2265",
-        "secondary": "#a71930"
-      },
-      "score": 49,
-      "stats": {
-        "type": "passing",
-        "cmp": 97,
-        "att": 164,
-        "pct": 59.1,
-        "yds": 1356,
-        "ypa": 8.3,
-        "td": 4,
-        "int": 3,
-        "rushYds": 117,
-        "rushTd": 2
-      }
-    },
-    {
       "id": 2969939,
       "name": "Jameis Winston",
       "pos": "QB",
@@ -1546,7 +1546,7 @@ window.NFL_DATA = {
         "ypa": 6.2,
         "td": 8,
         "int": 5,
-        "rushYds": 69,
+        "rushYds": 72,
         "rushTd": 0
       }
     },
@@ -1586,7 +1586,7 @@ window.NFL_DATA = {
         "primary": "#4f2683",
         "secondary": "#ffc62f"
       },
-      "score": 48,
+      "score": 47,
       "stats": {
         "type": "passing",
         "cmp": 100,
@@ -1611,7 +1611,7 @@ window.NFL_DATA = {
         "primary": "#241773",
         "secondary": "#9e7c0c"
       },
-      "score": 46,
+      "score": 45,
       "stats": {
         "type": "passing",
         "cmp": 76,
@@ -1661,18 +1661,68 @@ window.NFL_DATA = {
         "primary": "#004c54",
         "secondary": "#a5acaf"
       },
-      "score": 43,
+      "score": 44,
       "stats": {
         "type": "passing",
-        "cmp": 50,
-        "att": 86,
-        "pct": 58.1,
-        "yds": 641,
-        "ypa": 7.5,
-        "td": 3,
-        "int": 1,
-        "rushYds": 86,
+        "cmp": 65,
+        "att": 114,
+        "pct": 57.0,
+        "yds": 796,
+        "ypa": 7.0,
+        "td": 5,
+        "int": 3,
+        "rushYds": 82,
         "rushTd": 1
+      }
+    },
+    {
+      "id": 2576980,
+      "name": "Marcus Mariota",
+      "pos": "QB",
+      "teamCode": "WSH",
+      "age": 33,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2576980.png",
+      "colors": {
+        "primary": "#5a1414",
+        "secondary": "#ffb612"
+      },
+      "score": 44,
+      "stats": {
+        "type": "passing",
+        "cmp": 47,
+        "att": 75,
+        "pct": 62.7,
+        "yds": 580,
+        "ypa": 7.7,
+        "td": 4,
+        "int": 0,
+        "rushYds": 105,
+        "rushTd": 2
+      }
+    },
+    {
+      "id": 4240391,
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamCode": "NE",
+      "age": 28,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
+      },
+      "score": 44,
+      "stats": {
+        "type": "passing",
+        "cmp": 52,
+        "att": 79,
+        "pct": 65.8,
+        "yds": 585,
+        "ypa": 7.4,
+        "td": 5,
+        "int": 2,
+        "rushYds": 64,
+        "rushTd": 0
       }
     },
     {
@@ -1751,6 +1801,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 4433971,
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "teamCode": "MIA",
+      "age": 24,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433971.png",
+      "colors": {
+        "primary": "#008e97",
+        "secondary": "#fc4c02"
+      },
+      "score": 39,
+      "stats": {
+        "type": "passing",
+        "cmp": 71,
+        "att": 130,
+        "pct": 54.6,
+        "yds": 691,
+        "ypa": 5.3,
+        "td": 2,
+        "int": 3,
+        "rushYds": 27,
+        "rushTd": 0
+      }
+    },
+    {
       "id": 2573079,
       "name": "Carson Wentz",
       "pos": "QB",
@@ -1798,31 +1873,6 @@ window.NFL_DATA = {
         "int": 5,
         "rushYds": 123,
         "rushTd": 1
-      }
-    },
-    {
-      "id": 4433971,
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "teamCode": "MIA",
-      "age": 24,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433971.png",
-      "colors": {
-        "primary": "#008e97",
-        "secondary": "#fc4c02"
-      },
-      "score": 37,
-      "stats": {
-        "type": "passing",
-        "cmp": 56,
-        "att": 105,
-        "pct": 53.3,
-        "yds": 529,
-        "ypa": 5.0,
-        "td": 1,
-        "int": 3,
-        "rushYds": 24,
-        "rushTd": 0
       }
     },
     {
@@ -1976,9 +2026,9 @@ window.NFL_DATA = {
           "secondary": "#869397"
         },
         "age": 33,
-        "careerScore": 79.4,
+        "careerScore": 78.1,
         "threshold": 90.0,
-        "gap": 10.6,
+        "gap": 11.9,
         "rings": 0,
         "note": "1–2 temporadas elite + un Super Bowl",
         "prevRank": 1
@@ -2001,21 +2051,21 @@ window.NFL_DATA = {
         "prevRank": 2
       },
       {
-        "id": 12483,
-        "name": "Matthew Stafford",
+        "id": 14880,
+        "name": "Kirk Cousins",
         "pos": "QB",
-        "teamCode": "LAR",
+        "teamCode": "LV",
         "colors": {
-          "primary": "#003594",
-          "secondary": "#ffd100"
+          "primary": "#000000",
+          "secondary": "#a5acaf"
         },
         "age": 38,
-        "careerScore": 73.0,
+        "careerScore": 73.9,
         "threshold": 90.0,
-        "gap": 17.0,
-        "rings": 1,
+        "gap": 16.1,
+        "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 3
+        "prevRank": 5
       },
       {
         "id": 3046779,
@@ -2027,80 +2077,29 @@ window.NFL_DATA = {
           "secondary": "#b0b7bc"
         },
         "age": 32,
-        "careerScore": 72.1,
+        "careerScore": 73.5,
         "threshold": 90.0,
-        "gap": 17.9,
+        "gap": 16.5,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
         "prevRank": 4
       },
       {
-        "id": 14880,
-        "name": "Kirk Cousins",
+        "id": 12483,
+        "name": "Matthew Stafford",
         "pos": "QB",
-        "teamCode": "LV",
+        "teamCode": "LAR",
         "colors": {
-          "primary": "#000000",
-          "secondary": "#a5acaf"
+          "primary": "#003594",
+          "secondary": "#ffd100"
         },
         "age": 38,
-        "careerScore": 71.2,
+        "careerScore": 72.4,
         "threshold": 90.0,
-        "gap": 18.8,
-        "rings": 0,
+        "gap": 17.6,
+        "rings": 1,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 5
-      },
-      {
-        "id": 15864,
-        "name": "Geno Smith",
-        "pos": "QB",
-        "teamCode": "NYJ",
-        "colors": {
-          "primary": "#125740",
-          "secondary": "#000000"
-        },
-        "age": 36,
-        "careerScore": 69.2,
-        "threshold": 90.0,
-        "gap": 20.8,
-        "rings": 0,
-        "note": "2–3 años de pico + varios anillos",
-        "prevRank": 6
-      },
-      {
-        "id": 4432577,
-        "name": "C.J. Stroud",
-        "pos": "QB",
-        "teamCode": "HOU",
-        "colors": {
-          "primary": "#03202f",
-          "secondary": "#a71930"
-        },
-        "age": 25,
-        "careerScore": 66.2,
-        "threshold": 90.0,
-        "gap": 23.8,
-        "rings": 0,
-        "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 7
-      },
-      {
-        "id": 4036378,
-        "name": "Jordan Love",
-        "pos": "QB",
-        "teamCode": "GB",
-        "colors": {
-          "primary": "#203731",
-          "secondary": "#ffb612"
-        },
-        "age": 28,
-        "careerScore": 64.5,
-        "threshold": 90.0,
-        "gap": 25.5,
-        "rings": 0,
-        "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 8
+        "prevRank": 3
       },
       {
         "id": 4361741,
@@ -2112,29 +2111,80 @@ window.NFL_DATA = {
           "secondary": "#b3995d"
         },
         "age": 26,
-        "careerScore": 64.1,
+        "careerScore": 68.1,
         "threshold": 90.0,
-        "gap": 25.9,
+        "gap": 21.9,
         "rings": 0,
-        "note": "Largo camino: años elite y títulos por delante",
+        "note": "2–3 años de pico + varios anillos",
         "prevRank": 9
       },
       {
-        "id": 4360310,
-        "name": "Trevor Lawrence",
+        "id": 15864,
+        "name": "Geno Smith",
         "pos": "QB",
-        "teamCode": "JAX",
+        "teamCode": "NYJ",
         "colors": {
-          "primary": "#006778",
-          "secondary": "#9f792c"
+          "primary": "#125740",
+          "secondary": "#000000"
         },
-        "age": 27,
-        "careerScore": 63.9,
+        "age": 36,
+        "careerScore": 67.9,
         "threshold": 90.0,
-        "gap": 26.1,
+        "gap": 22.1,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 10
+        "prevRank": 6
+      },
+      {
+        "id": 4036378,
+        "name": "Jordan Love",
+        "pos": "QB",
+        "teamCode": "GB",
+        "colors": {
+          "primary": "#203731",
+          "secondary": "#ffb612"
+        },
+        "age": 28,
+        "careerScore": 67.2,
+        "threshold": 90.0,
+        "gap": 22.8,
+        "rings": 0,
+        "note": "Largo camino: años elite y títulos por delante",
+        "prevRank": 8
+      },
+      {
+        "id": 4432577,
+        "name": "C.J. Stroud",
+        "pos": "QB",
+        "teamCode": "HOU",
+        "colors": {
+          "primary": "#03202f",
+          "secondary": "#a71930"
+        },
+        "age": 25,
+        "careerScore": 66.9,
+        "threshold": 90.0,
+        "gap": 23.1,
+        "rings": 0,
+        "note": "Largo camino: años elite y títulos por delante",
+        "prevRank": 7
+      },
+      {
+        "id": 4685720,
+        "name": "Bryce Young",
+        "pos": "QB",
+        "teamCode": "CAR",
+        "colors": {
+          "primary": "#0085ca",
+          "secondary": "#101820"
+        },
+        "age": 25,
+        "careerScore": 62.8,
+        "threshold": 90.0,
+        "gap": 27.2,
+        "rings": 0,
+        "note": "Largo camino: años elite y títulos por delante",
+        "prevRank": null
       }
     ],
     "youngProspects": [
@@ -2148,10 +2198,10 @@ window.NFL_DATA = {
           "secondary": "#a71930"
         },
         "age": 25,
-        "currentScore": 91,
-        "projectedScore": 80.4,
+        "currentScore": 92,
+        "projectedScore": 81.1,
         "threshold": 90.0,
-        "gap": 9.6,
+        "gap": 8.9,
         "note": "De los mejores de su generación",
         "prevRank": 1
       },
@@ -2165,29 +2215,12 @@ window.NFL_DATA = {
           "secondary": "#101820"
         },
         "age": 25,
-        "currentScore": 82,
-        "projectedScore": 74.4,
+        "currentScore": 86,
+        "projectedScore": 77.1,
         "threshold": 90.0,
-        "gap": 15.6,
+        "gap": 12.9,
         "note": "De los mejores de su generación",
         "prevRank": 2
-      },
-      {
-        "id": 4431452,
-        "name": "Drake Maye",
-        "pos": "QB",
-        "teamCode": "NE",
-        "colors": {
-          "primary": "#002244",
-          "secondary": "#c60c30"
-        },
-        "age": 24,
-        "currentScore": 70,
-        "projectedScore": 69.5,
-        "threshold": 90.0,
-        "gap": 20.5,
-        "note": "Joven con pedigrí — salto a elite pendiente",
-        "prevRank": 3
       },
       {
         "id": 4688380,
@@ -2199,12 +2232,29 @@ window.NFL_DATA = {
           "secondary": "#4b92db"
         },
         "age": 24,
-        "currentScore": 65,
-        "projectedScore": 66.2,
+        "currentScore": 69,
+        "projectedScore": 68.8,
         "threshold": 90.0,
-        "gap": 23.8,
+        "gap": 21.2,
         "note": "Joven con pedigrí — salto a elite pendiente",
         "prevRank": 4
+      },
+      {
+        "id": 4431452,
+        "name": "Drake Maye",
+        "pos": "QB",
+        "teamCode": "NE",
+        "colors": {
+          "primary": "#002244",
+          "secondary": "#c60c30"
+        },
+        "age": 24,
+        "currentScore": 69,
+        "projectedScore": 68.8,
+        "threshold": 90.0,
+        "gap": 21.2,
+        "note": "Joven con pedigrí — salto a elite pendiente",
+        "prevRank": 3
       },
       {
         "id": 4431611,
@@ -2216,10 +2266,10 @@ window.NFL_DATA = {
           "secondary": "#c83803"
         },
         "age": 25,
-        "currentScore": 65,
-        "projectedScore": 63.2,
+        "currentScore": 70,
+        "projectedScore": 66.5,
         "threshold": 90.0,
-        "gap": 26.8,
+        "gap": 23.5,
         "note": "Joven con pedigrí — salto a elite pendiente",
         "prevRank": 5
       },
@@ -2233,12 +2283,29 @@ window.NFL_DATA = {
           "secondary": "#ffb612"
         },
         "age": 25,
-        "currentScore": 64,
-        "projectedScore": 62.5,
+        "currentScore": 63,
+        "projectedScore": 61.8,
         "threshold": 90.0,
-        "gap": 27.5,
+        "gap": 28.2,
         "note": "Joven con pedigrí — salto a elite pendiente",
         "prevRank": 6
+      },
+      {
+        "id": 4433970,
+        "name": "J.J. McCarthy",
+        "pos": "QB",
+        "teamCode": "NYG",
+        "colors": {
+          "primary": "#0b2265",
+          "secondary": "#a71930"
+        },
+        "age": 23,
+        "currentScore": 52,
+        "projectedScore": 58.5,
+        "threshold": 90.0,
+        "gap": 31.5,
+        "note": "Joven con pedigrí — salto a elite pendiente",
+        "prevRank": null
       }
     ]
   },
@@ -2255,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-07 02:41 UTC",
+  "LAST_UPDATE": "2026-12-07 17:00 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
