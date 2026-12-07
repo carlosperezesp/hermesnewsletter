@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 59.1,
-      "prevRank": 17
+      "prevRank": 10
     },
     {
       "id": 8484859,
@@ -40413,10 +40413,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-07 01:52 UTC",
+  "LAST_UPDATE": "2026-12-07 02:40 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-07T01:52:00Z"
+    "standingsDateTimeUtc": "2026-12-07T02:40:30Z"
   }
 };

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-07 01:54 UTC",
+  "UPDATED": "2026-12-07 02:43 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -291,8 +291,8 @@ window.GLORY_DATA = {
       "Boston Celtics",
       "San Antonio Spurs",
       "Minnesota Timberwolves",
-      "Oklahoma City Thunder",
       "Denver Nuggets",
+      "Oklahoma City Thunder",
       "Golden State Warriors",
       "New York Knicks",
       "Indiana Pacers",
