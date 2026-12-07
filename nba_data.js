@@ -23,6 +23,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "HOU",
+      "city": "Houston Rockets",
+      "shortName": "Houston",
+      "commonName": "Rockets",
+      "conf": "W",
+      "gp": 23,
+      "w": 18,
+      "l": 5,
+      "winPct": 0.783,
+      "gf": 2723,
+      "ga": 2510,
+      "gd": 213,
+      "score": 81,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "colors": {
+        "primary": "#ce1141",
+        "secondary": "#c4cdd2"
+      }
+    },
+    {
       "code": "PHI",
       "city": "Philadelphia 76ers",
       "shortName": "Philadelphia",
@@ -60,26 +80,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0c2340",
         "secondary": "#236192"
-      }
-    },
-    {
-      "code": "HOU",
-      "city": "Houston Rockets",
-      "shortName": "Houston",
-      "commonName": "Rockets",
-      "conf": "W",
-      "gp": 22,
-      "w": 17,
-      "l": 5,
-      "winPct": 0.773,
-      "gf": 2602,
-      "ga": 2400,
-      "gd": 202,
-      "score": 80,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#c4cdd2"
       }
     },
     {
@@ -228,14 +228,14 @@ window.NBA_DATA = {
       "shortName": "New York",
       "commonName": "Knicks",
       "conf": "E",
-      "gp": 22,
+      "gp": 23,
       "w": 12,
-      "l": 10,
-      "winPct": 0.545,
-      "gf": 2406,
-      "ga": 2334,
-      "gd": 72,
-      "score": 51,
+      "l": 11,
+      "winPct": 0.522,
+      "gf": 2518,
+      "ga": 2449,
+      "gd": 69,
+      "score": 48,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "colors": {
         "primary": "#006bb6",
@@ -323,19 +323,39 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "ORL",
+      "city": "Orlando Magic",
+      "shortName": "Orlando",
+      "commonName": "Magic",
+      "conf": "E",
+      "gp": 21,
+      "w": 11,
+      "l": 10,
+      "winPct": 0.524,
+      "gf": 2272,
+      "ga": 2303,
+      "gd": -31,
+      "score": 40,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "colors": {
+        "primary": "#0077c0",
+        "secondary": "#c4ced4"
+      }
+    },
+    {
       "code": "CLE",
       "city": "Cleveland Cavaliers",
       "shortName": "Cleveland",
       "commonName": "Cavaliers",
       "conf": "E",
-      "gp": 22,
+      "gp": 23,
       "w": 10,
-      "l": 12,
-      "winPct": 0.455,
-      "gf": 2572,
-      "ga": 2575,
-      "gd": -3,
-      "score": 37,
+      "l": 13,
+      "winPct": 0.435,
+      "gf": 2677,
+      "ga": 2693,
+      "gd": -16,
+      "score": 34,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "colors": {
         "primary": "#860038",
@@ -348,38 +368,18 @@ window.NBA_DATA = {
       "shortName": "Phoenix",
       "commonName": "Suns",
       "conf": "W",
-      "gp": 21,
+      "gp": 22,
       "w": 10,
-      "l": 11,
-      "winPct": 0.476,
-      "gf": 2359,
-      "ga": 2386,
-      "gd": -27,
-      "score": 37,
+      "l": 12,
+      "winPct": 0.455,
+      "gf": 2469,
+      "ga": 2507,
+      "gd": -38,
+      "score": 34,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "colors": {
         "primary": "#1d1160",
         "secondary": "#e56020"
-      }
-    },
-    {
-      "code": "ORL",
-      "city": "Orlando Magic",
-      "shortName": "Orlando",
-      "commonName": "Magic",
-      "conf": "E",
-      "gp": 20,
-      "w": 10,
-      "l": 10,
-      "winPct": 0.5,
-      "gf": 2154,
-      "ga": 2198,
-      "gd": -44,
-      "score": 37,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-      "colors": {
-        "primary": "#0077c0",
-        "secondary": "#c4ced4"
       }
     },
     {
@@ -448,14 +448,14 @@ window.NBA_DATA = {
       "shortName": "Washington",
       "commonName": "Wizards",
       "conf": "E",
-      "gp": 22,
-      "w": 7,
+      "gp": 23,
+      "w": 8,
       "l": 15,
-      "winPct": 0.318,
-      "gf": 2417,
-      "ga": 2564,
-      "gd": -147,
-      "score": 14,
+      "winPct": 0.348,
+      "gf": 2532,
+      "ga": 2676,
+      "gd": -144,
+      "score": 17,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "colors": {
         "primary": "#002b5e",
@@ -480,6 +480,26 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0c2340",
         "secondary": "#85714d"
+      }
+    },
+    {
+      "code": "UTAH",
+      "city": "Utah Jazz",
+      "shortName": "Utah",
+      "commonName": "Jazz",
+      "conf": "W",
+      "gp": 24,
+      "w": 6,
+      "l": 18,
+      "winPct": 0.25,
+      "gf": 2627,
+      "ga": 2754,
+      "gd": -127,
+      "score": 11,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "colors": {
+        "primary": "#002b5e",
+        "secondary": "#00471b"
       }
     },
     {
@@ -523,26 +543,6 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "UTAH",
-      "city": "Utah Jazz",
-      "shortName": "Utah",
-      "commonName": "Jazz",
-      "conf": "W",
-      "gp": 23,
-      "w": 5,
-      "l": 18,
-      "winPct": 0.217,
-      "gf": 2491,
-      "ga": 2645,
-      "gd": -154,
-      "score": 6,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-      "colors": {
-        "primary": "#002b5e",
-        "secondary": "#00471b"
-      }
-    },
-    {
       "code": "CHA",
       "city": "Charlotte Hornets",
       "shortName": "Charlotte",
@@ -568,14 +568,14 @@ window.NBA_DATA = {
       "shortName": "Milwaukee",
       "commonName": "Bucks",
       "conf": "E",
-      "gp": 23,
+      "gp": 24,
       "w": 5,
-      "l": 18,
-      "winPct": 0.217,
-      "gf": 2535,
-      "ga": 2736,
-      "gd": -201,
-      "score": 2,
+      "l": 19,
+      "winPct": 0.208,
+      "gf": 2644,
+      "ga": 2872,
+      "gd": -228,
+      "score": 0,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "colors": {
         "primary": "#00471b",
@@ -9143,9 +9143,9 @@ window.NBA_DATA = {
         "city": "New York Knicks",
         "era": "2022–present",
         "rings": 0,
-        "dynastyScore": 38.0,
+        "dynastyScore": 36.4,
         "threshold": 89.4,
-        "gap": 51.4,
+        "gap": 53.0,
         "note": "2025 NBA Finals · resurgent era",
         "needs": "Needs at least one title + sustained dominance",
         "colors": {
@@ -9175,9 +9175,9 @@ window.NBA_DATA = {
         "city": "Milwaukee Bucks",
         "era": "2019–present",
         "rings": 1,
-        "dynastyScore": 23.1,
+        "dynastyScore": 22.0,
         "threshold": 89.4,
-        "gap": 66.3,
+        "gap": 67.4,
         "note": "2021 Champions · Giannis 2× MVP era",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9401,7 +9401,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-06 21:28 UTC",
+  "LAST_UPDATE": "2026-12-07 01:52 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

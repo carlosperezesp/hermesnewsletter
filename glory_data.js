@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-06 21:30 UTC",
+  "UPDATED": "2026-12-07 01:54 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -43,14 +43,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "motogp:win:Portuguese motorcycle Grand Prix:Marco Bezzecchi",
-      "sport": "motogp",
-      "detail": "MotoGP",
-      "text": "Marco Bezzecchi ganó el Portuguese motorcycle Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-11-22"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Stian Solberg",
       "sport": "nhl",
       "detail": "NHL",
@@ -76,15 +68,6 @@ window.GLORY_DATA = {
       "text": "Dak Prescott es nuevo nº1 · Road to Glory",
       "weight": 92,
       "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.teams:new1:Los Angeles Lakers",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-dinastias",
-      "text": "Los Angeles Lakers es nuevo nº1 · dinastías",
-      "weight": 92,
-      "firstSeen": "2026-11-22"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mikko Rantanen",

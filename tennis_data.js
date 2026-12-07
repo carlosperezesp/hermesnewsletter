@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-06 21:30 UTC
+// Auto-generated 2026-12-07 01:54 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-06 21:30 UTC",
+  "UPDATED": "2026-12-07 01:54 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -786,7 +786,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 28,
-      "prevActiveScore": 66.6
+      "prevActiveScore": 66.7
     },
     {
       "id": "126610",
@@ -814,7 +814,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 29,
-      "prevActiveScore": 65.4
+      "prevActiveScore": 65.5
     },
     {
       "id": "128034",
@@ -926,7 +926,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 33,
-      "prevActiveScore": 64.4
+      "prevActiveScore": 64.6
     },
     {
       "id": "202058",
@@ -1010,7 +1010,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 36,
-      "prevActiveScore": 64.1
+      "prevActiveScore": 64.3
     },
     {
       "id": "144684",
@@ -1348,7 +1348,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 48,
-      "prevActiveScore": 60.1
+      "prevActiveScore": 60.2
     },
     {
       "id": "209098",
@@ -1488,7 +1488,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 53,
-      "prevActiveScore": 58.4
+      "prevActiveScore": 58.6
     },
     {
       "id": "200267",
@@ -1628,7 +1628,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 58,
-      "prevActiveScore": 57.1
+      "prevActiveScore": 57.2
     },
     {
       "id": "111460",
@@ -1712,7 +1712,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 61,
-      "prevActiveScore": 56.7
+      "prevActiveScore": 56.8
     },
     {
       "id": "133430",
@@ -2048,7 +2048,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 73,
-      "prevActiveScore": 53.3
+      "prevActiveScore": 53.5
     },
     {
       "id": "202385",
@@ -2104,7 +2104,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 75,
-      "prevActiveScore": 53.2
+      "prevActiveScore": 53.3
     },
     {
       "id": "105227",
@@ -2300,7 +2300,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 82,
-      "prevActiveScore": 52.3
+      "prevActiveScore": 52.4
     },
     {
       "id": "208010",
@@ -2664,7 +2664,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 95,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 50.2
     },
     {
       "id": "207494",
@@ -2720,7 +2720,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 97,
-      "prevActiveScore": 50.1
+      "prevActiveScore": 49.8
     },
     {
       "id": "132283",
@@ -2776,7 +2776,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 99,
-      "prevActiveScore": 49.4
+      "prevActiveScore": 49.7
     },
     {
       "id": "206499",
@@ -2804,7 +2804,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 100,
-      "prevActiveScore": 49.5
+      "prevActiveScore": 49.6
     },
     {
       "id": "105777",
@@ -2890,7 +2890,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 103,
-      "prevActiveScore": 49.7
+      "prevActiveScore": 49.0
     },
     {
       "id": "105477",
@@ -3032,7 +3032,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 108,
-      "prevActiveScore": 47.4
+      "prevActiveScore": 47.5
     },
     {
       "id": "210460",
@@ -3176,7 +3176,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 113,
-      "prevActiveScore": 46.5
+      "prevActiveScore": 46.3
     },
     {
       "id": "208021",
@@ -3204,7 +3204,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 114,
-      "prevActiveScore": 46.1
+      "prevActiveScore": 46.3
     },
     {
       "id": "207985",
@@ -3288,7 +3288,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 117,
-      "prevActiveScore": 46.5
+      "prevActiveScore": 45.6
     },
     {
       "id": "208659",
@@ -3776,7 +3776,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
-      "prevActiveScore": 36.6
+      "prevActiveScore": 36.8
     },
     {
       "id": "207352",
@@ -4256,7 +4256,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 150,
-      "prevActiveScore": 48.4
+      "prevActiveScore": 35.0
     }
   ],
   "WTA": [
@@ -4286,12 +4286,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 22.2,
       "prevListRank": 1,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 100.0
     },
     {
@@ -4320,12 +4314,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 2,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 93.4
     },
     {
@@ -4354,12 +4342,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 3,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 92.4
     },
     {
@@ -4388,12 +4370,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 4,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 91.3
     },
     {
@@ -4422,12 +4398,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 5,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 90.6
     },
     {
@@ -4456,12 +4426,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 6,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 90.6
     },
     {
@@ -4490,12 +4454,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 30.5,
       "prevListRank": 7,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 90.5
     },
     {
@@ -4524,12 +4482,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 8,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 90.0
     },
     {
@@ -4558,12 +4510,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 9,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 85.8
     },
     {
@@ -4592,12 +4538,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 10,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 85.8
     },
     {
@@ -4626,12 +4566,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 11,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 84.1
     },
     {
@@ -4660,12 +4594,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 12,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 83.4
     },
     {
@@ -4694,12 +4622,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 13,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 83.4
     },
     {
@@ -4728,12 +4650,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 14,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 81.7
     },
     {
@@ -4762,12 +4678,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 15,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 81.1
     },
     {
@@ -4796,12 +4706,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 16,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 79.6
     },
     {
@@ -4830,12 +4734,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 14.8,
       "prevListRank": 17,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 79.4
     },
     {
@@ -4864,12 +4762,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 18,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 78.7
     },
     {
@@ -4898,12 +4790,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 19,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 77.5
     },
     {
@@ -4932,12 +4818,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 20,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 76.6
     },
     {
@@ -4966,12 +4846,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 21,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 76.3
     },
     {
@@ -5000,12 +4874,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 22,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 76.3
     },
     {
@@ -5034,12 +4902,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 23,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 75.6
     },
     {
@@ -5068,12 +4930,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 24,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 75.6
     },
     {
@@ -5102,12 +4958,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 25,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 72.1
     },
     {
@@ -5136,12 +4986,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 26,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 71.9
     },
     {
@@ -5170,12 +5014,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 27,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 71.2
     },
     {
@@ -5204,12 +5042,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 28,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 71.1
     },
     {
@@ -5238,12 +5070,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 29,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 69.6
     },
     {
@@ -5272,12 +5098,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 30,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 69.5
     },
     {
@@ -5306,12 +5126,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 31,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 69.3
     },
     {
@@ -5340,12 +5154,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 32,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 69.2
     },
     {
@@ -5374,12 +5182,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 33,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 68.2
     },
     {
@@ -5408,12 +5210,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 34,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 67.2
     },
     {
@@ -5442,12 +5238,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 35,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 67.1
     },
     {
@@ -5476,12 +5266,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 36,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 66.7
     },
     {
@@ -5510,12 +5294,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 37,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 65.9
     },
     {
@@ -5544,12 +5322,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 38,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 65.9
     },
     {
@@ -5578,12 +5350,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 39,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 65.6
     },
     {
@@ -5612,12 +5378,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 40,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 65.0
     },
     {
@@ -5646,13 +5406,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 41,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 64.4
+      "prevActiveScore": 64.5
     },
     {
       "id": "239383",
@@ -5680,12 +5434,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 42,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 64.1
     },
     {
@@ -5714,12 +5462,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 43,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 63.8
     },
     {
@@ -5750,12 +5492,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 44,
-      "tournamentStatus": {
-        "tournament": "Quito Open",
-        "state": "out",
-        "round": "R128",
-        "reason": "Eliminado en R128"
-      },
       "prevActiveScore": 63.8
     },
     {
@@ -5784,12 +5520,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 45,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 62.8
     },
     {
@@ -5818,12 +5548,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 46,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 62.4
     },
     {
@@ -5852,12 +5576,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 47,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 62.3
     },
     {
@@ -5886,12 +5604,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 48,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 62.0
     },
     {
@@ -5920,12 +5632,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 49,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 61.5
     },
     {
@@ -5954,13 +5660,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 50,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 61.1
+      "prevActiveScore": 61.2
     },
     {
       "id": "221909",
@@ -5988,12 +5688,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 51,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 61.1
     },
     {
@@ -6022,12 +5716,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 52,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 61.0
     },
     {
@@ -6056,12 +5744,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 53,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 60.7
     },
     {
@@ -6090,12 +5772,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 54,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 60.7
     },
     {
@@ -6124,12 +5800,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 55,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 60.4
     },
     {
@@ -6158,13 +5828,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 56,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 60.1
+      "prevActiveScore": 60.4
     },
     {
       "id": "216083",
@@ -6192,13 +5856,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 57,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 60.2
+      "prevActiveScore": 60.3
     },
     {
       "id": "220520",
@@ -6226,12 +5884,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 58,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 60.3
     },
     {
@@ -6260,12 +5912,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 59,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 59.9
     },
     {
@@ -6294,12 +5940,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 60,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 59.9
     },
     {
@@ -6328,12 +5968,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 61,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 59.3
     },
     {
@@ -6362,12 +5996,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 62,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 58.7
     },
     {
@@ -6396,13 +6024,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 63,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 59.4
+      "prevActiveScore": 58.5
     },
     {
       "id": "233741",
@@ -6430,13 +6052,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 64,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 57.7
+      "prevActiveScore": 57.9
     },
     {
       "id": "214388",
@@ -6464,13 +6080,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 65,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 57.6
+      "prevActiveScore": 57.8
     },
     {
       "id": "222045",
@@ -6498,12 +6108,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 66,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 57.5
     },
     {
@@ -6532,12 +6136,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 67,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 57.2
     },
     {
@@ -6566,13 +6164,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 68,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 57.1
+      "prevActiveScore": 57.2
     },
     {
       "id": "238184",
@@ -6600,12 +6192,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 69,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 57.1
     },
     {
@@ -6634,12 +6220,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 70,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 57.1
     },
     {
@@ -6670,12 +6250,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 71,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 57.0
     },
     {
@@ -6704,12 +6278,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 72,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 56.8
     },
     {
@@ -6738,12 +6306,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 73,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 55.9
     },
     {
@@ -6772,13 +6334,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 74,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 55.6
+      "prevActiveScore": 55.8
     },
     {
       "id": "211684",
@@ -6806,12 +6362,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 75,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 55.7
     },
     {
@@ -6840,12 +6390,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 76,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 55.6
     },
     {
@@ -6874,12 +6418,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 77,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 55.4
     },
     {
@@ -6908,13 +6446,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 78,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 54.5
+      "prevActiveScore": 54.6
     },
     {
       "id": "215872",
@@ -6942,12 +6474,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 79,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 54.4
     },
     {
@@ -6976,12 +6502,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 80,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 53.6
     },
     {
@@ -7010,13 +6530,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 81,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 53.0
+      "prevActiveScore": 53.2
     },
     {
       "id": "213583",
@@ -7044,13 +6558,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 82,
-      "tournamentStatus": {
-        "tournament": "Quito Open",
-        "state": "alive",
-        "round": "R128",
-        "reason": ""
-      },
-      "prevActiveScore": 52.4
+      "prevActiveScore": 52.7
     },
     {
       "id": "222145",
@@ -7078,12 +6586,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 83,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 52.6
     },
     {
@@ -7112,12 +6614,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 84,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
-        "round": "R128",
-        "reason": ""
-      },
       "prevActiveScore": 52.5
     },
     {
@@ -7146,12 +6642,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 85,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 51.9
     },
     {
@@ -7180,12 +6670,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 86,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 51.9
     },
     {
@@ -7214,12 +6698,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 87,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 51.9
     },
     {
@@ -7248,12 +6726,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 88,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 51.9
     },
     {
@@ -7282,12 +6754,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 89,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
-        "round": "Quarterfinal",
-        "reason": ""
-      },
       "prevActiveScore": 51.9
     },
     {
@@ -7316,12 +6782,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 90,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 51.8
     },
     {
@@ -7350,13 +6810,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 91,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 51.7
+      "prevActiveScore": 51.4
     },
     {
       "id": "215910",
@@ -7384,13 +6838,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 92,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 52.9
+      "prevActiveScore": 51.3
     },
     {
       "id": "222661",
@@ -7420,12 +6868,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 93,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
-        "round": "R64",
-        "reason": ""
-      },
       "prevActiveScore": 50.9
     },
     {
@@ -7454,12 +6896,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 94,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 50.7
     },
     {
@@ -7488,13 +6924,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 95,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 50.5
+      "prevActiveScore": 50.6
     },
     {
       "id": "238075",
@@ -7522,13 +6952,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 96,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 51.4
+      "prevActiveScore": 50.5
     },
     {
       "id": "201548",
@@ -7556,12 +6980,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 97,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 50.1
     },
     {
@@ -7592,12 +7010,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 98,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 49.9
     },
     {
@@ -7626,12 +7038,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 99,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 49.8
     },
     {
@@ -7660,13 +7066,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 100,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 49.4
+      "prevActiveScore": 49.6
     },
     {
       "id": "223194",
@@ -7696,12 +7096,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 101,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 49.3
     },
     {
@@ -7730,12 +7124,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 102,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "out",
-        "round": "R128",
-        "reason": "Eliminado en R128"
-      },
       "prevActiveScore": 49.3
     },
     {
@@ -7766,12 +7154,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 103,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 49.0
     },
     {
@@ -7802,12 +7184,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 104,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
-        "round": "R128",
-        "reason": ""
-      },
       "prevActiveScore": 49.0
     },
     {
@@ -7838,12 +7214,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 105,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 48.8
     },
     {
@@ -7872,13 +7242,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 106,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 48.1
+      "prevActiveScore": 48.4
     },
     {
       "id": "213887",
@@ -7906,12 +7270,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 107,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 48.2
     },
     {
@@ -7940,12 +7298,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 108,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 47.2
     },
     {
@@ -7974,12 +7326,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 109,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 47.0
     },
     {
@@ -8010,12 +7356,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 110,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 46.8
     },
     {
@@ -8044,12 +7384,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 111,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 46.7
     },
     {
@@ -8080,13 +7414,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 112,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 46.3
+      "prevActiveScore": 46.5
     },
     {
       "id": "221039",
@@ -8114,12 +7442,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 113,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé",
-        "state": "alive",
-        "round": "R128",
-        "reason": ""
-      },
       "prevActiveScore": 45.8
     },
     {
@@ -8148,12 +7470,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 114,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 45.1
     },
     {
@@ -8184,13 +7500,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 115,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 44.9
+      "prevActiveScore": 45.0
     },
     {
       "id": "220699",
@@ -8220,12 +7530,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 116,
-      "tournamentStatus": {
-        "tournament": "Quito Open",
-        "state": "alive",
-        "round": "R64",
-        "reason": ""
-      },
       "prevActiveScore": 44.4
     },
     {
@@ -8254,12 +7558,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 117,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 44.2
     },
     {
@@ -8288,13 +7586,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 118,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 43.8
+      "prevActiveScore": 43.9
     },
     {
       "id": "211539",
@@ -8322,13 +7614,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 119,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 43.3
+      "prevActiveScore": 43.6
     },
     {
       "id": "216016",
@@ -8356,12 +7642,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 120,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 43.4
     },
     {
@@ -8390,13 +7670,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 121,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 42.5
+      "prevActiveScore": 42.9
     },
     {
       "id": "214459",
@@ -8424,12 +7698,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 122,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 42.9
     },
     {
@@ -8460,12 +7728,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 123,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 42.3
     },
     {
@@ -8496,12 +7758,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 124,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 41.9
     },
     {
@@ -8530,13 +7786,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 125,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 41.1
+      "prevActiveScore": 41.4
     },
     {
       "id": "216566",
@@ -8566,12 +7816,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 126,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 40.9
     },
     {
@@ -8600,12 +7844,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 127,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 40.6
     },
     {
@@ -8636,12 +7874,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 128,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 40.4
     },
     {
@@ -8672,12 +7904,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 129,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 40.3
     },
     {
@@ -8706,12 +7932,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 130,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 39.9
     },
     {
@@ -8740,12 +7960,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 131,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 39.5
     },
     {
@@ -8774,12 +7988,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 132,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 37.6
     },
     {
@@ -8810,12 +8018,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 133,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 37.4
     },
     {
@@ -8846,12 +8048,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 37.1
     },
     {
@@ -8882,12 +8078,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 135,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 36.7
     },
     {
@@ -8918,12 +8108,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 136,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 36.5
     },
     {
@@ -8954,12 +8138,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 137,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 36.4
     },
     {
@@ -8990,12 +8168,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 138,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 36.2
     },
     {
@@ -9024,13 +8196,7 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 139,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 36.6
+      "prevActiveScore": 35.7
     },
     {
       "id": "201585",
@@ -9058,12 +8224,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 140,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.3
     },
     {
@@ -9094,12 +8254,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 141,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9130,12 +8284,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9166,12 +8314,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 143,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9202,12 +8344,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 144,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9236,12 +8372,6 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 145,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9272,12 +8402,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 146,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9308,12 +8432,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 147,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9344,13 +8462,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 148,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "222559",
@@ -9380,12 +8492,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 149,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     },
     {
@@ -9416,12 +8522,6 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 150,
-      "tournamentStatus": {
-        "tournament": "Open Angers Loire Trélazé · Quito Open",
-        "state": "out",
-        "round": "",
-        "reason": "No compite esta semana"
-      },
       "prevActiveScore": 35.0
     }
   ],
@@ -9982,81 +9082,13 @@ window.TENNIS_DATA = {
       "surface": "",
       "matches": [
         {
-          "round": "Semifinal",
-          "w": "Clara Burel",
-          "w_logo": "",
-          "l": "Teodora Kostovic",
-          "l_logo": "",
-          "score": "5-7 6-4 7-6 (7-4)",
-          "day": "ayer",
-          "scheduled": false,
-          "w_score": null,
-          "l_score": 51.9,
-          "match_score": 51.9
-        },
-        {
-          "round": "Semifinal",
-          "w": "Aliona Falei",
-          "w_logo": "",
-          "l": "Zhang Shuai",
-          "l_logo": "",
-          "score": "7-5 6-3",
-          "day": "ayer",
-          "scheduled": false,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        }
-      ]
-    },
-    {
-      "name": "Quito Open",
-      "level": "WTA 250",
-      "surface": "",
-      "matches": [
-        {
-          "round": "Semifinal",
-          "w": "Darja Semenistaja",
-          "w_logo": "",
-          "l": "Anastasia Zolotareva",
-          "l_logo": "",
-          "score": "6-2 7-5",
-          "day": "ayer",
-          "scheduled": false,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        },
-        {
-          "round": "Semifinal",
-          "w": "Ipek Oz",
-          "w_logo": "",
-          "l": "Laura Pigossi",
-          "l_logo": "",
-          "score": "6-3 6-2",
-          "day": "ayer",
-          "scheduled": false,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        }
-      ]
-    }
-  ],
-  "WTA_TODAY": [
-    {
-      "name": "Open Angers Loire Trélazé",
-      "level": "WTA 250",
-      "surface": "",
-      "matches": [
-        {
           "round": "F",
           "w": "Clara Burel",
           "w_logo": "",
           "l": "Aliona Falei",
           "l_logo": "",
           "score": "6-7 (4-7) 7-6 (7-2) 6-4",
-          "day": "hoy",
+          "day": "ayer",
           "scheduled": false,
           "w_score": null,
           "l_score": null,
@@ -10076,7 +9108,7 @@ window.TENNIS_DATA = {
           "l": "Darja Semenistaja",
           "l_logo": "",
           "score": "6-1 6-0",
-          "day": "hoy",
+          "day": "ayer",
           "scheduled": false,
           "w_score": null,
           "l_score": null,
@@ -10085,101 +9117,11 @@ window.TENNIS_DATA = {
       ]
     }
   ],
+  "WTA_TODAY": [],
   "ATP_TOURNAMENT": {},
-  "WTA_TOURNAMENT": {
-    "name": "Open Angers Loire Trélazé · Quito Open",
-    "level": "WTA 250",
-    "surface": "",
-    "tour": "WTA",
-    "events": [
-      {
-        "name": "Open Angers Loire Trélazé",
-        "level": "WTA 250",
-        "surface": ""
-      },
-      {
-        "name": "Quito Open",
-        "level": "WTA 250",
-        "surface": ""
-      }
-    ],
-    "alive": [
-      "Abigail Rencheli",
-      "Aliona Falei",
-      "Anastasia Zolotareva",
-      "Carolina Alves",
-      "Clara Burel",
-      "Darja Semenistaja",
-      "Diletta Cherubini",
-      "Elena Pridankina",
-      "Elsa Jacquemot",
-      "Fernanda Labrana",
-      "Greet Minnen",
-      "Ipek Oz",
-      "Jessika Ponchet",
-      "Julia Riera",
-      "Katarina Zavatska",
-      "Laura Pigossi",
-      "Lisa Pigato",
-      "Marie Vogt",
-      "Mell Reasco Gonzalez",
-      "Mina Hodzic",
-      "Miriana Tona",
-      "Oceane Dodin",
-      "Polona Hercog",
-      "Sarah Iliev",
-      "Sonay Kartal",
-      "Tatjana Maria",
-      "Teodora Kostovic",
-      "Valeriya Strakhova",
-      "Veronika Podrez",
-      "Weronika Falkowska",
-      "Zhang Shuai",
-      "Zhibek Kulambayeva"
-    ],
-    "out": [
-      "Alexandra Osborne",
-      "Alice Soulie",
-      "Alice Tubello",
-      "Anna-Lena Friedsam",
-      "Aran Teixido Garcia",
-      "Ayana Akli",
-      "Barbora Palicova",
-      "Bianca Jolie Fernandez",
-      "Camila Romero",
-      "Clervie Ngounoue",
-      "Daria Egorova",
-      "Darya Astakhova",
-      "Darya Khamutsianskaya",
-      "Despina Papamichail",
-      "Diana Martynov",
-      "Jenny Lim",
-      "Justina Gonzalez Daniele",
-      "Laura Samson",
-      "Lea Ma",
-      "Lidia Encheva",
-      "Liv Boulard",
-      "Lourdes Ayala",
-      "Manon Leonard",
-      "Mariam Bolkvadze",
-      "Martina Colmegna",
-      "Rositsa Dencheva",
-      "Samira De Stefano",
-      "Sol Ailin Larraya Guidi",
-      "Valentina Ryser",
-      "Valentina Vargas",
-      "Varvara Lepchenko",
-      "Vivian Wolff"
-    ],
-    "aliveCount": 32,
-    "matchesSeen": 62
-  },
+  "WTA_TOURNAMENT": {},
   "ATP_SCORE_LOG": {
     "206173": [
-      [
-        "20261120",
-        100.0
-      ],
       [
         "20261121",
         100.0
@@ -10242,15 +9184,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        100.0
+      ],
+      [
+        "20261207",
         100.0
       ]
     ],
     "207989": [
       [
-        "20261120",
-        90.9
-      ],
-      [
         "20261121",
         90.9
       ],
@@ -10312,15 +9254,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        90.9
+      ],
+      [
+        "20261207",
         90.9
       ]
     ],
     "100644": [
       [
-        "20261120",
-        86.9
-      ],
-      [
         "20261121",
         86.9
       ],
@@ -10382,15 +9324,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        86.9
+      ],
+      [
+        "20261207",
         86.9
       ]
     ],
     "104925": [
       [
-        "20261120",
-        86.2
-      ],
-      [
         "20261121",
         86.2
       ],
@@ -10452,15 +9394,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        86.2
+      ],
+      [
+        "20261207",
         86.2
       ]
     ],
     "209950": [
       [
-        "20261120",
-        83.4
-      ],
-      [
         "20261121",
         83.4
       ],
@@ -10522,15 +9464,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        83.5
+      ],
+      [
+        "20261207",
         83.5
       ]
     ],
     "126205": [
       [
-        "20261120",
-        79.6
-      ],
-      [
         "20261121",
         79.6
       ],
@@ -10592,15 +9534,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        79.6
+      ],
+      [
+        "20261207",
         79.6
       ]
     ],
     "134770": [
       [
-        "20261120",
-        79.5
-      ],
-      [
         "20261121",
         79.5
       ],
@@ -10662,15 +9604,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        79.5
+      ],
+      [
+        "20261207",
         79.5
       ]
     ],
     "212588": [
       [
-        "20261120",
-        78.2
-      ],
-      [
         "20261121",
         78.2
       ],
@@ -10732,15 +9674,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        78.2
+      ],
+      [
+        "20261207",
         78.2
       ]
     ],
     "106421": [
       [
-        "20261120",
-        77.9
-      ],
-      [
         "20261121",
         77.9
       ],
@@ -10802,15 +9744,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        77.9
+      ],
+      [
+        "20261207",
         77.9
       ]
     ],
     "207518": [
       [
-        "20261120",
-        76.8
-      ],
-      [
         "20261121",
         76.8
       ],
@@ -10872,15 +9814,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        76.8
+      ],
+      [
+        "20261207",
         76.8
       ]
     ],
     "210097": [
       [
-        "20261120",
-        75.2
-      ],
-      [
         "20261121",
         75.2
       ],
@@ -10942,15 +9884,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        75.2
+      ],
+      [
+        "20261207",
         75.2
       ]
     ],
     "200282": [
       [
-        "20261120",
-        75.0
-      ],
-      [
         "20261121",
         75.0
       ],
@@ -11012,15 +9954,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        75.0
+      ],
+      [
+        "20261207",
         75.0
       ]
     ],
     "200000": [
       [
-        "20261120",
-        74.9
-      ],
-      [
         "20261121",
         74.9
       ],
@@ -11082,15 +10024,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        74.9
+      ],
+      [
+        "20261207",
         74.9
       ]
     ],
     "208103": [
       [
-        "20261120",
-        74.7
-      ],
-      [
         "20261121",
         74.7
       ],
@@ -11152,15 +10094,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        74.7
+      ],
+      [
+        "20261207",
         74.7
       ]
     ],
     "207925": [
       [
-        "20261120",
-        74.5
-      ],
-      [
         "20261121",
         74.5
       ],
@@ -11222,15 +10164,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        74.4
+      ],
+      [
+        "20261207",
         74.4
       ]
     ],
     "126203": [
       [
-        "20261120",
-        74.3
-      ],
-      [
         "20261121",
         74.3
       ],
@@ -11292,15 +10234,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        74.3
+      ],
+      [
+        "20261207",
         74.3
       ]
     ],
     "126207": [
       [
-        "20261120",
-        74.2
-      ],
-      [
         "20261121",
         74.2
       ],
@@ -11362,15 +10304,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        74.2
+      ],
+      [
+        "20261207",
         74.2
       ]
     ],
     "122330": [
       [
-        "20261120",
-        72.9
-      ],
-      [
         "20261121",
         72.9
       ],
@@ -11432,15 +10374,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.9
+      ],
+      [
+        "20261207",
         72.9
       ]
     ],
     "210530": [
       [
-        "20261120",
-        72.8
-      ],
-      [
         "20261121",
         72.8
       ],
@@ -11502,15 +10444,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.8
+      ],
+      [
+        "20261207",
         72.8
       ]
     ],
     "126094": [
       [
-        "20261120",
-        72.7
-      ],
-      [
         "20261121",
         72.7
       ],
@@ -11572,15 +10514,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.7
+      ],
+      [
+        "20261207",
         72.7
       ]
     ],
     "202103": [
       [
-        "20261120",
-        72.6
-      ],
-      [
         "20261121",
         72.6
       ],
@@ -11642,15 +10584,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.6
+      ],
+      [
+        "20261207",
         72.6
       ]
     ],
     "200473": [
       [
-        "20261120",
-        72.5
-      ],
-      [
         "20261121",
         72.5
       ],
@@ -11712,15 +10654,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.5
+      ],
+      [
+        "20261207",
         72.5
       ]
     ],
     "200221": [
       [
-        "20261120",
-        71.8
-      ],
-      [
         "20261121",
         71.8
       ],
@@ -11782,15 +10724,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        71.8
+      ],
+      [
+        "20261207",
         71.8
       ]
     ],
     "210696": [
       [
-        "20261120",
-        71.5
-      ],
-      [
         "20261121",
         71.5
       ],
@@ -11852,15 +10794,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        71.5
+      ],
+      [
+        "20261207",
         71.5
       ]
     ],
     "211663": [
       [
-        "20261120",
-        69.7
-      ],
-      [
         "20261121",
         69.7
       ],
@@ -11922,15 +10864,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        69.7
+      ],
+      [
+        "20261207",
         69.7
       ]
     ],
     "111575": [
       [
-        "20261120",
-        68.2
-      ],
-      [
         "20261121",
         68.2
       ],
@@ -11992,15 +10934,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        68.2
+      ],
+      [
+        "20261207",
         68.2
       ]
     ],
     "206909": [
       [
-        "20261120",
-        67.1
-      ],
-      [
         "20261121",
         67.1
       ],
@@ -12062,15 +11004,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        67.1
+      ],
+      [
+        "20261207",
         67.1
       ]
     ],
     "209860": [
       [
-        "20261120",
-        66.6
-      ],
-      [
         "20261121",
         66.6
       ],
@@ -12132,15 +11074,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        66.7
+      ],
+      [
+        "20261207",
         66.7
       ]
     ],
     "126610": [
       [
-        "20261120",
-        65.4
-      ],
-      [
         "20261121",
         65.4
       ],
@@ -12202,15 +11144,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.5
+      ],
+      [
+        "20261207",
         65.5
       ]
     ],
     "128034": [
       [
-        "20261120",
-        65.4
-      ],
-      [
         "20261121",
         65.4
       ],
@@ -12272,15 +11214,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.4
+      ],
+      [
+        "20261207",
         65.4
       ]
     ],
     "210506": [
       [
-        "20261120",
-        65.0
-      ],
-      [
         "20261121",
         65.0
       ],
@@ -12342,15 +11284,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.0
+      ],
+      [
+        "20261207",
         65.0
       ]
     ],
     "126774": [
       [
-        "20261120",
-        64.9
-      ],
-      [
         "20261121",
         64.9
       ],
@@ -12412,15 +11354,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.9
+      ],
+      [
+        "20261207",
         64.9
       ]
     ],
     "209414": [
       [
-        "20261120",
-        64.4
-      ],
-      [
         "20261121",
         64.4
       ],
@@ -12482,15 +11424,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.6
+      ],
+      [
+        "20261207",
         64.6
       ]
     ],
     "202058": [
       [
-        "20261120",
-        64.6
-      ],
-      [
         "20261121",
         64.6
       ],
@@ -12552,15 +11494,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.6
+      ],
+      [
+        "20261207",
         64.6
       ]
     ],
     "126214": [
       [
-        "20261120",
-        64.4
-      ],
-      [
         "20261121",
         64.4
       ],
@@ -12622,15 +11564,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.4
+      ],
+      [
+        "20261207",
         64.4
       ]
     ],
     "207830": [
       [
-        "20261120",
-        64.0
-      ],
-      [
         "20261121",
         64.0
       ],
@@ -12692,15 +11634,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.3
+      ],
+      [
+        "20261207",
         64.3
       ]
     ],
     "144684": [
       [
-        "20261120",
-        63.9
-      ],
-      [
         "20261121",
         63.9
       ],
@@ -12762,15 +11704,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.9
+      ],
+      [
+        "20261207",
         63.9
       ]
     ],
     "209260": [
       [
-        "20261120",
-        63.8
-      ],
-      [
         "20261121",
         63.8
       ],
@@ -12832,15 +11774,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.8
+      ],
+      [
+        "20261207",
         63.8
       ]
     ],
     "200005": [
       [
-        "20261120",
-        63.5
-      ],
-      [
         "20261121",
         63.5
       ],
@@ -12902,15 +11844,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.5
+      ],
+      [
+        "20261207",
         63.5
       ]
     ],
     "144869": [
       [
-        "20261120",
-        63.1
-      ],
-      [
         "20261121",
         63.1
       ],
@@ -12972,15 +11914,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.1
+      ],
+      [
+        "20261207",
         63.1
       ]
     ],
     "134868": [
       [
-        "20261120",
-        62.8
-      ],
-      [
         "20261121",
         62.8
       ],
@@ -13042,15 +11984,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.8
+      ],
+      [
+        "20261207",
         62.8
       ]
     ],
     "208286": [
       [
-        "20261120",
-        62.7
-      ],
-      [
         "20261121",
         62.7
       ],
@@ -13112,15 +12054,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.7
+      ],
+      [
+        "20261207",
         62.7
       ]
     ],
     "111815": [
       [
-        "20261120",
-        62.6
-      ],
-      [
         "20261121",
         62.6
       ],
@@ -13182,15 +12124,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.6
+      ],
+      [
+        "20261207",
         62.6
       ]
     ],
     "122298": [
       [
-        "20261120",
-        61.6
-      ],
-      [
         "20261121",
         61.6
       ],
@@ -13252,15 +12194,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.6
+      ],
+      [
+        "20261207",
         61.6
       ]
     ],
     "208363": [
       [
-        "20261120",
-        61.6
-      ],
-      [
         "20261121",
         61.6
       ],
@@ -13322,15 +12264,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.6
+      ],
+      [
+        "20261207",
         61.6
       ]
     ],
     "210084": [
       [
-        "20261120",
-        61.0
-      ],
-      [
         "20261121",
         61.0
       ],
@@ -13392,15 +12334,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.0
+      ],
+      [
+        "20261207",
         61.0
       ]
     ],
     "132686": [
       [
-        "20261120",
-        60.5
-      ],
-      [
         "20261121",
         60.5
       ],
@@ -13462,15 +12404,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.5
+      ],
+      [
+        "20261207",
         60.5
       ]
     ],
     "209226": [
       [
-        "20261120",
-        60.7
-      ],
-      [
         "20261121",
         60.7
       ],
@@ -13532,15 +12474,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.2
+      ],
+      [
+        "20261207",
         60.2
       ]
     ],
     "209098": [
       [
-        "20261120",
-        59.9
-      ],
-      [
         "20261121",
         59.9
       ],
@@ -13602,15 +12544,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.0
+      ],
+      [
+        "20261207",
         60.0
       ]
     ],
     "209920": [
       [
-        "20261120",
-        59.9
-      ],
-      [
         "20261121",
         59.9
       ],
@@ -13672,15 +12614,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.9
+      ],
+      [
+        "20261207",
         59.9
       ]
     ],
     "126239": [
       [
-        "20261120",
-        59.9
-      ],
-      [
         "20261121",
         59.9
       ],
@@ -13742,15 +12684,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.9
+      ],
+      [
+        "20261207",
         59.9
       ]
     ],
     "144719": [
       [
-        "20261120",
-        59.0
-      ],
-      [
         "20261121",
         59.0
       ],
@@ -13812,15 +12754,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.0
+      ],
+      [
+        "20261207",
         59.0
       ]
     ],
     "105870": [
       [
-        "20261120",
-        58.4
-      ],
-      [
         "20261121",
         58.4
       ],
@@ -13882,15 +12824,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        58.6
+      ],
+      [
+        "20261207",
         58.6
       ]
     ],
     "200267": [
       [
-        "20261120",
-        58.5
-      ],
-      [
         "20261121",
         58.5
       ],
@@ -13952,15 +12894,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        58.5
+      ],
+      [
+        "20261207",
         58.5
       ]
     ],
     "210338": [
       [
-        "20261120",
-        58.3
-      ],
-      [
         "20261121",
         58.3
       ],
@@ -14022,15 +12964,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        58.3
+      ],
+      [
+        "20261207",
         58.3
       ]
     ],
     "120770": [
       [
-        "20261120",
-        57.7
-      ],
-      [
         "20261121",
         57.7
       ],
@@ -14092,15 +13034,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.7
+      ],
+      [
+        "20261207",
         57.7
       ]
     ],
     "207678": [
       [
-        "20261120",
-        57.7
-      ],
-      [
         "20261121",
         57.7
       ],
@@ -14162,15 +13104,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.7
+      ],
+      [
+        "20261207",
         57.7
       ]
     ],
     "200240": [
       [
-        "20261120",
-        57.1
-      ],
-      [
         "20261121",
         57.1
       ],
@@ -14232,15 +13174,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.2
+      ],
+      [
+        "20261207",
         57.2
       ]
     ],
     "111460": [
       [
-        "20261120",
-        57.1
-      ],
-      [
         "20261121",
         57.1
       ],
@@ -14302,15 +13244,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.1
+      ],
+      [
+        "20261207",
         57.1
       ]
     ],
     "202104": [
       [
-        "20261120",
-        57.1
-      ],
-      [
         "20261121",
         57.1
       ],
@@ -14372,15 +13314,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.1
+      ],
+      [
+        "20261207",
         57.1
       ]
     ],
     "206681": [
       [
-        "20261120",
-        56.7
-      ],
-      [
         "20261121",
         56.7
       ],
@@ -14442,15 +13384,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        56.8
+      ],
+      [
+        "20261207",
         56.8
       ]
     ],
     "133430": [
       [
-        "20261120",
-        56.5
-      ],
-      [
         "20261121",
         56.5
       ],
@@ -14512,15 +13454,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        56.5
+      ],
+      [
+        "20261207",
         56.5
       ]
     ],
     "208169": [
       [
-        "20261120",
-        56.1
-      ],
-      [
         "20261121",
         56.1
       ],
@@ -14582,15 +13524,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        56.3
+      ],
+      [
+        "20261207",
         56.3
       ]
     ],
     "210262": [
       [
-        "20261120",
-        55.2
-      ],
-      [
         "20261121",
         55.2
       ],
@@ -14652,15 +13594,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.4
+      ],
+      [
+        "20261207",
         55.4
       ]
     ],
     "105526": [
       [
-        "20261120",
-        55.1
-      ],
-      [
         "20261121",
         55.1
       ],
@@ -14722,15 +13664,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.1
+      ],
+      [
+        "20261207",
         55.1
       ]
     ],
     "126504": [
       [
-        "20261120",
-        54.9
-      ],
-      [
         "20261121",
         54.9
       ],
@@ -14792,15 +13734,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.9
+      ],
+      [
+        "20261207",
         54.9
       ]
     ],
     "200059": [
       [
-        "20261120",
-        54.8
-      ],
-      [
         "20261121",
         54.8
       ],
@@ -14862,15 +13804,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.8
+      ],
+      [
+        "20261207",
         54.8
       ]
     ],
     "200116": [
       [
-        "20261120",
-        54.7
-      ],
-      [
         "20261121",
         54.7
       ],
@@ -14932,15 +13874,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.7
+      ],
+      [
+        "20261207",
         54.7
       ]
     ],
     "208882": [
       [
-        "20261120",
-        54.0
-      ],
-      [
         "20261121",
         54.0
       ],
@@ -15002,15 +13944,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.2
+      ],
+      [
+        "20261207",
         54.2
       ]
     ],
     "211776": [
       [
-        "20261120",
-        54.1
-      ],
-      [
         "20261121",
         54.1
       ],
@@ -15072,15 +14014,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.1
+      ],
+      [
+        "20261207",
         54.1
       ]
     ],
     "209279": [
       [
-        "20261120",
-        53.8
-      ],
-      [
         "20261121",
         53.8
       ],
@@ -15142,15 +14084,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.8
+      ],
+      [
+        "20261207",
         53.8
       ]
     ],
     "111794": [
       [
-        "20261120",
-        53.5
-      ],
-      [
         "20261121",
         53.5
       ],
@@ -15212,15 +14154,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.6
+      ],
+      [
+        "20261207",
         53.6
       ]
     ],
     "200175": [
       [
-        "20261120",
-        53.3
-      ],
-      [
         "20261121",
         53.3
       ],
@@ -15282,15 +14224,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.5
+      ],
+      [
+        "20261207",
         53.5
       ]
     ],
     "202385": [
       [
-        "20261120",
-        53.6
-      ],
-      [
         "20261121",
         53.6
       ],
@@ -15352,15 +14294,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.5
+      ],
+      [
+        "20261207",
         53.5
       ]
     ],
     "209976": [
       [
-        "20261120",
-        53.2
-      ],
-      [
         "20261121",
         53.2
       ],
@@ -15422,15 +14364,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.3
+      ],
+      [
+        "20261207",
         53.3
       ]
     ],
     "105227": [
       [
-        "20261120",
-        53.3
-      ],
-      [
         "20261121",
         53.3
       ],
@@ -15492,15 +14434,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.2
+      ],
+      [
+        "20261207",
         53.2
       ]
     ],
     "208260": [
       [
-        "20261120",
-        52.8
-      ],
-      [
         "20261121",
         52.8
       ],
@@ -15562,15 +14504,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.0
+      ],
+      [
+        "20261207",
         53.0
       ]
     ],
     "105916": [
       [
-        "20261120",
-        52.6
-      ],
-      [
         "20261121",
         52.6
       ],
@@ -15632,15 +14574,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.6
+      ],
+      [
+        "20261207",
         52.6
       ]
     ],
     "144895": [
       [
-        "20261120",
-        52.5
-      ],
-      [
         "20261121",
         52.5
       ],
@@ -15702,6 +14644,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.5
+      ],
+      [
+        "20261207",
         52.5
       ]
     ],
@@ -15761,13 +14707,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         52.5
+      ],
+      [
+        "20261207",
+        52.5
       ]
     ],
     "105807": [
-      [
-        "20261120",
-        52.4
-      ],
       [
         "20261121",
         52.4
@@ -15830,15 +14776,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.4
+      ],
+      [
+        "20261207",
         52.4
       ]
     ],
     "208597": [
       [
-        "20261120",
-        52.5
-      ],
-      [
         "20261121",
         52.5
       ],
@@ -15900,15 +14846,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.4
+      ],
+      [
+        "20261207",
         52.4
       ]
     ],
     "208010": [
       [
-        "20261120",
-        52.4
-      ],
-      [
         "20261121",
         52.4
       ],
@@ -15970,15 +14916,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.4
+      ],
+      [
+        "20261207",
         52.4
       ]
     ],
     "208233": [
       [
-        "20261120",
-        52.1
-      ],
-      [
         "20261121",
         52.1
       ],
@@ -16040,15 +14986,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.1
+      ],
+      [
+        "20261207",
         52.1
       ]
     ],
     "213608": [
       [
-        "20261120",
-        51.6
-      ],
-      [
         "20261121",
         51.6
       ],
@@ -16110,15 +15056,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.6
+      ],
+      [
+        "20261207",
         51.6
       ]
     ],
     "126127": [
       [
-        "20261120",
-        51.5
-      ],
-      [
         "20261121",
         51.5
       ],
@@ -16180,15 +15126,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.3
+      ],
+      [
+        "20261207",
         51.3
       ]
     ],
     "200615": [
       [
-        "20261120",
-        51.1
-      ],
-      [
         "20261121",
         51.1
       ],
@@ -16250,6 +15196,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.1
+      ],
+      [
+        "20261207",
         51.1
       ]
     ],
@@ -16285,13 +15235,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         51.0
+      ],
+      [
+        "20261207",
+        51.0
       ]
     ],
     "206736": [
-      [
-        "20261120",
-        50.8
-      ],
       [
         "20261121",
         50.8
@@ -16354,15 +15304,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.8
+      ],
+      [
+        "20261207",
         50.8
       ]
     ],
     "208024": [
       [
-        "20261120",
-        50.8
-      ],
-      [
         "20261121",
         50.8
       ],
@@ -16424,15 +15374,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.8
+      ],
+      [
+        "20261207",
         50.8
       ]
     ],
     "127157": [
       [
-        "20261120",
-        50.7
-      ],
-      [
         "20261121",
         50.7
       ],
@@ -16494,15 +15444,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.7
+      ],
+      [
+        "20261207",
         50.7
       ]
     ],
     "106218": [
       [
-        "20261120",
-        50.8
-      ],
-      [
         "20261121",
         50.8
       ],
@@ -16564,15 +15514,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.6
+      ],
+      [
+        "20261207",
         50.6
       ]
     ],
     "207663": [
       [
-        "20261120",
-        50.6
-      ],
-      [
         "20261121",
         50.6
       ],
@@ -16634,15 +15584,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.6
+      ],
+      [
+        "20261207",
         50.6
       ]
     ],
     "207411": [
       [
-        "20261120",
-        50.4
-      ],
-      [
         "20261121",
         50.4
       ],
@@ -16704,15 +15654,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.4
+      ],
+      [
+        "20261207",
         50.4
       ]
     ],
     "105173": [
       [
-        "20261120",
-        49.9
-      ],
-      [
         "20261121",
         49.9
       ],
@@ -16774,15 +15724,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.2
+      ],
+      [
+        "20261207",
         50.2
       ]
     ],
     "207494": [
       [
-        "20261120",
-        50.0
-      ],
-      [
         "20261121",
         50.0
       ],
@@ -16844,15 +15794,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.0
+      ],
+      [
+        "20261207",
         50.0
       ]
     ],
     "207680": [
       [
-        "20261120",
-        50.1
-      ],
-      [
         "20261121",
         50.1
       ],
@@ -16914,15 +15864,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.8
+      ],
+      [
+        "20261207",
         49.8
       ]
     ],
     "132283": [
       [
-        "20261120",
-        49.8
-      ],
-      [
         "20261121",
         49.8
       ],
@@ -16984,15 +15934,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.8
+      ],
+      [
+        "20261207",
         49.8
       ]
     ],
     "105932": [
       [
-        "20261120",
-        49.3
-      ],
-      [
         "20261121",
         49.3
       ],
@@ -17054,15 +16004,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.7
+      ],
+      [
+        "20261207",
         49.7
       ]
     ],
     "206499": [
       [
-        "20261120",
-        49.7
-      ],
-      [
         "20261121",
         49.7
       ],
@@ -17124,15 +16074,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.6
+      ],
+      [
+        "20261207",
         49.6
       ]
     ],
     "105777": [
       [
-        "20261120",
-        49.4
-      ],
-      [
         "20261121",
         49.4
       ],
@@ -17194,15 +16144,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.4
+      ],
+      [
+        "20261207",
         49.4
       ]
     ],
     "207686": [
       [
-        "20261120",
-        49.2
-      ],
-      [
         "20261121",
         49.2
       ],
@@ -17264,15 +16214,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.2
+      ],
+      [
+        "20261207",
         49.2
       ]
     ],
     "208014": [
       [
-        "20261120",
-        49.6
-      ],
-      [
         "20261121",
         49.6
       ],
@@ -17334,15 +16284,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.0
+      ],
+      [
+        "20261207",
         49.0
       ]
     ],
     "105477": [
       [
-        "20261120",
-        49.5
-      ],
-      [
         "20261121",
         49.5
       ],
@@ -17404,15 +16354,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.0
+      ],
+      [
+        "20261207",
         49.0
       ]
     ],
     "210116": [
       [
-        "20261120",
-        48.9
-      ],
-      [
         "20261121",
         48.9
       ],
@@ -17474,15 +16424,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.7
+      ],
+      [
+        "20261207",
         48.7
       ]
     ],
     "200624": [
       [
-        "20261120",
-        48.7
-      ],
-      [
         "20261121",
         48.7
       ],
@@ -17544,15 +16494,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.7
+      ],
+      [
+        "20261207",
         48.7
       ]
     ],
     "126128": [
       [
-        "20261120",
-        48.6
-      ],
-      [
         "20261121",
         48.6
       ],
@@ -17614,15 +16564,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.6
+      ],
+      [
+        "20261207",
         48.6
       ]
     ],
     "210319": [
       [
-        "20261120",
-        47.4
-      ],
-      [
         "20261121",
         47.4
       ],
@@ -17684,15 +16634,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.5
+      ],
+      [
+        "20261207",
         47.5
       ]
     ],
     "210460": [
       [
-        "20261120",
-        47.5
-      ],
-      [
         "20261121",
         47.5
       ],
@@ -17754,15 +16704,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.5
+      ],
+      [
+        "20261207",
         47.5
       ]
     ],
     "102093": [
       [
-        "20261120",
-        47.4
-      ],
-      [
         "20261121",
         47.4
       ],
@@ -17824,15 +16774,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.4
+      ],
+      [
+        "20261207",
         47.4
       ]
     ],
     "207681": [
       [
-        "20261120",
-        47.0
-      ],
-      [
         "20261121",
         47.0
       ],
@@ -17894,15 +16844,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.0
+      ],
+      [
+        "20261207",
         47.0
       ]
     ],
     "207182": [
       [
-        "20261120",
-        46.6
-      ],
-      [
         "20261121",
         46.6
       ],
@@ -17964,15 +16914,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.6
+      ],
+      [
+        "20261207",
         46.6
       ]
     ],
     "209259": [
       [
-        "20261120",
-        46.5
-      ],
-      [
         "20261121",
         46.5
       ],
@@ -18034,15 +16984,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.3
+      ],
+      [
+        "20261207",
         46.3
       ]
     ],
     "208021": [
       [
-        "20261120",
-        46.3
-      ],
-      [
         "20261121",
         46.3
       ],
@@ -18104,15 +17054,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.3
+      ],
+      [
+        "20261207",
         46.3
       ]
     ],
     "207985": [
       [
-        "20261120",
-        46.2
-      ],
-      [
         "20261121",
         46.2
       ],
@@ -18174,15 +17124,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.9
+      ],
+      [
+        "20261207",
         45.9
       ]
     ],
     "106000": [
       [
-        "20261120",
-        45.9
-      ],
-      [
         "20261121",
         45.9
       ],
@@ -18244,15 +17194,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.8
+      ],
+      [
+        "20261207",
         45.8
       ]
     ],
     "210389": [
       [
-        "20261120",
-        45.3
-      ],
-      [
         "20261121",
         45.3
       ],
@@ -18314,15 +17264,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.6
+      ],
+      [
+        "20261207",
         45.6
       ]
     ],
     "208659": [
       [
-        "20261120",
-        45.5
-      ],
-      [
         "20261121",
         45.5
       ],
@@ -18384,15 +17334,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.5
+      ],
+      [
+        "20261207",
         45.5
       ]
     ],
     "200443": [
       [
-        "20261120",
-        45.4
-      ],
-      [
         "20261121",
         45.4
       ],
@@ -18454,15 +17404,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.1
+      ],
+      [
+        "20261207",
         45.1
       ]
     ],
     "200514": [
       [
-        "20261120",
-        44.5
-      ],
-      [
         "20261121",
         44.5
       ],
@@ -18524,15 +17474,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        44.5
+      ],
+      [
+        "20261207",
         44.5
       ]
     ],
     "105902": [
       [
-        "20261120",
-        44.7
-      ],
-      [
         "20261121",
         44.7
       ],
@@ -18594,15 +17544,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        44.0
+      ],
+      [
+        "20261207",
         44.0
       ]
     ],
     "111513": [
       [
-        "20261120",
-        42.3
-      ],
-      [
         "20261121",
         42.3
       ],
@@ -18664,15 +17614,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.3
+      ],
+      [
+        "20261207",
         42.3
       ]
     ],
     "126846": [
       [
-        "20261120",
-        42.3
-      ],
-      [
         "20261121",
         42.3
       ],
@@ -18734,15 +17684,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.3
+      ],
+      [
+        "20261207",
         42.3
       ]
     ],
     "210012": [
       [
-        "20261120",
-        42.0
-      ],
-      [
         "20261121",
         42.0
       ],
@@ -18804,15 +17754,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.0
+      ],
+      [
+        "20261207",
         42.0
       ]
     ],
     "124116": [
       [
-        "20261120",
-        40.6
-      ],
-      [
         "20261121",
         40.6
       ],
@@ -18874,15 +17824,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        40.6
+      ],
+      [
+        "20261207",
         40.6
       ]
     ],
     "208316": [
       [
-        "20261120",
-        39.3
-      ],
-      [
         "20261121",
         39.3
       ],
@@ -18944,15 +17894,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        39.3
+      ],
+      [
+        "20261207",
         39.3
       ]
     ],
     "200384": [
       [
-        "20261120",
-        38.9
-      ],
-      [
         "20261121",
         38.9
       ],
@@ -19014,15 +17964,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        38.9
+      ],
+      [
+        "20261207",
         38.9
       ]
     ],
     "106198": [
       [
-        "20261120",
-        38.8
-      ],
-      [
         "20261121",
         38.8
       ],
@@ -19084,15 +18034,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        38.8
+      ],
+      [
+        "20261207",
         38.8
       ]
     ],
     "208843": [
       [
-        "20261120",
-        38.8
-      ],
-      [
         "20261121",
         38.8
       ],
@@ -19154,15 +18104,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        38.8
+      ],
+      [
+        "20261207",
         38.8
       ]
     ],
     "210748": [
       [
-        "20261120",
-        38.6
-      ],
-      [
         "20261121",
         38.6
       ],
@@ -19224,15 +18174,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        38.6
+      ],
+      [
+        "20261207",
         38.6
       ]
     ],
     "144750": [
       [
-        "20261120",
-        37.9
-      ],
-      [
         "20261121",
         37.9
       ],
@@ -19294,15 +18244,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        37.9
+      ],
+      [
+        "20261207",
         37.9
       ]
     ],
     "208852": [
       [
-        "20261120",
-        37.5
-      ],
-      [
         "20261121",
         37.5
       ],
@@ -19364,15 +18314,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        37.5
+      ],
+      [
+        "20261207",
         37.5
       ]
     ],
     "202261": [
       [
-        "20261120",
-        36.9
-      ],
-      [
         "20261121",
         36.9
       ],
@@ -19434,15 +18384,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        37.2
+      ],
+      [
+        "20261207",
         37.2
       ]
     ],
     "205734": [
       [
-        "20261120",
-        35.2
-      ],
-      [
         "20261121",
         35.2
       ],
@@ -19504,15 +18454,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        36.8
+      ],
+      [
+        "20261207",
         36.8
       ]
     ],
     "207352": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19574,15 +18524,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "200436": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19644,15 +18594,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "206889": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19714,15 +18664,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "123828": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19784,15 +18734,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "208013": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19854,15 +18804,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "124079": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19924,15 +18874,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "127339": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -19994,6 +18944,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
@@ -20053,13 +19007,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         35.0
+      ],
+      [
+        "20261207",
+        35.0
       ]
     ],
     "200647": [
-      [
-        "20261120",
-        35.0
-      ],
       [
         "20261121",
         35.0
@@ -20122,15 +19076,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "200711": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20192,15 +19146,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "209262": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20262,15 +19216,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "208278": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20332,15 +19286,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "208361": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20402,15 +19356,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "210536": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20472,15 +19426,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "212063": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -20542,6 +19496,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
@@ -20577,16 +19535,16 @@ window.TENNIS_DATA = {
       [
         "20261206",
         35.0
+      ],
+      [
+        "20261207",
+        35.0
       ]
     ]
   },
   "WTA_SCORE_LOG": {
     "214544": [
       [
-        "20261120",
-        100.0
-      ],
-      [
         "20261121",
         100.0
       ],
@@ -20648,15 +19606,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        100.0
+      ],
+      [
+        "20261207",
         100.0
       ]
     ],
     "214981": [
       [
-        "20261120",
-        93.4
-      ],
-      [
         "20261121",
         93.4
       ],
@@ -20718,15 +19676,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        93.4
+      ],
+      [
+        "20261207",
         93.4
       ]
     ],
     "259799": [
       [
-        "20261120",
-        92.4
-      ],
-      [
         "20261121",
         92.4
       ],
@@ -20788,15 +19746,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        92.4
+      ],
+      [
+        "20261207",
         92.4
       ]
     ],
     "221103": [
       [
-        "20261120",
-        91.3
-      ],
-      [
         "20261121",
         91.3
       ],
@@ -20858,15 +19816,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        91.3
+      ],
+      [
+        "20261207",
         91.3
       ]
     ],
     "202494": [
       [
-        "20261120",
-        90.6
-      ],
-      [
         "20261121",
         90.6
       ],
@@ -20928,15 +19886,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        90.6
+      ],
+      [
+        "20261207",
         90.6
       ]
     ],
     "216146": [
       [
-        "20261120",
-        90.6
-      ],
-      [
         "20261121",
         90.6
       ],
@@ -20998,15 +19956,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        90.6
+      ],
+      [
+        "20261207",
         90.6
       ]
     ],
     "216347": [
       [
-        "20261120",
-        90.5
-      ],
-      [
         "20261121",
         90.5
       ],
@@ -21068,15 +20026,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        90.5
+      ],
+      [
+        "20261207",
         90.5
       ]
     ],
     "202468": [
       [
-        "20261120",
-        90.0
-      ],
-      [
         "20261121",
         90.0
       ],
@@ -21138,15 +20096,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        90.0
+      ],
+      [
+        "20261207",
         90.0
       ]
     ],
     "214096": [
       [
-        "20261120",
-        85.8
-      ],
-      [
         "20261121",
         85.8
       ],
@@ -21208,15 +20166,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        85.8
+      ],
+      [
+        "20261207",
         85.8
       ]
     ],
     "201514": [
       [
-        "20261120",
-        85.8
-      ],
-      [
         "20261121",
         85.8
       ],
@@ -21278,15 +20236,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        85.8
+      ],
+      [
+        "20261207",
         85.8
       ]
     ],
     "216153": [
       [
-        "20261120",
-        84.1
-      ],
-      [
         "20261121",
         84.1
       ],
@@ -21348,15 +20306,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        84.1
+      ],
+      [
+        "20261207",
         84.1
       ]
     ],
     "202505": [
       [
-        "20261120",
-        83.4
-      ],
-      [
         "20261121",
         83.4
       ],
@@ -21418,15 +20376,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        83.4
+      ],
+      [
+        "20261207",
         83.4
       ]
     ],
     "239475": [
       [
-        "20261120",
-        83.4
-      ],
-      [
         "20261121",
         83.4
       ],
@@ -21488,15 +20446,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        83.4
+      ],
+      [
+        "20261207",
         83.4
       ]
     ],
     "216081": [
       [
-        "20261120",
-        81.7
-      ],
-      [
         "20261121",
         81.7
       ],
@@ -21558,15 +20516,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        81.7
+      ],
+      [
+        "20261207",
         81.7
       ]
     ],
     "201619": [
       [
-        "20261120",
-        81.1
-      ],
-      [
         "20261121",
         81.1
       ],
@@ -21628,15 +20586,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        81.1
+      ],
+      [
+        "20261207",
         81.1
       ]
     ],
     "215713": [
       [
-        "20261120",
-        79.6
-      ],
-      [
         "20261121",
         79.6
       ],
@@ -21698,15 +20656,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        79.6
+      ],
+      [
+        "20261207",
         79.6
       ]
     ],
     "211768": [
       [
-        "20261120",
-        79.4
-      ],
-      [
         "20261121",
         79.4
       ],
@@ -21768,15 +20726,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        79.4
+      ],
+      [
+        "20261207",
         79.4
       ]
     ],
     "222328": [
       [
-        "20261120",
-        78.7
-      ],
-      [
         "20261121",
         78.7
       ],
@@ -21838,15 +20796,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        78.7
+      ],
+      [
+        "20261207",
         78.7
       ]
     ],
     "210722": [
       [
-        "20261120",
-        77.5
-      ],
-      [
         "20261121",
         77.5
       ],
@@ -21908,15 +20866,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        77.5
+      ],
+      [
+        "20261207",
         77.5
       ]
     ],
     "221012": [
       [
-        "20261120",
-        76.6
-      ],
-      [
         "20261121",
         76.6
       ],
@@ -21978,15 +20936,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        76.6
+      ],
+      [
+        "20261207",
         76.6
       ]
     ],
     "223670": [
       [
-        "20261120",
-        76.3
-      ],
-      [
         "20261121",
         76.3
       ],
@@ -22048,15 +21006,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        76.3
+      ],
+      [
+        "20261207",
         76.3
       ]
     ],
     "260300": [
       [
-        "20261120",
-        76.3
-      ],
-      [
         "20261121",
         76.3
       ],
@@ -22118,15 +21076,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        76.3
+      ],
+      [
+        "20261207",
         76.3
       ]
     ],
     "214939": [
       [
-        "20261120",
-        75.6
-      ],
-      [
         "20261121",
         75.6
       ],
@@ -22188,15 +21146,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        75.6
+      ],
+      [
+        "20261207",
         75.6
       ]
     ],
     "201662": [
       [
-        "20261120",
-        75.6
-      ],
-      [
         "20261121",
         75.6
       ],
@@ -22258,15 +21216,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        75.6
+      ],
+      [
+        "20261207",
         75.6
       ]
     ],
     "213631": [
       [
-        "20261120",
-        72.1
-      ],
-      [
         "20261121",
         72.1
       ],
@@ -22328,15 +21286,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        72.1
+      ],
+      [
+        "20261207",
         72.1
       ]
     ],
     "211533": [
       [
-        "20261120",
-        71.9
-      ],
-      [
         "20261121",
         71.9
       ],
@@ -22398,15 +21356,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        71.9
+      ],
+      [
+        "20261207",
         71.9
       ]
     ],
     "211148": [
       [
-        "20261120",
-        71.2
-      ],
-      [
         "20261121",
         71.2
       ],
@@ -22468,15 +21426,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        71.2
+      ],
+      [
+        "20261207",
         71.2
       ]
     ],
     "215613": [
       [
-        "20261120",
-        71.1
-      ],
-      [
         "20261121",
         71.1
       ],
@@ -22538,15 +21496,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        71.1
+      ],
+      [
+        "20261207",
         71.1
       ]
     ],
     "223253": [
       [
-        "20261120",
-        69.6
-      ],
-      [
         "20261121",
         69.6
       ],
@@ -22608,15 +21566,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        69.6
+      ],
+      [
+        "20261207",
         69.6
       ]
     ],
     "206252": [
       [
-        "20261120",
-        69.5
-      ],
-      [
         "20261121",
         69.5
       ],
@@ -22678,15 +21636,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        69.5
+      ],
+      [
+        "20261207",
         69.5
       ]
     ],
     "220548": [
       [
-        "20261120",
-        69.2
-      ],
-      [
         "20261121",
         69.2
       ],
@@ -22748,15 +21706,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        69.3
+      ],
+      [
+        "20261207",
         69.3
       ]
     ],
     "220367": [
       [
-        "20261120",
-        69.2
-      ],
-      [
         "20261121",
         69.2
       ],
@@ -22818,15 +21776,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        69.2
+      ],
+      [
+        "20261207",
         69.2
       ]
     ],
     "221024": [
       [
-        "20261120",
-        68.2
-      ],
-      [
         "20261121",
         68.2
       ],
@@ -22888,15 +21846,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        68.2
+      ],
+      [
+        "20261207",
         68.2
       ]
     ],
     "206420": [
       [
-        "20261120",
-        67.2
-      ],
-      [
         "20261121",
         67.2
       ],
@@ -22958,15 +21916,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        67.2
+      ],
+      [
+        "20261207",
         67.2
       ]
     ],
     "220348": [
       [
-        "20261120",
-        67.1
-      ],
-      [
         "20261121",
         67.1
       ],
@@ -23028,15 +21986,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        67.1
+      ],
+      [
+        "20261207",
         67.1
       ]
     ],
     "215983": [
       [
-        "20261120",
-        66.7
-      ],
-      [
         "20261121",
         66.7
       ],
@@ -23098,15 +22056,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        66.7
+      ],
+      [
+        "20261207",
         66.7
       ]
     ],
     "206289": [
       [
-        "20261120",
-        65.9
-      ],
-      [
         "20261121",
         65.9
       ],
@@ -23168,15 +22126,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.9
+      ],
+      [
+        "20261207",
         65.9
       ]
     ],
     "223360": [
       [
-        "20261120",
-        65.9
-      ],
-      [
         "20261121",
         65.9
       ],
@@ -23238,15 +22196,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.9
+      ],
+      [
+        "20261207",
         65.9
       ]
     ],
     "211107": [
       [
-        "20261120",
-        65.6
-      ],
-      [
         "20261121",
         65.6
       ],
@@ -23308,15 +22266,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.6
+      ],
+      [
+        "20261207",
         65.6
       ]
     ],
     "202663": [
       [
-        "20261120",
-        65.0
-      ],
-      [
         "20261121",
         65.0
       ],
@@ -23378,15 +22336,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        65.0
+      ],
+      [
+        "20261207",
         65.0
       ]
     ],
     "215785": [
       [
-        "20261120",
-        64.3
-      ],
-      [
         "20261121",
         64.3
       ],
@@ -23448,15 +22406,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.5
+      ],
+      [
+        "20261207",
         64.5
       ]
     ],
     "239383": [
       [
-        "20261120",
-        64.1
-      ],
-      [
         "20261121",
         64.1
       ],
@@ -23518,15 +22476,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        64.1
+      ],
+      [
+        "20261207",
         64.1
       ]
     ],
     "214643": [
       [
-        "20261120",
-        63.8
-      ],
-      [
         "20261121",
         63.8
       ],
@@ -23588,15 +22546,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.8
+      ],
+      [
+        "20261207",
         63.8
       ]
     ],
     "266671": [
       [
-        "20261120",
-        63.8
-      ],
-      [
         "20261121",
         63.8
       ],
@@ -23658,15 +22616,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        63.8
+      ],
+      [
+        "20261207",
         63.8
       ]
     ],
     "220750": [
       [
-        "20261120",
-        62.8
-      ],
-      [
         "20261121",
         62.8
       ],
@@ -23728,15 +22686,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.8
+      ],
+      [
+        "20261207",
         62.8
       ]
     ],
     "211713": [
       [
-        "20261120",
-        62.4
-      ],
-      [
         "20261121",
         62.4
       ],
@@ -23798,15 +22756,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.4
+      ],
+      [
+        "20261207",
         62.4
       ]
     ],
     "220704": [
       [
-        "20261120",
-        62.3
-      ],
-      [
         "20261121",
         62.3
       ],
@@ -23868,15 +22826,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.3
+      ],
+      [
+        "20261207",
         62.3
       ]
     ],
     "211701": [
       [
-        "20261120",
-        61.8
-      ],
-      [
         "20261121",
         61.8
       ],
@@ -23938,6 +22896,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        62.0
+      ],
+      [
+        "20261207",
         62.0
       ]
     ],
@@ -23997,13 +22959,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         61.5
+      ],
+      [
+        "20261207",
+        61.5
       ]
     ],
     "220714": [
-      [
-        "20261120",
-        61.0
-      ],
       [
         "20261121",
         61.0
@@ -24066,15 +23028,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.2
+      ],
+      [
+        "20261207",
         61.2
       ]
     ],
     "221909": [
       [
-        "20261120",
-        61.1
-      ],
-      [
         "20261121",
         61.1
       ],
@@ -24136,15 +23098,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.1
+      ],
+      [
+        "20261207",
         61.1
       ]
     ],
     "211843": [
       [
-        "20261120",
-        61.0
-      ],
-      [
         "20261121",
         61.0
       ],
@@ -24206,15 +23168,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        61.0
+      ],
+      [
+        "20261207",
         61.0
       ]
     ],
     "260172": [
       [
-        "20261120",
-        60.7
-      ],
-      [
         "20261121",
         60.7
       ],
@@ -24276,15 +23238,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.7
+      ],
+      [
+        "20261207",
         60.7
       ]
     ],
     "263857": [
       [
-        "20261120",
-        60.7
-      ],
-      [
         "20261121",
         60.7
       ],
@@ -24346,15 +23308,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.7
+      ],
+      [
+        "20261207",
         60.7
       ]
     ],
     "211337": [
       [
-        "20261120",
-        60.3
-      ],
-      [
         "20261121",
         60.3
       ],
@@ -24416,15 +23378,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.4
+      ],
+      [
+        "20261207",
         60.4
       ]
     ],
     "203501": [
       [
-        "20261120",
-        59.9
-      ],
-      [
         "20261121",
         59.9
       ],
@@ -24486,15 +23448,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.4
+      ],
+      [
+        "20261207",
         60.4
       ]
     ],
     "216083": [
       [
-        "20261120",
-        60.0
-      ],
-      [
         "20261121",
         60.0
       ],
@@ -24556,15 +23518,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.3
+      ],
+      [
+        "20261207",
         60.3
       ]
     ],
     "220520": [
       [
-        "20261120",
-        60.3
-      ],
-      [
         "20261121",
         60.3
       ],
@@ -24626,15 +23588,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        60.3
+      ],
+      [
+        "20261207",
         60.3
       ]
     ],
     "230319": [
       [
-        "20261120",
-        59.9
-      ],
-      [
         "20261121",
         59.9
       ],
@@ -24696,15 +23658,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.9
+      ],
+      [
+        "20261207",
         59.9
       ]
     ],
     "220716": [
       [
-        "20261120",
-        61.0
-      ],
-      [
         "20261121",
         61.0
       ],
@@ -24766,15 +23728,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.9
+      ],
+      [
+        "20261207",
         59.9
       ]
     ],
     "202499": [
       [
-        "20261120",
-        59.3
-      ],
-      [
         "20261121",
         59.3
       ],
@@ -24836,15 +23798,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        59.3
+      ],
+      [
+        "20261207",
         59.3
       ]
     ],
     "221883": [
       [
-        "20261120",
-        58.8
-      ],
-      [
         "20261121",
         58.8
       ],
@@ -24906,15 +23868,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        58.7
+      ],
+      [
+        "20261207",
         58.7
       ]
     ],
     "211817": [
       [
-        "20261120",
-        59.4
-      ],
-      [
         "20261121",
         59.4
       ],
@@ -24976,15 +23938,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        58.5
+      ],
+      [
+        "20261207",
         58.5
       ]
     ],
     "233741": [
       [
-        "20261120",
-        57.5
-      ],
-      [
         "20261121",
         57.5
       ],
@@ -25046,15 +24008,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.9
+      ],
+      [
+        "20261207",
         57.9
       ]
     ],
     "214388": [
       [
-        "20261120",
-        57.5
-      ],
-      [
         "20261121",
         57.5
       ],
@@ -25116,15 +24078,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.8
+      ],
+      [
+        "20261207",
         57.8
       ]
     ],
     "222045": [
       [
-        "20261120",
-        57.4
-      ],
-      [
         "20261121",
         57.4
       ],
@@ -25186,15 +24148,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.5
+      ],
+      [
+        "20261207",
         57.5
       ]
     ],
     "214040": [
       [
-        "20261120",
-        57.4
-      ],
-      [
         "20261121",
         57.4
       ],
@@ -25256,15 +24218,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.2
+      ],
+      [
+        "20261207",
         57.2
       ]
     ],
     "220309": [
       [
-        "20261120",
-        57.0
-      ],
-      [
         "20261121",
         57.0
       ],
@@ -25326,15 +24288,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.2
+      ],
+      [
+        "20261207",
         57.2
       ]
     ],
     "238184": [
       [
-        "20261120",
-        57.1
-      ],
-      [
         "20261121",
         57.1
       ],
@@ -25396,15 +24358,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.1
+      ],
+      [
+        "20261207",
         57.1
       ]
     ],
     "221054": [
       [
-        "20261120",
-        57.1
-      ],
-      [
         "20261121",
         57.1
       ],
@@ -25466,15 +24428,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.1
+      ],
+      [
+        "20261207",
         57.1
       ]
     ],
     "211651": [
       [
-        "20261120",
-        57.0
-      ],
-      [
         "20261121",
         57.0
       ],
@@ -25536,15 +24498,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        57.0
+      ],
+      [
+        "20261207",
         57.0
       ]
     ],
     "219917": [
       [
-        "20261120",
-        56.8
-      ],
-      [
         "20261121",
         56.8
       ],
@@ -25606,15 +24568,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        56.8
+      ],
+      [
+        "20261207",
         56.8
       ]
     ],
     "215035": [
       [
-        "20261120",
-        55.9
-      ],
-      [
         "20261121",
         55.9
       ],
@@ -25676,15 +24638,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.9
+      ],
+      [
+        "20261207",
         55.9
       ]
     ],
     "214082": [
       [
-        "20261120",
-        55.5
-      ],
-      [
         "20261121",
         55.5
       ],
@@ -25746,15 +24708,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.8
+      ],
+      [
+        "20261207",
         55.8
       ]
     ],
     "211684": [
       [
-        "20261120",
-        55.7
-      ],
-      [
         "20261121",
         55.7
       ],
@@ -25816,15 +24778,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.7
+      ],
+      [
+        "20261207",
         55.7
       ]
     ],
     "213710": [
       [
-        "20261120",
-        55.6
-      ],
-      [
         "20261121",
         55.6
       ],
@@ -25886,15 +24848,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.6
+      ],
+      [
+        "20261207",
         55.6
       ]
     ],
     "221333": [
       [
-        "20261120",
-        55.4
-      ],
-      [
         "20261121",
         55.4
       ],
@@ -25956,15 +24918,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        55.4
+      ],
+      [
+        "20261207",
         55.4
       ]
     ],
     "201709": [
       [
-        "20261120",
-        54.3
-      ],
-      [
         "20261121",
         54.3
       ],
@@ -26026,15 +24988,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.6
+      ],
+      [
+        "20261207",
         54.6
       ]
     ],
     "215872": [
       [
-        "20261120",
-        54.4
-      ],
-      [
         "20261121",
         54.4
       ],
@@ -26096,15 +25058,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        54.4
+      ],
+      [
+        "20261207",
         54.4
       ]
     ],
     "252499": [
       [
-        "20261120",
-        53.5
-      ],
-      [
         "20261121",
         53.5
       ],
@@ -26166,15 +25128,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.6
+      ],
+      [
+        "20261207",
         53.6
       ]
     ],
     "203530": [
       [
-        "20261120",
-        52.8
-      ],
-      [
         "20261121",
         52.8
       ],
@@ -26236,15 +25198,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        53.2
+      ],
+      [
+        "20261207",
         53.2
       ]
     ],
     "213583": [
       [
-        "20261120",
-        52.3
-      ],
-      [
         "20261121",
         52.3
       ],
@@ -26306,15 +25268,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.7
+      ],
+      [
+        "20261207",
         52.7
       ]
     ],
     "222145": [
       [
-        "20261120",
-        52.6
-      ],
-      [
         "20261121",
         52.6
       ],
@@ -26376,15 +25338,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.6
+      ],
+      [
+        "20261207",
         52.6
       ]
     ],
     "221354": [
       [
-        "20261120",
-        52.5
-      ],
-      [
         "20261121",
         52.5
       ],
@@ -26446,15 +25408,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        52.5
+      ],
+      [
+        "20261207",
         52.5
       ]
     ],
     "269714": [
       [
-        "20261120",
-        51.9
-      ],
-      [
         "20261121",
         51.9
       ],
@@ -26516,15 +25478,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.9
+      ],
+      [
+        "20261207",
         51.9
       ]
     ],
     "260168": [
       [
-        "20261120",
-        51.9
-      ],
-      [
         "20261121",
         51.9
       ],
@@ -26586,15 +25548,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.9
+      ],
+      [
+        "20261207",
         51.9
       ]
     ],
     "259871": [
       [
-        "20261120",
-        51.9
-      ],
-      [
         "20261121",
         51.9
       ],
@@ -26656,15 +25618,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.9
+      ],
+      [
+        "20261207",
         51.9
       ]
     ],
     "221803": [
       [
-        "20261120",
-        51.9
-      ],
-      [
         "20261121",
         51.9
       ],
@@ -26726,15 +25688,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.9
+      ],
+      [
+        "20261207",
         51.9
       ]
     ],
     "267020": [
       [
-        "20261120",
-        51.9
-      ],
-      [
         "20261121",
         51.9
       ],
@@ -26796,15 +25758,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.9
+      ],
+      [
+        "20261207",
         51.9
       ]
     ],
     "215370": [
       [
-        "20261120",
-        51.7
-      ],
-      [
         "20261121",
         51.7
       ],
@@ -26866,15 +25828,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.8
+      ],
+      [
+        "20261207",
         51.8
       ]
     ],
     "201533": [
       [
-        "20261120",
-        51.7
-      ],
-      [
         "20261121",
         51.7
       ],
@@ -26936,15 +25898,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.4
+      ],
+      [
+        "20261207",
         51.4
       ]
     ],
     "215910": [
       [
-        "20261120",
-        52.9
-      ],
-      [
         "20261121",
         52.9
       ],
@@ -27006,15 +25968,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        51.3
+      ],
+      [
+        "20261207",
         51.3
       ]
     ],
     "222661": [
       [
-        "20261120",
-        50.9
-      ],
-      [
         "20261121",
         50.9
       ],
@@ -27076,15 +26038,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.9
+      ],
+      [
+        "20261207",
         50.9
       ]
     ],
     "222601": [
       [
-        "20261120",
-        50.7
-      ],
-      [
         "20261121",
         50.7
       ],
@@ -27146,15 +26108,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.7
+      ],
+      [
+        "20261207",
         50.7
       ]
     ],
     "259733": [
       [
-        "20261120",
-        50.2
-      ],
-      [
         "20261121",
         50.2
       ],
@@ -27216,15 +26178,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.6
+      ],
+      [
+        "20261207",
         50.6
       ]
     ],
     "238075": [
       [
-        "20261120",
-        51.4
-      ],
-      [
         "20261121",
         51.4
       ],
@@ -27286,15 +26248,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.5
+      ],
+      [
+        "20261207",
         50.5
       ]
     ],
     "201548": [
       [
-        "20261120",
-        50.1
-      ],
-      [
         "20261121",
         50.1
       ],
@@ -27356,15 +26318,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        50.1
+      ],
+      [
+        "20261207",
         50.1
       ]
     ],
     "222966": [
       [
-        "20261120",
-        49.9
-      ],
-      [
         "20261121",
         49.9
       ],
@@ -27426,15 +26388,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.9
+      ],
+      [
+        "20261207",
         49.9
       ]
     ],
     "215453": [
       [
-        "20261120",
-        49.8
-      ],
-      [
         "20261121",
         49.8
       ],
@@ -27496,15 +26458,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.8
+      ],
+      [
+        "20261207",
         49.8
       ]
     ],
     "214906": [
       [
-        "20261120",
-        49.3
-      ],
-      [
         "20261121",
         49.3
       ],
@@ -27566,15 +26528,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.6
+      ],
+      [
+        "20261207",
         49.6
       ]
     ],
     "223194": [
       [
-        "20261120",
-        49.2
-      ],
-      [
         "20261121",
         49.2
       ],
@@ -27636,15 +26598,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.3
+      ],
+      [
+        "20261207",
         49.3
       ]
     ],
     "220554": [
       [
-        "20261120",
-        49.3
-      ],
-      [
         "20261121",
         49.3
       ],
@@ -27706,15 +26668,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.3
+      ],
+      [
+        "20261207",
         49.3
       ]
     ],
     "203514": [
       [
-        "20261120",
-        49.0
-      ],
-      [
         "20261121",
         49.0
       ],
@@ -27776,15 +26738,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.0
+      ],
+      [
+        "20261207",
         49.0
       ]
     ],
     "247669": [
       [
-        "20261120",
-        49.0
-      ],
-      [
         "20261121",
         49.0
       ],
@@ -27846,15 +26808,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        49.0
+      ],
+      [
+        "20261207",
         49.0
       ]
     ],
     "210622": [
       [
-        "20261120",
-        48.8
-      ],
-      [
         "20261121",
         48.8
       ],
@@ -27916,15 +26878,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.8
+      ],
+      [
+        "20261207",
         48.8
       ]
     ],
     "215020": [
       [
-        "20261120",
-        48.1
-      ],
-      [
         "20261121",
         48.1
       ],
@@ -27986,15 +26948,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.4
+      ],
+      [
+        "20261207",
         48.4
       ]
     ],
     "213887": [
       [
-        "20261120",
-        48.2
-      ],
-      [
         "20261121",
         48.2
       ],
@@ -28056,15 +27018,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        48.2
+      ],
+      [
+        "20261207",
         48.2
       ]
     ],
     "221407": [
       [
-        "20261120",
-        47.2
-      ],
-      [
         "20261121",
         47.2
       ],
@@ -28126,15 +27088,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.2
+      ],
+      [
+        "20261207",
         47.2
       ]
     ],
     "220465": [
       [
-        "20261120",
-        47.0
-      ],
-      [
         "20261121",
         47.0
       ],
@@ -28196,15 +27158,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        47.0
+      ],
+      [
+        "20261207",
         47.0
       ]
     ],
     "221905": [
       [
-        "20261120",
-        46.8
-      ],
-      [
         "20261121",
         46.8
       ],
@@ -28266,15 +27228,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.8
+      ],
+      [
+        "20261207",
         46.8
       ]
     ],
     "243420": [
       [
-        "20261120",
-        46.7
-      ],
-      [
         "20261121",
         46.7
       ],
@@ -28336,15 +27298,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.7
+      ],
+      [
+        "20261207",
         46.7
       ]
     ],
     "205925": [
       [
-        "20261120",
-        46.2
-      ],
-      [
         "20261121",
         46.2
       ],
@@ -28406,15 +27368,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        46.5
+      ],
+      [
+        "20261207",
         46.5
       ]
     ],
     "221039": [
       [
-        "20261120",
-        45.8
-      ],
-      [
         "20261121",
         45.8
       ],
@@ -28476,15 +27438,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.8
+      ],
+      [
+        "20261207",
         45.8
       ]
     ],
     "263644": [
       [
-        "20261120",
-        45.1
-      ],
-      [
         "20261121",
         45.1
       ],
@@ -28546,15 +27508,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.1
+      ],
+      [
+        "20261207",
         45.1
       ]
     ],
     "221237": [
       [
-        "20261120",
-        44.9
-      ],
-      [
         "20261121",
         44.9
       ],
@@ -28616,15 +27578,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        45.0
+      ],
+      [
+        "20261207",
         45.0
       ]
     ],
     "220699": [
       [
-        "20261120",
-        44.4
-      ],
-      [
         "20261121",
         44.4
       ],
@@ -28686,15 +27648,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        44.4
+      ],
+      [
+        "20261207",
         44.4
       ]
     ],
     "215899": [
       [
-        "20261120",
-        44.2
-      ],
-      [
         "20261121",
         44.2
       ],
@@ -28756,15 +27718,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        44.2
+      ],
+      [
+        "20261207",
         44.2
       ]
     ],
     "220435": [
       [
-        "20261120",
-        43.8
-      ],
-      [
         "20261121",
         43.8
       ],
@@ -28826,15 +27788,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        43.9
+      ],
+      [
+        "20261207",
         43.9
       ]
     ],
     "211539": [
       [
-        "20261120",
-        43.0
-      ],
-      [
         "20261121",
         43.0
       ],
@@ -28896,15 +27858,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        43.6
+      ],
+      [
+        "20261207",
         43.6
       ]
     ],
     "216016": [
       [
-        "20261120",
-        43.4
-      ],
-      [
         "20261121",
         43.4
       ],
@@ -28966,15 +27928,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        43.4
+      ],
+      [
+        "20261207",
         43.4
       ]
     ],
     "221257": [
       [
-        "20261120",
-        42.4
-      ],
-      [
         "20261121",
         42.4
       ],
@@ -29036,15 +27998,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.9
+      ],
+      [
+        "20261207",
         42.9
       ]
     ],
     "214459": [
       [
-        "20261120",
-        42.9
-      ],
-      [
         "20261121",
         42.9
       ],
@@ -29106,15 +28068,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.9
+      ],
+      [
+        "20261207",
         42.9
       ]
     ],
     "220722": [
       [
-        "20261120",
-        42.3
-      ],
-      [
         "20261121",
         42.3
       ],
@@ -29176,15 +28138,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        42.3
+      ],
+      [
+        "20261207",
         42.3
       ]
     ],
     "221406": [
       [
-        "20261120",
-        41.9
-      ],
-      [
         "20261121",
         41.9
       ],
@@ -29246,15 +28208,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        41.9
+      ],
+      [
+        "20261207",
         41.9
       ]
     ],
     "215936": [
       [
-        "20261120",
-        41.0
-      ],
-      [
         "20261121",
         41.0
       ],
@@ -29316,15 +28278,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        41.4
+      ],
+      [
+        "20261207",
         41.4
       ]
     ],
     "216566": [
       [
-        "20261120",
-        40.9
-      ],
-      [
         "20261121",
         40.9
       ],
@@ -29386,15 +28348,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        40.9
+      ],
+      [
+        "20261207",
         40.9
       ]
     ],
     "214593": [
       [
-        "20261120",
-        40.6
-      ],
-      [
         "20261121",
         40.6
       ],
@@ -29456,15 +28418,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        40.6
+      ],
+      [
+        "20261207",
         40.6
       ]
     ],
     "222290": [
       [
-        "20261120",
-        40.5
-      ],
-      [
         "20261121",
         40.5
       ],
@@ -29526,15 +28488,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        40.4
+      ],
+      [
+        "20261207",
         40.4
       ]
     ],
     "260664": [
       [
-        "20261120",
-        40.3
-      ],
-      [
         "20261121",
         40.3
       ],
@@ -29596,15 +28558,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        40.3
+      ],
+      [
+        "20261207",
         40.3
       ]
     ],
     "220416": [
       [
-        "20261120",
-        39.9
-      ],
-      [
         "20261121",
         39.9
       ],
@@ -29666,15 +28628,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        39.9
+      ],
+      [
+        "20261207",
         39.9
       ]
     ],
     "206417": [
       [
-        "20261120",
-        40.8
-      ],
-      [
         "20261121",
         40.8
       ],
@@ -29736,6 +28698,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        39.5
+      ],
+      [
+        "20261207",
         39.5
       ]
     ],
@@ -29771,13 +28737,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         37.6
+      ],
+      [
+        "20261207",
+        37.6
       ]
     ],
     "266376": [
-      [
-        "20261120",
-        37.4
-      ],
       [
         "20261121",
         37.4
@@ -29840,15 +28806,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        37.4
+      ],
+      [
+        "20261207",
         37.4
       ]
     ],
     "215037": [
       [
-        "20261120",
-        37.1
-      ],
-      [
         "20261121",
         37.1
       ],
@@ -29910,6 +28876,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        37.1
+      ],
+      [
+        "20261207",
         37.1
       ]
     ],
@@ -29969,13 +28939,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         36.7
+      ],
+      [
+        "20261207",
+        36.7
       ]
     ],
     "221243": [
-      [
-        "20261120",
-        36.5
-      ],
       [
         "20261121",
         36.5
@@ -30038,6 +29008,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        36.5
+      ],
+      [
+        "20261207",
         36.5
       ]
     ],
@@ -30097,13 +29071,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         36.4
+      ],
+      [
+        "20261207",
+        36.4
       ]
     ],
     "220742": [
-      [
-        "20261120",
-        36.2
-      ],
       [
         "20261121",
         36.2
@@ -30166,15 +29140,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        36.2
+      ],
+      [
+        "20261207",
         36.2
       ]
     ],
     "210886": [
       [
-        "20261120",
-        37.2
-      ],
-      [
         "20261121",
         37.2
       ],
@@ -30236,15 +29210,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.7
+      ],
+      [
+        "20261207",
         35.7
       ]
     ],
     "201585": [
       [
-        "20261120",
-        35.3
-      ],
-      [
         "20261121",
         35.3
       ],
@@ -30306,15 +29280,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.3
+      ],
+      [
+        "20261207",
         35.3
       ]
     ],
     "211279": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30376,15 +29350,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "221236": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30446,15 +29420,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "221307": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30516,15 +29490,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "223333": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30586,15 +29560,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "211814": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30656,15 +29630,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "236955": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30726,15 +29700,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "223168": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30796,6 +29770,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
@@ -30831,13 +29809,13 @@ window.TENNIS_DATA = {
       [
         "20261206",
         35.0
+      ],
+      [
+        "20261207",
+        35.0
       ]
     ],
     "222559": [
-      [
-        "20261120",
-        35.0
-      ],
       [
         "20261121",
         35.0
@@ -30900,15 +29878,15 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ],
     "214461": [
       [
-        "20261120",
-        35.0
-      ],
-      [
         "20261121",
         35.0
       ],
@@ -30970,6 +29948,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261206",
+        35.0
+      ],
+      [
+        "20261207",
         35.0
       ]
     ]
