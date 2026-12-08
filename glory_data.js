@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-07 19:58 UTC",
+  "UPDATED": "2026-12-08 02:36 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -50,24 +50,6 @@ window.GLORY_DATA = {
       "text": "Stian Solberg es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:new1:LeBron James",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "LeBron James es nuevo nº1 · Road to Glory",
-      "weight": 92,
-      "firstSeen": "2026-11-23"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.players:new1:Dak Prescott",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-road-to-glory",
-      "text": "Dak Prescott es nuevo nº1 · Road to Glory",
-      "weight": 92,
-      "firstSeen": "2026-11-23"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
@@ -248,15 +230,6 @@ window.GLORY_DATA = {
       "text": "Mohammed Siraj cae del top-10 · Road to Glory",
       "weight": 74,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:out:Erik Karlsson",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Erik Karlsson cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-11-23"
     }
   ],
   "REPORTS": [],
@@ -309,8 +282,8 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Stian Solberg",
-      "Matthew Schaefer",
       "Macklin Celebrini",
+      "Matthew Schaefer",
       "Cole Hutson",
       "Beckett Sennecke",
       "Jack Hughes",

@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-07 19:58 UTC",
+  "UPDATED": "2026-12-08 02:36 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1664,
+    "matches": 1666,
     "archives": [
       {
         "name": "Tests",
@@ -13,11 +13,11 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 175
+        "matches": 178
       },
       {
         "name": "T20Is",
-        "matches": 964
+        "matches": 963
       },
       {
         "name": "IPL",
@@ -638,8 +638,8 @@ window.CRICKET_DATA = {
           "batting": 23.3,
           "bowling": 52.6,
           "overall": 81.2,
-          "runs": 765,
-          "wickets": 73
+          "runs": 783,
+          "wickets": 74
         },
         {
           "id": "ar-mcbrine",
@@ -784,7 +784,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.5,
           "overall": 24.1,
-          "runs": 1950,
+          "runs": 1955,
           "wickets": 1
         },
         {
@@ -1282,6 +1282,24 @@ window.CRICKET_DATA = {
           "wickets": 0
         },
         {
+          "id": "mohammad-naim",
+          "name": "Mohammad Naim",
+          "role": "Batter",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 91.1,
+          "batting": 91.1,
+          "bowling": 0.1,
+          "overall": 6.5,
+          "runs": 147,
+          "wickets": 0
+        },
+        {
           "id": "gs-dinusha",
           "name": "GS Dinusha",
           "role": "All-rounder",
@@ -1370,24 +1388,6 @@ window.CRICKET_DATA = {
           "overall": 8.0,
           "runs": 708,
           "wickets": 0
-        },
-        {
-          "id": "meet-bhavsar",
-          "name": "Meet Bhavsar",
-          "role": "Cricketer",
-          "country": "Kuwait",
-          "teamCode": "KUW",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 61.4,
-          "batting": 61.4,
-          "bowling": 5.9,
-          "overall": 40.9,
-          "runs": 242,
-          "wickets": 14
         },
         {
           "id": "shadab-khan",

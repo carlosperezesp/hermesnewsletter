@@ -3370,12 +3370,12 @@ window.NBA_DATA = {
       "first": "Jalen",
       "last": "Green",
       "pos": "G",
-      "teamCode": "PHX",
+      "teamCode": "NO",
       "age": 24,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png",
       "colors": {
-        "primary": "#1d1160",
-        "secondary": "#e56020"
+        "primary": "#0c2340",
+        "secondary": "#85714d"
       },
       "score": 58,
       "stats": {
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-07 19:56 UTC",
+  "LAST_UPDATE": "2026-12-08 02:33 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
