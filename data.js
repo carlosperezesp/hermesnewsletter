@@ -21699,9 +21699,9 @@ window.NHL_DATA = {
       "name": "Calum Ritchie",
       "pos": "C",
       "teamCode": "NYI",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#00539b",
         "secondary": "#f47d30"
@@ -25952,9 +25952,9 @@ window.NHL_DATA = {
       "name": "Justin Dowling",
       "pos": "C",
       "teamCode": "NYR",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 36,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#0038a8",
         "secondary": "#ce1126"
@@ -29151,9 +29151,9 @@ window.NHL_DATA = {
       "name": "Tristan Allard",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -29547,9 +29547,9 @@ window.NHL_DATA = {
       "name": "Jani Nyman",
       "pos": "RW",
       "teamCode": "SEA",
-      "age": 22,
-      "country": "Finland",
-      "birthCountry": "FIN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#001628",
         "secondary": "#99d9d9"
@@ -29976,9 +29976,9 @@ window.NHL_DATA = {
       "name": "Cole Schwindt",
       "pos": "RW",
       "teamCode": "FLA",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#041e42",
         "secondary": "#c8102e"
@@ -40669,10 +40669,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 18:48 UTC",
+  "LAST_UPDATE": "2026-12-08 23:46 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T18:48:00Z"
+    "standingsDateTimeUtc": "2026-12-08T23:45:30Z"
   }
 };
