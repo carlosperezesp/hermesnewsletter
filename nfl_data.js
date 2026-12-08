@@ -777,17 +777,17 @@ window.NFL_DATA = {
         "primary": "#003594",
         "secondary": "#869397"
       },
-      "score": 94,
+      "score": 95,
       "stats": {
         "type": "passing",
-        "cmp": 295,
-        "att": 448,
-        "pct": 65.8,
-        "yds": 3340,
+        "cmp": 311,
+        "att": 472,
+        "pct": 65.9,
+        "yds": 3533,
         "ypa": 7.5,
-        "td": 27,
-        "int": 7,
-        "rushYds": 137,
+        "td": 28,
+        "int": 9,
+        "rushYds": 158,
         "rushTd": 0
       },
       "prevRank": 2
@@ -1301,6 +1301,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 3912547,
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "teamCode": "SEA",
+      "age": 29,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#69be28"
+      },
+      "score": 56,
+      "stats": {
+        "type": "passing",
+        "cmp": 156,
+        "att": 252,
+        "pct": 61.9,
+        "yds": 1826,
+        "ypa": 7.2,
+        "td": 12,
+        "int": 11,
+        "rushYds": 106,
+        "rushTd": 1
+      }
+    },
+    {
       "id": 4360423,
       "name": "Michael Penix Jr.",
       "pos": "QB",
@@ -1322,31 +1347,6 @@ window.NFL_DATA = {
         "td": 10,
         "int": 10,
         "rushYds": 111,
-        "rushTd": 1
-      }
-    },
-    {
-      "id": 3912547,
-      "name": "Sam Darnold",
-      "pos": "QB",
-      "teamCode": "SEA",
-      "age": 29,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#69be28"
-      },
-      "score": 54,
-      "stats": {
-        "type": "passing",
-        "cmp": 146,
-        "att": 238,
-        "pct": 61.3,
-        "yds": 1689,
-        "ypa": 7.1,
-        "td": 12,
-        "int": 11,
-        "rushYds": 98,
         "rushTd": 1
       }
     },
@@ -2026,9 +2026,9 @@ window.NFL_DATA = {
           "secondary": "#869397"
         },
         "age": 33,
-        "careerScore": 78.1,
+        "careerScore": 78.7,
         "threshold": 90.0,
-        "gap": 11.9,
+        "gap": 11.3,
         "rings": 0,
         "note": "1–2 temporadas elite + un Super Bowl",
         "prevRank": 1
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-08 07:09 UTC",
+  "LAST_UPDATE": "2026-12-08 16:43 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

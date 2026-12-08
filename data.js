@@ -3342,7 +3342,7 @@ window.NHL_DATA = {
         "p": 22,
         "pm": -2,
         "toi": 19.8,
-        "shots": 71
+        "shots": 70
       },
       "trajectory": [
         41,
@@ -16945,9 +16945,9 @@ window.NHL_DATA = {
       "name": "Carter Yakemchuk",
       "pos": "D",
       "teamCode": "OTT",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 21,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#c52032",
         "secondary": "#c2912c"
@@ -16969,7 +16969,8 @@ window.NHL_DATA = {
         43,
         45,
         50
-      ]
+      ],
+      "legendScore": 47.0
     },
     {
       "id": 8479292,
@@ -40668,10 +40669,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 07:09 UTC",
+  "LAST_UPDATE": "2026-12-08 16:43 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T07:08:45Z"
+    "standingsDateTimeUtc": "2026-12-08T16:43:00Z"
   }
 };
