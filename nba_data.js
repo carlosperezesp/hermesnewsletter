@@ -208,14 +208,14 @@ window.NBA_DATA = {
       "shortName": "Miami",
       "commonName": "Heat",
       "conf": "E",
-      "gp": 21,
+      "gp": 22,
       "w": 14,
-      "l": 7,
-      "winPct": 0.667,
-      "gf": 2497,
-      "ga": 2467,
-      "gd": 30,
-      "score": 57,
+      "l": 8,
+      "winPct": 0.636,
+      "gf": 2607,
+      "ga": 2605,
+      "gd": 2,
+      "score": 52,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "colors": {
         "primary": "#98002e",
@@ -383,6 +383,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "IND",
+      "city": "Indiana Pacers",
+      "shortName": "Indiana",
+      "commonName": "Pacers",
+      "conf": "E",
+      "gp": 23,
+      "w": 9,
+      "l": 14,
+      "winPct": 0.391,
+      "gf": 2606,
+      "ga": 2638,
+      "gd": -32,
+      "score": 30,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "colors": {
+        "primary": "#002d62",
+        "secondary": "#fdbb30"
+      }
+    },
+    {
       "code": "TOR",
       "city": "Toronto Raptors",
       "shortName": "Toronto",
@@ -400,26 +420,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#ce1141",
         "secondary": "#000000"
-      }
-    },
-    {
-      "code": "IND",
-      "city": "Indiana Pacers",
-      "shortName": "Indiana",
-      "commonName": "Pacers",
-      "conf": "E",
-      "gp": 22,
-      "w": 8,
-      "l": 14,
-      "winPct": 0.364,
-      "gf": 2468,
-      "ga": 2528,
-      "gd": -60,
-      "score": 25,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "colors": {
-        "primary": "#002d62",
-        "secondary": "#fdbb30"
       }
     },
     {
@@ -9209,9 +9209,9 @@ window.NBA_DATA = {
         "city": "Indiana Pacers",
         "era": "2024–present",
         "rings": 0,
-        "dynastyScore": 23.8,
+        "dynastyScore": 26.5,
         "threshold": 89.4,
-        "gap": 65.6,
+        "gap": 62.9,
         "note": "2025 NBA Finals · Haliburton era",
         "needs": "Needs at least one title + sustained dominance",
         "colors": {
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 02:33 UTC",
+  "LAST_UPDATE": "2026-12-08 03:08 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

@@ -47,6 +47,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "NJD",
+      "city": "New Jersey Devils",
+      "shortName": "New Jersey",
+      "commonName": "Devils",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 31,
+      "w": 23,
+      "l": 8,
+      "ot": 0,
+      "pts": 46,
+      "gf": 127,
+      "ga": 90,
+      "gd": 37,
+      "score": 68,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#111111"
+      }
+    },
+    {
       "code": "EDM",
       "city": "Edmonton Oilers",
       "shortName": "Edmonton",
@@ -66,28 +88,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#041e42",
         "secondary": "#ff4c00"
-      }
-    },
-    {
-      "code": "NJD",
-      "city": "New Jersey Devils",
-      "shortName": "New Jersey",
-      "commonName": "Devils",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 30,
-      "w": 22,
-      "l": 8,
-      "ot": 0,
-      "pts": 44,
-      "gf": 118,
-      "ga": 88,
-      "gd": 30,
-      "score": 67,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#111111"
       }
     },
     {
@@ -229,15 +229,15 @@ window.NHL_DATA = {
       "commonName": "Lightning",
       "conf": "E",
       "div": "Atlantic",
-      "gp": 28,
+      "gp": 29,
       "w": 17,
       "l": 9,
-      "ot": 2,
-      "pts": 36,
-      "gf": 91,
-      "ga": 83,
-      "gd": 8,
-      "score": 59,
+      "ot": 3,
+      "pts": 37,
+      "gf": 93,
+      "ga": 86,
+      "gd": 7,
+      "score": 58,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
       "colors": {
         "primary": "#002868",
@@ -383,15 +383,15 @@ window.NHL_DATA = {
       "commonName": "Rangers",
       "conf": "E",
       "div": "Metro",
-      "gp": 29,
+      "gp": 30,
       "w": 15,
-      "l": 12,
+      "l": 13,
       "ot": 2,
       "pts": 32,
-      "gf": 85,
-      "ga": 82,
-      "gd": 3,
-      "score": 53,
+      "gf": 87,
+      "ga": 91,
+      "gd": -4,
+      "score": 52,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "colors": {
         "primary": "#0038a8",
@@ -531,6 +531,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "CBJ",
+      "city": "Columbus Blue Jackets",
+      "shortName": "Columbus",
+      "commonName": "Blue Jackets",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 28,
+      "w": 13,
+      "l": 14,
+      "ot": 1,
+      "pts": 27,
+      "gf": 71,
+      "ga": 84,
+      "gd": -13,
+      "score": 47,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+      "colors": {
+        "primary": "#002654",
+        "secondary": "#ce1126"
+      }
+    },
+    {
       "code": "LAK",
       "city": "Los Angeles Kings",
       "shortName": "Los Angeles",
@@ -616,28 +638,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#cf0a2c",
         "secondary": "#111111"
-      }
-    },
-    {
-      "code": "CBJ",
-      "city": "Columbus Blue Jackets",
-      "shortName": "Columbus",
-      "commonName": "Blue Jackets",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 27,
-      "w": 12,
-      "l": 14,
-      "ot": 1,
-      "pts": 25,
-      "gf": 68,
-      "ga": 82,
-      "gd": -14,
-      "score": 46,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "colors": {
-        "primary": "#002654",
-        "secondary": "#ce1126"
       }
     },
     {
@@ -40276,9 +40276,9 @@ window.NHL_DATA = {
         "city": "New York Rangers",
         "era": "2022–present",
         "cups": 0,
-        "dynastyScore": 41.2,
+        "dynastyScore": 40.6,
         "threshold": 89.7,
-        "gap": 48.5,
+        "gap": 49.1,
         "note": "2024 Conference Finals · Panarin–Fox era",
         "needs": "Needs at least one Cup + years of dominance",
         "colors": {
@@ -40323,7 +40323,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 3
+        "prevRank": 2
       },
       {
         "id": 8485366,
@@ -40341,7 +40341,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8484873,
@@ -40516,10 +40516,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 02:33 UTC",
+  "LAST_UPDATE": "2026-12-08 03:08 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T02:33:30Z"
+    "standingsDateTimeUtc": "2026-12-08T03:08:30Z"
   }
 };
