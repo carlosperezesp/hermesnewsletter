@@ -40475,7 +40475,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 4
+        "prevRank": 2
       },
       {
         "id": 8484801,
@@ -40493,7 +40493,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8485366,
@@ -40511,7 +40511,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 3
+        "prevRank": 4
       },
       {
         "id": 8484762,
@@ -40668,10 +40668,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 06:45 UTC",
+  "LAST_UPDATE": "2026-12-08 07:09 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T06:44:45Z"
+    "standingsDateTimeUtc": "2026-12-08T07:08:45Z"
   }
 };
