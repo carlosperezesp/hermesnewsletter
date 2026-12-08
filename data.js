@@ -5196,9 +5196,9 @@ window.NHL_DATA = {
       "name": "Mika Zibanejad",
       "pos": "C",
       "teamCode": "NYR",
-      "age": 33,
-      "country": "Sweden",
-      "birthCountry": "SWE",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#0038a8",
         "secondary": "#ce1126"
@@ -39669,8 +39669,8 @@ window.NHL_DATA = {
           "seriesScore": "0-0"
         },
         {
-          "hi": "FLA",
-          "lo": "TBL",
+          "hi": "TBL",
+          "lo": "FLA",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40669,10 +40669,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 16:43 UTC",
+  "LAST_UPDATE": "2026-12-08 18:48 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T16:43:00Z"
+    "standingsDateTimeUtc": "2026-12-08T18:48:00Z"
   }
 };
