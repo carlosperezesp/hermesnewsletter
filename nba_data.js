@@ -283,6 +283,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "GS",
+      "city": "Golden State Warriors",
+      "shortName": "Golden State",
+      "commonName": "Warriors",
+      "conf": "W",
+      "gp": 22,
+      "w": 12,
+      "l": 10,
+      "winPct": 0.545,
+      "gf": 2449,
+      "ga": 2467,
+      "gd": -18,
+      "score": 43,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "colors": {
+        "primary": "#1d428a",
+        "secondary": "#ffc72c"
+      }
+    },
+    {
       "code": "OKC",
       "city": "Oklahoma City Thunder",
       "shortName": "Oklahoma City",
@@ -300,26 +320,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#007ac1",
         "secondary": "#ef3b24"
-      }
-    },
-    {
-      "code": "GS",
-      "city": "Golden State Warriors",
-      "shortName": "Golden State",
-      "commonName": "Warriors",
-      "conf": "W",
-      "gp": 21,
-      "w": 11,
-      "l": 10,
-      "winPct": 0.524,
-      "gf": 2329,
-      "ga": 2348,
-      "gd": -19,
-      "score": 41,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "colors": {
-        "primary": "#1d428a",
-        "secondary": "#ffc72c"
       }
     },
     {
@@ -383,6 +383,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "TOR",
+      "city": "Toronto Raptors",
+      "shortName": "Toronto",
+      "commonName": "Raptors",
+      "conf": "E",
+      "gp": 22,
+      "w": 9,
+      "l": 13,
+      "winPct": 0.409,
+      "gf": 2478,
+      "ga": 2453,
+      "gd": 25,
+      "score": 36,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "colors": {
+        "primary": "#ce1141",
+        "secondary": "#000000"
+      }
+    },
+    {
       "code": "IND",
       "city": "Indiana Pacers",
       "shortName": "Indiana",
@@ -403,39 +423,19 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "TOR",
-      "city": "Toronto Raptors",
-      "shortName": "Toronto",
-      "commonName": "Raptors",
-      "conf": "E",
-      "gp": 21,
-      "w": 8,
-      "l": 13,
-      "winPct": 0.381,
-      "gf": 2361,
-      "ga": 2342,
-      "gd": 19,
-      "score": 33,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#000000"
-      }
-    },
-    {
       "code": "CHI",
       "city": "Chicago Bulls",
       "shortName": "Chicago",
       "commonName": "Bulls",
       "conf": "E",
-      "gp": 21,
+      "gp": 22,
       "w": 8,
-      "l": 13,
-      "winPct": 0.381,
-      "gf": 2430,
-      "ga": 2546,
-      "gd": -116,
-      "score": 21,
+      "l": 14,
+      "winPct": 0.364,
+      "gf": 2521,
+      "ga": 2664,
+      "gd": -143,
+      "score": 18,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "colors": {
         "primary": "#ce1141",
@@ -463,19 +463,39 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "BKN",
+      "city": "Brooklyn Nets",
+      "shortName": "Brooklyn",
+      "commonName": "Nets",
+      "conf": "E",
+      "gp": 22,
+      "w": 7,
+      "l": 15,
+      "winPct": 0.318,
+      "gf": 2439,
+      "ga": 2572,
+      "gd": -133,
+      "score": 15,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#ffffff"
+      }
+    },
+    {
       "code": "NO",
       "city": "New Orleans Pelicans",
       "shortName": "New Orleans",
       "commonName": "Pelicans",
       "conf": "W",
-      "gp": 23,
+      "gp": 24,
       "w": 7,
-      "l": 16,
-      "winPct": 0.304,
-      "gf": 2626,
-      "ga": 2778,
-      "gd": -152,
-      "score": 13,
+      "l": 17,
+      "winPct": 0.292,
+      "gf": 2745,
+      "ga": 2898,
+      "gd": -153,
+      "score": 12,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "colors": {
         "primary": "#0c2340",
@@ -500,26 +520,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#002b5e",
         "secondary": "#00471b"
-      }
-    },
-    {
-      "code": "BKN",
-      "city": "Brooklyn Nets",
-      "shortName": "Brooklyn",
-      "commonName": "Nets",
-      "conf": "E",
-      "gp": 21,
-      "w": 6,
-      "l": 15,
-      "winPct": 0.286,
-      "gf": 2321,
-      "ga": 2481,
-      "gd": -160,
-      "score": 10,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-      "colors": {
-        "primary": "#000000",
-        "secondary": "#ffffff"
       }
     },
     {
@@ -548,14 +548,14 @@ window.NBA_DATA = {
       "shortName": "Charlotte",
       "commonName": "Hornets",
       "conf": "E",
-      "gp": 20,
+      "gp": 21,
       "w": 5,
-      "l": 15,
-      "winPct": 0.25,
-      "gf": 2045,
-      "ga": 2207,
-      "gd": -162,
-      "score": 6,
+      "l": 16,
+      "winPct": 0.238,
+      "gf": 2156,
+      "ga": 2324,
+      "gd": -168,
+      "score": 5,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "colors": {
         "primary": "#1d1160",
@@ -9157,6 +9157,22 @@ window.NBA_DATA = {
         "prevRank": 5
       },
       {
+        "teamCode": "GS",
+        "city": "Golden State Warriors",
+        "era": "2021–present",
+        "rings": 1,
+        "dynastyScore": 45.7,
+        "threshold": 89.4,
+        "gap": 43.7,
+        "note": "2022 Champions · Curry's final dynasty chapter",
+        "needs": "2–3 more titles + another dominant era needed",
+        "colors": {
+          "primary": "#1d428a",
+          "secondary": "#ffc72c"
+        },
+        "prevRank": 7
+      },
+      {
         "teamCode": "OKC",
         "city": "Oklahoma City Thunder",
         "era": "2023–present",
@@ -9171,22 +9187,6 @@ window.NBA_DATA = {
           "secondary": "#ef3b24"
         },
         "prevRank": 6
-      },
-      {
-        "teamCode": "GS",
-        "city": "Golden State Warriors",
-        "era": "2021–present",
-        "rings": 1,
-        "dynastyScore": 44.5,
-        "threshold": 89.4,
-        "gap": 44.9,
-        "note": "2022 Champions · Curry's final dynasty chapter",
-        "needs": "2–3 more titles + another dominant era needed",
-        "colors": {
-          "primary": "#1d428a",
-          "secondary": "#ffc72c"
-        },
-        "prevRank": 7
       },
       {
         "teamCode": "NY",
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 03:08 UTC",
+  "LAST_UPDATE": "2026-12-08 06:45 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

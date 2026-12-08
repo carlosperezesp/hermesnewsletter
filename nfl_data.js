@@ -233,6 +233,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "SEA",
+      "city": "Seattle Seahawks",
+      "shortName": "Seattle",
+      "commonName": "Seahawks",
+      "conf": "NFC",
+      "div": "NFC West",
+      "gp": 12,
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "winPct": 0.583,
+      "pf": 276,
+      "pa": 205,
+      "pd": 71,
+      "seed": 8,
+      "score": 51,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#69be28"
+      }
+    },
+    {
       "code": "LAR",
       "city": "Los Angeles Rams",
       "shortName": "Los Angeles",
@@ -247,7 +270,7 @@ window.NFL_DATA = {
       "pf": 284,
       "pa": 217,
       "pd": 67,
-      "seed": 7,
+      "seed": 9,
       "score": 51,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "colors": {
@@ -316,7 +339,7 @@ window.NFL_DATA = {
       "pf": 272,
       "pa": 267,
       "pd": 5,
-      "seed": 8,
+      "seed": 7,
       "score": 47,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
       "colors": {
@@ -345,29 +368,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#311d00",
         "secondary": "#ff3c00"
-      }
-    },
-    {
-      "code": "SEA",
-      "city": "Seattle Seahawks",
-      "shortName": "Seattle",
-      "commonName": "Seahawks",
-      "conf": "NFC",
-      "div": "NFC West",
-      "gp": 11,
-      "w": 6,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.545,
-      "pf": 240,
-      "pa": 195,
-      "pd": 45,
-      "seed": 9,
-      "score": 47,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#69be28"
       }
     },
     {
@@ -423,16 +423,16 @@ window.NFL_DATA = {
       "commonName": "Cowboys",
       "conf": "NFC",
       "div": "NFC East",
-      "gp": 12,
+      "gp": 13,
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "winPct": 0.417,
-      "pf": 375,
-      "pa": 351,
-      "pd": 24,
+      "winPct": 0.385,
+      "pf": 385,
+      "pa": 387,
+      "pd": -2,
       "seed": 11,
-      "score": 35,
+      "score": 31,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
       "colors": {
         "primary": "#003594",
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-08 03:08 UTC",
+  "LAST_UPDATE": "2026-12-08 06:45 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-08 03:10 UTC",
+  "UPDATED": "2026-12-08 06:50 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -282,9 +282,9 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Stian Solberg",
+      "Cole Hutson",
       "Macklin Celebrini",
       "Matthew Schaefer",
-      "Cole Hutson",
       "Beckett Sennecke",
       "Jack Hughes",
       "Lane Hutson",
@@ -310,8 +310,8 @@ window.GLORY_DATA = {
       "San Antonio Spurs",
       "Minnesota Timberwolves",
       "Denver Nuggets",
-      "Oklahoma City Thunder",
       "Golden State Warriors",
+      "Oklahoma City Thunder",
       "New York Knicks",
       "Indiana Pacers",
       "Milwaukee Bucks"

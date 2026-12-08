@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-08 03:09 UTC
+// Auto-generated 2026-12-08 06:45 UTC
 window.MOTOGP_DATA = {
-  "UPDATED": "2026-12-08 03:09 UTC",
+  "UPDATED": "2026-12-08 06:45 UTC",
   "SEASON": "2026",
   "ROUND": 0,
   "TOTAL_ROUNDS": 22,
