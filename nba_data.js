@@ -9280,7 +9280,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.8,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 5142718,
@@ -9297,7 +9297,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 5037871,
@@ -9314,7 +9314,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 7
+        "prevRank": 9
       },
       {
         "id": 4871144,
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-09 18:58 UTC",
+  "LAST_UPDATE": "2026-12-09 21:23 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

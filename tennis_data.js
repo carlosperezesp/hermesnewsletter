@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-09 19:04 UTC
+// Auto-generated 2026-12-09 21:26 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-09 19:04 UTC",
+  "UPDATED": "2026-12-09 21:26 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -4434,7 +4434,7 @@ window.TENNIS_DATA = {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
         "round": "Group Stage",
-        "reason": ""
+        "reason": "Eliminado en Group Stage"
       },
       "prevActiveScore": 38.6
     },
@@ -9982,15 +9982,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Group Stage",
-          "w": "Martin Landaluce",
+          "w": "Joel Josef Schwaerzler",
           "w_logo": "",
-          "l": "Joel Josef Schwaerzler",
+          "l": "Martin Landaluce",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 54.1,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 54.1,
           "match_score": 54.1
         },
         {
@@ -10012,7 +10012,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Federico Cina",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "2-4 4-2 4-2 4-3 (7-5)",
           "day": "hoy",
           "scheduled": false,
           "w_score": 35.0,
