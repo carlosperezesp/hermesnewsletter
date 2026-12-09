@@ -103,6 +103,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "BOS",
+      "city": "Boston Celtics",
+      "shortName": "Boston",
+      "commonName": "Celtics",
+      "conf": "E",
+      "gp": 24,
+      "w": 16,
+      "l": 8,
+      "winPct": 0.667,
+      "gf": 2671,
+      "ga": 2465,
+      "gd": 206,
+      "score": 70,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      }
+    },
+    {
       "code": "MEM",
       "city": "Memphis Grizzlies",
       "shortName": "Memphis",
@@ -120,26 +140,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#5d76a9",
         "secondary": "#12173f"
-      }
-    },
-    {
-      "code": "BOS",
-      "city": "Boston Celtics",
-      "shortName": "Boston",
-      "commonName": "Celtics",
-      "conf": "E",
-      "gp": 23,
-      "w": 15,
-      "l": 8,
-      "winPct": 0.652,
-      "gf": 2560,
-      "ga": 2368,
-      "gd": 192,
-      "score": 69,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
       }
     },
     {
@@ -188,14 +188,14 @@ window.NBA_DATA = {
       "shortName": "Atlanta",
       "commonName": "Hawks",
       "conf": "E",
-      "gp": 22,
+      "gp": 23,
       "w": 14,
-      "l": 8,
-      "winPct": 0.636,
-      "gf": 2529,
-      "ga": 2455,
-      "gd": 74,
-      "score": 58,
+      "l": 9,
+      "winPct": 0.609,
+      "gf": 2626,
+      "ga": 2566,
+      "gd": 60,
+      "score": 55,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "colors": {
         "primary": "#e03a3e",
@@ -9047,9 +9047,9 @@ window.NBA_DATA = {
         "city": "Boston Celtics",
         "era": "2022–present",
         "rings": 1,
-        "dynastyScore": 60.0,
+        "dynastyScore": 60.5,
         "threshold": 89.4,
-        "gap": 29.4,
+        "gap": 28.9,
         "note": "2024 Champions · Tatum/Brown core",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9401,7 +9401,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-09 00:17 UTC",
+  "LAST_UPDATE": "2026-12-09 04:47 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-09 00:19 UTC",
+  "UPDATED": "2026-12-09 04:50 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -43,13 +43,31 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Stian Solberg",
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Cole Hutson",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-jovenes-promesas",
-      "text": "Stian Solberg es nuevo nº1 · jóvenes promesas",
+      "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
-      "firstSeen": "2026-12-05"
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jake Guentzel",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Jake Guentzel entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mitch Marner",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Mitch Marner entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
@@ -142,15 +160,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-30"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Artemi Panarin entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-29"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Roman Josi",
       "sport": "nhl",
       "detail": "NHL",
@@ -169,15 +178,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cole Hutson",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Cole Hutson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:AJ Dybantsa",
       "sport": "nba",
       "detail": "NBA",
@@ -185,6 +185,15 @@ window.GLORY_DATA = {
       "text": "AJ Dybantsa entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "David Pastrnak cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:PJ Cummins",
@@ -212,15 +221,6 @@ window.GLORY_DATA = {
       "text": "Trevor Lawrence cae del top-10 · Road to Glory",
       "weight": 74,
       "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:out:Jake Guentzel",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Jake Guentzel cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-06"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Leo Carlsson",
@@ -279,12 +279,12 @@ window.GLORY_DATA = {
       "Nathan MacKinnon",
       "Connor McDavid",
       "Leon Draisaitl",
-      "David Pastrnak",
-      "Artemi Panarin",
       "Mikko Rantanen",
       "Auston Matthews",
+      "Jake Guentzel",
       "Roman Josi",
-      "Cale Makar"
+      "Cale Makar",
+      "Mitch Marner"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -292,23 +292,23 @@ window.GLORY_DATA = {
       "Florida Panthers",
       "St. Louis Blues",
       "Carolina Hurricanes",
-      "Minnesota Wild",
       "Edmonton Oilers",
+      "Minnesota Wild",
       "Dallas Stars",
       "Boston Bruins",
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
-      "Stian Solberg",
       "Cole Hutson",
-      "Macklin Celebrini",
       "Matthew Schaefer",
+      "Macklin Celebrini",
+      "Stian Solberg",
       "Beckett Sennecke",
       "Jack Hughes",
       "Lane Hutson",
+      "Connor Bedard",
       "Jackson LaCombe",
-      "Cutter Gauthier",
-      "Connor Bedard"
+      "Cutter Gauthier"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
