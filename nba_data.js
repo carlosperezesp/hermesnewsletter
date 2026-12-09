@@ -645,13 +645,13 @@ window.NBA_DATA = {
       },
       "score": 96,
       "stats": {
-        "gp": 22,
-        "pts": 31.4,
-        "reb": 12.2,
-        "ast": 3.1,
-        "stl": 1.5,
+        "gp": 23,
+        "pts": 31.6,
+        "reb": 12.3,
+        "ast": 3.0,
+        "stl": 1.4,
         "blk": 3.7,
-        "min": 31.2
+        "min": 31.3
       },
       "legendScore": 57.7,
       "prevRank": 2
@@ -827,13 +827,13 @@ window.NBA_DATA = {
       },
       "score": 84,
       "stats": {
-        "gp": 21,
-        "pts": 26.0,
-        "reb": 7.1,
-        "ast": 6.9,
-        "stl": 0.9,
+        "gp": 22,
+        "pts": 26.3,
+        "reb": 7.2,
+        "ast": 6.7,
+        "stl": 1.0,
         "blk": 0.7,
-        "min": 34.7
+        "min": 34.8
       },
       "legendScore": 62.0,
       "prevRank": 9
@@ -1129,13 +1129,13 @@ window.NBA_DATA = {
       },
       "score": 77,
       "stats": {
-        "gp": 19,
-        "pts": 20.8,
-        "reb": 9.4,
-        "ast": 6.5,
+        "gp": 20,
+        "pts": 20.5,
+        "reb": 9.2,
+        "ast": 6.4,
         "stl": 0.8,
         "blk": 0.5,
-        "min": 34.1
+        "min": 34.2
       },
       "legendScore": 49.1
     },
@@ -1640,31 +1640,6 @@ window.NBA_DATA = {
       "legendScore": 47.2
     },
     {
-      "id": 5037871,
-      "name": "Dylan Harper",
-      "first": "Dylan",
-      "last": "Harper",
-      "pos": "G",
-      "teamCode": "SA",
-      "age": 20,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
-      "colors": {
-        "primary": "#c4ced4",
-        "secondary": "#000000"
-      },
-      "score": 70,
-      "stats": {
-        "gp": 19,
-        "pts": 19.6,
-        "reb": 5.1,
-        "ast": 4.5,
-        "stl": 0.8,
-        "blk": 0.1,
-        "min": 31.2
-      },
-      "legendScore": 41.2
-    },
-    {
       "id": 4431671,
       "name": "Jaden McDaniels",
       "first": "Jaden",
@@ -1704,13 +1679,13 @@ window.NBA_DATA = {
       },
       "score": 70,
       "stats": {
-        "gp": 19,
-        "pts": 19.1,
-        "reb": 5.3,
+        "gp": 20,
+        "pts": 18.6,
+        "reb": 5.2,
         "ast": 3.9,
         "stl": 1.9,
         "blk": 0.3,
-        "min": 30.3
+        "min": 30.5
       },
       "legendScore": 54.2
     },
@@ -1729,10 +1704,10 @@ window.NBA_DATA = {
       },
       "score": 70,
       "stats": {
-        "gp": 23,
-        "pts": 17.5,
-        "reb": 5.6,
-        "ast": 6.5,
+        "gp": 24,
+        "pts": 17.6,
+        "reb": 5.5,
+        "ast": 6.4,
         "stl": 1.0,
         "blk": 0.4,
         "min": 31.0
@@ -1815,6 +1790,31 @@ window.NBA_DATA = {
       "legendScore": 50.6
     },
     {
+      "id": 5037871,
+      "name": "Dylan Harper",
+      "first": "Dylan",
+      "last": "Harper",
+      "pos": "G",
+      "teamCode": "SA",
+      "age": 20,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png",
+      "colors": {
+        "primary": "#c4ced4",
+        "secondary": "#000000"
+      },
+      "score": 69,
+      "stats": {
+        "gp": 20,
+        "pts": 18.9,
+        "reb": 4.9,
+        "ast": 4.2,
+        "stl": 0.8,
+        "blk": 0.1,
+        "min": 30.0
+      },
+      "legendScore": 40.6
+    },
+    {
       "id": 5174563,
       "name": "Kyshawn George",
       "first": "Kyshawn",
@@ -1879,13 +1879,13 @@ window.NBA_DATA = {
       },
       "score": 69,
       "stats": {
-        "gp": 22,
-        "pts": 20.4,
-        "reb": 3.3,
-        "ast": 2.8,
+        "gp": 23,
+        "pts": 20.3,
+        "reb": 3.4,
+        "ast": 2.9,
         "stl": 1.1,
         "blk": 0.4,
-        "min": 31.5
+        "min": 31.7
       },
       "legendScore": 48.6
     },
@@ -2129,13 +2129,13 @@ window.NBA_DATA = {
       },
       "score": 66,
       "stats": {
-        "gp": 23,
+        "gp": 24,
         "pts": 15.6,
         "reb": 8.0,
         "ast": 3.2,
         "stl": 1.3,
         "blk": 0.5,
-        "min": 28.9
+        "min": 29.1
       },
       "legendScore": 41.9
     },
@@ -2554,13 +2554,13 @@ window.NBA_DATA = {
       },
       "score": 63,
       "stats": {
-        "gp": 22,
-        "pts": 13.5,
-        "reb": 7.9,
-        "ast": 2.4,
+        "gp": 23,
+        "pts": 13.8,
+        "reb": 8.1,
+        "ast": 2.6,
         "stl": 0.9,
         "blk": 0.9,
-        "min": 30.9
+        "min": 31.2
       },
       "legendScore": 42.3
     },
@@ -2613,6 +2613,31 @@ window.NBA_DATA = {
         "min": 29.5
       },
       "legendScore": 46.7
+    },
+    {
+      "id": 4869342,
+      "name": "Dyson Daniels",
+      "first": "Dyson",
+      "last": "Daniels",
+      "pos": "G",
+      "teamCode": "ATL",
+      "age": 23,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#c1d32f"
+      },
+      "score": 62,
+      "stats": {
+        "gp": 23,
+        "pts": 9.8,
+        "reb": 8.1,
+        "ast": 5.6,
+        "stl": 2.8,
+        "blk": 0.3,
+        "min": 32.6
+      },
+      "legendScore": 39.7
     },
     {
       "id": 4397189,
@@ -2779,13 +2804,13 @@ window.NBA_DATA = {
       },
       "score": 61,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "pts": 12.7,
         "reb": 4.0,
-        "ast": 5.7,
-        "stl": 1.0,
+        "ast": 5.8,
+        "stl": 0.9,
         "blk": 0.4,
-        "min": 29.5
+        "min": 29.6
       },
       "legendScore": 44.1
     },
@@ -2838,31 +2863,6 @@ window.NBA_DATA = {
         "min": 29.7
       },
       "legendScore": 48.1
-    },
-    {
-      "id": 4869342,
-      "name": "Dyson Daniels",
-      "first": "Dyson",
-      "last": "Daniels",
-      "pos": "G",
-      "teamCode": "ATL",
-      "age": 23,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#c1d32f"
-      },
-      "score": 61,
-      "stats": {
-        "gp": 22,
-        "pts": 9.7,
-        "reb": 8.0,
-        "ast": 5.7,
-        "stl": 2.8,
-        "blk": 0.4,
-        "min": 32.4
-      },
-      "legendScore": 39.1
     },
     {
       "id": 2991230,
@@ -3054,13 +3054,13 @@ window.NBA_DATA = {
       },
       "score": 60,
       "stats": {
-        "gp": 22,
-        "pts": 12.7,
-        "reb": 3.3,
+        "gp": 23,
+        "pts": 12.8,
+        "reb": 3.2,
         "ast": 5.0,
         "stl": 1.2,
         "blk": 0.6,
-        "min": 29.9
+        "min": 30.0
       },
       "legendScore": 47.6
     },
@@ -3154,13 +3154,13 @@ window.NBA_DATA = {
       },
       "score": 59,
       "stats": {
-        "gp": 22,
-        "pts": 14.0,
-        "reb": 3.5,
+        "gp": 23,
+        "pts": 14.1,
+        "reb": 3.3,
         "ast": 2.3,
         "stl": 0.9,
         "blk": 0.3,
-        "min": 25.4
+        "min": 25.8
       },
       "legendScore": 42.0
     },
@@ -3179,13 +3179,13 @@ window.NBA_DATA = {
       },
       "score": 59,
       "stats": {
-        "gp": 24,
+        "gp": 25,
         "pts": 12.8,
-        "reb": 3.2,
+        "reb": 3.3,
         "ast": 5.7,
         "stl": 0.8,
         "blk": 0.2,
-        "min": 24.0
+        "min": 24.5
       },
       "legendScore": 41.0
     },
@@ -3279,13 +3279,13 @@ window.NBA_DATA = {
       },
       "score": 59,
       "stats": {
-        "gp": 23,
-        "pts": 13.4,
+        "gp": 24,
+        "pts": 13.7,
         "reb": 2.9,
         "ast": 4.2,
         "stl": 0.6,
         "blk": 0.1,
-        "min": 28.1
+        "min": 28.3
       },
       "legendScore": 43.0
     },
@@ -3329,13 +3329,13 @@ window.NBA_DATA = {
       },
       "score": 58,
       "stats": {
-        "gp": 22,
-        "pts": 11.7,
+        "gp": 23,
+        "pts": 11.9,
         "reb": 3.8,
-        "ast": 3.0,
+        "ast": 3.1,
         "stl": 1.7,
-        "blk": 0.5,
-        "min": 30.8
+        "blk": 0.6,
+        "min": 31.0
       },
       "legendScore": 40.5
     },
@@ -3621,7 +3621,7 @@ window.NBA_DATA = {
       "last": "Oubre Jr.",
       "pos": "G",
       "teamCode": "IND",
-      "age": 30,
+      "age": 31,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
       "colors": {
         "primary": "#002d62",
@@ -3637,7 +3637,7 @@ window.NBA_DATA = {
         "blk": 0.9,
         "min": 25.5
       },
-      "legendScore": 43.9
+      "legendScore": 44.9
     },
     {
       "id": 5101761,
@@ -3929,13 +3929,13 @@ window.NBA_DATA = {
       },
       "score": 56,
       "stats": {
-        "gp": 22,
-        "pts": 10.6,
+        "gp": 23,
+        "pts": 10.5,
         "reb": 7.3,
         "ast": 1.9,
-        "stl": 0.4,
+        "stl": 0.3,
         "blk": 1.0,
-        "min": 23.5
+        "min": 23.6
       },
       "legendScore": 40.3
     },
@@ -4229,13 +4229,13 @@ window.NBA_DATA = {
       },
       "score": 55,
       "stats": {
-        "gp": 24,
-        "pts": 11.0,
-        "reb": 4.5,
+        "gp": 25,
+        "pts": 10.8,
+        "reb": 4.6,
         "ast": 1.7,
         "stl": 0.8,
-        "blk": 0.7,
-        "min": 27.5
+        "blk": 0.6,
+        "min": 27.7
       },
       "legendScore": 37.8
     },
@@ -4679,8 +4679,8 @@ window.NBA_DATA = {
       },
       "score": 53,
       "stats": {
-        "gp": 24,
-        "pts": 11.0,
+        "gp": 25,
+        "pts": 10.9,
         "reb": 3.4,
         "ast": 1.2,
         "stl": 0.7,
@@ -4829,12 +4829,12 @@ window.NBA_DATA = {
       },
       "score": 52,
       "stats": {
-        "gp": 18,
-        "pts": 10.6,
-        "reb": 4.0,
-        "ast": 0.8,
+        "gp": 19,
+        "pts": 10.4,
+        "reb": 4.1,
+        "ast": 0.7,
         "stl": 0.1,
-        "blk": 1.0,
+        "blk": 1.1,
         "min": 18.7
       },
       "legendScore": 36.1
@@ -4979,13 +4979,13 @@ window.NBA_DATA = {
       },
       "score": 52,
       "stats": {
-        "gp": 18,
-        "pts": 8.6,
-        "reb": 6.9,
+        "gp": 19,
+        "pts": 8.4,
+        "reb": 7.1,
         "ast": 0.8,
         "stl": 0.3,
-        "blk": 1.1,
-        "min": 20.0
+        "blk": 1.0,
+        "min": 19.9
       },
       "legendScore": 35.1
     },
@@ -5054,13 +5054,13 @@ window.NBA_DATA = {
       },
       "score": 51,
       "stats": {
-        "gp": 24,
-        "pts": 8.4,
-        "reb": 5.3,
+        "gp": 25,
+        "pts": 8.3,
+        "reb": 5.2,
         "ast": 2.2,
         "stl": 0.7,
         "blk": 0.0,
-        "min": 23.6
+        "min": 23.3
       },
       "legendScore": 37.5
     },
@@ -5229,13 +5229,13 @@ window.NBA_DATA = {
       },
       "score": 50,
       "stats": {
-        "gp": 16,
-        "pts": 8.2,
+        "gp": 17,
+        "pts": 8.1,
         "reb": 2.9,
         "ast": 4.1,
-        "stl": 0.6,
+        "stl": 0.5,
         "blk": 0.1,
-        "min": 19.1
+        "min": 18.6
       },
       "legendScore": 33.0
     },
@@ -5313,31 +5313,6 @@ window.NBA_DATA = {
         "min": 19.0
       },
       "legendScore": 30.0
-    },
-    {
-      "id": 5149077,
-      "name": "Kingston Flemings",
-      "first": "Kingston",
-      "last": "Flemings",
-      "pos": "G",
-      "teamCode": "ATL",
-      "age": 19,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#c1d32f"
-      },
-      "score": 50,
-      "stats": {
-        "gp": 18,
-        "pts": 7.0,
-        "reb": 3.1,
-        "ast": 4.4,
-        "stl": 0.7,
-        "blk": 0.3,
-        "min": 23.2
-      },
-      "legendScore": 29.0
     },
     {
       "id": 4065778,
@@ -5615,6 +5590,31 @@ window.NBA_DATA = {
       "legendScore": 29.4
     },
     {
+      "id": 5149077,
+      "name": "Kingston Flemings",
+      "first": "Kingston",
+      "last": "Flemings",
+      "pos": "G",
+      "teamCode": "ATL",
+      "age": 19,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5149077.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#c1d32f"
+      },
+      "score": 49,
+      "stats": {
+        "gp": 19,
+        "pts": 6.9,
+        "reb": 2.9,
+        "ast": 4.4,
+        "stl": 0.7,
+        "blk": 0.3,
+        "min": 23.3
+      },
+      "legendScore": 28.4
+    },
+    {
       "id": 2995706,
       "name": "Mario Hezonja",
       "first": "Mario",
@@ -5754,13 +5754,13 @@ window.NBA_DATA = {
       },
       "score": 49,
       "stats": {
-        "gp": 19,
-        "pts": 8.6,
-        "reb": 3.6,
-        "ast": 0.8,
+        "gp": 20,
+        "pts": 8.7,
+        "reb": 3.8,
+        "ast": 0.9,
         "stl": 0.6,
-        "blk": 0.3,
-        "min": 17.6
+        "blk": 0.2,
+        "min": 18.1
       },
       "legendScore": 32.4
     },
@@ -5813,6 +5813,31 @@ window.NBA_DATA = {
         "min": 21.9
       },
       "legendScore": 39.9
+    },
+    {
+      "id": 4280151,
+      "name": "Corey Kispert",
+      "first": "Corey",
+      "last": "Kispert",
+      "pos": "F",
+      "teamCode": "ATL",
+      "age": 27,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#c1d32f"
+      },
+      "score": 48,
+      "stats": {
+        "gp": 16,
+        "pts": 9.1,
+        "reb": 2.6,
+        "ast": 1.0,
+        "stl": 0.2,
+        "blk": 0.2,
+        "min": 14.2
+      },
+      "legendScore": 35.9
     },
     {
       "id": 4683766,
@@ -6015,31 +6040,6 @@ window.NBA_DATA = {
       "legendScore": 31.3
     },
     {
-      "id": 4280151,
-      "name": "Corey Kispert",
-      "first": "Corey",
-      "last": "Kispert",
-      "pos": "F",
-      "teamCode": "ATL",
-      "age": 27,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4280151.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#c1d32f"
-      },
-      "score": 47,
-      "stats": {
-        "gp": 15,
-        "pts": 9.0,
-        "reb": 2.2,
-        "ast": 1.1,
-        "stl": 0.2,
-        "blk": 0.2,
-        "min": 13.5
-      },
-      "legendScore": 35.3
-    },
-    {
       "id": 4277813,
       "name": "Herbert Jones",
       "first": "Herbert",
@@ -6196,7 +6196,7 @@ window.NBA_DATA = {
       "last": "Hauser",
       "pos": "F",
       "teamCode": "BOS",
-      "age": 28,
+      "age": 29,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
       "colors": {
         "primary": "#007a33",
@@ -6204,15 +6204,15 @@ window.NBA_DATA = {
       },
       "score": 47,
       "stats": {
-        "gp": 23,
-        "pts": 7.8,
+        "gp": 24,
+        "pts": 7.6,
         "reb": 3.0,
         "ast": 1.1,
-        "stl": 0.5,
+        "stl": 0.6,
         "blk": 0.2,
-        "min": 20.9
+        "min": 20.6
       },
-      "legendScore": 36.3
+      "legendScore": 37.3
     },
     {
       "id": 3934723,
@@ -6390,6 +6390,31 @@ window.NBA_DATA = {
       "legendScore": 40.8
     },
     {
+      "id": 4351852,
+      "name": "Mitchell Robinson",
+      "first": "Mitchell",
+      "last": "Robinson",
+      "pos": "C",
+      "teamCode": "BOS",
+      "age": 28,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      },
+      "score": 46,
+      "stats": {
+        "gp": 18,
+        "pts": 5.0,
+        "reb": 6.0,
+        "ast": 0.7,
+        "stl": 0.7,
+        "blk": 0.8,
+        "min": 18.2
+      },
+      "legendScore": 35.8
+    },
+    {
       "id": 4431687,
       "name": "Patrick Williams",
       "first": "Patrick",
@@ -6504,9 +6529,9 @@ window.NBA_DATA = {
       },
       "score": 45,
       "stats": {
-        "gp": 23,
-        "pts": 6.0,
-        "reb": 3.7,
+        "gp": 24,
+        "pts": 5.8,
+        "reb": 3.6,
         "ast": 1.4,
         "stl": 0.8,
         "blk": 0.0,
@@ -6713,31 +6738,6 @@ window.NBA_DATA = {
         "min": 17.4
       },
       "legendScore": 33.2
-    },
-    {
-      "id": 4351852,
-      "name": "Mitchell Robinson",
-      "first": "Mitchell",
-      "last": "Robinson",
-      "pos": "C",
-      "teamCode": "BOS",
-      "age": 28,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
-      },
-      "score": 45,
-      "stats": {
-        "gp": 17,
-        "pts": 4.9,
-        "reb": 5.5,
-        "ast": 0.8,
-        "stl": 0.6,
-        "blk": 0.8,
-        "min": 18.0
-      },
-      "legendScore": 35.2
     },
     {
       "id": 4576060,
@@ -7090,31 +7090,6 @@ window.NBA_DATA = {
       "legendScore": 30.1
     },
     {
-      "id": 4683689,
-      "name": "Jordan Walsh",
-      "first": "Jordan",
-      "last": "Walsh",
-      "pos": "G",
-      "teamCode": "BOS",
-      "age": 22,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
-      },
-      "score": 43,
-      "stats": {
-        "gp": 21,
-        "pts": 5.2,
-        "reb": 3.0,
-        "ast": 0.4,
-        "stl": 0.7,
-        "blk": 0.1,
-        "min": 14.9
-      },
-      "legendScore": 28.1
-    },
-    {
       "id": 4702177,
       "name": "Keon Ellis",
       "first": "Keon",
@@ -7265,31 +7240,6 @@ window.NBA_DATA = {
       "legendScore": 29.1
     },
     {
-      "id": 5106262,
-      "name": "Zuby Ejiofor",
-      "first": "Zuby",
-      "last": "Ejiofor",
-      "pos": "F",
-      "teamCode": "ATL",
-      "age": 22,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
-      "colors": {
-        "primary": "#e03a3e",
-        "secondary": "#c1d32f"
-      },
-      "score": 43,
-      "stats": {
-        "gp": 16,
-        "pts": 4.9,
-        "reb": 3.3,
-        "ast": 1.4,
-        "stl": 0.5,
-        "blk": 0.2,
-        "min": 13.8
-      },
-      "legendScore": 28.1
-    },
-    {
       "id": 4433174,
       "name": "Dylan Cardwell",
       "first": "Dylan",
@@ -7415,6 +7365,31 @@ window.NBA_DATA = {
       "legendScore": 36.5
     },
     {
+      "id": 4683689,
+      "name": "Jordan Walsh",
+      "first": "Jordan",
+      "last": "Walsh",
+      "pos": "G",
+      "teamCode": "BOS",
+      "age": 22,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      },
+      "score": 42,
+      "stats": {
+        "gp": 22,
+        "pts": 5.1,
+        "reb": 2.9,
+        "ast": 0.4,
+        "stl": 0.7,
+        "blk": 0.1,
+        "min": 14.8
+      },
+      "legendScore": 27.5
+    },
+    {
       "id": 4065663,
       "name": "Josh Okogie",
       "first": "Josh",
@@ -7454,13 +7429,13 @@ window.NBA_DATA = {
       },
       "score": 42,
       "stats": {
-        "gp": 20,
-        "pts": 4.0,
-        "reb": 2.6,
+        "gp": 21,
+        "pts": 4.1,
+        "reb": 2.5,
         "ast": 1.2,
-        "stl": 1.1,
-        "blk": 0.6,
-        "min": 17.4
+        "stl": 1.0,
+        "blk": 0.5,
+        "min": 17.7
       },
       "legendScore": 31.5
     },
@@ -7563,6 +7538,56 @@ window.NBA_DATA = {
         "min": 15.0
       },
       "legendScore": 36.5
+    },
+    {
+      "id": 4595400,
+      "name": "Olivier-Maxence Prosper",
+      "first": "Olivier-Maxence",
+      "last": "Prosper",
+      "pos": "F",
+      "teamCode": "MEM",
+      "age": 24,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png",
+      "colors": {
+        "primary": "#5d76a9",
+        "secondary": "#12173f"
+      },
+      "score": 42,
+      "stats": {
+        "gp": 18,
+        "pts": 5.4,
+        "reb": 2.3,
+        "ast": 0.5,
+        "stl": 0.2,
+        "blk": 0.1,
+        "min": 12.2
+      },
+      "legendScore": 29.5
+    },
+    {
+      "id": 5106262,
+      "name": "Zuby Ejiofor",
+      "first": "Zuby",
+      "last": "Ejiofor",
+      "pos": "F",
+      "teamCode": "ATL",
+      "age": 22,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106262.png",
+      "colors": {
+        "primary": "#e03a3e",
+        "secondary": "#c1d32f"
+      },
+      "score": 42,
+      "stats": {
+        "gp": 17,
+        "pts": 4.6,
+        "reb": 3.2,
+        "ast": 1.4,
+        "stl": 0.5,
+        "blk": 0.2,
+        "min": 13.6
+      },
+      "legendScore": 27.5
     },
     {
       "id": 5105637,
@@ -7690,6 +7715,31 @@ window.NBA_DATA = {
       "legendScore": 29.0
     },
     {
+      "id": 5175647,
+      "name": "Hugo Gonzalez",
+      "first": "Hugo",
+      "last": "Gonzalez",
+      "pos": "G",
+      "teamCode": "BOS",
+      "age": 20,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      },
+      "score": 41,
+      "stats": {
+        "gp": 24,
+        "pts": 4.1,
+        "reb": 2.5,
+        "ast": 0.8,
+        "stl": 0.5,
+        "blk": 0.4,
+        "min": 13.8
+      },
+      "legendScore": 25.0
+    },
+    {
       "id": 4277869,
       "name": "Jose Alvarado",
       "first": "Jose",
@@ -7815,31 +7865,6 @@ window.NBA_DATA = {
       "legendScore": 38.0
     },
     {
-      "id": 4595400,
-      "name": "Olivier-Maxence Prosper",
-      "first": "Olivier-Maxence",
-      "last": "Prosper",
-      "pos": "F",
-      "teamCode": "MEM",
-      "age": 24,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png",
-      "colors": {
-        "primary": "#5d76a9",
-        "secondary": "#12173f"
-      },
-      "score": 41,
-      "stats": {
-        "gp": 17,
-        "pts": 5.2,
-        "reb": 2.4,
-        "ast": 0.5,
-        "stl": 0.2,
-        "blk": 0.1,
-        "min": 12.2
-      },
-      "legendScore": 29.0
-    },
-    {
       "id": 5211176,
       "name": "Tidjane Salaun",
       "first": "Tidjane",
@@ -7904,13 +7929,13 @@ window.NBA_DATA = {
       },
       "score": 40,
       "stats": {
-        "gp": 23,
-        "pts": 4.0,
+        "gp": 24,
+        "pts": 3.8,
         "reb": 2.0,
         "ast": 0.8,
         "stl": 0.3,
         "blk": 0.3,
-        "min": 13.2
+        "min": 13.4
       },
       "legendScore": 25.4
     },
@@ -7979,40 +8004,15 @@ window.NBA_DATA = {
       },
       "score": 40,
       "stats": {
-        "gp": 21,
-        "pts": 5.0,
+        "gp": 22,
+        "pts": 4.8,
         "reb": 1.2,
-        "ast": 0.8,
+        "ast": 0.9,
         "stl": 0.0,
         "blk": 0.1,
-        "min": 14.0
+        "min": 13.9
       },
       "legendScore": 37.4
-    },
-    {
-      "id": 5175647,
-      "name": "Hugo Gonzalez",
-      "first": "Hugo",
-      "last": "Gonzalez",
-      "pos": "G",
-      "teamCode": "BOS",
-      "age": 20,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
-      },
-      "score": 40,
-      "stats": {
-        "gp": 23,
-        "pts": 3.8,
-        "reb": 2.6,
-        "ast": 0.8,
-        "stl": 0.5,
-        "blk": 0.3,
-        "min": 14.0
-      },
-      "legendScore": 24.4
     },
     {
       "id": 4278572,
@@ -8140,6 +8140,31 @@ window.NBA_DATA = {
       "legendScore": 25.8
     },
     {
+      "id": 3134916,
+      "name": "Jordan McLaughlin",
+      "first": "Jordan",
+      "last": "McLaughlin",
+      "pos": "G",
+      "teamCode": "SA",
+      "age": 30,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134916.png",
+      "colors": {
+        "primary": "#c4ced4",
+        "secondary": "#000000"
+      },
+      "score": 39,
+      "stats": {
+        "gp": 17,
+        "pts": 2.9,
+        "reb": 1.5,
+        "ast": 1.3,
+        "stl": 0.9,
+        "blk": 0.1,
+        "min": 10.6
+      },
+      "legendScore": 33.8
+    },
+    {
       "id": 4431772,
       "name": "Myron Gardner",
       "first": "Myron",
@@ -8204,40 +8229,15 @@ window.NBA_DATA = {
       },
       "score": 39,
       "stats": {
-        "gp": 15,
-        "pts": 3.8,
-        "reb": 2.2,
+        "gp": 16,
+        "pts": 3.6,
+        "reb": 2.1,
         "ast": 0.3,
         "stl": 0.3,
         "blk": 0.1,
-        "min": 10.7
+        "min": 10.2
       },
       "legendScore": 29.8
-    },
-    {
-      "id": 3134916,
-      "name": "Jordan McLaughlin",
-      "first": "Jordan",
-      "last": "McLaughlin",
-      "pos": "G",
-      "teamCode": "SA",
-      "age": 30,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3134916.png",
-      "colors": {
-        "primary": "#c4ced4",
-        "secondary": "#000000"
-      },
-      "score": 38,
-      "stats": {
-        "gp": 16,
-        "pts": 2.6,
-        "reb": 1.6,
-        "ast": 1.4,
-        "stl": 0.9,
-        "blk": 0.1,
-        "min": 10.6
-      },
-      "legendScore": 33.3
     },
     {
       "id": 4066399,
@@ -8488,31 +8488,6 @@ window.NBA_DATA = {
         "min": 5.1
       },
       "legendScore": 26.6
-    },
-    {
-      "id": 4397251,
-      "name": "Ron Harper Jr.",
-      "first": "Ron",
-      "last": "Harper Jr.",
-      "pos": "G",
-      "teamCode": "BOS",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397251.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
-      },
-      "score": 35,
-      "stats": {
-        "gp": 14,
-        "pts": 2.5,
-        "reb": 0.5,
-        "ast": 0.3,
-        "stl": 0.2,
-        "blk": 0.1,
-        "min": 7.4
-      },
-      "legendScore": 27.6
     }
   ],
   "BRACKET": {
@@ -9291,23 +9266,6 @@ window.NBA_DATA = {
         "prevRank": 6
       },
       {
-        "id": 5037871,
-        "name": "Dylan Harper",
-        "pos": "G",
-        "teamCode": "SA",
-        "colors": {
-          "primary": "#c4ced4",
-          "secondary": "#000000"
-        },
-        "age": 20,
-        "currentScore": 70,
-        "projectedScore": 62.5,
-        "threshold": 92.1,
-        "gap": 29.6,
-        "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 7
-      },
-      {
         "id": 4432166,
         "name": "Cade Cunningham",
         "pos": "G",
@@ -9340,6 +9298,23 @@ window.NBA_DATA = {
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
         "prevRank": 9
+      },
+      {
+        "id": 5037871,
+        "name": "Dylan Harper",
+        "pos": "G",
+        "teamCode": "SA",
+        "colors": {
+          "primary": "#c4ced4",
+          "secondary": "#000000"
+        },
+        "age": 20,
+        "currentScore": 69,
+        "projectedScore": 61.9,
+        "threshold": 92.1,
+        "gap": 30.2,
+        "note": "Promising young talent — long road ahead",
+        "prevRank": 7
       },
       {
         "id": 4871144,
@@ -9401,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-09 05:55 UTC",
+  "LAST_UPDATE": "2026-12-09 18:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

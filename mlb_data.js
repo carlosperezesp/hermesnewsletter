@@ -2101,7 +2101,7 @@ window.MLB_DATA = {
       "last": "Pages",
       "pos": "CF",
       "teamCode": "LAD",
-      "age": 25,
+      "age": 26,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/42468.png",
       "colors": {
         "primary": "#005a9c",
@@ -2117,7 +2117,7 @@ window.MLB_DATA = {
         "sb": 13,
         "ops": 0.811
       },
-      "legendScore": 39.4,
+      "legendScore": 40.2,
       "currentScore": 66,
       "battingScore": 66,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-09 05:55 UTC",
+  "LAST_UPDATE": "2026-12-09 18:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
