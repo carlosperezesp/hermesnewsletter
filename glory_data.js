@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-08 23:49 UTC",
+  "UPDATED": "2026-12-09 00:19 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -50,6 +50,24 @@ window.GLORY_DATA = {
       "text": "Stian Solberg es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "K Rabada entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammad Abbas",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "Mohammad Abbas entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
@@ -115,15 +133,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:BA Stokes",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "BA Stokes entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
       "sport": "nba",
       "detail": "NBA",
@@ -176,6 +185,15 @@ window.GLORY_DATA = {
       "text": "AJ Dybantsa entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:out:PJ Cummins",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "PJ Cummins cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:mlb:ROAD_TO_GLORY.players:out:Cristopher Sanchez",
@@ -607,14 +625,14 @@ window.GLORY_DATA = {
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",
-      "JJ Bumrah",
       "M Jansen",
+      "JJ Bumrah",
       "JC Archer",
       "JC Tongue",
-      "PJ Cummins",
+      "K Rabada",
       "Taijul Islam",
       "SR Harmer",
-      "BA Stokes",
+      "Mohammad Abbas",
       "SM Boland"
     ],
     "athletics:allTime:100m_m": [

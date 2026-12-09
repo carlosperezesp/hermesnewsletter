@@ -1498,7 +1498,7 @@ window.NHL_DATA = {
       "name": "Kyle Connor",
       "pos": "LW",
       "teamCode": "WPG",
-      "age": 29,
+      "age": 30,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -2963,7 +2963,7 @@ window.NHL_DATA = {
       "name": "Mackenzie Blackwood",
       "pos": "G",
       "teamCode": "COL",
-      "age": 29,
+      "age": 30,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -7597,7 +7597,7 @@ window.NHL_DATA = {
       "name": "Matvei Michkov",
       "pos": "RW",
       "teamCode": "PHI",
-      "age": 21,
+      "age": 22,
       "country": "Russia",
       "birthCountry": "RUS",
       "colors": {
@@ -7622,7 +7622,7 @@ window.NHL_DATA = {
         48,
         60
       ],
-      "legendScore": 52.6
+      "legendScore": 51.9
     },
     {
       "id": 8476853,
@@ -7896,7 +7896,7 @@ window.NHL_DATA = {
       "name": "Alex Lyon",
       "pos": "G",
       "teamCode": "BUF",
-      "age": 33,
+      "age": 34,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -30273,7 +30273,7 @@ window.NHL_DATA = {
       "name": "Ryan Lomberg",
       "pos": "LW",
       "teamCode": "CBJ",
-      "age": 31,
+      "age": 32,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -40669,10 +40669,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-08 23:46 UTC",
+  "LAST_UPDATE": "2026-12-09 00:17 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-08T23:45:30Z"
+    "standingsDateTimeUtc": "2026-12-09T00:17:00Z"
   }
 };
