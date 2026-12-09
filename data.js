@@ -421,6 +421,50 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "SEA",
+      "city": "Seattle Kraken",
+      "shortName": "Seattle",
+      "commonName": "Kraken",
+      "conf": "W",
+      "div": "Pacific",
+      "gp": 29,
+      "w": 14,
+      "l": 12,
+      "ot": 3,
+      "pts": 31,
+      "gf": 96,
+      "ga": 103,
+      "gd": -7,
+      "score": 51,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+      "colors": {
+        "primary": "#001628",
+        "secondary": "#99d9d9"
+      }
+    },
+    {
+      "code": "SJS",
+      "city": "San Jose Sharks",
+      "shortName": "San Jose",
+      "commonName": "Sharks",
+      "conf": "W",
+      "div": "Pacific",
+      "gp": 34,
+      "w": 14,
+      "l": 17,
+      "ot": 3,
+      "pts": 31,
+      "gf": 93,
+      "ga": 132,
+      "gd": -39,
+      "score": 43,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+      "colors": {
+        "primary": "#006d75",
+        "secondary": "#ea7200"
+      }
+    },
+    {
       "code": "WSH",
       "city": "Washington Capitals",
       "shortName": "Washington",
@@ -462,50 +506,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#f47a38",
         "secondary": "#b9975b"
-      }
-    },
-    {
-      "code": "SEA",
-      "city": "Seattle Kraken",
-      "shortName": "Seattle",
-      "commonName": "Kraken",
-      "conf": "W",
-      "div": "Pacific",
-      "gp": 28,
-      "w": 14,
-      "l": 12,
-      "ot": 2,
-      "pts": 30,
-      "gf": 92,
-      "ga": 98,
-      "gd": -6,
-      "score": 52,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-      "colors": {
-        "primary": "#001628",
-        "secondary": "#99d9d9"
-      }
-    },
-    {
-      "code": "SJS",
-      "city": "San Jose Sharks",
-      "shortName": "San Jose",
-      "commonName": "Sharks",
-      "conf": "W",
-      "div": "Pacific",
-      "gp": 33,
-      "w": 13,
-      "l": 17,
-      "ot": 3,
-      "pts": 29,
-      "gf": 88,
-      "ga": 128,
-      "gd": -40,
-      "score": 42,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "colors": {
-        "primary": "#006d75",
-        "secondary": "#ea7200"
       }
     },
     {
@@ -881,7 +881,7 @@ window.NHL_DATA = {
         86
       ],
       "legendScore": 58.5,
-      "prevRank": 6
+      "prevRank": 5
     },
     {
       "id": 8478864,
@@ -916,7 +916,7 @@ window.NHL_DATA = {
         85
       ],
       "legendScore": 58.1,
-      "prevRank": 5
+      "prevRank": 6
     },
     {
       "id": 8474600,
@@ -951,7 +951,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 59.1,
-      "prevRank": 11
+      "prevRank": 7
     },
     {
       "id": 8478460,
@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 7
+      "prevRank": 9
     },
     {
       "id": 8477492,
@@ -40440,7 +40440,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 8479318,
@@ -40459,7 +40459,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 8
+        "prevRank": 6
       },
       {
         "id": 8477404,
@@ -40478,7 +40478,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 12,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 7
       },
       {
         "id": 8474600,
@@ -40497,7 +40497,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 16,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8480069,
@@ -40516,7 +40516,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 8478483,
@@ -40535,7 +40535,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -40633,7 +40633,7 @@ window.NHL_DATA = {
           "primary": "#041e42",
           "secondary": "#ff4c00"
         },
-        "prevRank": 7
+        "prevRank": 6
       },
       {
         "teamCode": "MIN",
@@ -40649,7 +40649,7 @@ window.NHL_DATA = {
           "primary": "#154734",
           "secondary": "#a6192e"
         },
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "teamCode": "DAL",
@@ -40717,7 +40717,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 1
       },
       {
         "id": 8485366,
@@ -40735,7 +40735,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 4
+        "prevRank": 2
       },
       {
         "id": 8484801,
@@ -40771,7 +40771,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 28.4,
         "note": "Among the best players of their generation",
-        "prevRank": 1
+        "prevRank": 4
       },
       {
         "id": 8484762,
@@ -40843,7 +40843,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.7,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 10
+        "prevRank": 8
       },
       {
         "id": 8481605,
@@ -40861,7 +40861,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.9,
         "note": "Elite current form — needs sustained peak + Cups",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 8483445,
@@ -40879,7 +40879,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -40928,10 +40928,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-09 04:47 UTC",
+  "LAST_UPDATE": "2026-12-09 05:55 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-09T04:47:00Z"
+    "standingsDateTimeUtc": "2026-12-09T05:55:30Z"
   }
 };
