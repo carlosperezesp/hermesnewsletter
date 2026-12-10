@@ -2781,7 +2781,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 16,
         "w": 14,
-        "svpct": 0.915,
+        "svpct": 0.914,
         "gaa": 2.22,
         "so": 1
       },
@@ -7039,7 +7039,7 @@ window.NHL_DATA = {
         "p": 19,
         "pm": 2,
         "toi": 19.5,
-        "shots": 102
+        "shots": 101
       },
       "trajectory": [
         40,
@@ -17187,9 +17187,9 @@ window.NHL_DATA = {
       "name": "Carter Yakemchuk",
       "pos": "D",
       "teamCode": "OTT",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c52032",
         "secondary": "#c2912c"
@@ -17211,8 +17211,7 @@ window.NHL_DATA = {
         43,
         45,
         50
-      ],
-      "legendScore": 47.0
+      ]
     },
     {
       "id": 8476925,
@@ -23089,9 +23088,9 @@ window.NHL_DATA = {
       "name": "Daniil But",
       "pos": "LW",
       "teamCode": "UTA",
-      "age": 21,
-      "country": "Russia",
-      "birthCountry": "RUS",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
@@ -26220,9 +26219,9 @@ window.NHL_DATA = {
       "name": "Justin Dowling",
       "pos": "C",
       "teamCode": "NYR",
-      "age": 36,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#0038a8",
         "secondary": "#ce1126"
@@ -26715,9 +26714,9 @@ window.NHL_DATA = {
       "name": "Artem Duda",
       "pos": "D",
       "teamCode": "UTA",
-      "age": 22,
-      "country": "Russia",
-      "birthCountry": "RUS",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
@@ -28266,9 +28265,9 @@ window.NHL_DATA = {
       "name": "Riley Tufte",
       "pos": "LW",
       "teamCode": "NJD",
-      "age": 28,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
@@ -28761,9 +28760,9 @@ window.NHL_DATA = {
       "name": "Jansen Harkins",
       "pos": "C",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 29,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -41039,10 +41038,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-10 09:47 UTC",
+  "LAST_UPDATE": "2026-12-10 20:53 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-10T09:46:45Z"
+    "standingsDateTimeUtc": "2026-12-10T20:53:00Z"
   }
 };

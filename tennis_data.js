@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-10 09:48 UTC
+// Auto-generated 2026-12-10 20:55 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-10 09:48 UTC",
+  "UPDATED": "2026-12-10 20:55 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10042,41 +10042,41 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Group Stage",
-          "w": "Martin Landaluce",
+          "w": "Darwin Blanch",
           "w_logo": "",
-          "l": "Darwin Blanch",
+          "l": "Martin Landaluce",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 54.1,
-          "l_score": 35.0,
+          "scheduled": false,
+          "w_score": 35.0,
+          "l_score": 54.1,
           "match_score": 54.1
         },
         {
           "round": "Group Stage",
-          "w": "Moise Kouame",
+          "w": "Jan Kumstat",
           "w_logo": "",
-          "l": "Jan Kumstat",
+          "l": "Moise Kouame",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-0 4-1 4-2",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 51.6,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 51.6,
           "match_score": 51.6
         },
         {
           "round": "Group Stage",
-          "w": "Federico Cina",
+          "w": "Joel Josef Schwaerzler",
           "w_logo": "",
-          "l": "Joel Josef Schwaerzler",
+          "l": "Federico Cina",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-3 (7-5) 4-3 (7-5) 2-4 4-1",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 38.6,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 38.6,
           "match_score": 38.6
         },
         {
@@ -10085,9 +10085,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Pierluigi Basile",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-3 (7-2) 4-2 4-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 35.0,
           "l_score": null,
           "match_score": 35.0

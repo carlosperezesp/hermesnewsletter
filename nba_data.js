@@ -6896,7 +6896,7 @@ window.NBA_DATA = {
       "last": "Ament",
       "pos": "F",
       "teamCode": "MIL",
-      "age": 19,
+      "age": 20,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
       "colors": {
         "primary": "#00471b",
@@ -6912,7 +6912,7 @@ window.NBA_DATA = {
         "blk": 0.2,
         "min": 18.0
       },
-      "legendScore": 25.6
+      "legendScore": 26.6
     },
     {
       "id": 4698719,
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-10 09:47 UTC",
+  "LAST_UPDATE": "2026-12-10 20:53 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
