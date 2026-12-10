@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-10 20:55 UTC",
+  "UPDATED": "2026-12-10 23:10 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1657,
+    "matches": 1665,
     "archives": [
       {
         "name": "Tests",
@@ -13,11 +13,11 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 177
+        "matches": 181
       },
       {
         "name": "T20Is",
-        "matches": 958
+        "matches": 962
       },
       {
         "name": "IPL",
@@ -784,7 +784,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.6,
           "overall": 24.0,
-          "runs": 1955,
+          "runs": 1978,
           "wickets": 1
         },
         {
@@ -1332,7 +1332,7 @@ window.CRICKET_DATA = {
           "batting": 70.7,
           "bowling": 0.3,
           "overall": 9.5,
-          "runs": 547,
+          "runs": 573,
           "wickets": 0
         },
         {
@@ -1902,6 +1902,24 @@ window.CRICKET_DATA = {
           "wickets": 3
         },
         {
+          "id": "a-kappala",
+          "name": "A Kappala",
+          "role": "Batter",
+          "country": "Singapore",
+          "teamCode": "SIN",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 64.2,
+          "batting": 64.2,
+          "bowling": 0.2,
+          "overall": 7.7,
+          "runs": 67,
+          "wickets": 0
+        },
+        {
           "id": "j-taanyanda",
           "name": "J Taanyanda",
           "role": "Batter",
@@ -1936,24 +1954,6 @@ window.CRICKET_DATA = {
           "overall": 13.3,
           "runs": 2550,
           "wickets": 1
-        },
-        {
-          "id": "rr-pant",
-          "name": "RR Pant",
-          "role": "Batter",
-          "country": "India",
-          "teamCode": "IND",
-          "colors": {
-            "primary": "#1c4fa1",
-            "secondary": "#ff9933"
-          },
-          "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 62.0,
-          "batting": 62.0,
-          "bowling": 0.6,
-          "overall": 13.1,
-          "runs": 1597,
-          "wickets": 0
         }
       ],
       "bowling": [
@@ -2030,6 +2030,24 @@ window.CRICKET_DATA = {
           "wickets": 123
         },
         {
+          "id": "s-lamichhane",
+          "name": "S Lamichhane",
+          "role": "Bowler",
+          "country": "Nepal",
+          "teamCode": "NEP",
+          "colors": {
+            "primary": "#dc143c",
+            "secondary": "#003893"
+          },
+          "logo": "https://flagcdn.com/24x18/np.png",
+          "score": 80.4,
+          "batting": 7.6,
+          "bowling": 80.4,
+          "overall": 53.2,
+          "runs": 65,
+          "wickets": 86
+        },
+        {
           "id": "ja-duffy",
           "name": "JA Duffy",
           "role": "Bowler",
@@ -2046,24 +2064,6 @@ window.CRICKET_DATA = {
           "overall": 63.5,
           "runs": 136,
           "wickets": 94
-        },
-        {
-          "id": "s-lamichhane",
-          "name": "S Lamichhane",
-          "role": "Bowler",
-          "country": "Nepal",
-          "teamCode": "NEP",
-          "colors": {
-            "primary": "#dc143c",
-            "secondary": "#003893"
-          },
-          "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 78.7,
-          "batting": 7.8,
-          "bowling": 78.7,
-          "overall": 53.3,
-          "runs": 65,
-          "wickets": 84
         },
         {
           "id": "mj-henry",
@@ -2414,6 +2414,24 @@ window.CRICKET_DATA = {
           "wickets": 3
         },
         {
+          "id": "a-kappala",
+          "name": "A Kappala",
+          "role": "Batter",
+          "country": "Singapore",
+          "teamCode": "SIN",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 69.0,
+          "batting": 69.0,
+          "bowling": 0.1,
+          "overall": 5.7,
+          "runs": 67,
+          "wickets": 0
+        },
+        {
           "id": "j-taanyanda",
           "name": "J Taanyanda",
           "role": "Batter",
@@ -2484,24 +2502,6 @@ window.CRICKET_DATA = {
           "overall": 12.1,
           "runs": 974,
           "wickets": 0
-        },
-        {
-          "id": "ham-shah",
-          "name": "HAM Shah",
-          "role": "All-rounder",
-          "country": "Denmark",
-          "teamCode": "DEN",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 58.9,
-          "batting": 58.9,
-          "bowling": 8.9,
-          "overall": 49.6,
-          "runs": 622,
-          "wickets": 10
         }
       ],
       "bowling": [

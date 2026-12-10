@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-10 20:55 UTC
+// Auto-generated 2026-12-10 23:10 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-10 20:55 UTC",
+  "UPDATED": "2026-12-10 23:10 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10042,15 +10042,15 @@ window.TENNIS_DATA = {
       "matches": [
         {
           "round": "Group Stage",
-          "w": "Darwin Blanch",
+          "w": "Martin Landaluce",
           "w_logo": "",
-          "l": "Martin Landaluce",
+          "l": "Darwin Blanch",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "4-1 4-2 4-3 (7-4)",
           "day": "hoy",
           "scheduled": false,
-          "w_score": 35.0,
-          "l_score": 54.1,
+          "w_score": 54.1,
+          "l_score": 35.0,
           "match_score": 54.1
         },
         {

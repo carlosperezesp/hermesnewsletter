@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-10 20:55 UTC
+// Auto-generated 2026-12-10 23:10 UTC
 window.ATHLETICS_DATA = {
-  "UPDATED": "2026-12-10 20:55 UTC",
+  "UPDATED": "2026-12-10 23:10 UTC",
   "SEASON": 2026,
   "IMPORTANCE": 7,
   "GROUPS": [
