@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-10 04:31 UTC",
+  "UPDATED": "2026-12-10 08:52 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -52,11 +52,11 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jack Eichel",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
-      "text": "Jack Eichel entra en el top-10 · Road to Glory",
+      "text": "Artemi Panarin entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-10"
     },
@@ -288,12 +288,12 @@ window.GLORY_DATA = {
       "Nathan MacKinnon",
       "Connor McDavid",
       "Leon Draisaitl",
+      "Artemi Panarin",
       "Mikko Rantanen",
       "Jake Guentzel",
       "Roman Josi",
       "Cale Makar",
-      "Mitch Marner",
-      "Jack Eichel"
+      "Mitch Marner"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",

@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-10 04:31 UTC
+// Auto-generated 2026-12-10 08:52 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-10 04:31 UTC",
+  "UPDATED": "2026-12-10 08:52 UTC",
   "ATP": [
     {
       "id": "206173",
