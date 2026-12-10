@@ -40551,7 +40551,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 5
       },
       {
         "id": 8478420,
@@ -40570,7 +40570,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 8477404,
@@ -40589,7 +40589,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 12,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 8474600,
@@ -40608,7 +40608,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 16,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 8480069,
@@ -40627,7 +40627,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 8478483,
@@ -40646,7 +40646,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -41039,10 +41039,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-10 08:50 UTC",
+  "LAST_UPDATE": "2026-12-10 09:47 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-10T08:49:45Z"
+    "standingsDateTimeUtc": "2026-12-10T09:46:45Z"
   }
 };
