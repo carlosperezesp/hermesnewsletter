@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-09 21:26 UTC",
+  "UPDATED": "2026-12-10 03:39 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -50,6 +50,15 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jack Eichel",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Jack Eichel entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jake Guentzel",
@@ -178,13 +187,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:AJ Dybantsa",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "AJ Dybantsa entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-11-25"
+      "id": "rank:nhl:ROAD_TO_GLORY.players:out:Auston Matthews",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Auston Matthews cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
@@ -280,11 +289,11 @@ window.GLORY_DATA = {
       "Connor McDavid",
       "Leon Draisaitl",
       "Mikko Rantanen",
-      "Auston Matthews",
       "Jake Guentzel",
       "Roman Josi",
       "Cale Makar",
-      "Mitch Marner"
+      "Mitch Marner",
+      "Jack Eichel"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
