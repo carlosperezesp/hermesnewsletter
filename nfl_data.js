@@ -72,6 +72,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "MIN",
+      "city": "Minnesota Vikings",
+      "shortName": "Minnesota",
+      "commonName": "Vikings",
+      "conf": "NFC",
+      "div": "NFC North",
+      "gp": 13,
+      "w": 10,
+      "l": 3,
+      "t": 0,
+      "winPct": 0.769,
+      "pf": 254,
+      "pa": 201,
+      "pd": 53,
+      "seed": 5,
+      "score": 65,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "colors": {
+        "primary": "#4f2683",
+        "secondary": "#ffc62f"
+      }
+    },
+    {
       "code": "KC",
       "city": "Kansas City Chiefs",
       "shortName": "Kansas City",
@@ -109,35 +132,12 @@ window.NFL_DATA = {
       "pf": 343,
       "pa": 271,
       "pd": 72,
-      "seed": 5,
+      "seed": 6,
       "score": 65,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "colors": {
         "primary": "#0076b6",
         "secondary": "#b0b7bc"
-      }
-    },
-    {
-      "code": "MIN",
-      "city": "Minnesota Vikings",
-      "shortName": "Minnesota",
-      "commonName": "Vikings",
-      "conf": "NFC",
-      "div": "NFC North",
-      "gp": 12,
-      "w": 9,
-      "l": 3,
-      "t": 0,
-      "winPct": 0.75,
-      "pf": 244,
-      "pa": 192,
-      "pd": 52,
-      "seed": 6,
-      "score": 63,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-      "colors": {
-        "primary": "#4f2683",
-        "secondary": "#ffc62f"
       }
     },
     {
@@ -279,29 +279,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "NE",
-      "city": "New England Patriots",
-      "shortName": "New England",
-      "commonName": "Patriots",
-      "conf": "AFC",
-      "div": "AFC East",
-      "gp": 12,
-      "w": 7,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.583,
-      "pf": 282,
-      "pa": 276,
-      "pd": 6,
-      "seed": 7,
-      "score": 47,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#c60c30"
-      }
-    },
-    {
       "code": "NYG",
       "city": "New York Giants",
       "shortName": "New York",
@@ -322,6 +299,29 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#0b2265",
         "secondary": "#a71930"
+      }
+    },
+    {
+      "code": "NE",
+      "city": "New England Patriots",
+      "shortName": "New England",
+      "commonName": "Patriots",
+      "conf": "AFC",
+      "div": "AFC East",
+      "gp": 13,
+      "w": 7,
+      "l": 6,
+      "t": 0,
+      "winPct": 0.538,
+      "pf": 291,
+      "pa": 286,
+      "pd": 5,
+      "seed": 8,
+      "score": 43,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
       }
     },
     {
@@ -362,7 +362,7 @@ window.NFL_DATA = {
       "pf": 228,
       "pa": 246,
       "pd": -18,
-      "seed": 8,
+      "seed": 7,
       "score": 45,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
       "colors": {
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-10 23:08 UTC",
+  "LAST_UPDATE": "2026-12-11 06:08 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

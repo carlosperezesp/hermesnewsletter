@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-10 23:10 UTC",
+  "UPDATED": "2026-12-11 06:12 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -52,6 +52,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Auston Matthews",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Auston Matthews entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Artemi Panarin",
       "sport": "nhl",
       "detail": "NHL",
@@ -59,24 +77,6 @@ window.GLORY_DATA = {
       "text": "Artemi Panarin entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jake Guentzel",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Jake Guentzel entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mitch Marner",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Mitch Marner entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
@@ -187,15 +187,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:out:Auston Matthews",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Auston Matthews cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-10"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
       "sport": "nhl",
       "detail": "NHL",
@@ -248,15 +239,6 @@ window.GLORY_DATA = {
       "text": "JNT Seales cae del top-10 · Road to Glory",
       "weight": 74,
       "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:out:Mohammed Siraj",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "Mohammed Siraj cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-11-26"
     }
   ],
   "REPORTS": [],
@@ -290,10 +272,10 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "Artemi Panarin",
       "Mikko Rantanen",
-      "Jake Guentzel",
+      "Auston Matthews",
       "Roman Josi",
       "Cale Makar",
-      "Mitch Marner"
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -309,14 +291,14 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Cole Hutson",
-      "Macklin Celebrini",
       "Matthew Schaefer",
       "Stian Solberg",
+      "Macklin Celebrini",
       "Beckett Sennecke",
-      "Jack Hughes",
       "Lane Hutson",
-      "Connor Bedard",
+      "Jack Hughes",
       "Jackson LaCombe",
+      "Connor Bedard",
       "Cutter Gauthier"
     ],
     "nba:ROAD_TO_GLORY.players": [
@@ -336,9 +318,9 @@ window.GLORY_DATA = {
       "Boston Celtics",
       "San Antonio Spurs",
       "Minnesota Timberwolves",
-      "Denver Nuggets",
       "Golden State Warriors",
       "Oklahoma City Thunder",
+      "Denver Nuggets",
       "New York Knicks",
       "Indiana Pacers",
       "Milwaukee Bucks"
