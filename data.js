@@ -5748,7 +5748,7 @@ window.NHL_DATA = {
         "p": 12,
         "pm": 13,
         "toi": 19.9,
-        "shots": 26
+        "shots": 27
       },
       "trajectory": [
         39,
@@ -6934,7 +6934,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": -17,
         "toi": 20.7,
-        "shots": 49
+        "shots": 50
       },
       "trajectory": [
         40,
@@ -9103,7 +9103,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 15,
         "w": 5,
-        "svpct": 0.892,
+        "svpct": 0.893,
         "gaa": 3.14,
         "so": 1
       },
@@ -9872,6 +9872,37 @@ window.NHL_DATA = {
         57
       ],
       "legendScore": 50.9
+    },
+    {
+      "id": 8479406,
+      "first": "Filip",
+      "last": "Gustavsson",
+      "name": "Filip Gustavsson",
+      "pos": "G",
+      "teamCode": "MIN",
+      "age": 28,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#154734",
+        "secondary": "#a6192e"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479406.png",
+      "score": 57,
+      "stats": {
+        "gp": 4,
+        "w": 2,
+        "svpct": 0.865,
+        "gaa": 3.03,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        57
+      ]
     },
     {
       "id": 8477964,
@@ -10962,37 +10993,6 @@ window.NHL_DATA = {
         56
       ],
       "legendScore": 49.7
-    },
-    {
-      "id": 8479406,
-      "first": "Filip",
-      "last": "Gustavsson",
-      "name": "Filip Gustavsson",
-      "pos": "G",
-      "teamCode": "MIN",
-      "age": 28,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#154734",
-        "secondary": "#a6192e"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8479406.png",
-      "score": 56,
-      "stats": {
-        "gp": 4,
-        "w": 2,
-        "svpct": 0.863,
-        "gaa": 3.03,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        56
-      ]
     },
     {
       "id": 8483493,
@@ -12509,7 +12509,7 @@ window.NHL_DATA = {
         "p": 15,
         "pm": 1,
         "toi": 17.8,
-        "shots": 45
+        "shots": 46
       },
       "trajectory": [
         40,
@@ -14601,9 +14601,9 @@ window.NHL_DATA = {
       "name": "Oliver Bonk",
       "pos": "D",
       "teamCode": "PHI",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
@@ -14625,8 +14625,7 @@ window.NHL_DATA = {
         43,
         45,
         53
-      ],
-      "legendScore": 48.7
+      ]
     },
     {
       "id": 8481577,
@@ -20085,9 +20084,9 @@ window.NHL_DATA = {
       "name": "Braden Schneider",
       "pos": "D",
       "teamCode": "NYR",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#0038a8",
         "secondary": "#ce1126"
@@ -20712,9 +20711,9 @@ window.NHL_DATA = {
       "name": "Ryan McLeod",
       "pos": "C",
       "teamCode": "BUF",
-      "age": 27,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#003087",
         "secondary": "#ffb81c"
@@ -28593,9 +28592,9 @@ window.NHL_DATA = {
       "name": "Trey Taylor",
       "pos": "D",
       "teamCode": "DAL",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#006847",
         "secondary": "#8f8f8c"
@@ -39915,7 +39914,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "VGK",
-          "lo": "SEA",
+          "lo": "ANA",
           "winner": null,
           "seriesScore": "0-0"
         }
@@ -40852,10 +40851,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-11 10:57 UTC",
+  "LAST_UPDATE": "2026-12-11 21:58 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-11T10:57:00Z"
+    "standingsDateTimeUtc": "2026-12-11T21:58:00Z"
   }
 };

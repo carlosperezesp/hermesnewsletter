@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-11 10:59 UTC",
+  "UPDATED": "2026-12-11 22:01 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -50,6 +50,15 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Kevin Durant entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Auston Matthews",
@@ -158,15 +167,6 @@ window.GLORY_DATA = {
       "text": "Cale Makar entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-30"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Roman Josi",
@@ -305,13 +305,13 @@ window.GLORY_DATA = {
       "LeBron James",
       "Giannis Antetokounmpo",
       "Nikola Jokic",
+      "Kevin Durant",
       "Luka Doncic",
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",
-      "Karl-Anthony Towns",
-      "Victor Wembanyama"
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Los Angeles Lakers",

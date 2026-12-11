@@ -920,7 +920,7 @@ window.NFL_DATA = {
         "rushYds": 19,
         "rushTd": 0
       },
-      "prevRank": 9
+      "prevRank": 7
     },
     {
       "id": 3139477,
@@ -946,7 +946,7 @@ window.NFL_DATA = {
         "rushYds": 128,
         "rushTd": 0
       },
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 4685720,
@@ -972,7 +972,7 @@ window.NFL_DATA = {
         "rushYds": 46,
         "rushTd": 0
       },
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 4360310,
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-11 10:57 UTC",
+  "LAST_UPDATE": "2026-12-11 21:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
