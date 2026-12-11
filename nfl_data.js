@@ -897,6 +897,32 @@ window.NFL_DATA = {
       "prevRank": 6
     },
     {
+      "id": 14880,
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "teamCode": "LV",
+      "age": 38,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#a5acaf"
+      },
+      "score": 87,
+      "stats": {
+        "type": "passing",
+        "cmp": 320,
+        "att": 493,
+        "pct": 64.9,
+        "yds": 3616,
+        "ypa": 7.3,
+        "td": 25,
+        "int": 14,
+        "rushYds": 19,
+        "rushTd": 0
+      },
+      "prevRank": 9
+    },
+    {
       "id": 3139477,
       "name": "Patrick Mahomes",
       "pos": "QB",
@@ -947,32 +973,6 @@ window.NFL_DATA = {
         "rushTd": 0
       },
       "prevRank": 8
-    },
-    {
-      "id": 14880,
-      "name": "Kirk Cousins",
-      "pos": "QB",
-      "teamCode": "LV",
-      "age": 38,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
-      "colors": {
-        "primary": "#000000",
-        "secondary": "#a5acaf"
-      },
-      "score": 86,
-      "stats": {
-        "type": "passing",
-        "cmp": 296,
-        "att": 455,
-        "pct": 65.1,
-        "yds": 3350,
-        "ypa": 7.4,
-        "td": 25,
-        "int": 12,
-        "rushYds": 20,
-        "rushTd": 0
-      },
-      "prevRank": 9
     },
     {
       "id": 4360310,
@@ -1711,17 +1711,17 @@ window.NFL_DATA = {
         "primary": "#002244",
         "secondary": "#c60c30"
       },
-      "score": 44,
+      "score": 43,
       "stats": {
         "type": "passing",
-        "cmp": 52,
-        "att": 79,
-        "pct": 65.8,
-        "yds": 585,
-        "ypa": 7.4,
+        "cmp": 68,
+        "att": 112,
+        "pct": 60.7,
+        "yds": 748,
+        "ypa": 6.7,
         "td": 5,
-        "int": 2,
-        "rushYds": 64,
+        "int": 4,
+        "rushYds": 67,
         "rushTd": 0
       }
     },
@@ -2060,9 +2060,9 @@ window.NFL_DATA = {
           "secondary": "#a5acaf"
         },
         "age": 38,
-        "careerScore": 73.9,
+        "careerScore": 74.6,
         "threshold": 90.0,
-        "gap": 16.1,
+        "gap": 15.4,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
         "prevRank": 3
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-11 10:15 UTC",
+  "LAST_UPDATE": "2026-12-11 10:57 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
