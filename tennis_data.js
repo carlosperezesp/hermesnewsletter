@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-11 22:01 UTC
+// Auto-generated 2026-12-11 23:46 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-11 22:01 UTC",
+  "UPDATED": "2026-12-11 23:46 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -2381,7 +2381,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Group Stage",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 54.1
@@ -5081,7 +5081,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Group Stage",
+        "round": "Semifinal",
         "reason": "Eliminado en Group Stage"
       },
       "prevActiveScore": 35.0
@@ -5153,7 +5153,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Group Stage",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 35.0
@@ -10068,15 +10068,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Group Stage",
-          "w": "Joel Josef Schwaerzler",
+          "w": "Darwin Blanch",
           "w_logo": "",
-          "l": "Darwin Blanch",
+          "l": "Joel Josef Schwaerzler",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "4-1 2-4 4-3 (7-5) 4-3 (7-5)",
           "day": "hoy",
           "scheduled": false,
-          "w_score": null,
-          "l_score": 35.0,
+          "w_score": 35.0,
+          "l_score": null,
           "match_score": 35.0
         },
         {
@@ -10122,7 +10122,7 @@ window.TENNIS_DATA = {
       "Pierluigi Basile"
     ],
     "aliveCount": 6,
-    "matchesSeen": 12
+    "matchesSeen": 14
   },
   "WTA_TOURNAMENT": {},
   "ATP_SCORE_LOG": {

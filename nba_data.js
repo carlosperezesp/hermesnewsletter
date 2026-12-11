@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 35.4
       },
       "legendScore": 56.3,
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 4278073,
@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 34.3
       },
       "legendScore": 64.3,
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 3112335,
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 34.8
       },
       "legendScore": 62.0,
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "id": 6583,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 34.6
       },
       "legendScore": 61.5,
-      "prevRank": 10
+      "prevRank": 9
     },
     {
       "id": 4566434,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 36.4
       },
       "legendScore": 53.5,
-      "prevRank": 8
+      "prevRank": 10
     },
     {
       "id": 4432166,
@@ -9020,7 +9020,7 @@ window.NBA_DATA = {
         "gap": 26.2,
         "rings": 2,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 4
       },
       {
         "id": 3945274,
@@ -9037,7 +9037,7 @@ window.NBA_DATA = {
         "gap": 27.1,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "id": 4278073,
@@ -9054,7 +9054,7 @@ window.NBA_DATA = {
         "gap": 27.8,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 4065648,
@@ -9071,7 +9071,7 @@ window.NBA_DATA = {
         "gap": 30.1,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 6583,
@@ -9088,7 +9088,7 @@ window.NBA_DATA = {
         "gap": 30.6,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 3917376,
@@ -9105,7 +9105,7 @@ window.NBA_DATA = {
         "gap": 33.7,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 3136195,
@@ -9122,7 +9122,7 @@ window.NBA_DATA = {
         "gap": 33.8,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9501,7 +9501,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-11 21:58 UTC",
+  "LAST_UPDATE": "2026-12-11 23:44 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

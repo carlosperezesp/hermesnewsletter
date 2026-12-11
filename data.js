@@ -30110,9 +30110,9 @@ window.NHL_DATA = {
       "name": "Nathan Walker",
       "pos": "LW",
       "teamCode": "STL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 32,
+      "country": "GBR",
+      "birthCountry": "GBR",
       "colors": {
         "primary": "#002f87",
         "secondary": "#fcb514"
@@ -40851,10 +40851,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-11 21:58 UTC",
+  "LAST_UPDATE": "2026-12-11 23:44 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-11T21:58:00Z"
+    "standingsDateTimeUtc": "2026-12-11T23:44:15Z"
   }
 };
