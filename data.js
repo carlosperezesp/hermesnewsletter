@@ -40758,7 +40758,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.3,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
+        "prevRank": 2
       },
       {
         "id": 8484859,
@@ -40776,7 +40776,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8485366,
@@ -40951,10 +40951,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-12 06:43 UTC",
+  "LAST_UPDATE": "2026-12-12 10:31 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-12T06:43:00Z"
+    "standingsDateTimeUtc": "2026-12-12T10:31:15Z"
   }
 };

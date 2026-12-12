@@ -745,7 +745,7 @@ window.NFL_DATA = {
       "name": "Joe Burrow",
       "pos": "QB",
       "teamCode": "CIN",
-      "age": 29,
+      "age": 30,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
       "colors": {
         "primary": "#fb4f14",
@@ -2042,10 +2042,10 @@ window.NFL_DATA = {
           "primary": "#fb4f14",
           "secondary": "#000000"
         },
-        "age": 29,
-        "careerScore": 77.2,
+        "age": 30,
+        "careerScore": 78.4,
         "threshold": 90.0,
-        "gap": 12.8,
+        "gap": 11.6,
         "rings": 0,
         "note": "1–2 temporadas elite + un Super Bowl",
         "prevRank": 2
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-12 06:43 UTC",
+  "LAST_UPDATE": "2026-12-12 10:31 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
