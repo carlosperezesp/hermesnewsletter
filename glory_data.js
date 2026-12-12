@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-11 23:46 UTC",
+  "UPDATED": "2026-12-12 06:14 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -178,15 +178,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:SM Boland",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "SM Boland entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
       "sport": "nhl",
       "detail": "NHL",
@@ -230,15 +221,6 @@ window.GLORY_DATA = {
       "text": "Leo Carlsson cae del top-10 · jóvenes promesas",
       "weight": 74,
       "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:out:JNT Seales",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "JNT Seales cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-11-27"
     }
   ],
   "REPORTS": [],
@@ -291,9 +273,9 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Cole Hutson",
-      "Matthew Schaefer",
       "Stian Solberg",
       "Macklin Celebrini",
+      "Matthew Schaefer",
       "Beckett Sennecke",
       "Lane Hutson",
       "Jack Hughes",
