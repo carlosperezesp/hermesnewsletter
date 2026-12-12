@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-12 06:14 UTC",
+  "UPDATED": "2026-12-12 06:46 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -273,8 +273,8 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Cole Hutson",
-      "Stian Solberg",
       "Macklin Celebrini",
+      "Stian Solberg",
       "Matthew Schaefer",
       "Beckett Sennecke",
       "Lane Hutson",
