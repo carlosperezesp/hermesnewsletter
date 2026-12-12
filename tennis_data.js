@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-12 20:47 UTC
+// Auto-generated 2026-12-12 22:31 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-12 20:47 UTC",
+  "UPDATED": "2026-12-12 22:31 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -2381,7 +2381,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "F",
         "reason": ""
       },
       "prevActiveScore": 54.1
@@ -5153,7 +5153,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "F",
         "reason": ""
       },
       "prevActiveScore": 35.0
@@ -10059,7 +10059,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Jan Kumstat",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "1-4 4-1 4-3 (9-7) 4-2",
           "day": "hoy",
           "scheduled": false,
           "w_score": 35.0,
@@ -10096,7 +10096,7 @@ window.TENNIS_DATA = {
       "Pierluigi Basile"
     ],
     "aliveCount": 6,
-    "matchesSeen": 14
+    "matchesSeen": 15
   },
   "WTA_TOURNAMENT": {},
   "ATP_SCORE_LOG": {

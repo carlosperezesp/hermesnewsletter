@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-12 20:47 UTC",
+  "UPDATED": "2026-12-12 22:31 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -50,6 +50,15 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
@@ -178,6 +187,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-28"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Cutter Gauthier",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Cutter Gauthier cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
       "sport": "nhl",
       "detail": "NHL",
@@ -280,8 +298,8 @@ window.GLORY_DATA = {
       "Lane Hutson",
       "Jack Hughes",
       "Jackson LaCombe",
-      "Connor Bedard",
-      "Cutter Gauthier"
+      "Luke Hughes",
+      "Connor Bedard"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
