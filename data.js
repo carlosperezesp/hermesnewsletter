@@ -223,6 +223,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "MTL",
+      "city": "Montréal Canadiens",
+      "shortName": "Montréal",
+      "commonName": "Canadiens",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 34,
+      "w": 16,
+      "l": 12,
+      "ot": 6,
+      "pts": 38,
+      "gf": 97,
+      "ga": 103,
+      "gd": -6,
+      "score": 53,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+      "colors": {
+        "primary": "#af1e2d",
+        "secondary": "#192168"
+      }
+    },
+    {
       "code": "BOS",
       "city": "Boston Bruins",
       "shortName": "Boston",
@@ -330,28 +352,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
-      }
-    },
-    {
-      "code": "MTL",
-      "city": "Montréal Canadiens",
-      "shortName": "Montréal",
-      "commonName": "Canadiens",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 33,
-      "w": 15,
-      "l": 12,
-      "ot": 6,
-      "pts": 36,
-      "gf": 92,
-      "ga": 101,
-      "gd": -9,
-      "score": 52,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "colors": {
-        "primary": "#af1e2d",
-        "secondary": "#192168"
       }
     },
     {
@@ -537,15 +537,15 @@ window.NHL_DATA = {
       "commonName": "Blue Jackets",
       "conf": "E",
       "div": "Metro",
-      "gp": 29,
+      "gp": 30,
       "w": 14,
-      "l": 14,
+      "l": 15,
       "ot": 1,
       "pts": 29,
-      "gf": 78,
-      "ga": 88,
-      "gd": -10,
-      "score": 48,
+      "gf": 80,
+      "ga": 93,
+      "gd": -13,
+      "score": 47,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
       "colors": {
         "primary": "#002654",
@@ -3409,7 +3409,7 @@ window.NHL_DATA = {
         "g": 1,
         "a": 18,
         "p": 19,
-        "pm": -7,
+        "pm": -8,
         "toi": 25.8,
         "shots": 63
       },
@@ -3638,7 +3638,7 @@ window.NHL_DATA = {
         "g": 12,
         "a": 18,
         "p": 30,
-        "pm": 0,
+        "pm": 1,
         "toi": 19.7,
         "shots": 77
       },
@@ -6381,39 +6381,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8479337,
-      "first": "Alex",
-      "last": "DeBrincat",
-      "name": "Alex DeBrincat",
-      "pos": "RW",
-      "teamCode": "DET",
-      "age": 28,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
-      "score": 61,
-      "stats": {
-        "gp": 31,
-        "g": 10,
-        "a": 10,
-        "p": 20,
-        "pm": 2,
-        "toi": 19.6,
-        "shots": 109
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        61
-      ]
-    },
-    {
       "id": 8482100,
       "first": "Alexander",
       "last": "Nikishin",
@@ -7042,6 +7009,39 @@ window.NHL_DATA = {
         61
       ],
       "legendScore": 53.1
+    },
+    {
+      "id": 8479337,
+      "first": "Alex",
+      "last": "DeBrincat",
+      "name": "Alex DeBrincat",
+      "pos": "RW",
+      "teamCode": "DET",
+      "age": 28,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
+      "score": 60,
+      "stats": {
+        "gp": 31,
+        "g": 10,
+        "a": 10,
+        "p": 20,
+        "pm": 1,
+        "toi": 19.6,
+        "shots": 109
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
+        60
+      ]
     },
     {
       "id": 8476341,
@@ -8636,9 +8636,9 @@ window.NHL_DATA = {
       "name": "Michal Postava",
       "pos": "G",
       "teamCode": "DET",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "Czechia",
+      "birthCountry": "CZE",
       "colors": {
         "primary": "#ce1126",
         "secondary": "#ffffff"
@@ -8748,7 +8748,7 @@ window.NHL_DATA = {
         "g": 9,
         "a": 12,
         "p": 21,
-        "pm": -9,
+        "pm": -8,
         "toi": 17.8,
         "shots": 83
       },
@@ -9214,6 +9214,39 @@ window.NHL_DATA = {
         58
       ],
       "legendScore": 50.8
+    },
+    {
+      "id": 8475753,
+      "first": "Justin",
+      "last": "Faulk",
+      "name": "Justin Faulk",
+      "pos": "D",
+      "teamCode": "DET",
+      "age": 34,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png",
+      "score": 58,
+      "stats": {
+        "gp": 31,
+        "g": 4,
+        "a": 6,
+        "p": 10,
+        "pm": -5,
+        "toi": 21.1,
+        "shots": 47
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        58
+      ]
     },
     {
       "id": 8477346,
@@ -9863,7 +9896,7 @@ window.NHL_DATA = {
         "g": 11,
         "a": 6,
         "p": 17,
-        "pm": 3,
+        "pm": 2,
         "toi": 18.3,
         "shots": 62
       },
@@ -10068,39 +10101,6 @@ window.NHL_DATA = {
         54,
         57,
         60,
-        57
-      ]
-    },
-    {
-      "id": 8475753,
-      "first": "Justin",
-      "last": "Faulk",
-      "name": "Justin Faulk",
-      "pos": "D",
-      "teamCode": "DET",
-      "age": 34,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png",
-      "score": 57,
-      "stats": {
-        "gp": 31,
-        "g": 4,
-        "a": 6,
-        "p": 10,
-        "pm": -6,
-        "toi": 21.1,
-        "shots": 47
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
         57
       ]
     },
@@ -12739,7 +12739,7 @@ window.NHL_DATA = {
         "g": 6,
         "a": 8,
         "p": 14,
-        "pm": -5,
+        "pm": -4,
         "toi": 18.9,
         "shots": 48
       },
@@ -15673,7 +15673,7 @@ window.NHL_DATA = {
         "g": 4,
         "a": 9,
         "p": 13,
-        "pm": 10,
+        "pm": 9,
         "toi": 15.1,
         "shots": 52
       },
@@ -16331,7 +16331,7 @@ window.NHL_DATA = {
         "g": 1,
         "a": 4,
         "p": 5,
-        "pm": -9,
+        "pm": -10,
         "toi": 20.4,
         "shots": 34
       },
@@ -20858,7 +20858,7 @@ window.NHL_DATA = {
         "g": 0,
         "a": 0,
         "p": 0,
-        "pm": -2,
+        "pm": -1,
         "toi": 21.0,
         "shots": 4
       },
@@ -30903,9 +30903,9 @@ window.NHL_DATA = {
       "name": "Tyler Pitlick",
       "pos": "C",
       "teamCode": "MIN",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 35,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -40014,7 +40014,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "VGK",
-          "lo": "ANA",
+          "lo": "SJS",
           "winner": null,
           "seriesScore": "0-0"
         }
@@ -40951,10 +40951,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-12 11:14 UTC",
+  "LAST_UPDATE": "2026-12-12 20:44 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-12T11:14:15Z"
+    "standingsDateTimeUtc": "2026-12-12T20:43:45Z"
   }
 };

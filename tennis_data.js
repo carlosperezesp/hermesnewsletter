@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-12 11:17 UTC
+// Auto-generated 2026-12-12 20:47 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-12 11:17 UTC",
+  "UPDATED": "2026-12-12 20:47 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -5081,7 +5081,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "Group Stage",
         "reason": "Eliminado en Group Stage"
       },
       "prevActiveScore": 35.0
@@ -10046,9 +10046,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Rei Sakamoto",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-0 3-4 (4-7) 4-2 4-3 (7-4)",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 54.1,
           "l_score": 35.0,
           "match_score": 54.1
@@ -10059,9 +10059,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Jan Kumstat",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 35.0,
           "l_score": null,
           "match_score": 35.0

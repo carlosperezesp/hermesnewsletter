@@ -830,7 +830,7 @@ window.NBA_DATA = {
         "gp": 21,
         "pts": 25.0,
         "reb": 10.8,
-        "ast": 2.7,
+        "ast": 2.6,
         "stl": 1.1,
         "blk": 1.5,
         "min": 34.6
@@ -1846,7 +1846,7 @@ window.NBA_DATA = {
       "last": "George",
       "pos": "F",
       "teamCode": "WSH",
-      "age": 22,
+      "age": 23,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png",
       "colors": {
         "primary": "#002b5e",
@@ -1857,12 +1857,12 @@ window.NBA_DATA = {
         "gp": 24,
         "pts": 18.1,
         "reb": 4.7,
-        "ast": 4.4,
+        "ast": 4.5,
         "stl": 0.8,
         "blk": 1.3,
         "min": 33.9
       },
-      "legendScore": 42.6
+      "legendScore": 43.6
     },
     {
       "id": 4396971,
@@ -2521,7 +2521,7 @@ window.NBA_DATA = {
       "last": "Okongwu",
       "pos": "F",
       "teamCode": "ATL",
-      "age": 25,
+      "age": 26,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431680.png",
       "colors": {
         "primary": "#e03a3e",
@@ -2537,7 +2537,7 @@ window.NBA_DATA = {
         "blk": 0.9,
         "min": 31.2
       },
-      "legendScore": 42.3
+      "legendScore": 43.3
     },
     {
       "id": 4873138,
@@ -9501,7 +9501,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-12 11:14 UTC",
+  "LAST_UPDATE": "2026-12-12 20:44 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
