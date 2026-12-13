@@ -1230,7 +1230,7 @@ window.NFL_DATA = {
       "name": "Jacoby Brissett",
       "pos": "QB",
       "teamCode": "ARI",
-      "age": 33,
+      "age": 34,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2578570.png",
       "colors": {
         "primary": "#97233f",
@@ -2322,7 +2322,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-13 05:21 UTC",
+  "LAST_UPDATE": "2026-12-13 08:34 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
