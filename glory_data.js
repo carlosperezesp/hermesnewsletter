@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-12 22:31 UTC",
+  "UPDATED": "2026-12-13 04:55 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -27,22 +27,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-29"
     },
     {
-      "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
-      "sport": "nascar",
-      "detail": "NASCAR",
-      "text": "Ryan Blaney ganó en Homestead-Miami Speedway",
-      "weight": 100,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "f1:win:Qatar Airways Qatar Grand Prix:Kimi Antonelli",
-      "sport": "f1",
-      "detail": "F1",
-      "text": "Kimi Antonelli ganó el Qatar Airways Qatar Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Cole Hutson",
       "sport": "nhl",
       "detail": "NHL",
@@ -50,6 +34,15 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jack Eichel",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Jack Eichel entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
@@ -66,15 +59,6 @@ window.GLORY_DATA = {
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
       "text": "Kevin Durant entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Auston Matthews",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Auston Matthews entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-11"
     },
@@ -178,15 +162,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Roman Josi",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Roman Josi entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Cutter Gauthier",
       "sport": "nhl",
       "detail": "NHL",
@@ -272,10 +247,10 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "Artemi Panarin",
       "Mikko Rantanen",
-      "Auston Matthews",
       "Roman Josi",
       "Cale Makar",
-      "Kirill Kaprizov"
+      "Kirill Kaprizov",
+      "Jack Eichel"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -294,12 +269,12 @@ window.GLORY_DATA = {
       "Macklin Celebrini",
       "Stian Solberg",
       "Matthew Schaefer",
-      "Beckett Sennecke",
       "Lane Hutson",
+      "Beckett Sennecke",
       "Jack Hughes",
-      "Jackson LaCombe",
+      "Connor Bedard",
       "Luke Hughes",
-      "Connor Bedard"
+      "Jackson LaCombe"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
