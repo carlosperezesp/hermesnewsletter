@@ -1,7 +1,7 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-12 22:31 UTC",
+  "UPDATED": "2026-12-13 05:23 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
@@ -13,11 +13,11 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 180
+        "matches": 181
       },
       {
         "name": "T20Is",
-        "matches": 961
+        "matches": 959
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 86
+        "matches": 87
       },
       {
         "name": "PSL",
@@ -1332,7 +1332,7 @@ window.CRICKET_DATA = {
           "batting": 70.7,
           "bowling": 0.3,
           "overall": 9.5,
-          "runs": 573,
+          "runs": 582,
           "wickets": 0
         },
         {
@@ -2030,6 +2030,24 @@ window.CRICKET_DATA = {
           "wickets": 123
         },
         {
+          "id": "s-lamichhane",
+          "name": "S Lamichhane",
+          "role": "Bowler",
+          "country": "Nepal",
+          "teamCode": "NEP",
+          "colors": {
+            "primary": "#dc143c",
+            "secondary": "#003893"
+          },
+          "logo": "https://flagcdn.com/24x18/np.png",
+          "score": 79.5,
+          "batting": 7.6,
+          "bowling": 79.5,
+          "overall": 52.9,
+          "runs": 63,
+          "wickets": 85
+        },
+        {
           "id": "ja-duffy",
           "name": "JA Duffy",
           "role": "Bowler",
@@ -2046,24 +2064,6 @@ window.CRICKET_DATA = {
           "overall": 63.5,
           "runs": 136,
           "wickets": 94
-        },
-        {
-          "id": "s-lamichhane",
-          "name": "S Lamichhane",
-          "role": "Bowler",
-          "country": "Nepal",
-          "teamCode": "NEP",
-          "colors": {
-            "primary": "#dc143c",
-            "secondary": "#003893"
-          },
-          "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 77.8,
-          "batting": 7.6,
-          "bowling": 77.8,
-          "overall": 52.4,
-          "runs": 63,
-          "wickets": 83
         },
         {
           "id": "mj-henry",

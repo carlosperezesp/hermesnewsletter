@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-13 04:55 UTC",
+  "UPDATED": "2026-12-13 05:24 UTC",
   "EVENTS": [
+    {
+      "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
+      "sport": "nascar",
+      "detail": "NASCAR",
+      "text": "Ryan Blaney ganó en Homestead-Miami Speedway",
+      "weight": 100,
+      "firstSeen": "2026-12-13"
+    },
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
       "sport": "f1",

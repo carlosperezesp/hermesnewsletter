@@ -283,6 +283,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "DEN",
+      "city": "Denver Nuggets",
+      "shortName": "Denver",
+      "commonName": "Nuggets",
+      "conf": "W",
+      "gp": 23,
+      "w": 13,
+      "l": 10,
+      "winPct": 0.565,
+      "gf": 2652,
+      "ga": 2671,
+      "gd": -19,
+      "score": 45,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "colors": {
+        "primary": "#0e2240",
+        "secondary": "#fec524"
+      }
+    },
+    {
       "code": "OKC",
       "city": "Oklahoma City Thunder",
       "shortName": "Oklahoma City",
@@ -320,26 +340,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0077c0",
         "secondary": "#c4ced4"
-      }
-    },
-    {
-      "code": "DEN",
-      "city": "Denver Nuggets",
-      "shortName": "Denver",
-      "commonName": "Nuggets",
-      "conf": "W",
-      "gp": 22,
-      "w": 12,
-      "l": 10,
-      "winPct": 0.545,
-      "gf": 2515,
-      "ga": 2548,
-      "gd": -33,
-      "score": 42,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "colors": {
-        "primary": "#0e2240",
-        "secondary": "#fec524"
       }
     },
     {
@@ -488,14 +488,14 @@ window.NBA_DATA = {
       "shortName": "Utah",
       "commonName": "Jazz",
       "conf": "W",
-      "gp": 25,
+      "gp": 26,
       "w": 7,
-      "l": 18,
-      "winPct": 0.28,
-      "gf": 2747,
-      "ga": 2873,
-      "gd": -126,
-      "score": 14,
+      "l": 19,
+      "winPct": 0.269,
+      "gf": 2870,
+      "ga": 3010,
+      "gd": -140,
+      "score": 12,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "colors": {
         "primary": "#002b5e",
@@ -9227,9 +9227,9 @@ window.NBA_DATA = {
         "city": "Denver Nuggets",
         "era": "2019–present",
         "rings": 1,
-        "dynastyScore": 45.1,
+        "dynastyScore": 46.8,
         "threshold": 89.4,
-        "gap": 44.3,
+        "gap": 42.6,
         "note": "2023 Champions · Jokic 3× MVP era",
         "needs": "2–3 more titles + another dominant era needed",
         "colors": {
@@ -9501,7 +9501,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-13 04:54 UTC",
+  "LAST_UPDATE": "2026-12-13 05:21 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
