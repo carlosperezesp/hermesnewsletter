@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-13 09:11 UTC
+// Auto-generated 2026-12-13 19:59 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-13 09:11 UTC",
+  "UPDATED": "2026-12-13 19:59 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -5153,7 +5153,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Next Gen ATP Finals",
         "state": "alive",
-        "round": "F",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 35.0
@@ -8014,9 +8014,9 @@ window.TENNIS_DATA = {
       "prevListRank": 84,
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Open BLS de Limoges"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 52.5
     },
@@ -10920,9 +10920,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Darwin Blanch",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-0 4-2 3-4 (4-7) 4-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 54.1,
           "l_score": 35.0,
           "match_score": 54.1
@@ -10974,7 +10974,10 @@ window.TENNIS_DATA = {
     "alive": [
       "Alice Tubello",
       "Amandine Monnot",
+      "Aneta Kucmova",
+      "Aneta Laboutkova",
       "Anna-Lena Friedsam",
+      "Berfu Cengiz",
       "Ekaterina Alexandrova",
       "Ekaterine Gorgodze",
       "Elsa Jacquemot",
@@ -10986,20 +10989,25 @@ window.TENNIS_DATA = {
       "Jil Teichmann",
       "Joanna Garland",
       "Julia Avdeeva",
+      "Lisa Pigato",
+      "Liv Boulard",
       "Lucie Nguyen Tan",
       "Lucrezia Stefanini",
       "Maria Timofeeva",
+      "Mariam Bolkvadze",
       "Mia Ristic",
       "Polina Iatcenko",
       "Samira De Stefano",
       "Sara Sorribes Tormo",
       "Tamara Korpatsch",
+      "Tina Nadine Smith",
+      "Vendula Valdmannova",
       "Weronika Falkowska",
       "Zhang Shuai"
     ],
     "out": [],
-    "aliveCount": 24,
-    "matchesSeen": 12
+    "aliveCount": 32,
+    "matchesSeen": 16
   },
   "ATP_SCORE_LOG": {
     "206173": [

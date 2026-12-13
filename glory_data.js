@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-13 09:11 UTC",
+  "UPDATED": "2026-12-13 19:59 UTC",
   "EVENTS": [
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
@@ -313,12 +313,12 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Scottie Barnes",
-      "Franz Wagner",
       "Cameron Boozer",
       "Cade Cunningham",
-      "AJ Dybantsa",
+      "Franz Wagner",
       "Dylan Harper",
-      "Alperen Sengun"
+      "Alperen Sengun",
+      "AJ Dybantsa"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

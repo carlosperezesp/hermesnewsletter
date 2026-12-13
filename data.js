@@ -12508,7 +12508,7 @@ window.NHL_DATA = {
         "p": 15,
         "pm": -2,
         "toi": 15.8,
-        "shots": 59
+        "shots": 60
       },
       "trajectory": [
         40,
@@ -14677,9 +14677,9 @@ window.NHL_DATA = {
       "name": "Oliver Bonk",
       "pos": "D",
       "teamCode": "PHI",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 21,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
@@ -14701,7 +14701,8 @@ window.NHL_DATA = {
         43,
         45,
         53
-      ]
+      ],
+      "legendScore": 48.7
     },
     {
       "id": 8481577,
@@ -27344,9 +27345,9 @@ window.NHL_DATA = {
       "name": "Braeden Cootes",
       "pos": "C",
       "teamCode": "VAN",
-      "age": 19,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#00205b",
         "secondary": "#00843d"
@@ -30939,9 +30940,9 @@ window.NHL_DATA = {
       "name": "Tyler Pitlick",
       "pos": "C",
       "teamCode": "MIN",
-      "age": 35,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -31104,9 +31105,9 @@ window.NHL_DATA = {
       "name": "Connor Mackey",
       "pos": "D",
       "teamCode": "CHI",
-      "age": 30,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#cf0a2c",
         "secondary": "#111111"
@@ -31232,9 +31233,9 @@ window.NHL_DATA = {
       "name": "Maros Jedlicka",
       "pos": "C",
       "teamCode": "COL",
-      "age": 24,
-      "country": "Slovakia",
-      "birthCountry": "SVK",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#6f263d",
         "secondary": "#236192"
@@ -40002,7 +40003,7 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "OTT",
-          "lo": "BOS",
+          "lo": "MTL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40014,7 +40015,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "CAR",
-          "lo": "MTL",
+          "lo": "BOS",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40064,13 +40065,13 @@ window.NHL_DATA = {
         },
         {
           "hi": "EDM",
-          "lo": "STL",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "VGK",
-          "lo": "SJS",
+          "lo": "ANA",
           "winner": null,
           "seriesScore": "0-0"
         }
@@ -41007,10 +41008,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-13 09:09 UTC",
+  "LAST_UPDATE": "2026-12-13 19:56 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-13T09:09:30Z"
+    "standingsDateTimeUtc": "2026-12-13T19:56:00Z"
   }
 };
