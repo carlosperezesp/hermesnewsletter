@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-14 04:02 UTC
+// Auto-generated 2026-12-14 04:35 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-14 04:02 UTC",
+  "UPDATED": "2026-12-14 04:35 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -2501,7 +2501,7 @@ window.TENNIS_DATA = {
     {
       "id": "208024",
       "name": "Max Alcala Gurri",
-      "rank": 132,
+      "rank": 133,
       "prevRank": 132,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
@@ -2585,7 +2585,7 @@ window.TENNIS_DATA = {
     {
       "id": "207663",
       "name": "Nikolas Sanchez Izquierdo",
-      "rank": 133,
+      "rank": 132,
       "prevRank": 133,
       "country": "ESP",
       "logo": "https://flagcdn.com/24x18/es.png",
@@ -9429,7 +9429,7 @@ window.TENNIS_DATA = {
     "entered": [],
     "exited": [],
     "prev_date": "",
-    "curr_date": "20261203"
+    "curr_date": "20261210"
   },
   "WTA_CHANGES": {
     "entered": [],

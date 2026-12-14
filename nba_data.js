@@ -483,6 +483,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "NO",
+      "city": "New Orleans Pelicans",
+      "shortName": "New Orleans",
+      "commonName": "Pelicans",
+      "conf": "W",
+      "gp": 26,
+      "w": 8,
+      "l": 18,
+      "winPct": 0.308,
+      "gf": 2983,
+      "ga": 3129,
+      "gd": -146,
+      "score": 15,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "colors": {
+        "primary": "#0c2340",
+        "secondary": "#85714d"
+      }
+    },
+    {
       "code": "UTAH",
       "city": "Utah Jazz",
       "shortName": "Utah",
@@ -500,26 +520,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#002b5e",
         "secondary": "#00471b"
-      }
-    },
-    {
-      "code": "NO",
-      "city": "New Orleans Pelicans",
-      "shortName": "New Orleans",
-      "commonName": "Pelicans",
-      "conf": "W",
-      "gp": 25,
-      "w": 7,
-      "l": 18,
-      "winPct": 0.28,
-      "gf": 2861,
-      "ga": 3019,
-      "gd": -158,
-      "score": 12,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-      "colors": {
-        "primary": "#0c2340",
-        "secondary": "#85714d"
       }
     },
     {
@@ -588,13 +588,13 @@ window.NBA_DATA = {
       "shortName": "Sacramento",
       "commonName": "Kings",
       "conf": "W",
-      "gp": 23,
+      "gp": 24,
       "w": 3,
-      "l": 20,
-      "winPct": 0.13,
-      "gf": 2441,
-      "ga": 2724,
-      "gd": -283,
+      "l": 21,
+      "winPct": 0.125,
+      "gf": 2551,
+      "ga": 2846,
+      "gd": -295,
       "score": 0,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "colors": {
@@ -9115,7 +9115,7 @@ window.NBA_DATA = {
           "primary": "#007a33",
           "secondary": "#ba9653"
         },
-        "prevRank": 2
+        "prevRank": 1
       },
       {
         "teamCode": "LAL",
@@ -9131,7 +9131,7 @@ window.NBA_DATA = {
           "primary": "#552583",
           "secondary": "#fdb927"
         },
-        "prevRank": 1
+        "prevRank": 2
       },
       {
         "teamCode": "SA",
@@ -9476,7 +9476,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-14 03:58 UTC",
+  "LAST_UPDATE": "2026-12-14 04:33 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

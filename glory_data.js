@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-14 04:02 UTC",
+  "UPDATED": "2026-12-14 04:35 UTC",
   "EVENTS": [
+    {
+      "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
+      "sport": "motogp",
+      "detail": "MotoGP",
+      "text": "Marco Bezzecchi ganó el Valencian motorcycle Grand Prix",
+      "weight": 100,
+      "firstSeen": "2026-12-14"
+    },
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
       "sport": "nascar",
