@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-14 04:35 UTC",
+  "UPDATED": "2026-12-14 09:01 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -33,6 +33,15 @@ window.GLORY_DATA = {
       "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
       "weight": 100,
       "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.players:new1:Joe Burrow",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-road-to-glory",
+      "text": "Joe Burrow es nuevo nº1 · Road to Glory",
+      "weight": 92,
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.teams:new1:Boston Celtics",
@@ -366,14 +375,14 @@ window.GLORY_DATA = {
       "James Wood"
     ],
     "nfl:ROAD_TO_GLORY.players": [
-      "Dak Prescott",
       "Joe Burrow",
-      "Kirk Cousins",
+      "Dak Prescott",
       "Jared Goff",
+      "Kirk Cousins",
       "Matthew Stafford",
+      "Jordan Love",
       "Brock Purdy",
       "Geno Smith",
-      "Jordan Love",
       "C.J. Stroud",
       "Bryce Young"
     ],
