@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-14 09:35 UTC
+// Auto-generated 2026-12-14 22:42 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-14 09:35 UTC",
+  "UPDATED": "2026-12-14 22:42 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7115,7 +7115,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 52.5
@@ -8602,9 +8602,9 @@ window.TENNIS_DATA = {
       "prevListRank": 127,
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
-        "state": "alive",
+        "state": "out",
         "round": "R128",
-        "reason": ""
+        "reason": "Eliminado en R128"
       },
       "prevActiveScore": 40.6
     },
@@ -10009,9 +10009,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Aneta Laboutkova",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "4-6 6-3 6-4",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 52.5,
           "l_score": null,
           "match_score": 52.5
@@ -10022,24 +10022,24 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Emma Lene",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 45.2,
           "l_score": null,
           "match_score": 45.2
         },
         {
           "round": "R128",
-          "w": "Lucrezia Stefanini",
+          "w": "Jenny Lim",
           "w_logo": "",
-          "l": "Jenny Lim",
+          "l": "Lucrezia Stefanini",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-4",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 40.6,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 40.6,
           "match_score": 40.6
         },
         {
@@ -10048,9 +10048,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Lucie Nguyen Tan",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 36.4,
           "l_score": null,
           "match_score": 36.4
@@ -10061,9 +10061,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Berfu Cengiz",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-2 6-3",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10074,9 +10074,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Mariam Bolkvadze",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-1 ret",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10101,13 +10101,10 @@ window.TENNIS_DATA = {
       "Alice Tubello",
       "Amandine Monnot",
       "Aneta Kucmova",
-      "Aneta Laboutkova",
       "Anna-Lena Friedsam",
-      "Berfu Cengiz",
       "Ekaterina Alexandrova",
       "Ekaterine Gorgodze",
       "Elsa Jacquemot",
-      "Emma Lene",
       "Gina Feistel",
       "Greet Minnen",
       "Jenny Lim",
@@ -10117,10 +10114,7 @@ window.TENNIS_DATA = {
       "Julia Avdeeva",
       "Lisa Pigato",
       "Liv Boulard",
-      "Lucie Nguyen Tan",
-      "Lucrezia Stefanini",
       "Maria Timofeeva",
-      "Mariam Bolkvadze",
       "Mia Ristic",
       "Polina Iatcenko",
       "Samira De Stefano",
@@ -10131,9 +10125,16 @@ window.TENNIS_DATA = {
       "Weronika Falkowska",
       "Zhang Shuai"
     ],
-    "out": [],
-    "aliveCount": 32,
-    "matchesSeen": 16
+    "out": [
+      "Aneta Laboutkova",
+      "Berfu Cengiz",
+      "Emma Lene",
+      "Lucie Nguyen Tan",
+      "Lucrezia Stefanini",
+      "Mariam Bolkvadze"
+    ],
+    "aliveCount": 26,
+    "matchesSeen": 18
   },
   "ATP_SCORE_LOG": {
     "206173": [

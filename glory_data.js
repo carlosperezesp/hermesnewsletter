@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-14 09:35 UTC",
+  "UPDATED": "2026-12-14 22:42 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -62,6 +62,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:PJ Cummins",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "PJ Cummins entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Ben Danford",
       "sport": "nhl",
       "detail": "NHL",
@@ -105,15 +123,6 @@ window.GLORY_DATA = {
       "text": "Artemi Panarin entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "K Rabada entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammad Abbas",
@@ -188,6 +197,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-04"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:out:Karl-Anthony Towns",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Karl-Anthony Towns cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Cutter Gauthier",
       "sport": "nhl",
       "detail": "NHL",
@@ -202,15 +220,6 @@ window.GLORY_DATA = {
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
       "text": "David Pastrnak cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:out:PJ Cummins",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "PJ Cummins cae del top-10 · Road to Glory",
       "weight": 74,
       "firstSeen": "2026-12-09"
     },
@@ -312,7 +321,7 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Jaylen Brown",
-      "Karl-Anthony Towns"
+      "Victor Wembanyama"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -621,7 +630,7 @@ window.GLORY_DATA = {
       "JJ Bumrah",
       "JC Archer",
       "JC Tongue",
-      "K Rabada",
+      "PJ Cummins",
       "Taijul Islam",
       "SR Harmer",
       "Mohammad Abbas",
