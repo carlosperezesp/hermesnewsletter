@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-13 22:00 UTC",
+  "UPDATED": "2026-12-14 04:02 UTC",
   "EVENTS": [
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
@@ -27,12 +27,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-11-30"
     },
     {
-      "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
-      "sport": "motogp",
-      "detail": "MotoGP",
-      "text": "Marco Bezzecchi ganó el Valencian motorcycle Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-11-29"
+      "id": "rank:nba:ROAD_TO_GLORY.teams:new1:Boston Celtics",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-dinastias",
+      "text": "Boston Celtics es nuevo nº1 · dinastías",
+      "weight": 92,
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Cole Hutson",
@@ -44,6 +45,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Ben Danford",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Ben Danford entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jack Eichel",
       "sport": "nhl",
       "detail": "NHL",
@@ -51,15 +61,6 @@ window.GLORY_DATA = {
       "text": "Jack Eichel entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-12"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
@@ -275,14 +276,14 @@ window.GLORY_DATA = {
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Cole Hutson",
       "Macklin Celebrini",
-      "Stian Solberg",
       "Matthew Schaefer",
+      "Stian Solberg",
       "Lane Hutson",
+      "Ben Danford",
       "Beckett Sennecke",
       "Jack Hughes",
-      "Connor Bedard",
-      "Luke Hughes",
-      "Jackson LaCombe"
+      "Jackson LaCombe",
+      "Connor Bedard"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -297,8 +298,8 @@ window.GLORY_DATA = {
       "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
-      "Los Angeles Lakers",
       "Boston Celtics",
+      "Los Angeles Lakers",
       "San Antonio Spurs",
       "Minnesota Timberwolves",
       "Golden State Warriors",
