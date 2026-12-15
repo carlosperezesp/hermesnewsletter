@@ -16443,7 +16443,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 14,
         "w": 4,
-        "svpct": 0.88,
+        "svpct": 0.881,
         "gaa": 3.24,
         "so": 0
       },
@@ -23560,9 +23560,9 @@ window.NHL_DATA = {
       "name": "Viljami Marjala",
       "pos": "LW",
       "teamCode": "EDM",
-      "age": 23,
-      "country": "Finland",
-      "birthCountry": "FIN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#041e42",
         "secondary": "#ff4c00"
@@ -41417,10 +41417,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-15 14:58 UTC",
+  "LAST_UPDATE": "2026-12-15 15:29 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-15T14:58:00Z"
+    "standingsDateTimeUtc": "2026-12-15T15:28:45Z"
   }
 };

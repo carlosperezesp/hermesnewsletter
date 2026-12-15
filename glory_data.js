@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-15 14:59 UTC",
+  "UPDATED": "2026-12-15 15:30 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -60,6 +60,24 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:David Pastrnak",
@@ -197,13 +215,22 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.players:out:Karl-Anthony Towns",
+      "id": "rank:nba:ROAD_TO_GLORY.players:out:Jaylen Brown",
       "sport": "nba",
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
-      "text": "Karl-Anthony Towns cae del top-10 · Road to Glory",
+      "text": "Jaylen Brown cae del top-10 · Road to Glory",
       "weight": 74,
-      "firstSeen": "2026-12-14"
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cameron Boozer",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Cameron Boozer cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Cutter Gauthier",
@@ -305,14 +332,14 @@ window.GLORY_DATA = {
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
       "Giannis Antetokounmpo",
-      "Nikola Jokic",
       "Kevin Durant",
+      "Nikola Jokic",
       "Luka Doncic",
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
-      "Jaylen Brown",
-      "Victor Wembanyama"
+      "Victor Wembanyama",
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -331,11 +358,11 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Scottie Barnes",
-      "Cameron Boozer",
-      "Cade Cunningham",
       "Franz Wagner",
+      "Cade Cunningham",
       "Dylan Harper",
       "Alperen Sengun",
+      "Deni Avdija",
       "AJ Dybantsa"
     ],
     "mlb:ROAD_TO_GLORY.players": [
