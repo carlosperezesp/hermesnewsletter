@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-15 02:16 UTC",
+  "UPDATED": "2026-12-15 10:20 UTC",
   "EVENTS": [
+    {
+      "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
+      "sport": "indycar",
+      "detail": "IndyCar",
+      "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
+      "weight": 100,
+      "firstSeen": "2026-12-15"
+    },
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
       "sport": "motogp",
@@ -54,6 +62,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:David Pastrnak",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "David Pastrnak entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mark Scheifele",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Mark Scheifele entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
       "sport": "nba",
       "detail": "NBA",
@@ -81,29 +107,11 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Jack Eichel",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Jack Eichel entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-13"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
       "sport": "nba",
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
       "text": "Kevin Durant entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-11"
     },
@@ -207,15 +215,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:out:David Pastrnak",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "David Pastrnak cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-09"
-    },
-    {
       "id": "rank:mlb:ROAD_TO_GLORY.players:out:Cristopher Sanchez",
       "sport": "mlb",
       "detail": "MLB",
@@ -272,12 +271,12 @@ window.GLORY_DATA = {
       "Nathan MacKinnon",
       "Connor McDavid",
       "Leon Draisaitl",
+      "David Pastrnak",
       "Artemi Panarin",
       "Mikko Rantanen",
       "Roman Josi",
-      "Cale Makar",
-      "Kirill Kaprizov",
-      "Jack Eichel"
+      "Mark Scheifele",
+      "Cale Makar"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -297,8 +296,8 @@ window.GLORY_DATA = {
       "Matthew Schaefer",
       "Stian Solberg",
       "Lane Hutson",
-      "Ben Danford",
       "Beckett Sennecke",
+      "Ben Danford",
       "Jack Hughes",
       "Jackson LaCombe",
       "Connor Bedard"
@@ -320,8 +319,8 @@ window.GLORY_DATA = {
       "Los Angeles Lakers",
       "San Antonio Spurs",
       "Minnesota Timberwolves",
-      "Golden State Warriors",
       "Oklahoma City Thunder",
+      "Golden State Warriors",
       "Denver Nuggets",
       "New York Knicks",
       "Indiana Pacers",

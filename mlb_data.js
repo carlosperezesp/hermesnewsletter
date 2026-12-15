@@ -6061,7 +6061,7 @@ window.MLB_DATA = {
       "last": "Ward",
       "pos": "LF",
       "teamCode": "BAL",
-      "age": 32,
+      "age": 33,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/34923.png",
       "colors": {
         "primary": "#df4601",
@@ -6077,7 +6077,7 @@ window.MLB_DATA = {
         "sb": 4,
         "ops": 0.67
       },
-      "legendScore": 28.3,
+      "legendScore": 29.1,
       "currentScore": 35,
       "battingScore": 35,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-15 02:12 UTC",
+  "LAST_UPDATE": "2026-12-15 10:18 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

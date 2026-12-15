@@ -1,15 +1,15 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-12-15 02:15 UTC",
+  "UPDATED": "2026-12-15 10:19 UTC",
   "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
     "file": "data_sources/rugby_mens_data.csv",
     "incremental": "ESPN scorepanel by national team/year",
     "historicalThrough": "2023-12-03",
-    "incrementalMatches": 387,
+    "incrementalMatches": 390,
     "teams": 162,
-    "matches": 10082,
+    "matches": 10085,
     "through": "2026-11-29"
   },
   "IMPORTANCE": 3.5,
@@ -316,7 +316,33 @@ window.RUGBY_DATA = {
         "city": "Udine"
       }
     ],
-    "upcoming": []
+    "upcoming": [
+      {
+        "date": "2026-12-15",
+        "status": "scheduled",
+        "competition": "Autumn Nations Series",
+        "home": {
+          "name": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#00843d"
+          }
+        },
+        "away": {
+          "name": "Fiji",
+          "teamCode": "FIJ",
+          "colors": {
+            "primary": "#6ecff6",
+            "secondary": "#111111"
+          }
+        },
+        "homeScore": null,
+        "awayScore": null,
+        "venue": "",
+        "city": ""
+      }
+    ]
   },
   "ELO_MODEL": {
     "base": 1500.0,
