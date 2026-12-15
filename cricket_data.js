@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-14 22:42 UTC",
+  "UPDATED": "2026-12-15 02:15 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1671,
+    "matches": 1665,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 961
+        "matches": 955
       },
       {
         "name": "IPL",
@@ -1884,6 +1884,24 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
+          "id": "lakshit-gupta",
+          "name": "Lakshit Gupta",
+          "role": "Batter",
+          "country": "Cambodia",
+          "teamCode": "CAM",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 49.0,
+          "batting": 49.0,
+          "bowling": 0.3,
+          "overall": 10.1,
+          "runs": 132,
+          "wickets": 0
+        },
+        {
           "id": "j-alexander",
           "name": "J Alexander",
           "role": "Batter",
@@ -1935,24 +1953,6 @@ window.CRICKET_DATA = {
           "bowling": 0.1,
           "overall": 5.5,
           "runs": 67,
-          "wickets": 0
-        },
-        {
-          "id": "j-taanyanda",
-          "name": "J Taanyanda",
-          "role": "Batter",
-          "country": "Namibia",
-          "teamCode": "NAM",
-          "colors": {
-            "primary": "#003580",
-            "secondary": "#ffce00"
-          },
-          "logo": "https://flagcdn.com/24x18/na.png",
-          "score": 43.2,
-          "batting": 43.2,
-          "bowling": 0.3,
-          "overall": 9.5,
-          "runs": 165,
           "wickets": 0
         }
       ],
@@ -2396,6 +2396,24 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
+          "id": "lakshit-gupta",
+          "name": "Lakshit Gupta",
+          "role": "Batter",
+          "country": "Cambodia",
+          "teamCode": "CAM",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 49.0,
+          "batting": 49.0,
+          "bowling": 0.2,
+          "overall": 8.6,
+          "runs": 132,
+          "wickets": 0
+        },
+        {
           "id": "j-alexander",
           "name": "J Alexander",
           "role": "Batter",
@@ -2468,40 +2486,22 @@ window.CRICKET_DATA = {
           "wickets": 0
         },
         {
-          "id": "ysd-seneveratne",
-          "name": "YSD Seneveratne",
-          "role": "Batter",
-          "country": "Cayman Islands",
-          "teamCode": "CAY",
+          "id": "ham-shah",
+          "name": "HAM Shah",
+          "role": "All-rounder",
+          "country": "Denmark",
+          "teamCode": "DEN",
           "colors": {
             "primary": "#555555",
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 41.1,
-          "batting": 41.1,
-          "bowling": 0.3,
-          "overall": 9.7,
-          "runs": 215,
-          "wickets": 0
-        },
-        {
-          "id": "mushfiqur-rahim",
-          "name": "Mushfiqur Rahim",
-          "role": "Batter",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 39.5,
-          "batting": 39.5,
-          "bowling": 0.5,
-          "overall": 12.2,
-          "runs": 974,
-          "wickets": 0
+          "score": 41.9,
+          "batting": 41.9,
+          "bowling": 10.1,
+          "overall": 56.6,
+          "runs": 531,
+          "wickets": 10
         }
       ],
       "bowling": [

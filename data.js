@@ -21118,7 +21118,7 @@ window.NHL_DATA = {
       "name": "Yanni Gourde",
       "pos": "C",
       "teamCode": "TBL",
-      "age": 34,
+      "age": 35,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -41023,10 +41023,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-14 22:39 UTC",
+  "LAST_UPDATE": "2026-12-15 02:12 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-14T22:39:15Z"
+    "standingsDateTimeUtc": "2026-12-15T02:12:15Z"
   }
 };

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-14 22:42 UTC",
+  "UPDATED": "2026-12-15 02:16 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -25,14 +25,6 @@ window.GLORY_DATA = {
       "text": "Max Verstappen ganó el Etihad Airways Abu Dhabi Grand Prix",
       "weight": 100,
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
-      "sport": "indycar",
-      "detail": "IndyCar",
-      "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
-      "weight": 100,
-      "firstSeen": "2026-11-30"
     },
     {
       "id": "rank:nfl:ROAD_TO_GLORY.players:new1:Joe Burrow",

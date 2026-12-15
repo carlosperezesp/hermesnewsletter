@@ -1,15 +1,15 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-12-14 22:41 UTC",
+  "UPDATED": "2026-12-15 02:15 UTC",
   "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
     "file": "data_sources/rugby_mens_data.csv",
     "incremental": "ESPN scorepanel by national team/year",
     "historicalThrough": "2023-12-03",
-    "incrementalMatches": 390,
+    "incrementalMatches": 387,
     "teams": 162,
-    "matches": 10085,
+    "matches": 10082,
     "through": "2026-11-29"
   },
   "IMPORTANCE": 3.5,

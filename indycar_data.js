@@ -1,5 +1,5 @@
 window.INDYCAR_DATA = {
-  "UPDATED": "2026-12-14 22:40 UTC",
+  "UPDATED": "2026-12-15 02:13 UTC",
   "SEASON": 2026,
   "ROUND": 18,
   "TOTAL_ROUNDS": 19,
@@ -599,7 +599,7 @@ window.INDYCAR_DATA = {
       "points": 24.0,
       "score": 2.3,
       "legendScore": 0.0,
-      "age": 34,
+      "age": 35,
       "prevRank": 26,
       "stats": {
         "pts": 24.0
