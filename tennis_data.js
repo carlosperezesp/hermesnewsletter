@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-15 11:00 UTC
+// Auto-generated 2026-12-15 14:59 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-15 11:00 UTC",
+  "UPDATED": "2026-12-15 14:59 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -8957,7 +8957,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 36.4
@@ -10096,15 +10096,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R128",
-          "w": "Alice Tubello",
+          "w": "Jil Teichmann",
           "w_logo": "",
-          "l": "Jil Teichmann",
+          "l": "Alice Tubello",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 49.3,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 49.3,
           "match_score": 49.3
         },
         {
@@ -10113,7 +10113,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Samira De Stefano",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "2-6 6-4 6-4",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10181,7 +10181,6 @@ window.TENNIS_DATA = {
       "Liv Boulard",
       "Maria Timofeeva",
       "Mia Ristic",
-      "Samira De Stefano",
       "Sara Sorribes Tormo",
       "Tamara Korpatsch",
       "Tina Nadine Smith",
@@ -10196,10 +10195,11 @@ window.TENNIS_DATA = {
       "Lucie Nguyen Tan",
       "Lucrezia Stefanini",
       "Mariam Bolkvadze",
-      "Polina Iatcenko"
+      "Polina Iatcenko",
+      "Samira De Stefano"
     ],
-    "aliveCount": 25,
-    "matchesSeen": 18
+    "aliveCount": 24,
+    "matchesSeen": 19
   },
   "ATP_SCORE_LOG": {
     "206173": [
