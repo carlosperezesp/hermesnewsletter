@@ -1,5 +1,5 @@
 window.NASCAR_DATA = {
-  "UPDATED": "2026-12-15 10:18 UTC",
+  "UPDATED": "2026-12-15 10:58 UTC",
   "SEASON": 2026,
   "ROUND": 40,
   "TOTAL_ROUNDS": 36,
@@ -192,7 +192,7 @@ window.NASCAR_DATA = {
       "playoffScore": 75.0,
       "score": 95.4,
       "legendScore": 0.7,
-      "age": 31
+      "age": 32
     },
     {
       "id": "joey_logano",

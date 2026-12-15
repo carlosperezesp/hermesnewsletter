@@ -9104,7 +9104,7 @@ window.NBA_DATA = {
           "primary": "#007ac1",
           "secondary": "#ef3b24"
         },
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "teamCode": "GS",
@@ -9120,7 +9120,7 @@ window.NBA_DATA = {
           "primary": "#1d428a",
           "secondary": "#ffc72c"
         },
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "teamCode": "DEN",
@@ -9401,7 +9401,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-15 10:18 UTC",
+  "LAST_UPDATE": "2026-12-15 10:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

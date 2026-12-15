@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-15 10:20 UTC
+// Auto-generated 2026-12-15 11:00 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-15 10:20 UTC",
+  "UPDATED": "2026-12-15 11:00 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10113,9 +10113,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Samira De Stefano",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10135,11 +10135,11 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R128",
-          "w": "Polina Iatcenko",
+          "w": "Mia Ristic",
           "w_logo": "",
-          "l": "Mia Ristic",
+          "l": "Polina Iatcenko",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-2 7-5",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10181,7 +10181,6 @@ window.TENNIS_DATA = {
       "Liv Boulard",
       "Maria Timofeeva",
       "Mia Ristic",
-      "Polina Iatcenko",
       "Samira De Stefano",
       "Sara Sorribes Tormo",
       "Tamara Korpatsch",
@@ -10196,9 +10195,10 @@ window.TENNIS_DATA = {
       "Emma Lene",
       "Lucie Nguyen Tan",
       "Lucrezia Stefanini",
-      "Mariam Bolkvadze"
+      "Mariam Bolkvadze",
+      "Polina Iatcenko"
     ],
-    "aliveCount": 26,
+    "aliveCount": 25,
     "matchesSeen": 18
   },
   "ATP_SCORE_LOG": {

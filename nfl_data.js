@@ -985,17 +985,17 @@ window.NFL_DATA = {
         "primary": "#006778",
         "secondary": "#9f792c"
       },
-      "score": 81,
+      "score": 80,
       "stats": {
         "type": "passing",
-        "cmp": 256,
-        "att": 403,
-        "pct": 63.5,
-        "yds": 3167,
-        "ypa": 7.9,
-        "td": 23,
-        "int": 11,
-        "rushYds": 162,
+        "cmp": 239,
+        "att": 375,
+        "pct": 63.7,
+        "yds": 2992,
+        "ypa": 8.0,
+        "td": 22,
+        "int": 10,
+        "rushYds": 160,
         "rushTd": 1
       },
       "prevRank": 10
@@ -2422,7 +2422,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-15 10:18 UTC",
+  "LAST_UPDATE": "2026-12-15 10:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
