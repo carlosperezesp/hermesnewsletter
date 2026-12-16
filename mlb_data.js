@@ -3091,7 +3091,7 @@ window.MLB_DATA = {
       "last": "Hernandez",
       "pos": "LF",
       "teamCode": "MIA",
-      "age": 26,
+      "age": 27,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/42455.png",
       "colors": {
         "primary": "#00a3e0",
@@ -3107,7 +3107,7 @@ window.MLB_DATA = {
         "sb": 13,
         "ops": 0.755
       },
-      "legendScore": 36.9,
+      "legendScore": 37.8,
       "currentScore": 60,
       "battingScore": 60,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-16 09:31 UTC",
+  "LAST_UPDATE": "2026-12-16 15:59 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

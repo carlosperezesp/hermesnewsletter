@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 09:32 UTC
+// Auto-generated 2026-12-16 16:00 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-16 09:32 UTC",
+  "UPDATED": "2026-12-16 16:00 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -8116,9 +8116,9 @@ window.TENNIS_DATA = {
       "prevListRank": 113,
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
-        "state": "alive",
+        "state": "out",
         "round": "R128",
-        "reason": ""
+        "reason": "Eliminado en R128"
       },
       "prevActiveScore": 45.8
     },
@@ -10083,15 +10083,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R128",
-          "w": "Elsa Jacquemot",
+          "w": "Sara Sorribes Tormo",
           "w_logo": "",
-          "l": "Sara Sorribes Tormo",
+          "l": "Elsa Jacquemot",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "3-6 6-1 6-4",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 45.8,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 45.8,
           "match_score": 45.8
         },
         {
@@ -10113,22 +10113,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Amandine Monnot",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": null,
-          "l_score": null,
-          "match_score": 0.0
-        },
-        {
-          "round": "R128",
-          "w": "Julia Avdeeva",
-          "w_logo": "",
-          "l": "Zhang Shuai",
-          "l_logo": "",
-          "score": "por jugar",
-          "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10139,7 +10126,20 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Tina Nadine Smith",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "7-6 (7-4) 7-5",
+          "day": "hoy",
+          "scheduled": false,
+          "w_score": null,
+          "l_score": null,
+          "match_score": 0.0
+        },
+        {
+          "round": "R128",
+          "w": "Zhang Shuai",
+          "w_logo": "",
+          "l": "Julia Avdeeva",
+          "l_logo": "",
+          "score": "6-1 6-3",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10169,37 +10169,37 @@ window.TENNIS_DATA = {
       "Anna-Lena Friedsam",
       "Ekaterina Alexandrova",
       "Ekaterine Gorgodze",
-      "Elsa Jacquemot",
       "Greet Minnen",
       "Jenny Lim",
       "Jessika Ponchet",
       "Joanna Garland",
-      "Julia Avdeeva",
       "Lisa Pigato",
       "Liv Boulard",
       "Maria Timofeeva",
       "Mia Ristic",
       "Sara Sorribes Tormo",
-      "Tina Nadine Smith",
       "Vendula Valdmannova",
       "Zhang Shuai"
     ],
     "out": [
       "Aneta Laboutkova",
       "Berfu Cengiz",
+      "Elsa Jacquemot",
       "Emma Lene",
       "Gina Feistel",
       "Jil Teichmann",
+      "Julia Avdeeva",
       "Lucie Nguyen Tan",
       "Lucrezia Stefanini",
       "Mariam Bolkvadze",
       "Polina Iatcenko",
       "Samira De Stefano",
       "Tamara Korpatsch",
+      "Tina Nadine Smith",
       "Weronika Falkowska"
     ],
-    "aliveCount": 20,
-    "matchesSeen": 21
+    "aliveCount": 17,
+    "matchesSeen": 22
   },
   "ATP_SCORE_LOG": {
     "206173": [

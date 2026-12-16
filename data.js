@@ -3327,39 +3327,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8471215,
-      "first": "Evgeni",
-      "last": "Malkin",
-      "name": "Evgeni Malkin",
-      "pos": "C",
-      "teamCode": "PIT",
-      "age": 40,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#cfc493"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471215.png",
-      "score": 69,
-      "stats": {
-        "gp": 30,
-        "g": 11,
-        "a": 20,
-        "p": 31,
-        "pm": -1,
-        "toi": 18.0,
-        "shots": 68
-      },
-      "trajectory": [
-        43,
-        46,
-        48,
-        50,
-        69
-      ]
-    },
-    {
       "id": 8482078,
       "first": "Lucas",
       "last": "Raymond",
@@ -3588,6 +3555,39 @@ window.NHL_DATA = {
         54,
         57,
         60,
+        68
+      ]
+    },
+    {
+      "id": 8471215,
+      "first": "Evgeni",
+      "last": "Malkin",
+      "name": "Evgeni Malkin",
+      "pos": "C",
+      "teamCode": "PIT",
+      "age": 40,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#cfc493"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471215.png",
+      "score": 68,
+      "stats": {
+        "gp": 30,
+        "g": 11,
+        "a": 20,
+        "p": 31,
+        "pm": -1,
+        "toi": 17.9,
+        "shots": 68
+      },
+      "trajectory": [
+        43,
+        46,
+        48,
+        50,
         68
       ]
     },
@@ -20737,7 +20737,7 @@ window.NHL_DATA = {
         "a": 5,
         "p": 9,
         "pm": -11,
-        "toi": 15.5,
+        "toi": 15.6,
         "shots": 37
       },
       "trajectory": [
@@ -26111,7 +26111,7 @@ window.NHL_DATA = {
         "p": 2,
         "pm": 2,
         "toi": 11.9,
-        "shots": 25
+        "shots": 26
       },
       "trajectory": [
         37,
@@ -26606,7 +26606,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": -2,
         "toi": 11.0,
-        "shots": 24
+        "shots": 23
       },
       "trajectory": [
         38,
@@ -41364,10 +41364,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-16 09:31 UTC",
+  "LAST_UPDATE": "2026-12-16 15:59 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-16T09:31:15Z"
+    "standingsDateTimeUtc": "2026-12-16T15:58:30Z"
   }
 };

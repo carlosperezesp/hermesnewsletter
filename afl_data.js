@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 09:32 UTC
+// Auto-generated 2026-12-16 15:59 UTC
 window.AFL_DATA = {
-  "UPDATED": "2026-12-16 09:32 UTC",
+  "UPDATED": "2026-12-16 15:59 UTC",
   "SEASON": "2026",
   "ROUND": 0,
   "IMPORTANCE": 7.0,
