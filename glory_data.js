@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-16 02:30 UTC",
+  "UPDATED": "2026-12-16 06:08 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -62,6 +62,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Cutter Gauthier entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
       "sport": "nba",
       "detail": "NBA",
@@ -89,15 +107,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mark Scheifele",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Mark Scheifele entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
       "sport": "nba",
       "detail": "NBA",
@@ -112,15 +121,6 @@ window.GLORY_DATA = {
       "detail": "Cricket",
       "anchor": "cricket-road-to-glory",
       "text": "PJ Cummins entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Ben Danford",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Ben Danford entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-14"
     },
@@ -233,15 +233,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Cutter Gauthier",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Cutter Gauthier cae del top-10 · jóvenes promesas",
-      "weight": 74,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "rank:mlb:ROAD_TO_GLORY.players:out:Cristopher Sanchez",
       "sport": "mlb",
       "detail": "MLB",
@@ -302,15 +293,15 @@ window.GLORY_DATA = {
       "Artemi Panarin",
       "Mikko Rantanen",
       "Roman Josi",
-      "Mark Scheifele",
-      "Cale Makar"
+      "Cale Makar",
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
       "Colorado Avalanche",
       "Florida Panthers",
-      "St. Louis Blues",
       "Carolina Hurricanes",
+      "St. Louis Blues",
       "Edmonton Oilers",
       "Minnesota Wild",
       "Dallas Stars",
@@ -324,10 +315,10 @@ window.GLORY_DATA = {
       "Stian Solberg",
       "Lane Hutson",
       "Beckett Sennecke",
-      "Ben Danford",
       "Jack Hughes",
       "Jackson LaCombe",
-      "Connor Bedard"
+      "Connor Bedard",
+      "Cutter Gauthier"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
