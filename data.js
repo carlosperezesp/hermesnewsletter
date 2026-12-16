@@ -2390,7 +2390,7 @@ window.NHL_DATA = {
         "p": 38,
         "pm": 10,
         "toi": 20.1,
-        "shots": 98
+        "shots": 99
       },
       "trajectory": [
         44,
@@ -8781,7 +8781,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 17,
         "w": 7,
-        "svpct": 0.898,
+        "svpct": 0.899,
         "gaa": 2.94,
         "so": 0
       },
@@ -23954,9 +23954,9 @@ window.NHL_DATA = {
       "name": "Ben Steeves",
       "pos": "LW",
       "teamCode": "NJD",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
@@ -41364,10 +41364,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-16 17:25 UTC",
+  "LAST_UPDATE": "2026-12-16 21:23 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-16T17:24:45Z"
+    "standingsDateTimeUtc": "2026-12-16T21:22:45Z"
   }
 };

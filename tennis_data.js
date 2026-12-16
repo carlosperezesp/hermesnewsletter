@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 17:27 UTC
+// Auto-generated 2026-12-16 21:25 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-16 17:27 UTC",
+  "UPDATED": "2026-12-16 21:25 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10074,9 +10074,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Liv Boulard",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-1",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 52.5,
           "l_score": null,
           "match_score": 52.5
@@ -10100,9 +10100,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Greet Minnen",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 45.2,
           "l_score": null,
           "match_score": 45.2
