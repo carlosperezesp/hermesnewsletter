@@ -801,7 +801,7 @@ window.NHL_DATA = {
         "p": 38,
         "pm": 17,
         "toi": 28.0,
-        "shots": 80
+        "shots": 81
       },
       "trajectory": [
         44,
@@ -4142,7 +4142,7 @@ window.NHL_DATA = {
         "p": 30,
         "pm": 23,
         "toi": 19.5,
-        "shots": 114
+        "shots": 113
       },
       "trajectory": [
         42,
@@ -7109,7 +7109,7 @@ window.NHL_DATA = {
         "p": 15,
         "pm": 3,
         "toi": 19.9,
-        "shots": 67
+        "shots": 68
       },
       "trajectory": [
         40,
@@ -11319,7 +11319,7 @@ window.NHL_DATA = {
         "p": 8,
         "pm": -6,
         "toi": 20.0,
-        "shots": 41
+        "shots": 42
       },
       "trajectory": [
         38,
@@ -13694,7 +13694,7 @@ window.NHL_DATA = {
         "p": 14,
         "pm": 3,
         "toi": 14.2,
-        "shots": 50
+        "shots": 51
       },
       "trajectory": [
         40,
@@ -19098,7 +19098,7 @@ window.NHL_DATA = {
         "p": 11,
         "pm": -4,
         "toi": 15.7,
-        "shots": 28
+        "shots": 29
       },
       "trajectory": [
         39,
@@ -22997,9 +22997,9 @@ window.NHL_DATA = {
       "name": "Jakob Pelletier",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -25484,7 +25484,7 @@ window.NHL_DATA = {
         "p": 2,
         "pm": -2,
         "toi": 11.9,
-        "shots": 12
+        "shots": 13
       },
       "trajectory": [
         37,
@@ -30383,9 +30383,9 @@ window.NHL_DATA = {
       "name": "Nick Abruzzese",
       "pos": "C",
       "teamCode": "TBL",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -41364,10 +41364,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-16 15:59 UTC",
+  "LAST_UPDATE": "2026-12-16 17:25 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-16T15:58:30Z"
+    "standingsDateTimeUtc": "2026-12-16T17:24:45Z"
   }
 };

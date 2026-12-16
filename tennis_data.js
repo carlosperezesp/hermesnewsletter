@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 16:00 UTC
+// Auto-generated 2026-12-16 17:27 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-16 16:00 UTC",
+  "UPDATED": "2026-12-16 17:27 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7699,7 +7699,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "R128",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 49.3
@@ -10113,7 +10113,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Amandine Monnot",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-4 6-1",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10164,7 +10164,6 @@ window.TENNIS_DATA = {
     ],
     "alive": [
       "Alice Tubello",
-      "Amandine Monnot",
       "Aneta Kucmova",
       "Anna-Lena Friedsam",
       "Ekaterina Alexandrova",
@@ -10182,6 +10181,7 @@ window.TENNIS_DATA = {
       "Zhang Shuai"
     ],
     "out": [
+      "Amandine Monnot",
       "Aneta Laboutkova",
       "Berfu Cengiz",
       "Elsa Jacquemot",
@@ -10198,8 +10198,8 @@ window.TENNIS_DATA = {
       "Tina Nadine Smith",
       "Weronika Falkowska"
     ],
-    "aliveCount": 17,
-    "matchesSeen": 22
+    "aliveCount": 16,
+    "matchesSeen": 24
   },
   "ATP_SCORE_LOG": {
     "206173": [

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-16 16:00 UTC",
+  "UPDATED": "2026-12-16 17:27 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -60,6 +60,15 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammed Siraj",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "Mohammed Siraj entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
@@ -213,6 +222,15 @@ window.GLORY_DATA = {
       "text": "Cale Makar entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:out:SM Boland",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "SM Boland cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:out:Jaylen Brown",
@@ -635,15 +653,15 @@ window.GLORY_DATA = {
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",
-      "M Jansen",
       "JJ Bumrah",
+      "M Jansen",
       "JC Archer",
       "JC Tongue",
+      "Mohammed Siraj",
       "PJ Cummins",
       "Taijul Islam",
       "SR Harmer",
-      "Mohammad Abbas",
-      "SM Boland"
+      "Mohammad Abbas"
     ],
     "athletics:allTime:100m_m": [
       "Usain Bolt",
