@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 06:47 UTC
+// Auto-generated 2026-12-16 09:12 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-16 06:47 UTC",
+  "UPDATED": "2026-12-16 09:12 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10139,9 +10139,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Tina Nadine Smith",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0

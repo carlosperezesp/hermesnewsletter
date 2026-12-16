@@ -188,14 +188,14 @@ window.NBA_DATA = {
       "shortName": "Portland",
       "commonName": "Trail Blazers",
       "conf": "W",
-      "gp": 25,
+      "gp": 26,
       "w": 15,
-      "l": 10,
-      "winPct": 0.6,
-      "gf": 2849,
-      "ga": 2764,
-      "gd": 85,
-      "score": 55,
+      "l": 11,
+      "winPct": 0.577,
+      "gf": 2960,
+      "ga": 2884,
+      "gd": 76,
+      "score": 53,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "colors": {
         "primary": "#e03a3e",
@@ -283,6 +283,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "DEN",
+      "city": "Denver Nuggets",
+      "shortName": "Denver",
+      "commonName": "Nuggets",
+      "conf": "W",
+      "gp": 24,
+      "w": 14,
+      "l": 10,
+      "winPct": 0.583,
+      "gf": 2772,
+      "ga": 2782,
+      "gd": -10,
+      "score": 47,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "colors": {
+        "primary": "#0e2240",
+        "secondary": "#fec524"
+      }
+    },
+    {
       "code": "OKC",
       "city": "Oklahoma City Thunder",
       "shortName": "Oklahoma City",
@@ -320,26 +340,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#0077c0",
         "secondary": "#c4ced4"
-      }
-    },
-    {
-      "code": "DEN",
-      "city": "Denver Nuggets",
-      "shortName": "Denver",
-      "commonName": "Nuggets",
-      "conf": "W",
-      "gp": 23,
-      "w": 13,
-      "l": 10,
-      "winPct": 0.565,
-      "gf": 2652,
-      "ga": 2671,
-      "gd": -19,
-      "score": 45,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "colors": {
-        "primary": "#0e2240",
-        "secondary": "#fec524"
       }
     },
     {
@@ -9157,6 +9157,22 @@ window.NBA_DATA = {
         "prevRank": 5
       },
       {
+        "teamCode": "DEN",
+        "city": "Denver Nuggets",
+        "era": "2019–present",
+        "rings": 1,
+        "dynastyScore": 47.9,
+        "threshold": 89.4,
+        "gap": 41.5,
+        "note": "2023 Champions · Jokic 3× MVP era",
+        "needs": "2–3 more titles + another dominant era needed",
+        "colors": {
+          "primary": "#0e2240",
+          "secondary": "#fec524"
+        },
+        "prevRank": 7
+      },
+      {
         "teamCode": "GS",
         "city": "Golden State Warriors",
         "era": "2021–present",
@@ -9171,22 +9187,6 @@ window.NBA_DATA = {
           "secondary": "#ffc72c"
         },
         "prevRank": 6
-      },
-      {
-        "teamCode": "DEN",
-        "city": "Denver Nuggets",
-        "era": "2019–present",
-        "rings": 1,
-        "dynastyScore": 46.8,
-        "threshold": 89.4,
-        "gap": 42.6,
-        "note": "2023 Champions · Jokic 3× MVP era",
-        "needs": "2–3 more titles + another dominant era needed",
-        "colors": {
-          "primary": "#0e2240",
-          "secondary": "#fec524"
-        },
-        "prevRank": 7
       },
       {
         "teamCode": "NY",
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-16 06:46 UTC",
+  "LAST_UPDATE": "2026-12-16 09:11 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
