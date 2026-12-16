@@ -2358,7 +2358,7 @@ window.NHL_DATA = {
         "p": 41,
         "pm": 11,
         "toi": 21.2,
-        "shots": 78
+        "shots": 79
       },
       "trajectory": [
         44,
@@ -3280,7 +3280,7 @@ window.NHL_DATA = {
         "p": 18,
         "pm": 0,
         "toi": 23.5,
-        "shots": 53
+        "shots": 54
       },
       "trajectory": [
         40,
@@ -14808,9 +14808,9 @@ window.NHL_DATA = {
       "name": "Marc McLaughlin",
       "pos": "C",
       "teamCode": "NJD",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
@@ -16968,7 +16968,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 14,
         "w": 6,
-        "svpct": 0.871,
+        "svpct": 0.872,
         "gaa": 3.19,
         "so": 0
       },
@@ -17136,7 +17136,7 @@ window.NHL_DATA = {
         "p": 8,
         "pm": 1,
         "toi": 13.3,
-        "shots": 20
+        "shots": 21
       },
       "trajectory": [
         38,
@@ -23807,7 +23807,7 @@ window.NHL_DATA = {
         "p": 7,
         "pm": 0,
         "toi": 12.6,
-        "shots": 31
+        "shots": 32
       },
       "trajectory": [
         38,
@@ -24154,9 +24154,9 @@ window.NHL_DATA = {
       "name": "Dominic James",
       "pos": "C",
       "teamCode": "TBL",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -25701,9 +25701,9 @@ window.NHL_DATA = {
       "name": "Cole McWard",
       "pos": "D",
       "teamCode": "TOR",
-      "age": 25,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#00205b",
         "secondary": "#ffffff"
@@ -28306,9 +28306,9 @@ window.NHL_DATA = {
       "name": "Alex Nylander",
       "pos": "LW",
       "teamCode": "CGY",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c8102e",
         "secondary": "#f1be48"
@@ -29362,9 +29362,9 @@ window.NHL_DATA = {
       "name": "Jonas Rondbjerg",
       "pos": "RW",
       "teamCode": "VGK",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 27,
+      "country": "Denmark",
+      "birthCountry": "DNK",
       "colors": {
         "primary": "#b4975a",
         "secondary": "#333f48"
@@ -30253,9 +30253,9 @@ window.NHL_DATA = {
       "name": "Nathan Walker",
       "pos": "LW",
       "teamCode": "STL",
-      "age": 32,
-      "country": "GBR",
-      "birthCountry": "GBR",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002f87",
         "secondary": "#fcb514"
@@ -30286,9 +30286,9 @@ window.NHL_DATA = {
       "name": "Nick Abruzzese",
       "pos": "C",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 27,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -41417,10 +41417,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-15 15:29 UTC",
+  "LAST_UPDATE": "2026-12-16 01:12 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-15T15:28:45Z"
+    "standingsDateTimeUtc": "2026-12-16T01:11:45Z"
   }
 };

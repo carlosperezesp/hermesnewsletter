@@ -784,7 +784,7 @@ window.NBA_DATA = {
         "min": 34.6
       },
       "legendScore": 48.6,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 4065648,
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 62.6,
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 4566434,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 35.6
       },
       "legendScore": 53.5,
-      "prevRank": 11
+      "prevRank": 9
     },
     {
       "id": 6583,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 34.4
       },
       "legendScore": 60.9,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 4432166,
@@ -8953,7 +8953,7 @@ window.NBA_DATA = {
         "gap": 25.7,
         "rings": 2,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 4
+        "prevRank": 3
       },
       {
         "id": 3112335,
@@ -8970,7 +8970,7 @@ window.NBA_DATA = {
         "gap": 26.0,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 3
+        "prevRank": 4
       },
       {
         "id": 3945274,
@@ -9055,7 +9055,7 @@ window.NBA_DATA = {
         "gap": 33.8,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 3136195,
@@ -9072,7 +9072,7 @@ window.NBA_DATA = {
         "gap": 34.3,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9321,7 +9321,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.3,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 4432166,
@@ -9355,7 +9355,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 4871144,
@@ -9372,7 +9372,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.4,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 4683021,
@@ -9389,7 +9389,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.4,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": null
+        "prevRank": 9
       },
       {
         "id": 5142718,
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-15 15:29 UTC",
+  "LAST_UPDATE": "2026-12-16 01:12 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
