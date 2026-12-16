@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-16 21:25 UTC
+// Auto-generated 2026-12-16 21:56 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-16 21:25 UTC",
+  "UPDATED": "2026-12-16 21:56 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7115,7 +7115,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "R64",
+        "round": "Quarterfinal",
         "reason": ""
       },
       "prevActiveScore": 52.5
@@ -8153,7 +8153,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "R64",
+        "round": "R128",
         "reason": ""
       },
       "prevActiveScore": 45.2
@@ -10096,15 +10096,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R64",
-          "w": "Maria Timofeeva",
+          "w": "Greet Minnen",
           "w_logo": "",
-          "l": "Greet Minnen",
+          "l": "Maria Timofeeva",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "7-5 6-3",
           "day": "hoy",
           "scheduled": false,
-          "w_score": 45.2,
-          "l_score": null,
+          "w_score": null,
+          "l_score": 45.2,
           "match_score": 45.2
         },
         {
@@ -10199,7 +10199,7 @@ window.TENNIS_DATA = {
       "Weronika Falkowska"
     ],
     "aliveCount": 16,
-    "matchesSeen": 24
+    "matchesSeen": 25
   },
   "ATP_SCORE_LOG": {
     "206173": [
