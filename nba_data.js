@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 34.2
       },
       "legendScore": 64.3,
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 4433134,
@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 55.7,
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 5041939,
@@ -758,7 +758,7 @@ window.NBA_DATA = {
         "min": 34.9
       },
       "legendScore": 49.1,
-      "prevRank": 7
+      "prevRank": 6
     },
     {
       "id": 4065648,
@@ -784,7 +784,7 @@ window.NBA_DATA = {
         "min": 35.2
       },
       "legendScore": 63.1,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 3112335,
@@ -810,7 +810,7 @@ window.NBA_DATA = {
         "min": 36.2
       },
       "legendScore": 66.1,
-      "prevRank": 6
+      "prevRank": 8
     },
     {
       "id": 6583,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 34.6
       },
       "legendScore": 61.5,
-      "prevRank": 10
+      "prevRank": 9
     },
     {
       "id": 4566434,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 35.6
       },
       "legendScore": 53.5,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 4683021,
@@ -9238,7 +9238,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.2,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 7
+        "prevRank": 6
       },
       {
         "id": 4683021,
@@ -9255,7 +9255,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.4,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 9
+        "prevRank": 7
       },
       {
         "id": 5142718,
@@ -9272,7 +9272,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.8,
         "note": "Promising young talent — long road ahead",
-        "prevRank": 10
+        "prevRank": 8
       },
       {
         "id": 4871144,
@@ -9289,7 +9289,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 30.9,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 5041955,
@@ -9306,7 +9306,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 32.5,
         "note": "Promising young talent — long road ahead",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -9351,7 +9351,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-17 18:03 UTC",
+  "LAST_UPDATE": "2026-12-17 18:36 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

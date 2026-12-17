@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-17 18:05 UTC
+// Auto-generated 2026-12-17 18:38 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-17 18:05 UTC",
+  "UPDATED": "2026-12-17 18:38 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10083,15 +10083,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "R64",
-          "w": "Sara Sorribes Tormo",
+          "w": "Alice Tubello",
           "w_logo": "",
-          "l": "Alice Tubello",
+          "l": "Sara Sorribes Tormo",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-3 6-1",
           "day": "hoy",
           "scheduled": false,
-          "w_score": null,
-          "l_score": 49.3,
+          "w_score": 49.3,
+          "l_score": null,
           "match_score": 49.3
         },
         {
