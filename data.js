@@ -986,7 +986,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 50.5,
-      "prevRank": 11
+      "prevRank": 8
     },
     {
       "id": 8476999,
@@ -1018,7 +1018,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 8477492,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 71.9,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 8478460,
@@ -41197,10 +41197,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-17 11:40 UTC",
+  "LAST_UPDATE": "2026-12-17 13:29 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-17T11:40:30Z"
+    "standingsDateTimeUtc": "2026-12-17T13:28:45Z"
   }
 };

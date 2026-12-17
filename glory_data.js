@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-17 11:43 UTC",
+  "UPDATED": "2026-12-17 13:31 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -60,15 +60,6 @@ window.GLORY_DATA = {
       "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-09"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Darryn Peterson",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-17"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammed Siraj",
@@ -233,15 +224,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cade Cunningham",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Cade Cunningham cae del top-10 · jóvenes promesas",
-      "weight": 74,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:SM Boland",
       "sport": "cricket",
       "detail": "Cricket",
@@ -386,11 +368,11 @@ window.GLORY_DATA = {
       "Darius Acuff Jr.",
       "Scottie Barnes",
       "Franz Wagner",
+      "Cade Cunningham",
       "Dylan Harper",
-      "Deni Avdija",
-      "AJ Dybantsa",
       "Alperen Sengun",
-      "Darryn Peterson"
+      "Deni Avdija",
+      "AJ Dybantsa"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

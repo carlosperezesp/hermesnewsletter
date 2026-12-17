@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-17 11:43 UTC
+// Auto-generated 2026-12-17 13:31 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-17 11:43 UTC",
+  "UPDATED": "2026-12-17 13:31 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10126,20 +10126,20 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Aneta Kucmova",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
         },
         {
           "round": "R64",
-          "w": "Vendula Valdmannova",
+          "w": "Zhang Shuai",
           "w_logo": "",
-          "l": "Zhang Shuai",
+          "l": "Vendula Valdmannova",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-2 6-4",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
