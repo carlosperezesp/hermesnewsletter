@@ -24449,7 +24449,7 @@ window.NHL_DATA = {
       "name": "Mikael Pyyhtia",
       "pos": "LW",
       "teamCode": "CBJ",
-      "age": 24,
+      "age": 25,
       "country": "Finland",
       "birthCountry": "FIN",
       "colors": {
@@ -41364,10 +41364,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-16 21:54 UTC",
+  "LAST_UPDATE": "2026-12-17 01:25 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-16T21:54:00Z"
+    "standingsDateTimeUtc": "2026-12-17T01:24:45Z"
   }
 };
