@@ -8701,9 +8701,9 @@ window.NHL_DATA = {
       "name": "Matthew DiMarsico",
       "pos": "C",
       "teamCode": "COL",
-      "age": 22,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#6f263d",
         "secondary": "#236192"
@@ -8725,8 +8725,7 @@ window.NHL_DATA = {
         42,
         44,
         59
-      ],
-      "legendScore": 51.3
+      ]
     },
     {
       "id": 8482720,
@@ -27150,9 +27149,9 @@ window.NHL_DATA = {
       "name": "Nico Myatovic",
       "pos": "LW",
       "teamCode": "ANA",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#f47a38",
         "secondary": "#b9975b"
@@ -41197,10 +41196,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-17 18:36 UTC",
+  "LAST_UPDATE": "2026-12-17 23:38 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-17T18:36:15Z"
+    "standingsDateTimeUtc": "2026-12-17T23:38:00Z"
   }
 };
