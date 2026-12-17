@@ -1919,7 +1919,7 @@ window.NHL_DATA = {
         "p": 25,
         "pm": 20,
         "toi": 22.9,
-        "shots": 66
+        "shots": 67
       },
       "trajectory": [
         42,
@@ -10890,7 +10890,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 12,
         "w": 2,
-        "svpct": 0.896,
+        "svpct": 0.897,
         "gaa": 2.94,
         "so": 0
       },
@@ -27909,9 +27909,9 @@ window.NHL_DATA = {
       "name": "Justin Brazeau",
       "pos": "RW",
       "teamCode": "PIT",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#111111",
         "secondary": "#cfc493"
@@ -41197,10 +41197,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-17 13:29 UTC",
+  "LAST_UPDATE": "2026-12-17 18:03 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-17T13:28:45Z"
+    "standingsDateTimeUtc": "2026-12-17T18:02:15Z"
   }
 };
