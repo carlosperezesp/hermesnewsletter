@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-17 01:51 UTC
+// Auto-generated 2026-12-17 11:43 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-17 01:51 UTC",
+  "UPDATED": "2026-12-17 11:43 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10100,9 +10100,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Ekaterine Gorgodze",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-3 7-5",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 36.4,
           "l_score": null,
           "match_score": 36.4
@@ -10139,9 +10139,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Zhang Shuai",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
