@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-16 21:56 UTC",
+  "UPDATED": "2026-12-17 01:51 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1667,
+    "matches": 1662,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 953
+        "matches": 949
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 88
+        "matches": 87
       },
       {
         "name": "PSL",
@@ -2040,12 +2040,12 @@ window.CRICKET_DATA = {
             "secondary": "#003893"
           },
           "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 81.1,
-          "batting": 5.1,
-          "bowling": 81.1,
-          "overall": 53.5,
-          "runs": 63,
-          "wickets": 88
+          "score": 78.5,
+          "batting": 5.0,
+          "bowling": 78.5,
+          "overall": 52.2,
+          "runs": 59,
+          "wickets": 85
         },
         {
           "id": "ja-duffy",
