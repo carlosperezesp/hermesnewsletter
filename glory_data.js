@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-18 00:49 UTC",
+  "UPDATED": "2026-12-18 11:21 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -336,8 +336,8 @@ window.GLORY_DATA = {
       "Vegas Golden Knights",
       "Colorado Avalanche",
       "Florida Panthers",
-      "Carolina Hurricanes",
       "St. Louis Blues",
+      "Carolina Hurricanes",
       "Edmonton Oilers",
       "Minnesota Wild",
       "Dallas Stars",
@@ -349,12 +349,12 @@ window.GLORY_DATA = {
       "Macklin Celebrini",
       "Matthew Schaefer",
       "Stian Solberg",
-      "Lane Hutson",
       "Beckett Sennecke",
-      "Jack Hughes",
+      "Lane Hutson",
       "Jackson LaCombe",
-      "Connor Bedard",
-      "Cutter Gauthier"
+      "Jack Hughes",
+      "Cutter Gauthier",
+      "Connor Bedard"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",

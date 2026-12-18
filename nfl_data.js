@@ -9,16 +9,16 @@ window.NFL_DATA = {
       "commonName": "49ers",
       "conf": "NFC",
       "div": "NFC West",
-      "gp": 13,
-      "w": 12,
+      "gp": 14,
+      "w": 13,
       "l": 1,
       "t": 0,
-      "winPct": 0.923,
-      "pf": 396,
-      "pa": 258,
-      "pd": 138,
+      "winPct": 0.929,
+      "pf": 427,
+      "pa": 279,
+      "pd": 148,
       "seed": 1,
-      "score": 82,
+      "score": 83,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
       "colors": {
         "primary": "#aa0000",
@@ -670,29 +670,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "LAC",
-      "city": "Los Angeles Chargers",
-      "shortName": "Los Angeles",
-      "commonName": "Chargers",
-      "conf": "AFC",
-      "div": "AFC West",
-      "gp": 13,
-      "w": 2,
-      "l": 11,
-      "t": 0,
-      "winPct": 0.154,
-      "pf": 231,
-      "pa": 339,
-      "pd": -108,
-      "seed": 14,
-      "score": 6,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "colors": {
-        "primary": "#0080c6",
-        "secondary": "#ffb612"
-      }
-    },
-    {
       "code": "TEN",
       "city": "Tennessee Titans",
       "shortName": "Tennessee",
@@ -707,12 +684,35 @@ window.NFL_DATA = {
       "pf": 268,
       "pa": 378,
       "pd": -110,
-      "seed": 15,
+      "seed": 14,
       "score": 6,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
       "colors": {
         "primary": "#0c2340",
         "secondary": "#4b92db"
+      }
+    },
+    {
+      "code": "LAC",
+      "city": "Los Angeles Chargers",
+      "shortName": "Los Angeles",
+      "commonName": "Chargers",
+      "conf": "AFC",
+      "div": "AFC West",
+      "gp": 14,
+      "w": 2,
+      "l": 12,
+      "t": 0,
+      "winPct": 0.143,
+      "pf": 252,
+      "pa": 370,
+      "pd": -118,
+      "seed": 15,
+      "score": 5,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "colors": {
+        "primary": "#0080c6",
+        "secondary": "#ffb612"
       }
     },
     {
@@ -2422,7 +2422,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-18 00:47 UTC",
+  "LAST_UPDATE": "2026-12-18 11:19 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

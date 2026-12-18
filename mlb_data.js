@@ -3031,7 +3031,7 @@ window.MLB_DATA = {
       "last": "Burke",
       "pos": "SP",
       "teamCode": "CHW",
-      "age": 26,
+      "age": 27,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/4867679.png",
       "colors": {
         "primary": "#27251f",
@@ -3047,7 +3047,7 @@ window.MLB_DATA = {
         "so": 185,
         "whip": 1.2
       },
-      "legendScore": 37.5,
+      "legendScore": 38.3,
       "currentScore": 61,
       "battingScore": null,
       "pitchingScore": 61,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-18 00:47 UTC",
+  "LAST_UPDATE": "2026-12-18 11:19 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-18 00:49 UTC
+// Auto-generated 2026-12-18 11:21 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-18 00:49 UTC",
+  "UPDATED": "2026-12-18 11:21 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10083,15 +10083,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Quarterfinal",
-          "w": "Lisa Pigato",
+          "w": "Greet Minnen",
           "w_logo": "",
-          "l": "Greet Minnen",
+          "l": "Lisa Pigato",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 52.5,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 52.5,
           "match_score": 52.5
         },
         {
