@@ -986,7 +986,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 53.8,
-      "prevRank": 11
+      "prevRank": 8
     },
     {
       "id": 8476999,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 50.5,
-      "prevRank": 8
+      "prevRank": 10
     },
     {
       "id": 8481605,
@@ -41101,7 +41101,7 @@ window.NHL_DATA = {
           "primary": "#002f87",
           "secondary": "#fcb514"
         },
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "teamCode": "CAR",
@@ -41117,7 +41117,7 @@ window.NHL_DATA = {
           "primary": "#cc0000",
           "secondary": "#111111"
         },
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "teamCode": "EDM",
@@ -41289,7 +41289,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 30.7,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 8483457,
@@ -41307,7 +41307,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 30.8,
         "note": "Among the best players of their generation",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 8481605,
@@ -41325,7 +41325,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.4,
         "note": "Elite current form — needs sustained peak + Cups",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 8481559,
@@ -41343,7 +41343,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.9,
         "note": "Elite current form — needs sustained peak + Cups",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 8483445,
@@ -41361,7 +41361,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 8484144,
@@ -41379,7 +41379,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -41428,10 +41428,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-18 11:19 UTC",
+  "LAST_UPDATE": "2026-12-18 13:01 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-18T11:18:45Z"
+    "standingsDateTimeUtc": "2026-12-18T13:01:00Z"
   }
 };

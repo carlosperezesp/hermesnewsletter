@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-18 11:21 UTC
+// Auto-generated 2026-12-18 13:04 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-18 11:21 UTC",
+  "UPDATED": "2026-12-18 13:04 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -7115,7 +7115,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 52.5
@@ -10087,7 +10087,7 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Lisa Pigato",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "7-5 6-4",
           "day": "hoy",
           "scheduled": false,
           "w_score": null,
@@ -10096,15 +10096,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Quarterfinal",
-          "w": "Joanna Garland",
+          "w": "Jessika Ponchet",
           "w_logo": "",
-          "l": "Jessika Ponchet",
+          "l": "Joanna Garland",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 36.4,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 36.4,
           "match_score": 36.4
         },
         {
