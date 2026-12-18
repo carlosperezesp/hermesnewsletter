@@ -1470,7 +1470,7 @@ window.NHL_DATA = {
       "name": "Jake Oettinger",
       "pos": "G",
       "teamCode": "DAL",
-      "age": 27,
+      "age": 28,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -5371,7 +5371,7 @@ window.NHL_DATA = {
       "name": "Alex DeBrincat",
       "pos": "RW",
       "teamCode": "DET",
-      "age": 28,
+      "age": 29,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -17846,7 +17846,7 @@ window.NHL_DATA = {
       "name": "Victor Hedman",
       "pos": "D",
       "teamCode": "TBL",
-      "age": 35,
+      "age": 36,
       "country": "Sweden",
       "birthCountry": "SWE",
       "colors": {
@@ -19346,7 +19346,7 @@ window.NHL_DATA = {
       "name": "Charlie Lindgren",
       "pos": "G",
       "teamCode": "WSH",
-      "age": 32,
+      "age": 33,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -41196,10 +41196,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-17 23:38 UTC",
+  "LAST_UPDATE": "2026-12-18 00:47 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-17T23:38:00Z"
+    "standingsDateTimeUtc": "2026-12-18T00:47:30Z"
   }
 };

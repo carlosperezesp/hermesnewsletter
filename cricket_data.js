@@ -1,15 +1,15 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-17 23:41 UTC",
+  "UPDATED": "2026-12-18 00:49 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1665,
+    "matches": 1662,
     "archives": [
       {
         "name": "Tests",
-        "matches": 75
+        "matches": 74
       },
       {
         "name": "ODIs",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 949
+        "matches": 948
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 88
+        "matches": 87
       },
       {
         "name": "PSL",
@@ -598,12 +598,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 88.8,
-          "batting": 23.4,
-          "bowling": 55.4,
-          "overall": 88.8,
-          "runs": 615,
-          "wickets": 45
+          "score": 88.1,
+          "batting": 23.9,
+          "bowling": 53.3,
+          "overall": 88.1,
+          "runs": 588,
+          "wickets": 42
         },
         {
           "id": "ma-starc",
@@ -1074,12 +1074,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 92.0,
-          "batting": 23.4,
-          "bowling": 56.8,
-          "overall": 92.0,
-          "runs": 615,
-          "wickets": 45
+          "score": 91.2,
+          "batting": 23.9,
+          "bowling": 54.6,
+          "overall": 91.2,
+          "runs": 588,
+          "wickets": 42
         },
         {
           "id": "pwa-mulder",
@@ -1622,12 +1622,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 97.0,
-          "batting": 24.0,
-          "bowling": 56.6,
-          "overall": 97.0,
-          "runs": 615,
-          "wickets": 45
+          "score": 96.1,
+          "batting": 24.5,
+          "bowling": 54.4,
+          "overall": 96.1,
+          "runs": 588,
+          "wickets": 42
         },
         {
           "id": "virandeep-singh",
@@ -2030,24 +2030,6 @@ window.CRICKET_DATA = {
           "wickets": 123
         },
         {
-          "id": "s-lamichhane",
-          "name": "S Lamichhane",
-          "role": "Bowler",
-          "country": "Nepal",
-          "teamCode": "NEP",
-          "colors": {
-            "primary": "#dc143c",
-            "secondary": "#003893"
-          },
-          "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 78.5,
-          "batting": 5.0,
-          "bowling": 78.5,
-          "overall": 52.2,
-          "runs": 59,
-          "wickets": 85
-        },
-        {
           "id": "ja-duffy",
           "name": "JA Duffy",
           "role": "Bowler",
@@ -2066,24 +2048,6 @@ window.CRICKET_DATA = {
           "wickets": 94
         },
         {
-          "id": "mj-henry",
-          "name": "MJ Henry",
-          "role": "Bowler",
-          "country": "New Zealand",
-          "teamCode": "NZ",
-          "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
-          },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 77.0,
-          "batting": 4.8,
-          "bowling": 77.0,
-          "overall": 50.6,
-          "runs": 87,
-          "wickets": 82
-        },
-        {
           "id": "sr-harmer",
           "name": "SR Harmer",
           "role": "Bowler",
@@ -2100,6 +2064,24 @@ window.CRICKET_DATA = {
           "overall": 84.7,
           "runs": 171,
           "wickets": 51
+        },
+        {
+          "id": "s-lamichhane",
+          "name": "S Lamichhane",
+          "role": "Bowler",
+          "country": "Nepal",
+          "teamCode": "NEP",
+          "colors": {
+            "primary": "#dc143c",
+            "secondary": "#003893"
+          },
+          "logo": "https://flagcdn.com/24x18/np.png",
+          "score": 75.0,
+          "batting": 4.9,
+          "bowling": 75.0,
+          "overall": 50.5,
+          "runs": 58,
+          "wickets": 81
         },
         {
           "id": "taijul-islam",
@@ -2136,6 +2118,24 @@ window.CRICKET_DATA = {
           "overall": 41.3,
           "runs": 43,
           "wickets": 73
+        },
+        {
+          "id": "jnt-seales",
+          "name": "JNT Seales",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 71.6,
+          "batting": 6.2,
+          "bowling": 71.6,
+          "overall": 55.5,
+          "runs": 188,
+          "wickets": 89
         }
       ]
     },
@@ -2224,12 +2224,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 91.3,
-          "batting": 23.9,
-          "bowling": 45.4,
-          "overall": 91.3,
-          "runs": 615,
-          "wickets": 45
+          "score": 90.1,
+          "batting": 24.3,
+          "bowling": 43.5,
+          "overall": 90.1,
+          "runs": 588,
+          "wickets": 42
         },
         {
           "id": "virandeep-singh",
