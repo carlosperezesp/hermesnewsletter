@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-18 18:21 UTC
+// Auto-generated 2026-12-18 23:43 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-12-18 18:21 UTC",
+  "UPDATED": "2026-12-18 23:43 UTC",
   "SEASON": "2026",
   "ROUND": 22,
   "TOTAL_ROUNDS": 25,
