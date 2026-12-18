@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-18 17:54 UTC",
+  "UPDATED": "2026-12-18 18:22 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -33,6 +33,15 @@ window.GLORY_DATA = {
       "text": "Max Verstappen ganó el Etihad Airways Abu Dhabi Grand Prix",
       "weight": 100,
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:new1:Bryce Young",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-jovenes-promesas",
+      "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
+      "weight": 92,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "rank:nfl:ROAD_TO_GLORY.players:new1:Joe Burrow",
@@ -432,20 +441,20 @@ window.GLORY_DATA = {
       "Joe Burrow",
       "Dak Prescott",
       "Jared Goff",
+      "Brock Purdy",
       "Kirk Cousins",
       "Matthew Stafford",
       "Jordan Love",
-      "Brock Purdy",
       "Geno Smith",
-      "C.J. Stroud",
-      "Bryce Young"
+      "Bryce Young",
+      "C.J. Stroud"
     ],
     "nfl:ROAD_TO_GLORY.youngProspects": [
-      "C.J. Stroud",
       "Bryce Young",
+      "C.J. Stroud",
       "Cam Ward",
-      "Drake Maye",
       "Caleb Williams",
+      "Drake Maye",
       "Jayden Daniels",
       "J.J. McCarthy"
     ],
