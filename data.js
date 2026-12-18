@@ -976,7 +976,7 @@ window.NHL_DATA = {
         "p": 30,
         "pm": 14,
         "toi": 27.6,
-        "shots": 108
+        "shots": 107
       },
       "trajectory": [
         42,
@@ -11877,7 +11877,7 @@ window.NHL_DATA = {
         "p": 15,
         "pm": -7,
         "toi": 19.7,
-        "shots": 89
+        "shots": 90
       },
       "trajectory": [
         40,
@@ -15650,7 +15650,7 @@ window.NHL_DATA = {
         "p": 13,
         "pm": -1,
         "toi": 15.6,
-        "shots": 53
+        "shots": 52
       },
       "trajectory": [
         39,
@@ -15716,7 +15716,7 @@ window.NHL_DATA = {
         "p": 14,
         "pm": -1,
         "toi": 15.7,
-        "shots": 51
+        "shots": 50
       },
       "trajectory": [
         40,
@@ -28995,9 +28995,9 @@ window.NHL_DATA = {
       "name": "Alex Steeves",
       "pos": "C",
       "teamCode": "BOS",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ffb81c",
         "secondary": "#111111"
@@ -40473,19 +40473,19 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "NSH",
-          "winner": null,
-          "seriesScore": "0-0"
-        },
-        {
-          "hi": "COL",
           "lo": "DAL",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
-          "hi": "EDM",
+          "hi": "COL",
           "lo": "UTA",
+          "winner": null,
+          "seriesScore": "0-0"
+        },
+        {
+          "hi": "EDM",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41428,10 +41428,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-18 13:01 UTC",
+  "LAST_UPDATE": "2026-12-18 17:53 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-18T13:01:00Z"
+    "standingsDateTimeUtc": "2026-12-18T17:52:45Z"
   }
 };

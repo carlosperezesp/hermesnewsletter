@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-18 13:04 UTC
+// Auto-generated 2026-12-18 17:54 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-18 13:04 UTC",
+  "UPDATED": "2026-12-18 17:54 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -5411,7 +5411,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 67.2
@@ -7699,7 +7699,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "R64",
         "reason": ""
       },
       "prevActiveScore": 49.3
@@ -8957,7 +8957,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Quarterfinal",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 36.4
@@ -10074,9 +10074,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Alice Tubello",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-4 6-2",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 67.2,
           "l_score": 49.3,
           "match_score": 67.2
@@ -10096,26 +10096,26 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Quarterfinal",
-          "w": "Jessika Ponchet",
+          "w": "Joanna Garland",
           "w_logo": "",
-          "l": "Joanna Garland",
+          "l": "Jessika Ponchet",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "6-4 6-2",
           "day": "hoy",
           "scheduled": false,
-          "w_score": null,
-          "l_score": 36.4,
+          "w_score": 36.4,
+          "l_score": null,
           "match_score": 36.4
         },
         {
           "round": "Quarterfinal",
-          "w": "Jenny Lim",
+          "w": "Zhang Shuai",
           "w_logo": "",
-          "l": "Zhang Shuai",
+          "l": "Jenny Lim",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "6-2 6-4",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": null,
           "l_score": null,
           "match_score": 0.0
@@ -10173,7 +10173,7 @@ window.TENNIS_DATA = {
       "Weronika Falkowska"
     ],
     "aliveCount": 16,
-    "matchesSeen": 28
+    "matchesSeen": 30
   },
   "ATP_SCORE_LOG": {
     "206173": [
