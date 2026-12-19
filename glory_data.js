@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-19 17:52 UTC",
+  "UPDATED": "2026-12-19 23:02 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -71,6 +71,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
       "sport": "nba",
       "detail": "NBA",
@@ -114,15 +123,6 @@ window.GLORY_DATA = {
       "text": "SM Boland entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Cutter Gauthier entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
@@ -334,9 +334,9 @@ window.GLORY_DATA = {
       "Beckett Sennecke",
       "Lane Hutson",
       "Jackson LaCombe",
+      "Luke Hughes",
       "Jack Hughes",
-      "Connor Bedard",
-      "Cutter Gauthier"
+      "Connor Bedard"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -655,8 +655,8 @@ window.GLORY_DATA = {
       "MA Starc",
       "M Jansen",
       "JC Archer",
-      "JC Tongue",
       "JJ Bumrah",
+      "JC Tongue",
       "K Rabada",
       "Taijul Islam",
       "SR Harmer",

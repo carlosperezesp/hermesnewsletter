@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-19 17:52 UTC
+// Auto-generated 2026-12-19 23:02 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-19 17:52 UTC",
+  "UPDATED": "2026-12-19 23:02 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -5411,7 +5411,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "F",
         "reason": ""
       },
       "prevActiveScore": 67.2
@@ -8957,7 +8957,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "Semifinal",
+        "round": "F",
         "reason": ""
       },
       "prevActiveScore": 36.4
@@ -10057,15 +10057,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Semifinal",
-          "w": "Greet Minnen",
+          "w": "Joanna Garland",
           "w_logo": "",
-          "l": "Joanna Garland",
+          "l": "Greet Minnen",
           "l_logo": "",
-          "score": "In Progress",
+          "score": "7-5 7-5",
           "day": "hoy",
           "scheduled": false,
-          "w_score": null,
-          "l_score": 36.4,
+          "w_score": 36.4,
+          "l_score": null,
           "match_score": 36.4
         }
       ]
@@ -10121,7 +10121,7 @@ window.TENNIS_DATA = {
       "Weronika Falkowska"
     ],
     "aliveCount": 16,
-    "matchesSeen": 30
+    "matchesSeen": 31
   },
   "ATP_SCORE_LOG": {
     "206173": [
