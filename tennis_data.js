@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-19 12:33 UTC
+// Auto-generated 2026-12-19 17:19 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-19 12:33 UTC",
+  "UPDATED": "2026-12-19 17:19 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10048,9 +10048,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Zhang Shuai",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "7-5 6-3",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 67.2,
           "l_score": null,
           "match_score": 67.2

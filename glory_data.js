@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-19 12:33 UTC",
+  "UPDATED": "2026-12-19 17:19 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -71,6 +71,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
       "sport": "nhl",
       "detail": "NHL",
@@ -98,15 +116,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Darryn Peterson",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
       "sport": "nhl",
       "detail": "NHL",
@@ -114,15 +123,6 @@ window.GLORY_DATA = {
       "text": "Cutter Gauthier entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
@@ -242,15 +242,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.players:out:Jaylen Brown",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Jaylen Brown cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cameron Boozer",
       "sport": "nba",
       "detail": "NBA",
@@ -357,7 +348,7 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Victor Wembanyama",
-      "Karl-Anthony Towns"
+      "Jaylen Brown"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -378,10 +369,10 @@ window.GLORY_DATA = {
       "Scottie Barnes",
       "Franz Wagner",
       "Dylan Harper",
-      "Deni Avdija",
       "AJ Dybantsa",
       "Alperen Sengun",
-      "Darryn Peterson"
+      "Deni Avdija",
+      "Jeremiah Fears"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

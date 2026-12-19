@@ -24285,9 +24285,9 @@ window.NHL_DATA = {
       "name": "Jakob Pelletier",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 25,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -25867,9 +25867,9 @@ window.NHL_DATA = {
       "name": "Florian Xhekaj",
       "pos": "LW",
       "teamCode": "MTL",
-      "age": 22,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#af1e2d",
         "secondary": "#192168"
@@ -30384,9 +30384,9 @@ window.NHL_DATA = {
       "name": "Landon Slaggert",
       "pos": "LW",
       "teamCode": "CHI",
-      "age": 24,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#cf0a2c",
         "secondary": "#111111"
@@ -31306,9 +31306,9 @@ window.NHL_DATA = {
       "name": "Fabian Lysell",
       "pos": "RW",
       "teamCode": "COL",
-      "age": 23,
-      "country": "Sweden",
-      "birthCountry": "SWE",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#6f263d",
         "secondary": "#236192"
@@ -40588,7 +40588,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "NJD",
-          "lo": "NYR",
+          "lo": "NYI",
           "winner": null,
           "seriesScore": "0-0"
         }
@@ -41575,10 +41575,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-19 12:32 UTC",
+  "LAST_UPDATE": "2026-12-19 17:16 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-19T12:32:30Z"
+    "standingsDateTimeUtc": "2026-12-19T17:16:15Z"
   }
 };
