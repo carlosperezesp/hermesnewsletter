@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-19 17:19 UTC
+// Auto-generated 2026-12-19 17:52 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-19 17:19 UTC",
+  "UPDATED": "2026-12-19 17:52 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -10057,15 +10057,15 @@ window.TENNIS_DATA = {
         },
         {
           "round": "Semifinal",
-          "w": "Joanna Garland",
+          "w": "Greet Minnen",
           "w_logo": "",
-          "l": "Greet Minnen",
+          "l": "Joanna Garland",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "In Progress",
           "day": "hoy",
-          "scheduled": true,
-          "w_score": 36.4,
-          "l_score": null,
+          "scheduled": false,
+          "w_score": null,
+          "l_score": 36.4,
           "match_score": 36.4
         }
       ]
