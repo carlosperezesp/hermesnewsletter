@@ -4351,7 +4351,7 @@ window.MLB_DATA = {
       "last": "Marsh",
       "pos": "LF",
       "teamCode": "PHI",
-      "age": 28,
+      "age": 29,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/40803.png",
       "colors": {
         "primary": "#e81828",
@@ -4367,7 +4367,7 @@ window.MLB_DATA = {
         "sb": 11,
         "ops": 0.713
       },
-      "legendScore": 35.3,
+      "legendScore": 36.2,
       "currentScore": 54,
       "battingScore": 54,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-19 00:42 UTC",
+  "LAST_UPDATE": "2026-12-19 10:46 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

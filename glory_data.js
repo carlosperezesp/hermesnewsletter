@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-19 00:44 UTC",
+  "UPDATED": "2026-12-19 10:49 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -35,6 +35,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Matthew Schaefer es nuevo nº1 · jóvenes promesas",
+      "weight": 92,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:new1:Bryce Young",
       "sport": "nfl",
       "detail": "NFL",
@@ -62,13 +71,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Cole Hutson",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
       "sport": "nhl",
       "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Cole Hutson es nuevo nº1 · jóvenes promesas",
-      "weight": 92,
-      "firstSeen": "2026-12-09"
+      "anchor": "nhl-road-to-glory",
+      "text": "Erik Karlsson entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
@@ -96,15 +105,6 @@ window.GLORY_DATA = {
       "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
@@ -319,9 +319,9 @@ window.GLORY_DATA = {
       "David Pastrnak",
       "Artemi Panarin",
       "Mikko Rantanen",
+      "Erik Karlsson",
       "Roman Josi",
-      "Cale Makar",
-      "Kirill Kaprizov"
+      "Cale Makar"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -336,16 +336,16 @@ window.GLORY_DATA = {
       "New York Rangers"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
+      "Matthew Schaefer",
       "Cole Hutson",
       "Macklin Celebrini",
-      "Matthew Schaefer",
       "Stian Solberg",
       "Beckett Sennecke",
       "Lane Hutson",
       "Jackson LaCombe",
       "Jack Hughes",
-      "Cutter Gauthier",
-      "Connor Bedard"
+      "Connor Bedard",
+      "Cutter Gauthier"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
