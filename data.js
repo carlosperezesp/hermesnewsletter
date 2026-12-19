@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         81
       ],
       "legendScore": 42.4,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 8485366,
@@ -41144,7 +41144,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 18,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 8
       },
       {
         "id": 8474600,
@@ -41163,7 +41163,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 16,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 8480069,
@@ -41182,7 +41182,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -41364,7 +41364,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 26.8,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
+        "prevRank": 1
       },
       {
         "id": 8484873,
@@ -41382,7 +41382,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.3,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 1
+        "prevRank": 2
       },
       {
         "id": 8484801,
@@ -41400,7 +41400,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.3,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8484859,
@@ -41508,7 +41508,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 8483445,
@@ -41526,7 +41526,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -41575,10 +41575,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-19 10:46 UTC",
+  "LAST_UPDATE": "2026-12-19 12:32 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-19T10:46:15Z"
+    "standingsDateTimeUtc": "2026-12-19T12:32:30Z"
   }
 };
