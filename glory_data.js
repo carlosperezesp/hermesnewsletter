@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-18 23:44 UTC",
+  "UPDATED": "2026-12-19 00:44 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -71,6 +71,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "K Rabada entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:SM Boland",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "SM Boland entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Darryn Peterson",
       "sport": "nba",
       "detail": "NBA",
@@ -78,15 +96,6 @@ window.GLORY_DATA = {
       "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammed Siraj",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "Mohammed Siraj entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
@@ -139,15 +148,6 @@ window.GLORY_DATA = {
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
       "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:PJ Cummins",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "PJ Cummins entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-14"
     },
@@ -233,15 +233,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Cale Makar",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Cale Makar entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cade Cunningham",
       "sport": "nba",
       "detail": "NBA",
@@ -249,15 +240,6 @@ window.GLORY_DATA = {
       "text": "Cade Cunningham cae del top-10 · jóvenes promesas",
       "weight": 74,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:out:SM Boland",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "SM Boland cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:out:Jaylen Brown",
@@ -680,15 +662,15 @@ window.GLORY_DATA = {
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",
-      "JJ Bumrah",
       "M Jansen",
       "JC Archer",
       "JC Tongue",
-      "Mohammed Siraj",
-      "PJ Cummins",
+      "JJ Bumrah",
+      "K Rabada",
       "Taijul Islam",
       "SR Harmer",
-      "Mohammad Abbas"
+      "Mohammad Abbas",
+      "SM Boland"
     ],
     "athletics:allTime:100m_m": [
       "Usain Bolt",

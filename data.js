@@ -13907,7 +13907,7 @@ window.NHL_DATA = {
       "name": "Will Borgen",
       "pos": "D",
       "teamCode": "BOS",
-      "age": 29,
+      "age": 30,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -41429,10 +41429,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-18 23:42 UTC",
+  "LAST_UPDATE": "2026-12-19 00:42 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-18T23:42:30Z"
+    "standingsDateTimeUtc": "2026-12-19T00:41:45Z"
   }
 };
