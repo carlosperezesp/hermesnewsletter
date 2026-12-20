@@ -2388,7 +2388,7 @@ window.NFL_DATA = {
         "threshold": 90.0,
         "gap": 30.8,
         "note": "Joven con pedigrí — salto a elite pendiente",
-        "prevRank": 7
+        "prevRank": 6
       }
     ]
   },
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-20 10:50 UTC",
+  "LAST_UPDATE": "2026-12-20 12:39 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

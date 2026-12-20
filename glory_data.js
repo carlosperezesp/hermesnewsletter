@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-20 10:52 UTC",
+  "UPDATED": "2026-12-20 12:39 UTC",
   "EVENTS": [
+    {
+      "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
+      "sport": "f1",
+      "detail": "F1",
+      "text": "Max Verstappen ganó el Etihad Airways Abu Dhabi Grand Prix",
+      "weight": 100,
+      "firstSeen": "2026-12-20"
+    },
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
       "sport": "indycar",

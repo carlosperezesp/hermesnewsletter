@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-20 10:51 UTC
+// Auto-generated 2026-12-20 12:39 UTC
 window.SUMO_DATA = {
-  "UPDATED": "2026-12-20 10:51 UTC",
+  "UPDATED": "2026-12-20 12:39 UTC",
   "LEGENDS": [
     {
       "id": "hakuho",

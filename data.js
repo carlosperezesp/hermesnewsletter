@@ -951,7 +951,7 @@ window.NHL_DATA = {
         84
       ],
       "legendScore": 54.0,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 8474600,
@@ -986,7 +986,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 59.1,
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 8476999,
@@ -9382,9 +9382,9 @@ window.NHL_DATA = {
       "name": "Lenni Hameenaho",
       "pos": "RW",
       "teamCode": "NJD",
-      "age": 22,
-      "country": "Finland",
-      "birthCountry": "FIN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
@@ -9406,8 +9406,7 @@ window.NHL_DATA = {
         43,
         45,
         58
-      ],
-      "legendScore": 50.8
+      ]
     },
     {
       "id": 8482713,
@@ -30416,9 +30415,9 @@ window.NHL_DATA = {
       "name": "Kyle MacLean",
       "pos": "C",
       "teamCode": "NYI",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 27,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#00539b",
         "secondary": "#f47d30"
@@ -40938,7 +40937,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 8478420,
@@ -40957,7 +40956,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 13,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 7
+        "prevRank": 6
       },
       {
         "id": 8474578,
@@ -40976,7 +40975,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 18,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 8474600,
@@ -40995,7 +40994,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 16,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8480069,
@@ -41014,7 +41013,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 8478864,
@@ -41033,7 +41032,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 7,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -41426,10 +41425,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-20 10:50 UTC",
+  "LAST_UPDATE": "2026-12-20 12:39 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-20T10:50:00Z"
+    "standingsDateTimeUtc": "2026-12-20T12:38:30Z"
   }
 };
