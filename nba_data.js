@@ -48,14 +48,14 @@ window.NBA_DATA = {
       "shortName": "Houston",
       "commonName": "Rockets",
       "conf": "W",
-      "gp": 28,
+      "gp": 29,
       "w": 21,
-      "l": 7,
-      "winPct": 0.75,
-      "gf": 3317,
-      "ga": 3066,
-      "gd": 251,
-      "score": 78,
+      "l": 8,
+      "winPct": 0.724,
+      "gf": 3423,
+      "ga": 3174,
+      "gd": 249,
+      "score": 75,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "colors": {
         "primary": "#ce1141",
@@ -108,14 +108,14 @@ window.NBA_DATA = {
       "shortName": "Memphis",
       "commonName": "Grizzlies",
       "conf": "W",
-      "gp": 29,
+      "gp": 30,
       "w": 19,
-      "l": 10,
-      "winPct": 0.655,
-      "gf": 3357,
-      "ga": 3181,
-      "gd": 176,
-      "score": 65,
+      "l": 11,
+      "winPct": 0.633,
+      "gf": 3453,
+      "ga": 3286,
+      "gd": 167,
+      "score": 62,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "colors": {
         "primary": "#5d76a9",
@@ -323,6 +323,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "PHX",
+      "city": "Phoenix Suns",
+      "shortName": "Phoenix",
+      "commonName": "Suns",
+      "conf": "W",
+      "gp": 28,
+      "w": 14,
+      "l": 14,
+      "winPct": 0.5,
+      "gf": 3160,
+      "ga": 3184,
+      "gd": -24,
+      "score": 39,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "colors": {
+        "primary": "#1d1160",
+        "secondary": "#e56020"
+      }
+    },
+    {
       "code": "DEN",
       "city": "Denver Nuggets",
       "shortName": "Denver",
@@ -343,23 +363,23 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "PHX",
-      "city": "Phoenix Suns",
-      "shortName": "Phoenix",
-      "commonName": "Suns",
-      "conf": "W",
-      "gp": 27,
-      "w": 13,
-      "l": 14,
-      "winPct": 0.481,
-      "gf": 3055,
-      "ga": 3088,
-      "gd": -33,
-      "score": 37,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "code": "TOR",
+      "city": "Toronto Raptors",
+      "shortName": "Toronto",
+      "commonName": "Raptors",
+      "conf": "E",
+      "gp": 28,
+      "w": 12,
+      "l": 16,
+      "winPct": 0.429,
+      "gf": 3133,
+      "ga": 3122,
+      "gd": 11,
+      "score": 36,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "colors": {
-        "primary": "#1d1160",
-        "secondary": "#e56020"
+        "primary": "#ce1141",
+        "secondary": "#000000"
       }
     },
     {
@@ -377,26 +397,6 @@ window.NBA_DATA = {
       "gd": -117,
       "score": 28,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#000000"
-      }
-    },
-    {
-      "code": "TOR",
-      "city": "Toronto Raptors",
-      "shortName": "Toronto",
-      "commonName": "Raptors",
-      "conf": "E",
-      "gp": 27,
-      "w": 11,
-      "l": 16,
-      "winPct": 0.407,
-      "gf": 3025,
-      "ga": 3016,
-      "gd": 9,
-      "score": 34,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "colors": {
         "primary": "#ce1141",
         "secondary": "#000000"
@@ -443,19 +443,39 @@ window.NBA_DATA = {
       }
     },
     {
-      "code": "WSH",
-      "city": "Washington Wizards",
-      "shortName": "Washington",
-      "commonName": "Wizards",
+      "code": "BKN",
+      "city": "Brooklyn Nets",
+      "shortName": "Brooklyn",
+      "commonName": "Nets",
       "conf": "E",
       "gp": 28,
       "w": 10,
       "l": 18,
       "winPct": 0.357,
-      "gf": 3053,
-      "ga": 3235,
-      "gd": -182,
-      "score": 18,
+      "gf": 3093,
+      "ga": 3236,
+      "gd": -143,
+      "score": 20,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#ffffff"
+      }
+    },
+    {
+      "code": "WSH",
+      "city": "Washington Wizards",
+      "shortName": "Washington",
+      "commonName": "Wizards",
+      "conf": "E",
+      "gp": 29,
+      "w": 10,
+      "l": 19,
+      "winPct": 0.345,
+      "gf": 3155,
+      "ga": 3340,
+      "gd": -185,
+      "score": 17,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "colors": {
         "primary": "#002b5e",
@@ -480,26 +500,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#1d1160",
         "secondary": "#00788c"
-      }
-    },
-    {
-      "code": "BKN",
-      "city": "Brooklyn Nets",
-      "shortName": "Brooklyn",
-      "commonName": "Nets",
-      "conf": "E",
-      "gp": 27,
-      "w": 9,
-      "l": 18,
-      "winPct": 0.333,
-      "gf": 2988,
-      "ga": 3134,
-      "gd": -146,
-      "score": 18,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-      "colors": {
-        "primary": "#000000",
-        "secondary": "#ffffff"
       }
     },
     {
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-20 17:54 UTC",
+  "LAST_UPDATE": "2026-12-20 23:34 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
