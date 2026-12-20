@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-19 23:58 UTC",
+  "UPDATED": "2026-12-20 17:32 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1671,
+    "matches": 1667,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 954
+        "matches": 951
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 88
+        "matches": 87
       },
       {
         "name": "PSL",
@@ -2066,24 +2066,6 @@ window.CRICKET_DATA = {
           "wickets": 51
         },
         {
-          "id": "s-lamichhane",
-          "name": "S Lamichhane",
-          "role": "Bowler",
-          "country": "Nepal",
-          "teamCode": "NEP",
-          "colors": {
-            "primary": "#dc143c",
-            "secondary": "#003893"
-          },
-          "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 76.5,
-          "batting": 4.9,
-          "bowling": 76.5,
-          "overall": 50.4,
-          "runs": 58,
-          "wickets": 81
-        },
-        {
           "id": "taijul-islam",
           "name": "Taijul Islam",
           "role": "Bowler",
@@ -2100,6 +2082,24 @@ window.CRICKET_DATA = {
           "overall": 75.0,
           "runs": 214,
           "wickets": 59
+        },
+        {
+          "id": "s-lamichhane",
+          "name": "S Lamichhane",
+          "role": "Bowler",
+          "country": "Nepal",
+          "teamCode": "NEP",
+          "colors": {
+            "primary": "#dc143c",
+            "secondary": "#003893"
+          },
+          "logo": "https://flagcdn.com/24x18/np.png",
+          "score": 75.8,
+          "batting": 4.9,
+          "bowling": 75.8,
+          "overall": 50.2,
+          "runs": 58,
+          "wickets": 80
         },
         {
           "id": "am-fernando",

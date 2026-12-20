@@ -975,6 +975,32 @@ window.NFL_DATA = {
       "prevRank": 9
     },
     {
+      "id": 3918298,
+      "name": "Josh Allen",
+      "pos": "QB",
+      "teamCode": "BUF",
+      "age": 30,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
+      "colors": {
+        "primary": "#00338d",
+        "secondary": "#c60c30"
+      },
+      "score": 81,
+      "stats": {
+        "type": "passing",
+        "cmp": 267,
+        "att": 416,
+        "pct": 64.2,
+        "yds": 3377,
+        "ypa": 8.1,
+        "td": 24,
+        "int": 14,
+        "rushYds": 499,
+        "rushTd": 5
+      },
+      "prevRank": 12
+    },
+    {
       "id": 4360310,
       "name": "Trevor Lawrence",
       "pos": "QB",
@@ -997,8 +1023,7 @@ window.NFL_DATA = {
         "int": 11,
         "rushYds": 162,
         "rushTd": 1
-      },
-      "prevRank": 10
+      }
     },
     {
       "id": 15864,
@@ -1026,28 +1051,28 @@ window.NFL_DATA = {
       }
     },
     {
-      "id": 3918298,
-      "name": "Josh Allen",
+      "id": 4431611,
+      "name": "Caleb Williams",
       "pos": "QB",
-      "teamCode": "BUF",
-      "age": 30,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
+      "teamCode": "CHI",
+      "age": 25,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
       "colors": {
-        "primary": "#00338d",
-        "secondary": "#c60c30"
+        "primary": "#0b162a",
+        "secondary": "#c83803"
       },
-      "score": 75,
+      "score": 77,
       "stats": {
         "type": "passing",
-        "cmp": 250,
-        "att": 388,
-        "pct": 64.4,
-        "yds": 3081,
-        "ypa": 7.9,
-        "td": 20,
-        "int": 13,
-        "rushYds": 452,
-        "rushTd": 4
+        "cmp": 235,
+        "att": 357,
+        "pct": 65.8,
+        "yds": 2919,
+        "ypa": 8.2,
+        "td": 18,
+        "int": 7,
+        "rushYds": 237,
+        "rushTd": 2
       }
     },
     {
@@ -1098,31 +1123,6 @@ window.NFL_DATA = {
         "int": 6,
         "rushYds": 237,
         "rushTd": 2
-      }
-    },
-    {
-      "id": 4431611,
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "teamCode": "CHI",
-      "age": 25,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-      "colors": {
-        "primary": "#0b162a",
-        "secondary": "#c83803"
-      },
-      "score": 72,
-      "stats": {
-        "type": "passing",
-        "cmp": 209,
-        "att": 321,
-        "pct": 65.1,
-        "yds": 2528,
-        "ypa": 7.9,
-        "td": 17,
-        "int": 7,
-        "rushYds": 189,
-        "rushTd": 1
       }
     },
     {
@@ -1226,6 +1226,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 3912547,
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "teamCode": "SEA",
+      "age": 29,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#69be28"
+      },
+      "score": 68,
+      "stats": {
+        "type": "passing",
+        "cmp": 191,
+        "att": 298,
+        "pct": 64.1,
+        "yds": 2281,
+        "ypa": 7.7,
+        "td": 19,
+        "int": 11,
+        "rushYds": 105,
+        "rushTd": 1
+      }
+    },
+    {
       "id": 4431452,
       "name": "Drake Maye",
       "pos": "QB",
@@ -1273,31 +1298,6 @@ window.NFL_DATA = {
         "int": 3,
         "rushYds": 441,
         "rushTd": 5
-      }
-    },
-    {
-      "id": 3912547,
-      "name": "Sam Darnold",
-      "pos": "QB",
-      "teamCode": "SEA",
-      "age": 29,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#69be28"
-      },
-      "score": 63,
-      "stats": {
-        "type": "passing",
-        "cmp": 170,
-        "att": 270,
-        "pct": 63.0,
-        "yds": 2060,
-        "ypa": 7.6,
-        "td": 17,
-        "int": 11,
-        "rushYds": 106,
-        "rushTd": 1
       }
     },
     {
@@ -1601,6 +1601,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 4360698,
+      "name": "Joe Milton III",
+      "pos": "QB",
+      "teamCode": "PHI",
+      "age": 26,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
+      "colors": {
+        "primary": "#004c54",
+        "secondary": "#a5acaf"
+      },
+      "score": 47,
+      "stats": {
+        "type": "passing",
+        "cmp": 91,
+        "att": 156,
+        "pct": 58.3,
+        "yds": 1100,
+        "ypa": 7.1,
+        "td": 6,
+        "int": 4,
+        "rushYds": 128,
+        "rushTd": 1
+      }
+    },
+    {
       "id": 3917315,
       "name": "Kyler Murray",
       "pos": "QB",
@@ -1673,31 +1698,6 @@ window.NFL_DATA = {
         "int": 1,
         "rushYds": 76,
         "rushTd": 0
-      }
-    },
-    {
-      "id": 4360698,
-      "name": "Joe Milton III",
-      "pos": "QB",
-      "teamCode": "PHI",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
-      "colors": {
-        "primary": "#004c54",
-        "secondary": "#a5acaf"
-      },
-      "score": 44,
-      "stats": {
-        "type": "passing",
-        "cmp": 75,
-        "att": 132,
-        "pct": 56.8,
-        "yds": 865,
-        "ypa": 6.6,
-        "td": 5,
-        "int": 4,
-        "rushYds": 94,
-        "rushTd": 1
       }
     },
     {
@@ -1801,31 +1801,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "id": 4685201,
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "teamCode": "PHI",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
-      "colors": {
-        "primary": "#004c54",
-        "secondary": "#a5acaf"
-      },
-      "score": 41,
-      "stats": {
-        "type": "passing",
-        "cmp": 79,
-        "att": 122,
-        "pct": 64.8,
-        "yds": 685,
-        "ypa": 5.6,
-        "td": 2,
-        "int": 2,
-        "rushYds": 26,
-        "rushTd": 0
-      }
-    },
-    {
       "id": 4429084,
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
@@ -1873,6 +1848,31 @@ window.NFL_DATA = {
         "int": 3,
         "rushYds": 43,
         "rushTd": 0
+      }
+    },
+    {
+      "id": 4685201,
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "teamCode": "PHI",
+      "age": 26,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
+      "colors": {
+        "primary": "#004c54",
+        "secondary": "#a5acaf"
+      },
+      "score": 40,
+      "stats": {
+        "type": "passing",
+        "cmp": 81,
+        "att": 128,
+        "pct": 63.3,
+        "yds": 704,
+        "ypa": 5.5,
+        "td": 2,
+        "int": 3,
+        "rushYds": 46,
+        "rushTd": 1
       }
     },
     {
@@ -2349,10 +2349,10 @@ window.NFL_DATA = {
           "secondary": "#c83803"
         },
         "age": 25,
-        "currentScore": 72,
-        "projectedScore": 67.8,
+        "currentScore": 77,
+        "projectedScore": 71.1,
         "threshold": 90.0,
-        "gap": 22.2,
+        "gap": 18.9,
         "note": "Joven con pedigrí — salto a elite pendiente",
         "prevRank": 4
       },
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-20 12:39 UTC",
+  "LAST_UPDATE": "2026-12-20 17:29 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

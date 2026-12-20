@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-20 12:39 UTC
+// Auto-generated 2026-12-20 17:32 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-20 12:39 UTC",
+  "UPDATED": "2026-12-20 17:32 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -8957,7 +8957,7 @@ window.TENNIS_DATA = {
       "tournamentStatus": {
         "tournament": "Open BLS de Limoges",
         "state": "alive",
-        "round": "F",
+        "round": "Semifinal",
         "reason": ""
       },
       "prevActiveScore": 36.4
@@ -10022,9 +10022,9 @@ window.TENNIS_DATA = {
           "w_logo": "",
           "l": "Joanna Garland",
           "l_logo": "",
-          "score": "por jugar",
+          "score": "7-6 (7-5) 4-6 6-3",
           "day": "hoy",
-          "scheduled": true,
+          "scheduled": false,
           "w_score": 67.2,
           "l_score": 36.4,
           "match_score": 67.2
