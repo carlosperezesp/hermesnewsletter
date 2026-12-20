@@ -32,16 +32,16 @@ window.NFL_DATA = {
       "commonName": "Bills",
       "conf": "AFC",
       "div": "AFC East",
-      "gp": 13,
-      "w": 11,
+      "gp": 14,
+      "w": 12,
       "l": 2,
       "t": 0,
-      "winPct": 0.846,
-      "pf": 390,
-      "pa": 281,
-      "pd": 109,
+      "winPct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "pd": 115,
       "seed": 1,
-      "score": 74,
+      "score": 75,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
       "colors": {
         "primary": "#00338d",
@@ -55,16 +55,16 @@ window.NFL_DATA = {
       "commonName": "Bears",
       "conf": "NFC",
       "div": "NFC North",
-      "gp": 13,
+      "gp": 14,
       "w": 11,
-      "l": 2,
+      "l": 3,
       "t": 0,
-      "winPct": 0.846,
-      "pf": 357,
-      "pa": 264,
-      "pd": 93,
+      "winPct": 0.786,
+      "pf": 385,
+      "pa": 298,
+      "pd": 87,
       "seed": 2,
-      "score": 73,
+      "score": 68,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "colors": {
         "primary": "#0b162a",
@@ -164,6 +164,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "SEA",
+      "city": "Seattle Seahawks",
+      "shortName": "Seattle",
+      "commonName": "Seahawks",
+      "conf": "NFC",
+      "div": "NFC West",
+      "gp": 14,
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "winPct": 0.643,
+      "pf": 339,
+      "pa": 232,
+      "pd": 107,
+      "seed": 7,
+      "score": 58,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#69be28"
+      }
+    },
+    {
       "code": "KC",
       "city": "Kansas City Chiefs",
       "shortName": "Kansas City",
@@ -207,29 +230,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#fb4f14",
         "secondary": "#000000"
-      }
-    },
-    {
-      "code": "SEA",
-      "city": "Seattle Seahawks",
-      "shortName": "Seattle",
-      "commonName": "Seahawks",
-      "conf": "NFC",
-      "div": "NFC West",
-      "gp": 13,
-      "w": 8,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.615,
-      "pf": 314,
-      "pa": 215,
-      "pd": 99,
-      "seed": 7,
-      "score": 55,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#69be28"
       }
     },
     {
@@ -584,16 +584,16 @@ window.NFL_DATA = {
       "commonName": "Eagles",
       "conf": "NFC",
       "div": "NFC East",
-      "gp": 13,
+      "gp": 14,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "winPct": 0.308,
-      "pf": 244,
-      "pa": 341,
-      "pd": -97,
+      "winPct": 0.286,
+      "pf": 261,
+      "pa": 366,
+      "pd": -105,
       "seed": 14,
-      "score": 19,
+      "score": 17,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "colors": {
         "primary": "#004c54",
@@ -1255,7 +1255,7 @@ window.NFL_DATA = {
       "name": "Jayden Daniels",
       "pos": "QB",
       "teamCode": "WSH",
-      "age": 25,
+      "age": 26,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
       "colors": {
         "primary": "#5a1414",
@@ -2374,23 +2374,6 @@ window.NFL_DATA = {
         "prevRank": 5
       },
       {
-        "id": 4426348,
-        "name": "Jayden Daniels",
-        "pos": "QB",
-        "teamCode": "WSH",
-        "colors": {
-          "primary": "#5a1414",
-          "secondary": "#ffb612"
-        },
-        "age": 25,
-        "currentScore": 64,
-        "projectedScore": 62.5,
-        "threshold": 90.0,
-        "gap": 27.5,
-        "note": "Joven con pedigrí — salto a elite pendiente",
-        "prevRank": 6
-      },
-      {
         "id": 4433970,
         "name": "J.J. McCarthy",
         "pos": "QB",
@@ -2422,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-19 23:55 UTC",
+  "LAST_UPDATE": "2026-12-20 10:50 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

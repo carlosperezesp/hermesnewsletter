@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-19 23:58 UTC",
+  "UPDATED": "2026-12-20 10:52 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -25,14 +25,6 @@ window.GLORY_DATA = {
       "text": "Ryan Blaney ganó en Homestead-Miami Speedway",
       "weight": 100,
       "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
-      "sport": "f1",
-      "detail": "F1",
-      "text": "Max Verstappen ganó el Etihad Airways Abu Dhabi Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-12-05"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
@@ -69,6 +61,15 @@ window.GLORY_DATA = {
       "text": "Boston Celtics es nuevo nº1 · dinastías",
       "weight": 92,
       "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
@@ -130,15 +131,6 @@ window.GLORY_DATA = {
       "detail": "NBA",
       "anchor": "nba-jovenes-promesas",
       "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:David Pastrnak",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "David Pastrnak entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-15"
     },
@@ -233,6 +225,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-06"
     },
     {
+      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:out:Jayden Daniels",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-jovenes-promesas",
+      "text": "Jayden Daniels cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-20"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cade Cunningham",
       "sport": "nba",
       "detail": "NBA",
@@ -307,12 +308,12 @@ window.GLORY_DATA = {
       "Nathan MacKinnon",
       "Connor McDavid",
       "Leon Draisaitl",
-      "David Pastrnak",
       "Artemi Panarin",
       "Mikko Rantanen",
       "Erik Karlsson",
       "Roman Josi",
-      "Cale Makar"
+      "Cale Makar",
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -428,7 +429,6 @@ window.GLORY_DATA = {
       "Cam Ward",
       "Caleb Williams",
       "Drake Maye",
-      "Jayden Daniels",
       "J.J. McCarthy"
     ],
     "tennis:ATP": [
