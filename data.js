@@ -801,7 +801,7 @@ window.NHL_DATA = {
         "p": 41,
         "pm": 14,
         "toi": 28.1,
-        "shots": 84
+        "shots": 85
       },
       "trajectory": [
         44,
@@ -7825,7 +7825,7 @@ window.NHL_DATA = {
         "p": 25,
         "pm": -14,
         "toi": 19.4,
-        "shots": 78
+        "shots": 77
       },
       "trajectory": [
         42,
@@ -8629,9 +8629,9 @@ window.NHL_DATA = {
       "name": "Mads Sogaard",
       "pos": "G",
       "teamCode": "TBL",
-      "age": 26,
-      "country": "Denmark",
-      "birthCountry": "DNK",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -8906,7 +8906,7 @@ window.NHL_DATA = {
         "g": 13,
         "a": 11,
         "p": 24,
-        "pm": 1,
+        "pm": 2,
         "toi": 16.0,
         "shots": 66
       },
@@ -12166,7 +12166,7 @@ window.NHL_DATA = {
         "p": 9,
         "pm": -10,
         "toi": 18.0,
-        "shots": 33
+        "shots": 34
       },
       "trajectory": [
         39,
@@ -16703,7 +16703,7 @@ window.NHL_DATA = {
         "p": 18,
         "pm": 2,
         "toi": 14.0,
-        "shots": 65
+        "shots": 66
       },
       "trajectory": [
         40,
@@ -18023,7 +18023,7 @@ window.NHL_DATA = {
         "g": 4,
         "a": 5,
         "p": 9,
-        "pm": 4,
+        "pm": 3,
         "toi": 12.7,
         "shots": 25
       },
@@ -29221,9 +29221,9 @@ window.NHL_DATA = {
       "name": "Tyrel Bauer",
       "pos": "D",
       "teamCode": "WPG",
-      "age": 24,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#041e42",
         "secondary": "#7b303e"
@@ -30442,9 +30442,9 @@ window.NHL_DATA = {
       "name": "Jorian Donovan",
       "pos": "D",
       "teamCode": "OTT",
-      "age": 22,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c52032",
         "secondary": "#c2912c"
@@ -40726,7 +40726,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "CAR",
-          "lo": "BOS",
+          "lo": "BUF",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40764,13 +40764,13 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "NSH",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "COL",
-          "lo": "UTA",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41719,10 +41719,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-21 15:49 UTC",
+  "LAST_UPDATE": "2026-12-21 21:17 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-21T15:48:30Z"
+    "standingsDateTimeUtc": "2026-12-21T21:16:30Z"
   }
 };
