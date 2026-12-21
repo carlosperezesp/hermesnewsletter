@@ -869,7 +869,7 @@ window.NHL_DATA = {
         "g": 8,
         "a": 31,
         "p": 39,
-        "pm": 8,
+        "pm": 7,
         "toi": 24.0,
         "shots": 100
       },
@@ -1021,7 +1021,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 43.7,
-      "prevRank": 13
+      "prevRank": 9
     },
     {
       "id": 8476999,
@@ -1053,7 +1053,7 @@ window.NHL_DATA = {
         60,
         82
       ],
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 8477492,
@@ -1076,7 +1076,7 @@ window.NHL_DATA = {
         "g": 12,
         "a": 20,
         "p": 32,
-        "pm": 6,
+        "pm": 5,
         "toi": 20.2,
         "shots": 77
       },
@@ -1515,7 +1515,7 @@ window.NHL_DATA = {
         "g": 9,
         "a": 19,
         "p": 28,
-        "pm": 7,
+        "pm": 6,
         "toi": 24.4,
         "shots": 63
       },
@@ -1781,7 +1781,7 @@ window.NHL_DATA = {
         "g": 12,
         "a": 14,
         "p": 26,
-        "pm": 19,
+        "pm": 20,
         "toi": 23.0,
         "shots": 74
       },
@@ -3241,7 +3241,7 @@ window.NHL_DATA = {
         "g": 12,
         "a": 21,
         "p": 33,
-        "pm": 8,
+        "pm": 7,
         "toi": 19.8,
         "shots": 76
       },
@@ -3307,7 +3307,7 @@ window.NHL_DATA = {
         "g": 21,
         "a": 13,
         "p": 34,
-        "pm": 23,
+        "pm": 22,
         "toi": 19.2,
         "shots": 89
       },
@@ -4044,6 +4044,39 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8478407,
+      "first": "Vince",
+      "last": "Dunn",
+      "name": "Vince Dunn",
+      "pos": "D",
+      "teamCode": "SEA",
+      "age": 30,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#001628",
+        "secondary": "#99d9d9"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8478407.png",
+      "score": 67,
+      "stats": {
+        "gp": 35,
+        "g": 8,
+        "a": 12,
+        "p": 20,
+        "pm": -6,
+        "toi": 22.0,
+        "shots": 67
+      },
+      "trajectory": [
+        41,
+        44,
+        46,
+        48,
+        67
+      ]
+    },
+    {
       "id": 8482155,
       "first": "Alex",
       "last": "Laferriere",
@@ -4410,39 +4443,6 @@ window.NHL_DATA = {
       "legendScore": 55.2
     },
     {
-      "id": 8478407,
-      "first": "Vince",
-      "last": "Dunn",
-      "name": "Vince Dunn",
-      "pos": "D",
-      "teamCode": "SEA",
-      "age": 30,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#001628",
-        "secondary": "#99d9d9"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8478407.png",
-      "score": 66,
-      "stats": {
-        "gp": 35,
-        "g": 8,
-        "a": 12,
-        "p": 20,
-        "pm": -7,
-        "toi": 22.0,
-        "shots": 67
-      },
-      "trajectory": [
-        41,
-        44,
-        46,
-        48,
-        66
-      ]
-    },
-    {
       "id": 8480830,
       "first": "Andrei",
       "last": "Svechnikov",
@@ -4499,6 +4499,39 @@ window.NHL_DATA = {
         "pm": -5,
         "toi": 20.8,
         "shots": 99
+      },
+      "trajectory": [
+        42,
+        45,
+        47,
+        49,
+        65
+      ]
+    },
+    {
+      "id": 8475754,
+      "first": "Brock",
+      "last": "Nelson",
+      "name": "Brock Nelson",
+      "pos": "C",
+      "teamCode": "COL",
+      "age": 35,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#6f263d",
+        "secondary": "#236192"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
+      "score": 65,
+      "stats": {
+        "gp": 36,
+        "g": 13,
+        "a": 16,
+        "p": 29,
+        "pm": 15,
+        "toi": 18.9,
+        "shots": 78
       },
       "trajectory": [
         42,
@@ -4967,39 +5000,6 @@ window.NHL_DATA = {
       "legendScore": 52.1
     },
     {
-      "id": 8475754,
-      "first": "Brock",
-      "last": "Nelson",
-      "name": "Brock Nelson",
-      "pos": "C",
-      "teamCode": "COL",
-      "age": 35,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#6f263d",
-        "secondary": "#236192"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8475754.png",
-      "score": 64,
-      "stats": {
-        "gp": 36,
-        "g": 13,
-        "a": 16,
-        "p": 29,
-        "pm": 14,
-        "toi": 18.9,
-        "shots": 78
-      },
-      "trajectory": [
-        42,
-        45,
-        47,
-        49,
-        64
-      ]
-    },
-    {
       "id": 8477409,
       "first": "Carter",
       "last": "Verhaeghe",
@@ -5220,7 +5220,7 @@ window.NHL_DATA = {
         "g": 13,
         "a": 16,
         "p": 29,
-        "pm": 9,
+        "pm": 8,
         "toi": 18.6,
         "shots": 67
       },
@@ -5353,7 +5353,7 @@ window.NHL_DATA = {
         "g": 1,
         "a": 17,
         "p": 18,
-        "pm": 18,
+        "pm": 19,
         "toi": 19.0,
         "shots": 66
       },
@@ -5649,7 +5649,7 @@ window.NHL_DATA = {
         "g": 14,
         "a": 15,
         "p": 29,
-        "pm": -1,
+        "pm": -2,
         "toi": 16.7,
         "shots": 70
       },
@@ -7340,6 +7340,39 @@ window.NHL_DATA = {
       "legendScore": 49.4
     },
     {
+      "id": 8477955,
+      "first": "Jared",
+      "last": "McCann",
+      "name": "Jared McCann",
+      "pos": "LW",
+      "teamCode": "SEA",
+      "age": 30,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#001628",
+        "secondary": "#99d9d9"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8477955.png",
+      "score": 60,
+      "stats": {
+        "gp": 13,
+        "g": 4,
+        "a": 5,
+        "p": 9,
+        "pm": 3,
+        "toi": 16.4,
+        "shots": 32
+      },
+      "trajectory": [
+        39,
+        42,
+        44,
+        46,
+        60
+      ]
+    },
+    {
       "id": 8479407,
       "first": "Jesper",
       "last": "Bratt",
@@ -7659,7 +7692,7 @@ window.NHL_DATA = {
         "g": 5,
         "a": 7,
         "p": 12,
-        "pm": 1,
+        "pm": 2,
         "toi": 22.5,
         "shots": 31
       },
@@ -8427,39 +8460,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8477955,
-      "first": "Jared",
-      "last": "McCann",
-      "name": "Jared McCann",
-      "pos": "LW",
-      "teamCode": "SEA",
-      "age": 30,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#001628",
-        "secondary": "#99d9d9"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8477955.png",
-      "score": 59,
-      "stats": {
-        "gp": 13,
-        "g": 4,
-        "a": 5,
-        "p": 9,
-        "pm": 2,
-        "toi": 16.4,
-        "shots": 32
-      },
-      "trajectory": [
-        39,
-        42,
-        44,
-        46,
-        59
-      ]
-    },
-    {
       "id": 8479361,
       "first": "Joseph",
       "last": "Woll",
@@ -8511,7 +8511,7 @@ window.NHL_DATA = {
         "g": 7,
         "a": 18,
         "p": 25,
-        "pm": 4,
+        "pm": 3,
         "toi": 15.3,
         "shots": 41
       },
@@ -9792,7 +9792,7 @@ window.NHL_DATA = {
         "g": 6,
         "a": 18,
         "p": 24,
-        "pm": 5,
+        "pm": 6,
         "toi": 15.7,
         "shots": 80
       },
@@ -10216,7 +10216,7 @@ window.NHL_DATA = {
         "g": 10,
         "a": 12,
         "p": 22,
-        "pm": -3,
+        "pm": -2,
         "toi": 16.3,
         "shots": 55
       },
@@ -13190,7 +13190,7 @@ window.NHL_DATA = {
         "g": 3,
         "a": 15,
         "p": 18,
-        "pm": -16,
+        "pm": -15,
         "toi": 18.2,
         "shots": 25
       },
@@ -13354,7 +13354,7 @@ window.NHL_DATA = {
         "g": 8,
         "a": 10,
         "p": 18,
-        "pm": -14,
+        "pm": -13,
         "toi": 16.8,
         "shots": 38
       },
@@ -15472,7 +15472,7 @@ window.NHL_DATA = {
         "g": 0,
         "a": 7,
         "p": 7,
-        "pm": 5,
+        "pm": 4,
         "toi": 18.9,
         "shots": 37
       },
@@ -19691,39 +19691,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8479372,
-      "first": "Josh",
-      "last": "Mahura",
-      "name": "Josh Mahura",
-      "pos": "D",
-      "teamCode": "SEA",
-      "age": 28,
-      "country": "Canada",
-      "birthCountry": "CAN",
-      "colors": {
-        "primary": "#001628",
-        "secondary": "#99d9d9"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8479372.png",
-      "score": 49,
-      "stats": {
-        "gp": 31,
-        "g": 1,
-        "a": 5,
-        "p": 6,
-        "pm": 4,
-        "toi": 13.9,
-        "shots": 22
-      },
-      "trajectory": [
-        38,
-        41,
-        43,
-        45,
-        49
-      ]
-    },
-    {
       "id": 8482088,
       "first": "Justin",
       "last": "Sourdif",
@@ -21101,6 +21068,39 @@ window.NHL_DATA = {
         40,
         42,
         44,
+        48
+      ]
+    },
+    {
+      "id": 8479372,
+      "first": "Josh",
+      "last": "Mahura",
+      "name": "Josh Mahura",
+      "pos": "D",
+      "teamCode": "SEA",
+      "age": 28,
+      "country": "Canada",
+      "birthCountry": "CAN",
+      "colors": {
+        "primary": "#001628",
+        "secondary": "#99d9d9"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8479372.png",
+      "score": 48,
+      "stats": {
+        "gp": 31,
+        "g": 1,
+        "a": 5,
+        "p": 6,
+        "pm": 3,
+        "toi": 13.9,
+        "shots": 22
+      },
+      "trajectory": [
+        38,
+        41,
+        43,
+        45,
         48
       ]
     },
@@ -30871,9 +30871,9 @@ window.NHL_DATA = {
       "name": "Dylan Gambrell",
       "pos": "C",
       "teamCode": "MIN",
-      "age": 30,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -34540,7 +34540,7 @@ window.NHL_DATA = {
           "g": 12,
           "a": 20,
           "p": 32,
-          "pm": 6,
+          "pm": 5,
           "score": 72
         }
       ],
@@ -35195,7 +35195,7 @@ window.NHL_DATA = {
           "g": 8,
           "a": 31,
           "p": 39,
-          "pm": 8,
+          "pm": 7,
           "score": 65
         }
       ],
@@ -36811,7 +36811,7 @@ window.NHL_DATA = {
           "g": 12,
           "a": 14,
           "p": 26,
-          "pm": 19,
+          "pm": 20,
           "score": 55
         }
       ],
@@ -40457,7 +40457,7 @@ window.NHL_DATA = {
           "g": 9,
           "a": 19,
           "p": 28,
-          "pm": 7,
+          "pm": 6,
           "score": 56
         }
       ],
@@ -41562,7 +41562,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 30.3,
         "note": "Among the best players of their generation",
-        "prevRank": 6
+        "prevRank": 4
       },
       {
         "id": 8484762,
@@ -41598,7 +41598,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 31.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 4
+        "prevRank": 6
       },
       {
         "id": 8481605,
@@ -41634,7 +41634,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 10
+        "prevRank": 8
       },
       {
         "id": 8484145,
@@ -41652,7 +41652,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": null
+        "prevRank": 9
       },
       {
         "id": 8481559,
@@ -41670,7 +41670,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.4,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -41719,10 +41719,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-21 12:59 UTC",
+  "LAST_UPDATE": "2026-12-21 15:49 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-21T12:58:45Z"
+    "standingsDateTimeUtc": "2026-12-21T15:48:30Z"
   }
 };

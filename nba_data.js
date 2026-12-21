@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 34.3
       },
       "legendScore": 64.3,
-      "prevRank": 6
+      "prevRank": 4
     },
     {
       "id": 5041939,
@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 50.7,
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 4433134,
@@ -758,7 +758,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 55.7,
-      "prevRank": 5
+      "prevRank": 6
     },
     {
       "id": 4065648,
@@ -9072,7 +9072,7 @@ window.NBA_DATA = {
         "gap": 34.9,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9138,7 +9138,7 @@ window.NBA_DATA = {
           "primary": "#007ac1",
           "secondary": "#ef3b24"
         },
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "teamCode": "MIN",
@@ -9154,7 +9154,7 @@ window.NBA_DATA = {
           "primary": "#0c2340",
           "secondary": "#236192"
         },
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "teamCode": "GS",
@@ -9170,7 +9170,7 @@ window.NBA_DATA = {
           "primary": "#1d428a",
           "secondary": "#ffc72c"
         },
-        "prevRank": 7
+        "prevRank": 6
       },
       {
         "teamCode": "DEN",
@@ -9186,7 +9186,7 @@ window.NBA_DATA = {
           "primary": "#0e2240",
           "secondary": "#fec524"
         },
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "teamCode": "NY",
@@ -9451,7 +9451,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-21 12:59 UTC",
+  "LAST_UPDATE": "2026-12-21 15:49 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

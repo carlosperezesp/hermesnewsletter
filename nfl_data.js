@@ -764,7 +764,7 @@ window.NFL_DATA = {
         "rushYds": 138,
         "rushTd": 0
       },
-      "prevRank": 2
+      "prevRank": 1
     },
     {
       "id": 4361741,
@@ -790,7 +790,7 @@ window.NFL_DATA = {
         "rushYds": 275,
         "rushTd": 1
       },
-      "prevRank": 1
+      "prevRank": 2
     },
     {
       "id": 4685720,
@@ -816,7 +816,7 @@ window.NFL_DATA = {
         "rushYds": 52,
         "rushTd": 0
       },
-      "prevRank": 4
+      "prevRank": 3
     },
     {
       "id": 4036378,
@@ -842,7 +842,7 @@ window.NFL_DATA = {
         "rushYds": 77,
         "rushTd": 1
       },
-      "prevRank": 7
+      "prevRank": 4
     },
     {
       "id": 4432577,
@@ -894,7 +894,7 @@ window.NFL_DATA = {
         "rushYds": 206,
         "rushTd": 1
       },
-      "prevRank": 3
+      "prevRank": 6
     },
     {
       "id": 3046779,
@@ -920,7 +920,7 @@ window.NFL_DATA = {
         "rushYds": 58,
         "rushTd": 0
       },
-      "prevRank": 6
+      "prevRank": 7
     },
     {
       "id": 14880,
@@ -946,7 +946,7 @@ window.NFL_DATA = {
         "rushYds": 22,
         "rushTd": 0
       },
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "id": 3139477,
@@ -972,7 +972,7 @@ window.NFL_DATA = {
         "rushYds": 150,
         "rushTd": 0
       },
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 15864,
@@ -998,7 +998,7 @@ window.NFL_DATA = {
         "rushYds": 81,
         "rushTd": 1
       },
-      "prevRank": 12
+      "prevRank": 10
     },
     {
       "id": 3918298,
@@ -2182,7 +2182,7 @@ window.NFL_DATA = {
         "gap": 15.4,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "id": 12483,
@@ -2199,7 +2199,7 @@ window.NFL_DATA = {
         "gap": 17.6,
         "rings": 1,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 4361741,
@@ -2216,7 +2216,7 @@ window.NFL_DATA = {
         "gap": 18.5,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 4
+        "prevRank": 6
       },
       {
         "id": 4036378,
@@ -2250,7 +2250,7 @@ window.NFL_DATA = {
         "gap": 19.8,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 15864,
@@ -2267,7 +2267,7 @@ window.NFL_DATA = {
         "gap": 20.1,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 4432577,
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-21 12:59 UTC",
+  "LAST_UPDATE": "2026-12-21 15:49 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
