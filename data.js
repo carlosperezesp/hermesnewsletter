@@ -443,6 +443,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "WSH",
+      "city": "Washington Capitals",
+      "shortName": "Washington",
+      "commonName": "Capitals",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 34,
+      "w": 19,
+      "l": 15,
+      "ot": 0,
+      "pts": 38,
+      "gf": 121,
+      "ga": 112,
+      "gd": 9,
+      "score": 55,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#c8102e"
+      }
+    },
+    {
       "code": "ANA",
       "city": "Anaheim Ducks",
       "shortName": "Anaheim",
@@ -484,28 +506,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#001628",
         "secondary": "#99d9d9"
-      }
-    },
-    {
-      "code": "WSH",
-      "city": "Washington Capitals",
-      "shortName": "Washington",
-      "commonName": "Capitals",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 33,
-      "w": 18,
-      "l": 15,
-      "ot": 0,
-      "pts": 36,
-      "gf": 118,
-      "ga": 112,
-      "gd": 6,
-      "score": 54,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#c8102e"
       }
     },
     {
@@ -647,14 +647,14 @@ window.NHL_DATA = {
       "commonName": "Maple Leafs",
       "conf": "E",
       "div": "Atlantic",
-      "gp": 37,
+      "gp": 38,
       "w": 12,
-      "l": 19,
+      "l": 20,
       "ot": 6,
       "pts": 30,
       "gf": 105,
-      "ga": 124,
-      "gd": -19,
+      "ga": 127,
+      "gd": -22,
       "score": 43,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "colors": {
@@ -41719,10 +41719,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-21 21:17 UTC",
+  "LAST_UPDATE": "2026-12-21 21:49 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-21T21:16:30Z"
+    "standingsDateTimeUtc": "2026-12-21T21:48:45Z"
   }
 };
