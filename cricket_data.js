@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-20 17:56 UTC",
+  "UPDATED": "2026-12-21 00:33 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1667,
+    "matches": 1665,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 951
+        "matches": 950
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 87
+        "matches": 86
       },
       {
         "name": "PSL",
@@ -2094,12 +2094,12 @@ window.CRICKET_DATA = {
             "secondary": "#003893"
           },
           "logo": "https://flagcdn.com/24x18/np.png",
-          "score": 75.8,
-          "batting": 4.9,
-          "bowling": 75.8,
-          "overall": 50.2,
+          "score": 75.1,
+          "batting": 5.1,
+          "bowling": 75.1,
+          "overall": 50.9,
           "runs": 58,
-          "wickets": 80
+          "wickets": 79
         },
         {
           "id": "am-fernando",

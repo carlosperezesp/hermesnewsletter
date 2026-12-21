@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-20 23:36 UTC",
+  "UPDATED": "2026-12-21 00:33 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -215,24 +215,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-07"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mikko Rantanen",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Mikko Rantanen entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Jack Hughes",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Jack Hughes entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-06"
-    },
-    {
       "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:out:Jayden Daniels",
       "sport": "nfl",
       "detail": "NFL",
@@ -276,15 +258,6 @@ window.GLORY_DATA = {
       "text": "Trevor Lawrence cae del top-10 · Road to Glory",
       "weight": 74,
       "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Leo Carlsson",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Leo Carlsson cae del top-10 · jóvenes promesas",
-      "weight": 74,
-      "firstSeen": "2026-12-06"
     }
   ],
   "REPORTS": [],

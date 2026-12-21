@@ -72,6 +72,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "DEN",
+      "city": "Denver Broncos",
+      "shortName": "Denver",
+      "commonName": "Broncos",
+      "conf": "AFC",
+      "div": "AFC West",
+      "gp": 14,
+      "w": 11,
+      "l": 3,
+      "t": 0,
+      "winPct": 0.786,
+      "pf": 337,
+      "pa": 299,
+      "pd": 38,
+      "seed": 2,
+      "score": 65,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "colors": {
+        "primary": "#fb4f14",
+        "secondary": "#002244"
+      }
+    },
+    {
       "code": "JAX",
       "city": "Jacksonville Jaguars",
       "shortName": "Jacksonville",
@@ -138,29 +161,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#4f2683",
         "secondary": "#ffc62f"
-      }
-    },
-    {
-      "code": "DEN",
-      "city": "Denver Broncos",
-      "shortName": "Denver",
-      "commonName": "Broncos",
-      "conf": "AFC",
-      "div": "AFC West",
-      "gp": 13,
-      "w": 10,
-      "l": 3,
-      "t": 0,
-      "winPct": 0.769,
-      "pf": 306,
-      "pa": 269,
-      "pd": 37,
-      "seed": 2,
-      "score": 64,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-      "colors": {
-        "primary": "#fb4f14",
-        "secondary": "#002244"
       }
     },
     {
@@ -233,6 +233,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "LAR",
+      "city": "Los Angeles Rams",
+      "shortName": "Los Angeles",
+      "commonName": "Rams",
+      "conf": "NFC",
+      "div": "NFC West",
+      "gp": 14,
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "winPct": 0.571,
+      "pf": 326,
+      "pa": 267,
+      "pd": 59,
+      "seed": 8,
+      "score": 49,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "colors": {
+        "primary": "#003594",
+        "secondary": "#ffd100"
+      }
+    },
+    {
       "code": "CAR",
       "city": "Carolina Panthers",
       "shortName": "Carolina",
@@ -270,7 +293,7 @@ window.NFL_DATA = {
       "pf": 337,
       "pa": 314,
       "pd": 23,
-      "seed": 8,
+      "seed": 9,
       "score": 47,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
       "colors": {
@@ -348,29 +371,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "LAR",
-      "city": "Los Angeles Rams",
-      "shortName": "Los Angeles",
-      "commonName": "Rams",
-      "conf": "NFC",
-      "div": "NFC West",
-      "gp": 13,
-      "w": 7,
-      "l": 6,
-      "t": 0,
-      "winPct": 0.538,
-      "pf": 296,
-      "pa": 244,
-      "pd": 52,
-      "seed": 9,
-      "score": 46,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "colors": {
-        "primary": "#003594",
-        "secondary": "#ffd100"
-      }
-    },
-    {
       "code": "NE",
       "city": "New England Patriots",
       "shortName": "New England",
@@ -431,35 +431,12 @@ window.NFL_DATA = {
       "pf": 324,
       "pa": 296,
       "pd": 28,
-      "seed": 10,
+      "seed": 9,
       "score": 30,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
       "colors": {
         "primary": "#03202f",
         "secondary": "#a71930"
-      }
-    },
-    {
-      "code": "DAL",
-      "city": "Dallas Cowboys",
-      "shortName": "Dallas",
-      "commonName": "Cowboys",
-      "conf": "NFC",
-      "div": "NFC East",
-      "gp": 13,
-      "w": 5,
-      "l": 8,
-      "t": 0,
-      "winPct": 0.385,
-      "pf": 385,
-      "pa": 387,
-      "pd": -2,
-      "seed": 11,
-      "score": 31,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-      "colors": {
-        "primary": "#003594",
-        "secondary": "#869397"
       }
     },
     {
@@ -477,7 +454,7 @@ window.NFL_DATA = {
       "pf": 316,
       "pa": 323,
       "pd": -7,
-      "seed": 12,
+      "seed": 11,
       "score": 28,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
       "colors": {
@@ -486,26 +463,26 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "LV",
-      "city": "Las Vegas Raiders",
-      "shortName": "Las Vegas",
-      "commonName": "Raiders",
-      "conf": "AFC",
-      "div": "AFC West",
-      "gp": 13,
+      "code": "DAL",
+      "city": "Dallas Cowboys",
+      "shortName": "Dallas",
+      "commonName": "Cowboys",
+      "conf": "NFC",
+      "div": "NFC East",
+      "gp": 14,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "winPct": 0.385,
-      "pf": 309,
-      "pa": 381,
-      "pd": -72,
-      "seed": 9,
-      "score": 26,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "winPct": 0.357,
+      "pf": 408,
+      "pa": 417,
+      "pd": -9,
+      "seed": 12,
+      "score": 28,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
       "colors": {
-        "primary": "#000000",
-        "secondary": "#a5acaf"
+        "primary": "#003594",
+        "secondary": "#869397"
       }
     },
     {
@@ -515,20 +492,43 @@ window.NFL_DATA = {
       "commonName": "Jets",
       "conf": "AFC",
       "div": "AFC East",
-      "gp": 13,
-      "w": 4,
+      "gp": 14,
+      "w": 5,
       "l": 9,
       "t": 0,
-      "winPct": 0.308,
-      "pf": 266,
-      "pa": 314,
-      "pd": -48,
-      "seed": 12,
-      "score": 22,
+      "winPct": 0.357,
+      "pf": 301,
+      "pa": 328,
+      "pd": -27,
+      "seed": 11,
+      "score": 27,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
       "colors": {
         "primary": "#125740",
         "secondary": "#000000"
+      }
+    },
+    {
+      "code": "LV",
+      "city": "Las Vegas Raiders",
+      "shortName": "Las Vegas",
+      "commonName": "Raiders",
+      "conf": "AFC",
+      "div": "AFC West",
+      "gp": 14,
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "winPct": 0.357,
+      "pf": 339,
+      "pa": 412,
+      "pd": -73,
+      "seed": 10,
+      "score": 24,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#a5acaf"
       }
     },
     {
@@ -546,7 +546,7 @@ window.NFL_DATA = {
       "pf": 310,
       "pa": 366,
       "pd": -56,
-      "seed": 11,
+      "seed": 12,
       "score": 23,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "colors": {
@@ -615,7 +615,7 @@ window.NFL_DATA = {
       "pf": 262,
       "pa": 354,
       "pd": -92,
-      "seed": 14,
+      "seed": 13,
       "score": 18,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
       "colors": {
@@ -653,16 +653,16 @@ window.NFL_DATA = {
       "commonName": "Cardinals",
       "conf": "NFC",
       "div": "NFC West",
-      "gp": 13,
+      "gp": 14,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "winPct": 0.308,
-      "pf": 247,
-      "pa": 388,
-      "pd": -141,
-      "seed": 13,
-      "score": 16,
+      "winPct": 0.286,
+      "pf": 261,
+      "pa": 423,
+      "pd": -162,
+      "seed": 14,
+      "score": 14,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
       "colors": {
         "primary": "#97233f",
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-20 23:34 UTC",
+  "LAST_UPDATE": "2026-12-21 00:30 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

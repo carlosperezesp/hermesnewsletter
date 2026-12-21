@@ -2503,7 +2503,7 @@ window.NHL_DATA = {
       "name": "Charlie McAvoy",
       "pos": "D",
       "teamCode": "BOS",
-      "age": 28,
+      "age": 29,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -13636,7 +13636,7 @@ window.NHL_DATA = {
       "name": "Luca Cagnoni",
       "pos": "D",
       "teamCode": "SJS",
-      "age": 21,
+      "age": 22,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -13661,7 +13661,7 @@ window.NHL_DATA = {
         45,
         54
       ],
-      "legendScore": 49.2
+      "legendScore": 48.6
     },
     {
       "id": 8480796,
@@ -14468,7 +14468,7 @@ window.NHL_DATA = {
       "name": "Jamie Oleksiak",
       "pos": "D",
       "teamCode": "VAN",
-      "age": 33,
+      "age": 34,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -17915,7 +17915,7 @@ window.NHL_DATA = {
       "name": "Alex Iafallo",
       "pos": "LW",
       "teamCode": "WPG",
-      "age": 32,
+      "age": 33,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -18078,7 +18078,7 @@ window.NHL_DATA = {
       "name": "Cody Ceci",
       "pos": "D",
       "teamCode": "LAK",
-      "age": 32,
+      "age": 33,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -41457,10 +41457,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-20 23:34 UTC",
+  "LAST_UPDATE": "2026-12-21 00:30 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-20T23:34:15Z"
+    "standingsDateTimeUtc": "2026-12-21T00:30:30Z"
   }
 };
