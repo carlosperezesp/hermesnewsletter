@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-21 00:33 UTC",
+  "UPDATED": "2026-12-21 13:01 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,6 +71,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Zach Benson",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Zach Benson entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-21"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
       "sport": "nhl",
       "detail": "NHL",
@@ -78,24 +96,6 @@ window.GLORY_DATA = {
       "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
@@ -312,13 +312,13 @@ window.GLORY_DATA = {
       "Matthew Schaefer",
       "Cole Hutson",
       "Macklin Celebrini",
-      "Stian Solberg",
-      "Beckett Sennecke",
       "Lane Hutson",
+      "Beckett Sennecke",
+      "Stian Solberg",
       "Jackson LaCombe",
-      "Luke Hughes",
-      "Jack Hughes",
-      "Connor Bedard"
+      "Connor Bedard",
+      "Zach Benson",
+      "Jack Hughes"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -330,16 +330,16 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Victor Wembanyama",
-      "Jaylen Brown"
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
       "Los Angeles Lakers",
       "San Antonio Spurs",
-      "Minnesota Timberwolves",
       "Oklahoma City Thunder",
-      "Denver Nuggets",
+      "Minnesota Timberwolves",
       "Golden State Warriors",
+      "Denver Nuggets",
       "New York Knicks",
       "Indiana Pacers",
       "Milwaukee Bucks"
@@ -396,12 +396,12 @@ window.GLORY_DATA = {
       "Joe Burrow",
       "Dak Prescott",
       "Jared Goff",
-      "Brock Purdy",
       "Kirk Cousins",
       "Matthew Stafford",
+      "Brock Purdy",
       "Jordan Love",
-      "Geno Smith",
       "Bryce Young",
+      "Geno Smith",
       "C.J. Stroud"
     ],
     "nfl:ROAD_TO_GLORY.youngProspects": [
