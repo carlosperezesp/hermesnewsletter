@@ -193,16 +193,16 @@ window.NFL_DATA = {
       "commonName": "Chiefs",
       "conf": "AFC",
       "div": "AFC West",
-      "gp": 13,
+      "gp": 14,
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "winPct": 0.692,
-      "pf": 318,
-      "pa": 216,
-      "pd": 102,
+      "winPct": 0.643,
+      "pf": 338,
+      "pa": 239,
+      "pd": 99,
       "seed": 5,
-      "score": 62,
+      "score": 57,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "colors": {
         "primary": "#e31837",
@@ -325,6 +325,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "NE",
+      "city": "New England Patriots",
+      "shortName": "New England",
+      "commonName": "Patriots",
+      "conf": "AFC",
+      "div": "AFC East",
+      "gp": 14,
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "winPct": 0.571,
+      "pf": 314,
+      "pa": 306,
+      "pd": 8,
+      "seed": 7,
+      "score": 46,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
+      }
+    },
+    {
       "code": "CLE",
       "city": "Cleveland Browns",
       "shortName": "Cleveland",
@@ -339,7 +362,7 @@ window.NFL_DATA = {
       "pf": 268,
       "pa": 280,
       "pd": -12,
-      "seed": 7,
+      "seed": 8,
       "score": 45,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
       "colors": {
@@ -368,29 +391,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#0b2265",
         "secondary": "#a71930"
-      }
-    },
-    {
-      "code": "NE",
-      "city": "New England Patriots",
-      "shortName": "New England",
-      "commonName": "Patriots",
-      "conf": "AFC",
-      "div": "AFC East",
-      "gp": 13,
-      "w": 7,
-      "l": 6,
-      "t": 0,
-      "winPct": 0.538,
-      "pf": 291,
-      "pa": 286,
-      "pd": 5,
-      "seed": 8,
-      "score": 43,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#c60c30"
       }
     },
     {
@@ -959,17 +959,17 @@ window.NFL_DATA = {
         "primary": "#e31837",
         "secondary": "#ffb612"
       },
-      "score": 85,
+      "score": 86,
       "stats": {
         "type": "passing",
-        "cmp": 289,
-        "att": 443,
-        "pct": 65.2,
-        "yds": 3441,
-        "ypa": 7.8,
+        "cmp": 302,
+        "att": 470,
+        "pct": 64.3,
+        "yds": 3550,
+        "ypa": 7.6,
         "td": 24,
         "int": 8,
-        "rushYds": 150,
+        "rushYds": 171,
         "rushTd": 0
       },
       "prevRank": 9
@@ -1626,6 +1626,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 4240391,
+      "name": "Tommy DeVito",
+      "pos": "QB",
+      "teamCode": "NE",
+      "age": 28,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
+      "colors": {
+        "primary": "#002244",
+        "secondary": "#c60c30"
+      },
+      "score": 47,
+      "stats": {
+        "type": "passing",
+        "cmp": 91,
+        "att": 148,
+        "pct": 61.5,
+        "yds": 1003,
+        "ypa": 6.8,
+        "td": 7,
+        "int": 4,
+        "rushYds": 69,
+        "rushTd": 0
+      }
+    },
+    {
       "id": 3917315,
       "name": "Kyler Murray",
       "pos": "QB",
@@ -1722,31 +1747,6 @@ window.NFL_DATA = {
         "td": 3,
         "int": 3,
         "rushYds": 42,
-        "rushTd": 0
-      }
-    },
-    {
-      "id": 4240391,
-      "name": "Tommy DeVito",
-      "pos": "QB",
-      "teamCode": "NE",
-      "age": 28,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
-      "colors": {
-        "primary": "#002244",
-        "secondary": "#c60c30"
-      },
-      "score": 43,
-      "stats": {
-        "type": "passing",
-        "cmp": 68,
-        "att": 112,
-        "pct": 60.7,
-        "yds": 748,
-        "ypa": 6.7,
-        "td": 5,
-        "int": 4,
-        "rushYds": 67,
         "rushTd": 0
       }
     },
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-22 02:45 UTC",
+  "LAST_UPDATE": "2026-12-22 12:42 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

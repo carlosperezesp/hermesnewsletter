@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-22 02:47 UTC",
+  "UPDATED": "2026-12-22 12:43 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -269,8 +269,8 @@ window.GLORY_DATA = {
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
       "Giannis Antetokounmpo",
-      "Nikola Jokic",
       "Kevin Durant",
+      "Nikola Jokic",
       "Luka Doncic",
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
@@ -283,9 +283,9 @@ window.GLORY_DATA = {
       "Los Angeles Lakers",
       "San Antonio Spurs",
       "Oklahoma City Thunder",
+      "Denver Nuggets",
       "Minnesota Timberwolves",
       "Golden State Warriors",
-      "Denver Nuggets",
       "New York Knicks",
       "Indiana Pacers",
       "Milwaukee Bucks"
@@ -295,8 +295,8 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Scottie Barnes",
-      "Franz Wagner",
       "Dylan Harper",
+      "Franz Wagner",
       "AJ Dybantsa",
       "Alperen Sengun",
       "Deni Avdija",
