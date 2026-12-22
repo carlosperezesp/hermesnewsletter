@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-21 21:51 UTC",
+  "UPDATED": "2026-12-22 02:12 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,6 +71,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "OE Robinson entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Zach Benson",
       "sport": "nhl",
       "detail": "NHL",
@@ -112,15 +121,6 @@ window.GLORY_DATA = {
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
       "text": "Erik Karlsson entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "K Rabada entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-19"
     },
@@ -179,42 +179,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Alperen Sengun",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Alperen Sengun entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:mlb:ROAD_TO_GLORY.players:in:Pete Alonso",
-      "sport": "mlb",
-      "detail": "MLB",
-      "anchor": "mlb-road-to-glory",
-      "text": "Pete Alonso entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.players:in:Bryce Young",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-road-to-glory",
-      "text": "Bryce Young entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:J.J. McCarthy",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-jovenes-promesas",
-      "text": "J.J. McCarthy entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-07"
-    },
-    {
       "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:out:Jayden Daniels",
       "sport": "nfl",
       "detail": "NFL",
@@ -240,24 +204,6 @@ window.GLORY_DATA = {
       "text": "Cameron Boozer cae del top-10 · jóvenes promesas",
       "weight": 74,
       "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "rank:mlb:ROAD_TO_GLORY.players:out:Cristopher Sanchez",
-      "sport": "mlb",
-      "detail": "MLB",
-      "anchor": "mlb-road-to-glory",
-      "text": "Cristopher Sanchez cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.players:out:Trevor Lawrence",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-road-to-glory",
-      "text": "Trevor Lawrence cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-07"
     }
   ],
   "REPORTS": [],
@@ -310,8 +256,8 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Matthew Schaefer",
-      "Cole Hutson",
       "Macklin Celebrini",
+      "Cole Hutson",
       "Lane Hutson",
       "Beckett Sennecke",
       "Stian Solberg",
@@ -638,11 +584,11 @@ window.GLORY_DATA = {
       "JC Archer",
       "JJ Bumrah",
       "JC Tongue",
-      "K Rabada",
-      "Taijul Islam",
       "SR Harmer",
+      "Taijul Islam",
+      "SM Boland",
       "Mohammad Abbas",
-      "SM Boland"
+      "OE Robinson"
     ],
     "athletics:allTime:100m_m": [
       "Usain Bolt",
