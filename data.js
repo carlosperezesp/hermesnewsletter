@@ -5086,7 +5086,7 @@ window.NHL_DATA = {
         "p": 19,
         "pm": -6,
         "toi": 20.5,
-        "shots": 62
+        "shots": 63
       },
       "trajectory": [
         40,
@@ -15808,7 +15808,7 @@ window.NHL_DATA = {
         "p": 14,
         "pm": -2,
         "toi": 15.6,
-        "shots": 58
+        "shots": 57
       },
       "trajectory": [
         40,
@@ -19191,7 +19191,7 @@ window.NHL_DATA = {
         "p": 9,
         "pm": 8,
         "toi": 13.9,
-        "shots": 36
+        "shots": 37
       },
       "trajectory": [
         39,
@@ -20468,7 +20468,7 @@ window.NHL_DATA = {
         "p": 7,
         "pm": -3,
         "toi": 12.0,
-        "shots": 32
+        "shots": 33
       },
       "trajectory": [
         38,
@@ -41721,10 +41721,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-22 14:22 UTC",
+  "LAST_UPDATE": "2026-12-22 19:37 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-22T14:22:00Z"
+    "standingsDateTimeUtc": "2026-12-22T19:37:15Z"
   }
 };
