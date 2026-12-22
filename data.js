@@ -515,19 +515,41 @@ window.NHL_DATA = {
       "commonName": "Flyers",
       "conf": "E",
       "div": "Metro",
-      "gp": 38,
+      "gp": 39,
       "w": 15,
       "l": 17,
-      "ot": 6,
-      "pts": 36,
-      "gf": 105,
-      "ga": 119,
-      "gd": -14,
+      "ot": 7,
+      "pts": 37,
+      "gf": 108,
+      "ga": 123,
+      "gd": -15,
       "score": 47,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
+      }
+    },
+    {
+      "code": "CBJ",
+      "city": "Columbus Blue Jackets",
+      "shortName": "Columbus",
+      "commonName": "Blue Jackets",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 35,
+      "w": 17,
+      "l": 17,
+      "ot": 1,
+      "pts": 35,
+      "gf": 97,
+      "ga": 114,
+      "gd": -17,
+      "score": 48,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+      "colors": {
+        "primary": "#002654",
+        "secondary": "#ce1126"
       }
     },
     {
@@ -550,28 +572,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#111111",
         "secondary": "#cfc493"
-      }
-    },
-    {
-      "code": "CBJ",
-      "city": "Columbus Blue Jackets",
-      "shortName": "Columbus",
-      "commonName": "Blue Jackets",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 34,
-      "w": 16,
-      "l": 17,
-      "ot": 1,
-      "pts": 33,
-      "gf": 93,
-      "ga": 111,
-      "gd": -18,
-      "score": 47,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "colors": {
-        "primary": "#002654",
-        "secondary": "#ce1126"
       }
     },
     {
@@ -41527,7 +41527,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.3,
         "note": "Elite start to career — ceiling is very high",
-        "prevRank": 3
+        "prevRank": 2
       },
       {
         "id": 8484873,
@@ -41545,7 +41545,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8483457,
@@ -41720,10 +41720,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-22 02:09 UTC",
+  "LAST_UPDATE": "2026-12-22 02:45 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-22T02:08:45Z"
+    "standingsDateTimeUtc": "2026-12-22T02:44:30Z"
   }
 };
