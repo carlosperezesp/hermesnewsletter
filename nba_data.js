@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 50.7,
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 4433134,
@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 55.7,
-      "prevRank": 6
+      "prevRank": 5
     },
     {
       "id": 4278073,
@@ -758,7 +758,7 @@ window.NBA_DATA = {
         "min": 34.3
       },
       "legendScore": 63.7,
-      "prevRank": 4
+      "prevRank": 6
     },
     {
       "id": 4065648,
@@ -8903,7 +8903,7 @@ window.NBA_DATA = {
         "gap": 26.2,
         "rings": 2,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 4
+        "prevRank": 3
       },
       {
         "id": 3112335,
@@ -8920,7 +8920,7 @@ window.NBA_DATA = {
         "gap": 26.5,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 3
+        "prevRank": 4
       },
       {
         "id": 3945274,
@@ -9104,7 +9104,7 @@ window.NBA_DATA = {
           "primary": "#0e2240",
           "secondary": "#fec524"
         },
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "teamCode": "MIN",
@@ -9120,7 +9120,7 @@ window.NBA_DATA = {
           "primary": "#0c2340",
           "secondary": "#236192"
         },
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "teamCode": "GS",
@@ -9136,7 +9136,7 @@ window.NBA_DATA = {
           "primary": "#1d428a",
           "secondary": "#ffc72c"
         },
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "teamCode": "NY",
@@ -9271,7 +9271,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 4566434,
@@ -9288,7 +9288,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.8,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 5142718,
@@ -9401,7 +9401,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-22 12:42 UTC",
+  "LAST_UPDATE": "2026-12-22 14:22 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
