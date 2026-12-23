@@ -951,7 +951,7 @@ window.NHL_DATA = {
         84
       ],
       "legendScore": 44.0,
-      "prevRank": 9
+      "prevRank": 7
     },
     {
       "id": 8478460,
@@ -986,7 +986,7 @@ window.NHL_DATA = {
         84
       ],
       "legendScore": 53.8,
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 8474600,
@@ -1021,7 +1021,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 59.1,
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 8476999,
@@ -41424,7 +41424,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -41732,7 +41732,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.8,
         "note": "Among the best players of their generation",
-        "prevRank": null
+        "prevRank": 8
       },
       {
         "id": 8484144,
@@ -41750,7 +41750,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 8484145,
@@ -41768,7 +41768,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ]
   },
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-23 12:19 UTC",
+  "LAST_UPDATE": "2026-12-23 14:03 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-23T12:18:30Z"
+    "standingsDateTimeUtc": "2026-12-23T14:03:15Z"
   }
 };
