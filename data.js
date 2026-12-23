@@ -40862,19 +40862,19 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "UTA",
-          "winner": null,
-          "seriesScore": "0-0"
-        },
-        {
-          "hi": "COL",
           "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
-          "hi": "EDM",
+          "hi": "COL",
           "lo": "DAL",
+          "winner": null,
+          "seriesScore": "0-0"
+        },
+        {
+          "hi": "EDM",
+          "lo": "STL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-23 14:03 UTC",
+  "LAST_UPDATE": "2026-12-23 19:17 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-23T14:03:15Z"
+    "standingsDateTimeUtc": "2026-12-23T19:17:00Z"
   }
 };
