@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-23 12:03 UTC
+// Auto-generated 2026-12-23 12:08 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-23 12:03 UTC",
+  "UPDATED": "2026-12-23 12:08 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -85,7 +85,7 @@ window.TENNIS_DATA = {
         "top10_wins": 58
       },
       "leyendaScore": 3.4,
-      "prevListRank": 4,
+      "prevListRank": 3,
       "prevActiveScore": 86.9
     },
     {
@@ -113,7 +113,7 @@ window.TENNIS_DATA = {
         "top10_wins": 228
       },
       "leyendaScore": 100.0,
-      "prevListRank": 3,
+      "prevListRank": 4,
       "prevActiveScore": 86.2
     },
     {
@@ -169,7 +169,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 0.0,
-      "prevListRank": 7,
+      "prevListRank": 6,
       "prevActiveScore": 79.6
     },
     {
@@ -197,7 +197,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 0.0,
-      "prevListRank": 6,
+      "prevListRank": 7,
       "prevActiveScore": 79.5
     },
     {
@@ -225,7 +225,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 9,
+      "prevListRank": 8,
       "prevActiveScore": 78.2
     },
     {
@@ -253,7 +253,7 @@ window.TENNIS_DATA = {
         "top10_wins": 52
       },
       "leyendaScore": 3.4,
-      "prevListRank": 10,
+      "prevListRank": 9,
       "prevActiveScore": 77.9
     },
     {
@@ -281,7 +281,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 0.0,
-      "prevListRank": 8,
+      "prevListRank": 10,
       "prevActiveScore": 76.8
     },
     {
@@ -309,7 +309,7 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 13,
+      "prevListRank": 11,
       "prevActiveScore": 75.2
     },
     {
@@ -365,7 +365,7 @@ window.TENNIS_DATA = {
         "top10_wins": 25
       },
       "leyendaScore": 0.0,
-      "prevListRank": 11,
+      "prevListRank": 13,
       "prevActiveScore": 74.9
     },
     {
@@ -393,7 +393,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 16,
+      "prevListRank": 14,
       "prevActiveScore": 74.7
     },
     {
@@ -421,7 +421,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 14,
+      "prevListRank": 15,
       "prevActiveScore": 74.4
     },
     {
@@ -449,7 +449,7 @@ window.TENNIS_DATA = {
         "top10_wins": 31
       },
       "leyendaScore": 0.0,
-      "prevListRank": 15,
+      "prevListRank": 16,
       "prevActiveScore": 74.3
     },
     {
@@ -477,7 +477,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 18,
+      "prevListRank": 17,
       "prevActiveScore": 74.2
     },
     {
@@ -505,7 +505,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 17,
+      "prevListRank": 18,
       "prevActiveScore": 72.9
     },
     {
@@ -561,7 +561,7 @@ window.TENNIS_DATA = {
         "top10_wins": 26
       },
       "leyendaScore": 0.0,
-      "prevListRank": 21,
+      "prevListRank": 20,
       "prevActiveScore": 72.7
     },
     {
@@ -589,7 +589,7 @@ window.TENNIS_DATA = {
         "top10_wins": 16
       },
       "leyendaScore": 0.0,
-      "prevListRank": 23,
+      "prevListRank": 21,
       "prevActiveScore": 72.6
     },
     {
@@ -617,7 +617,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 20,
+      "prevListRank": 22,
       "prevActiveScore": 72.5
     },
     {
@@ -645,7 +645,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 0.0,
-      "prevListRank": 25,
+      "prevListRank": 23,
       "prevActiveScore": 71.8
     },
     {
@@ -701,7 +701,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 22,
+      "prevListRank": 25,
       "prevActiveScore": 69.7
     },
     {
@@ -729,7 +729,7 @@ window.TENNIS_DATA = {
         "top10_wins": 16
       },
       "leyendaScore": 0.0,
-      "prevListRank": 30,
+      "prevListRank": 26,
       "prevActiveScore": 68.2
     },
     {
@@ -757,7 +757,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 26,
+      "prevListRank": 27,
       "prevActiveScore": 67.1
     },
     {
@@ -785,7 +785,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 27,
+      "prevListRank": 28,
       "prevActiveScore": 66.7
     },
     {
@@ -813,7 +813,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 0.0,
-      "prevListRank": 28,
+      "prevListRank": 29,
       "prevActiveScore": 65.5
     },
     {
@@ -841,7 +841,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 0.0,
-      "prevListRank": 39,
+      "prevListRank": 30,
       "prevActiveScore": 65.4
     },
     {
@@ -869,7 +869,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 37,
+      "prevListRank": 31,
       "prevActiveScore": 65.0
     },
     {
@@ -897,7 +897,7 @@ window.TENNIS_DATA = {
         "top10_wins": 37
       },
       "leyendaScore": 0.0,
-      "prevListRank": 42,
+      "prevListRank": 32,
       "prevActiveScore": 64.9
     },
     {
@@ -925,7 +925,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 35,
+      "prevListRank": 33,
       "prevActiveScore": 64.6
     },
     {
@@ -953,7 +953,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 29,
+      "prevListRank": 34,
       "prevActiveScore": 64.6
     },
     {
@@ -981,7 +981,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 31,
+      "prevListRank": 35,
       "prevActiveScore": 64.4
     },
     {
@@ -1009,7 +1009,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 34,
+      "prevListRank": 36,
       "prevActiveScore": 64.3
     },
     {
@@ -1039,7 +1039,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 45,
+      "prevListRank": 37,
       "prevActiveScore": 69.9
     },
     {
@@ -1067,7 +1067,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 36,
+      "prevListRank": 38,
       "prevActiveScore": 63.8
     },
     {
@@ -1095,7 +1095,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 33,
+      "prevListRank": 39,
       "prevActiveScore": 63.5
     },
     {
@@ -1123,7 +1123,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 43,
+      "prevListRank": 40,
       "prevActiveScore": 63.1
     },
     {
@@ -1151,7 +1151,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 44,
+      "prevListRank": 41,
       "prevActiveScore": 62.8
     },
     {
@@ -1179,7 +1179,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 41,
+      "prevListRank": 42,
       "prevActiveScore": 62.7
     },
     {
@@ -1207,7 +1207,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 32,
+      "prevListRank": 43,
       "prevActiveScore": 62.6
     },
     {
@@ -1235,7 +1235,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 57,
+      "prevListRank": 44,
       "prevActiveScore": 61.6
     },
     {
@@ -1263,7 +1263,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 47,
+      "prevListRank": 45,
       "prevActiveScore": 61.6
     },
     {
@@ -1291,7 +1291,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 49,
+      "prevListRank": 46,
       "prevActiveScore": 61.0
     },
     {
@@ -1319,7 +1319,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 50,
+      "prevListRank": 47,
       "prevActiveScore": 60.5
     },
     {
@@ -1347,7 +1347,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 51,
+      "prevListRank": 48,
       "prevActiveScore": 60.2
     },
     {
@@ -1375,7 +1375,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 53,
+      "prevListRank": 49,
       "prevActiveScore": 60.0
     },
     {
@@ -1403,7 +1403,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 46,
+      "prevListRank": 50,
       "prevActiveScore": 59.9
     },
     {
@@ -1431,7 +1431,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 38,
+      "prevListRank": 51,
       "prevActiveScore": 59.9
     },
     {
@@ -1459,7 +1459,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 48,
+      "prevListRank": 52,
       "prevActiveScore": 59.0
     },
     {
@@ -1487,7 +1487,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 52,
+      "prevListRank": 53,
       "prevActiveScore": 58.6
     },
     {
@@ -1543,7 +1543,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 74,
+      "prevListRank": 55,
       "prevActiveScore": 58.3
     },
     {
@@ -1599,7 +1599,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 55,
+      "prevListRank": 57,
       "prevActiveScore": 57.7
     },
     {
@@ -1627,7 +1627,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 59,
+      "prevListRank": 58,
       "prevActiveScore": 57.2
     },
     {
@@ -1655,7 +1655,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 64,
+      "prevListRank": 59,
       "prevActiveScore": 57.1
     },
     {
@@ -1683,7 +1683,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 58,
+      "prevListRank": 60,
       "prevActiveScore": 57.1
     },
     {
@@ -1711,7 +1711,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 62,
+      "prevListRank": 61,
       "prevActiveScore": 56.8
     },
     {
@@ -1739,7 +1739,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 61,
+      "prevListRank": 62,
       "prevActiveScore": 56.5
     },
     {
@@ -1767,7 +1767,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 73,
+      "prevListRank": 63,
       "prevActiveScore": 56.3
     },
     {
@@ -1795,7 +1795,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 76,
+      "prevListRank": 64,
       "prevActiveScore": 55.4
     },
     {
@@ -1823,7 +1823,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 71,
+      "prevListRank": 65,
       "prevActiveScore": 55.1
     },
     {
@@ -1851,7 +1851,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 69,
+      "prevListRank": 66,
       "prevActiveScore": 54.9
     },
     {
@@ -1879,7 +1879,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 70,
+      "prevListRank": 67,
       "prevActiveScore": 54.8
     },
     {
@@ -1907,7 +1907,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 78,
+      "prevListRank": 68,
       "prevActiveScore": 54.7
     },
     {
@@ -1935,7 +1935,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 63,
+      "prevListRank": 69,
       "prevActiveScore": 54.2
     },
     {
@@ -1963,7 +1963,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 68,
+      "prevListRank": 70,
       "prevActiveScore": 54.1
     },
     {
@@ -1991,7 +1991,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 86,
+      "prevListRank": 71,
       "prevActiveScore": 53.8
     },
     {
@@ -2047,7 +2047,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 77,
+      "prevListRank": 73,
       "prevActiveScore": 53.5
     },
     {
@@ -2075,7 +2075,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 65,
+      "prevListRank": 74,
       "prevActiveScore": 53.5
     },
     {
@@ -2103,7 +2103,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 87,
+      "prevListRank": 75,
       "prevActiveScore": 53.3
     },
     {
@@ -2131,7 +2131,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 3.4,
-      "prevListRank": 67,
+      "prevListRank": 76,
       "prevActiveScore": 53.2
     },
     {
@@ -2159,7 +2159,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 80,
+      "prevListRank": 77,
       "prevActiveScore": 53.0
     },
     {
@@ -2187,7 +2187,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 82,
+      "prevListRank": 78,
       "prevActiveScore": 52.6
     },
     {
@@ -2215,7 +2215,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 60,
+      "prevListRank": 79,
       "prevActiveScore": 52.5
     },
     {
@@ -2243,7 +2243,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 84,
+      "prevListRank": 80,
       "prevActiveScore": 52.5
     },
     {
@@ -2271,7 +2271,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 75,
+      "prevListRank": 81,
       "prevActiveScore": 52.4
     },
     {
@@ -2299,7 +2299,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 89,
+      "prevListRank": 82,
       "prevActiveScore": 52.4
     },
     {
@@ -2327,7 +2327,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 85,
+      "prevListRank": 83,
       "prevActiveScore": 52.4
     },
     {
@@ -2355,7 +2355,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 110,
+      "prevListRank": 84,
       "prevActiveScore": 52.1
     },
     {
@@ -2383,7 +2383,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 85,
       "prevActiveScore": 51.6
     },
     {
@@ -2411,7 +2411,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 93,
+      "prevListRank": 86,
       "prevActiveScore": 51.3
     },
     {
@@ -2439,7 +2439,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 91,
+      "prevListRank": 87,
       "prevActiveScore": 51.1
     },
     {
@@ -2467,7 +2467,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 92,
+      "prevListRank": 88,
       "prevActiveScore": 51.0
     },
     {
@@ -2495,7 +2495,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 94,
+      "prevListRank": 89,
       "prevActiveScore": 50.8
     },
     {
@@ -2523,7 +2523,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 90,
       "prevActiveScore": 50.8
     },
     {
@@ -2551,7 +2551,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 83,
+      "prevListRank": 91,
       "prevActiveScore": 50.7
     },
     {
@@ -2579,7 +2579,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 79,
+      "prevListRank": 92,
       "prevActiveScore": 50.6
     },
     {
@@ -2607,7 +2607,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 93,
       "prevActiveScore": 50.6
     },
     {
@@ -2635,7 +2635,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 97,
+      "prevListRank": 94,
       "prevActiveScore": 50.4
     },
     {
@@ -2663,7 +2663,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 102,
+      "prevListRank": 95,
       "prevActiveScore": 50.2
     },
     {
@@ -2691,7 +2691,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 99,
+      "prevListRank": 96,
       "prevActiveScore": 50.0
     },
     {
@@ -2719,7 +2719,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 109,
+      "prevListRank": 97,
       "prevActiveScore": 49.8
     },
     {
@@ -2747,7 +2747,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 90,
+      "prevListRank": 98,
       "prevActiveScore": 49.8
     },
     {
@@ -2775,7 +2775,7 @@ window.TENNIS_DATA = {
         "top10_wins": 9
       },
       "leyendaScore": 0.0,
-      "prevListRank": 111,
+      "prevListRank": 99,
       "prevActiveScore": 49.7
     },
     {
@@ -2833,7 +2833,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
-      "prevListRank": 103,
+      "prevListRank": 101,
       "prevActiveScore": 52.8
     },
     {
@@ -2861,7 +2861,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 101,
+      "prevListRank": 102,
       "prevActiveScore": 49.2
     },
     {
@@ -2889,7 +2889,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 114,
+      "prevListRank": 103,
       "prevActiveScore": 49.0
     },
     {
@@ -2917,7 +2917,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 98,
+      "prevListRank": 104,
       "prevActiveScore": 49.0
     },
     {
@@ -2945,7 +2945,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 106,
+      "prevListRank": 105,
       "prevActiveScore": 48.7
     },
     {
@@ -2975,7 +2975,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 88,
+      "prevListRank": 106,
       "prevActiveScore": 62.1
     },
     {
@@ -3003,7 +3003,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 116,
+      "prevListRank": 107,
       "prevActiveScore": 48.6
     },
     {
@@ -3059,7 +3059,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 109,
       "prevActiveScore": 47.5
     },
     {
@@ -3089,7 +3089,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
-      "prevListRank": 107,
+      "prevListRank": 110,
       "prevActiveScore": 50.8
     },
     {
@@ -3117,7 +3117,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 112,
+      "prevListRank": 111,
       "prevActiveScore": 47.0
     },
     {
@@ -3145,7 +3145,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 113,
+      "prevListRank": 112,
       "prevActiveScore": 46.6
     },
     {
@@ -3175,7 +3175,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": 118,
+      "prevListRank": 113,
       "prevActiveScore": 59.7
     },
     {
@@ -3203,7 +3203,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 122,
+      "prevListRank": 114,
       "prevActiveScore": 46.3
     },
     {
@@ -3231,7 +3231,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 121,
+      "prevListRank": 115,
       "prevActiveScore": 45.9
     },
     {
@@ -3259,7 +3259,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 120,
+      "prevListRank": 116,
       "prevActiveScore": 45.8
     },
     {
@@ -3287,7 +3287,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 124,
+      "prevListRank": 117,
       "prevActiveScore": 45.6
     },
     {
@@ -3315,7 +3315,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 117,
+      "prevListRank": 118,
       "prevActiveScore": 45.5
     },
     {
@@ -3343,7 +3343,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 115,
+      "prevListRank": 119,
       "prevActiveScore": 45.1
     },
     {
@@ -3371,7 +3371,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 123,
+      "prevListRank": 120,
       "prevActiveScore": 44.5
     },
     {
@@ -3399,7 +3399,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 119,
+      "prevListRank": 121,
       "prevActiveScore": 44.0
     },
     {
@@ -3427,7 +3427,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 122,
       "prevActiveScore": 42.3
     },
     {
@@ -3455,7 +3455,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 127,
+      "prevListRank": 123,
       "prevActiveScore": 42.3
     },
     {
@@ -3485,7 +3485,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 129,
+      "prevListRank": 124,
       "prevActiveScore": 52.0
     },
     {
@@ -3513,7 +3513,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 133,
+      "prevListRank": 125,
       "prevActiveScore": 40.6
     },
     {
@@ -3541,7 +3541,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 128,
+      "prevListRank": 126,
       "prevActiveScore": 39.3
     },
     {
@@ -3569,7 +3569,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 134,
+      "prevListRank": 127,
       "prevActiveScore": 38.9
     },
     {
@@ -3597,7 +3597,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 135,
+      "prevListRank": 128,
       "prevActiveScore": 38.8
     },
     {
@@ -3627,7 +3627,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 129,
       "prevActiveScore": 53.8
     },
     {
@@ -3655,7 +3655,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 130,
       "prevActiveScore": 38.6
     },
     {
@@ -3685,7 +3685,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 136,
+      "prevListRank": 131,
       "prevActiveScore": 52.9
     },
     {
@@ -3715,7 +3715,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 138,
+      "prevListRank": 132,
       "prevActiveScore": 47.5
     },
     {
@@ -3745,7 +3745,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 139,
+      "prevListRank": 133,
       "prevActiveScore": 43.2
     },
     {
@@ -3775,7 +3775,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 15,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 134,
       "prevActiveScore": 51.8
     },
     {
@@ -3805,7 +3805,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 149,
+      "prevListRank": 135,
       "prevActiveScore": 50.0
     },
     {
@@ -3835,7 +3835,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 39,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 148,
+      "prevListRank": 136,
       "prevActiveScore": 50.0
     },
     {
@@ -3865,7 +3865,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 67,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 137,
       "prevActiveScore": 50.0
     },
     {
@@ -3895,7 +3895,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 141,
+      "prevListRank": 138,
       "prevActiveScore": 45.0
     },
     {
@@ -3925,7 +3925,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 143,
+      "prevListRank": 139,
       "prevActiveScore": 50.0
     },
     {
@@ -3955,7 +3955,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 142,
+      "prevListRank": 140,
       "prevActiveScore": 41.0
     },
     {
@@ -3985,7 +3985,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 53,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 141,
       "prevActiveScore": 50.0
     },
     {
@@ -4015,7 +4015,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 13,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 142,
       "prevActiveScore": 50.0
     },
     {
@@ -4045,7 +4045,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 145,
+      "prevListRank": 143,
       "prevActiveScore": 50.0
     },
     {
@@ -4075,7 +4075,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 45,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 146,
+      "prevListRank": 144,
       "prevActiveScore": 50.0
     },
     {
@@ -4105,7 +4105,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 145,
       "prevActiveScore": 50.0
     },
     {
@@ -4135,7 +4135,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 14,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 147,
+      "prevListRank": 146,
       "prevActiveScore": 50.0
     },
     {
@@ -4165,7 +4165,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 14,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 144,
+      "prevListRank": 147,
       "prevActiveScore": 50.0
     },
     {
@@ -4195,7 +4195,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 148,
       "prevActiveScore": 48.4
     },
     {
@@ -4225,7 +4225,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 44,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 149,
       "prevActiveScore": 50.0
     },
     {
@@ -4255,7 +4255,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 10,
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 150,
       "prevActiveScore": 48.4
     }
   ],
@@ -4397,7 +4397,7 @@ window.TENNIS_DATA = {
         "top10_wins": 49
       },
       "leyendaScore": 0.0,
-      "prevListRank": 8,
+      "prevListRank": 5,
       "prevActiveScore": 90.6
     },
     {
@@ -4453,7 +4453,7 @@ window.TENNIS_DATA = {
         "top10_wins": 53
       },
       "leyendaScore": 30.5,
-      "prevListRank": 5,
+      "prevListRank": 7,
       "prevActiveScore": 90.5
     },
     {
@@ -4481,7 +4481,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 0.0,
-      "prevListRank": 7,
+      "prevListRank": 8,
       "prevActiveScore": 90.0
     },
     {
@@ -4537,7 +4537,7 @@ window.TENNIS_DATA = {
         "top10_wins": 20
       },
       "leyendaScore": 0.0,
-      "prevListRank": 11,
+      "prevListRank": 10,
       "prevActiveScore": 85.8
     },
     {
@@ -4565,7 +4565,7 @@ window.TENNIS_DATA = {
         "top10_wins": 19
       },
       "leyendaScore": 0.0,
-      "prevListRank": 10,
+      "prevListRank": 11,
       "prevActiveScore": 84.1
     },
     {
@@ -4649,7 +4649,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 15,
+      "prevListRank": 14,
       "prevActiveScore": 81.7
     },
     {
@@ -4677,7 +4677,7 @@ window.TENNIS_DATA = {
         "top10_wins": 34
       },
       "leyendaScore": 3.7,
-      "prevListRank": 14,
+      "prevListRank": 15,
       "prevActiveScore": 81.1
     },
     {
@@ -4705,7 +4705,7 @@ window.TENNIS_DATA = {
         "top10_wins": 9
       },
       "leyendaScore": 0.0,
-      "prevListRank": 17,
+      "prevListRank": 16,
       "prevActiveScore": 79.6
     },
     {
@@ -4733,7 +4733,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 14.8,
-      "prevListRank": 16,
+      "prevListRank": 17,
       "prevActiveScore": 79.4
     },
     {
@@ -4817,7 +4817,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 37,
+      "prevListRank": 20,
       "prevActiveScore": 76.6
     },
     {
@@ -4845,7 +4845,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 22,
+      "prevListRank": 21,
       "prevActiveScore": 76.3
     },
     {
@@ -4873,7 +4873,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 20,
+      "prevListRank": 22,
       "prevActiveScore": 76.3
     },
     {
@@ -4901,7 +4901,7 @@ window.TENNIS_DATA = {
         "top10_wins": 14
       },
       "leyendaScore": 0.0,
-      "prevListRank": 21,
+      "prevListRank": 23,
       "prevActiveScore": 75.6
     },
     {
@@ -4929,7 +4929,7 @@ window.TENNIS_DATA = {
         "top10_wins": 39
       },
       "leyendaScore": 0.0,
-      "prevListRank": 23,
+      "prevListRank": 24,
       "prevActiveScore": 75.6
     },
     {
@@ -4957,7 +4957,7 @@ window.TENNIS_DATA = {
         "top10_wins": 11
       },
       "leyendaScore": 0.0,
-      "prevListRank": 26,
+      "prevListRank": 25,
       "prevActiveScore": 72.1
     },
     {
@@ -4985,7 +4985,7 @@ window.TENNIS_DATA = {
         "top10_wins": 26
       },
       "leyendaScore": 3.7,
-      "prevListRank": 28,
+      "prevListRank": 26,
       "prevActiveScore": 71.9
     },
     {
@@ -5013,7 +5013,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 24,
+      "prevListRank": 27,
       "prevActiveScore": 71.2
     },
     {
@@ -5041,7 +5041,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 27,
+      "prevListRank": 28,
       "prevActiveScore": 71.1
     },
     {
@@ -5069,7 +5069,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 30,
+      "prevListRank": 29,
       "prevActiveScore": 69.6
     },
     {
@@ -5097,7 +5097,7 @@ window.TENNIS_DATA = {
         "top10_wins": 15
       },
       "leyendaScore": 7.4,
-      "prevListRank": 25,
+      "prevListRank": 30,
       "prevActiveScore": 69.6
     },
     {
@@ -5125,7 +5125,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 36,
+      "prevListRank": 31,
       "prevActiveScore": 69.3
     },
     {
@@ -5153,7 +5153,7 @@ window.TENNIS_DATA = {
         "top10_wins": 7
       },
       "leyendaScore": 0.0,
-      "prevListRank": 33,
+      "prevListRank": 32,
       "prevActiveScore": 69.2
     },
     {
@@ -5181,7 +5181,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 29,
+      "prevListRank": 33,
       "prevActiveScore": 68.5
     },
     {
@@ -5209,7 +5209,7 @@ window.TENNIS_DATA = {
         "top10_wins": 19
       },
       "leyendaScore": 0.0,
-      "prevListRank": 31,
+      "prevListRank": 34,
       "prevActiveScore": 67.4
     },
     {
@@ -5237,7 +5237,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 32,
+      "prevListRank": 35,
       "prevActiveScore": 67.1
     },
     {
@@ -5265,7 +5265,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 35,
+      "prevListRank": 36,
       "prevActiveScore": 66.6
     },
     {
@@ -5293,7 +5293,7 @@ window.TENNIS_DATA = {
         "top10_wins": 30
       },
       "leyendaScore": 0.0,
-      "prevListRank": 40,
+      "prevListRank": 37,
       "prevActiveScore": 65.9
     },
     {
@@ -5321,7 +5321,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 39,
+      "prevListRank": 38,
       "prevActiveScore": 65.9
     },
     {
@@ -5349,7 +5349,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 45,
+      "prevListRank": 39,
       "prevActiveScore": 65.8
     },
     {
@@ -5377,7 +5377,7 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 59,
+      "prevListRank": 40,
       "prevActiveScore": 65.0
     },
     {
@@ -5405,7 +5405,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 38,
+      "prevListRank": 41,
       "prevActiveScore": 64.7
     },
     {
@@ -5433,7 +5433,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 43,
+      "prevListRank": 42,
       "prevActiveScore": 64.1
     },
     {
@@ -5461,7 +5461,7 @@ window.TENNIS_DATA = {
         "top10_wins": 10
       },
       "leyendaScore": 0.0,
-      "prevListRank": 47,
+      "prevListRank": 43,
       "prevActiveScore": 63.8
     },
     {
@@ -5491,7 +5491,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 46,
+      "prevListRank": 44,
       "prevActiveScore": 67.5
     },
     {
@@ -5519,7 +5519,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 50,
+      "prevListRank": 45,
       "prevActiveScore": 62.8
     },
     {
@@ -5547,7 +5547,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 41,
+      "prevListRank": 46,
       "prevActiveScore": 62.6
     },
     {
@@ -5575,7 +5575,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 34,
+      "prevListRank": 47,
       "prevActiveScore": 62.5
     },
     {
@@ -5631,7 +5631,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 49,
       "prevActiveScore": 61.5
     },
     {
@@ -5659,7 +5659,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 51,
+      "prevListRank": 50,
       "prevActiveScore": 61.4
     },
     {
@@ -5687,7 +5687,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 64,
+      "prevListRank": 51,
       "prevActiveScore": 61.1
     },
     {
@@ -5715,7 +5715,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 54,
+      "prevListRank": 52,
       "prevActiveScore": 60.7
     },
     {
@@ -5743,7 +5743,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 56,
+      "prevListRank": 53,
       "prevActiveScore": 60.7
     },
     {
@@ -5771,7 +5771,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 57,
+      "prevListRank": 54,
       "prevActiveScore": 60.4
     },
     {
@@ -5799,7 +5799,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 60,
+      "prevListRank": 55,
       "prevActiveScore": 60.4
     },
     {
@@ -5827,7 +5827,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 42,
+      "prevListRank": 56,
       "prevActiveScore": 60.3
     },
     {
@@ -5855,7 +5855,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 44,
+      "prevListRank": 57,
       "prevActiveScore": 60.0
     },
     {
@@ -5883,7 +5883,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 62,
+      "prevListRank": 58,
       "prevActiveScore": 59.9
     },
     {
@@ -5911,7 +5911,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 53,
+      "prevListRank": 59,
       "prevActiveScore": 59.9
     },
     {
@@ -5939,7 +5939,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 49,
+      "prevListRank": 60,
       "prevActiveScore": 59.6
     },
     {
@@ -5995,7 +5995,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 79,
+      "prevListRank": 62,
       "prevActiveScore": 58.7
     },
     {
@@ -6051,7 +6051,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 58,
+      "prevListRank": 64,
       "prevActiveScore": 57.9
     },
     {
@@ -6079,7 +6079,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 66,
+      "prevListRank": 65,
       "prevActiveScore": 57.8
     },
     {
@@ -6107,7 +6107,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 81,
+      "prevListRank": 66,
       "prevActiveScore": 57.5
     },
     {
@@ -6135,7 +6135,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 65,
+      "prevListRank": 67,
       "prevActiveScore": 57.4
     },
     {
@@ -6165,7 +6165,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 83,
+      "prevListRank": 68,
       "prevActiveScore": 61.0
     },
     {
@@ -6193,7 +6193,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 52,
+      "prevListRank": 69,
       "prevActiveScore": 57.2
     },
     {
@@ -6221,7 +6221,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 82,
+      "prevListRank": 70,
       "prevActiveScore": 57.1
     },
     {
@@ -6249,7 +6249,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 3.7,
-      "prevListRank": 55,
+      "prevListRank": 71,
       "prevActiveScore": 57.1
     },
     {
@@ -6277,7 +6277,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 73,
+      "prevListRank": 72,
       "prevActiveScore": 56.5
     },
     {
@@ -6305,7 +6305,7 @@ window.TENNIS_DATA = {
         "top10_wins": 5
       },
       "leyendaScore": 0.0,
-      "prevListRank": 76,
+      "prevListRank": 73,
       "prevActiveScore": 56.0
     },
     {
@@ -6333,7 +6333,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 72,
+      "prevListRank": 74,
       "prevActiveScore": 55.8
     },
     {
@@ -6361,7 +6361,7 @@ window.TENNIS_DATA = {
         "top10_wins": 24
       },
       "leyendaScore": 0.0,
-      "prevListRank": 69,
+      "prevListRank": 75,
       "prevActiveScore": 55.8
     },
     {
@@ -6389,7 +6389,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 74,
+      "prevListRank": 76,
       "prevActiveScore": 55.4
     },
     {
@@ -6417,7 +6417,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 75,
+      "prevListRank": 77,
       "prevActiveScore": 55.3
     },
     {
@@ -6445,7 +6445,7 @@ window.TENNIS_DATA = {
         "top10_wins": 13
       },
       "leyendaScore": 0.0,
-      "prevListRank": 89,
+      "prevListRank": 78,
       "prevActiveScore": 54.8
     },
     {
@@ -6473,7 +6473,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 80,
+      "prevListRank": 79,
       "prevActiveScore": 53.8
     },
     {
@@ -6501,7 +6501,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 67,
+      "prevListRank": 80,
       "prevActiveScore": 53.2
     },
     {
@@ -6529,7 +6529,7 @@ window.TENNIS_DATA = {
         "top10_wins": 6
       },
       "leyendaScore": 0.0,
-      "prevListRank": 94,
+      "prevListRank": 81,
       "prevActiveScore": 52.8
     },
     {
@@ -6557,7 +6557,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 105,
+      "prevListRank": 82,
       "prevActiveScore": 52.7
     },
     {
@@ -6585,7 +6585,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 77,
+      "prevListRank": 83,
       "prevActiveScore": 52.7
     },
     {
@@ -6613,7 +6613,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 85,
+      "prevListRank": 84,
       "prevActiveScore": 52.5
     },
     {
@@ -6641,7 +6641,7 @@ window.TENNIS_DATA = {
         "top10_wins": 8
       },
       "leyendaScore": 0.0,
-      "prevListRank": 68,
+      "prevListRank": 85,
       "prevActiveScore": 52.4
     },
     {
@@ -6697,7 +6697,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 87,
       "prevActiveScore": 51.9
     },
     {
@@ -6725,7 +6725,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 88,
       "prevActiveScore": 51.9
     },
     {
@@ -6753,7 +6753,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 87,
+      "prevListRank": 89,
       "prevActiveScore": 51.9
     },
     {
@@ -6781,7 +6781,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 88,
+      "prevListRank": 90,
       "prevActiveScore": 51.9
     },
     {
@@ -6809,7 +6809,7 @@ window.TENNIS_DATA = {
         "top10_wins": 12
       },
       "leyendaScore": 3.7,
-      "prevListRank": null,
+      "prevListRank": 91,
       "prevActiveScore": 51.8
     },
     {
@@ -6837,7 +6837,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 78,
+      "prevListRank": 92,
       "prevActiveScore": 51.3
     },
     {
@@ -6867,7 +6867,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 115,
+      "prevListRank": 93,
       "prevActiveScore": 66.1
     },
     {
@@ -6895,7 +6895,7 @@ window.TENNIS_DATA = {
         "top10_wins": 3
       },
       "leyendaScore": 0.0,
-      "prevListRank": 93,
+      "prevListRank": 94,
       "prevActiveScore": 50.7
     },
     {
@@ -6923,7 +6923,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 108,
+      "prevListRank": 95,
       "prevActiveScore": 50.6
     },
     {
@@ -6951,7 +6951,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 84,
+      "prevListRank": 96,
       "prevActiveScore": 50.1
     },
     {
@@ -6981,7 +6981,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 96,
+      "prevListRank": 97,
       "prevActiveScore": 55.9
     },
     {
@@ -7009,7 +7009,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 97,
+      "prevListRank": 98,
       "prevActiveScore": 49.8
     },
     {
@@ -7037,7 +7037,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 112,
+      "prevListRank": 99,
       "prevActiveScore": 49.7
     },
     {
@@ -7065,7 +7065,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 100,
       "prevActiveScore": 49.3
     },
     {
@@ -7095,7 +7095,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 104,
+      "prevListRank": 101,
       "prevActiveScore": 64.2
     },
     {
@@ -7125,7 +7125,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 100,
+      "prevListRank": 102,
       "prevActiveScore": 59.0
     },
     {
@@ -7155,7 +7155,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 101,
+      "prevListRank": 103,
       "prevActiveScore": 55.0
     },
     {
@@ -7185,7 +7185,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 103,
+      "prevListRank": 104,
       "prevActiveScore": 63.8
     },
     {
@@ -7213,7 +7213,7 @@ window.TENNIS_DATA = {
         "top10_wins": 4
       },
       "leyendaScore": 0.0,
-      "prevListRank": 102,
+      "prevListRank": 105,
       "prevActiveScore": 48.5
     },
     {
@@ -7241,7 +7241,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 90,
+      "prevListRank": 106,
       "prevActiveScore": 48.2
     },
     {
@@ -7269,7 +7269,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 106,
+      "prevListRank": 107,
       "prevActiveScore": 47.2
     },
     {
@@ -7297,7 +7297,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 107,
+      "prevListRank": 108,
       "prevActiveScore": 47.1
     },
     {
@@ -7325,7 +7325,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 109,
       "prevActiveScore": 47.0
     },
     {
@@ -7355,7 +7355,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 110,
       "prevActiveScore": 50.5
     },
     {
@@ -7383,7 +7383,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 99,
+      "prevListRank": 111,
       "prevActiveScore": 46.7
     },
     {
@@ -7413,7 +7413,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 114,
+      "prevListRank": 112,
       "prevActiveScore": 52.5
     },
     {
@@ -7441,7 +7441,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 109,
+      "prevListRank": 113,
       "prevActiveScore": 45.8
     },
     {
@@ -7471,7 +7471,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 121,
+      "prevListRank": 114,
       "prevActiveScore": 51.2
     },
     {
@@ -7499,7 +7499,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 113,
+      "prevListRank": 115,
       "prevActiveScore": 45.1
     },
     {
@@ -7557,7 +7557,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 111,
+      "prevListRank": 117,
       "prevActiveScore": 44.2
     },
     {
@@ -7613,7 +7613,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 117,
+      "prevListRank": 119,
       "prevActiveScore": 43.5
     },
     {
@@ -7641,7 +7641,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 122,
+      "prevListRank": 120,
       "prevActiveScore": 42.9
     },
     {
@@ -7669,7 +7669,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 123,
+      "prevListRank": 121,
       "prevActiveScore": 42.9
     },
     {
@@ -7697,7 +7697,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 120,
+      "prevListRank": 122,
       "prevActiveScore": 42.8
     },
     {
@@ -7727,7 +7727,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 125,
+      "prevListRank": 123,
       "prevActiveScore": 46.0
     },
     {
@@ -7757,7 +7757,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 5,
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
-      "prevListRank": 129,
+      "prevListRank": 124,
       "prevActiveScore": 45.7
     },
     {
@@ -7785,7 +7785,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 126,
+      "prevListRank": 125,
       "prevActiveScore": 41.6
     },
     {
@@ -7815,7 +7815,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 18,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 133,
+      "prevListRank": 126,
       "prevActiveScore": 56.0
     },
     {
@@ -7873,7 +7873,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 12,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 135,
+      "prevListRank": 128,
       "prevActiveScore": 55.5
     },
     {
@@ -7903,7 +7903,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 129,
       "prevActiveScore": 55.3
     },
     {
@@ -7931,7 +7931,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 128,
+      "prevListRank": 130,
       "prevActiveScore": 39.9
     },
     {
@@ -7959,7 +7959,7 @@ window.TENNIS_DATA = {
         "top10_wins": 1
       },
       "leyendaScore": 0.0,
-      "prevListRank": 130,
+      "prevListRank": 131,
       "prevActiveScore": 39.5
     },
     {
@@ -7989,7 +7989,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 136,
+      "prevListRank": 132,
       "prevActiveScore": 48.6
     },
     {
@@ -8017,7 +8017,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 138,
+      "prevListRank": 133,
       "prevActiveScore": 37.6
     },
     {
@@ -8047,7 +8047,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 134,
       "prevActiveScore": 52.4
     },
     {
@@ -8077,7 +8077,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 139,
+      "prevListRank": 135,
       "prevActiveScore": 47.1
     },
     {
@@ -8107,7 +8107,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 136,
       "prevActiveScore": 46.7
     },
     {
@@ -8137,7 +8137,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 137,
       "prevActiveScore": 51.4
     },
     {
@@ -8167,7 +8167,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 45,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 140,
+      "prevListRank": 138,
       "prevActiveScore": 51.2
     },
     {
@@ -8195,7 +8195,7 @@ window.TENNIS_DATA = {
         "top10_wins": 2
       },
       "leyendaScore": 0.0,
-      "prevListRank": 134,
+      "prevListRank": 139,
       "prevActiveScore": 35.7
     },
     {
@@ -8223,7 +8223,7 @@ window.TENNIS_DATA = {
         "top10_wins": 21
       },
       "leyendaScore": 3.7,
-      "prevListRank": null,
+      "prevListRank": 140,
       "prevActiveScore": 35.3
     },
     {
@@ -8253,7 +8253,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 44,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": 146,
+      "prevListRank": 141,
       "prevActiveScore": 50.0
     },
     {
@@ -8313,7 +8313,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 141,
+      "prevListRank": 143,
       "prevActiveScore": 45.0
     },
     {
@@ -8341,7 +8341,7 @@ window.TENNIS_DATA = {
         "top10_wins": 0
       },
       "leyendaScore": 0.0,
-      "prevListRank": 143,
+      "prevListRank": 144,
       "prevActiveScore": 35.0
     },
     {
@@ -8371,7 +8371,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 6,
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
-      "prevListRank": 148,
+      "prevListRank": 145,
       "prevActiveScore": 41.0
     },
     {
@@ -8401,7 +8401,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 30,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 146,
       "prevActiveScore": 50.0
     },
     {
@@ -8431,7 +8431,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 8,
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
-      "prevListRank": 144,
+      "prevListRank": 147,
       "prevActiveScore": 45.0
     },
     {
@@ -8461,7 +8461,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 20,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 148,
       "prevActiveScore": 50.0
     },
     {
@@ -8491,7 +8491,7 @@ window.TENNIS_DATA = {
       "inactiveWeeks": 35,
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
-      "prevListRank": null,
+      "prevListRank": 149,
       "prevActiveScore": 50.0
     },
     {

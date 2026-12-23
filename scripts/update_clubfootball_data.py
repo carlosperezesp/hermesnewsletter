@@ -47,7 +47,8 @@ def _get(url: str, ttl_h: float, permanent: bool = False) -> str:
             return key.read_text()
     try:
         # UA por defecto de curl: el WAF de ESPN rechaza UAs custom y a urllib.
-        r = subprocess.run(["curl", "-s", "--max-time", "25", url],
+        # --compressed: desde dic-2026 ESPN responde gzip aunque no se pida.
+        r = subprocess.run(["curl", "-s", "--compressed", "--max-time", "25", url],
                            capture_output=True, text=True, timeout=30)
         text = r.stdout
         if r.returncode == 0 and text.lstrip()[:1] in ("{", "["):
@@ -81,6 +82,7 @@ ALIAS = {
     "union saint gilloise": "union sg",
     "royale union saint gilloise": "union sg",
     "bodo glimt": "bod glimt",          # la ø de ClubElo no descompone a 'o'
+    "man utd": "man united",            # ESPN acortó el shortName en dic-2026
     "slavia prague": "slavia praha",
 }
 # Fuera del ranking visible de ClubElo (nivel bajo): semilla neutral documentada.
@@ -170,22 +172,22 @@ def fetch_standings():
     return rows
 
 
-def _month_ranges():
-    """Rangos mensuales entre SEASON_START y hoy+90d (partidos jugados y próximos)."""
+def _months():
+    """Meses (YYYYMM) entre SEASON_START y hoy+90d. Desde dic-2026 ESPN rechaza
+    los rangos dates=A-B (400); el formato mensual dates=YYYYMM sigue vivo."""
     from datetime import timedelta
     start = datetime.strptime(SEASON_START, "%Y%m%d").date()
     end = min(datetime.strptime(SEASON_END, "%Y%m%d").date(), date.today() + timedelta(days=90))
     cur = start
     while cur <= end:
-        nxt = (cur.replace(day=1) + timedelta(days=32)).replace(day=1)
-        yield cur.strftime("%Y%m%d"), min(nxt - timedelta(days=1), end).strftime("%Y%m%d")
-        cur = nxt
+        yield cur.strftime("%Y%m")
+        cur = (cur.replace(day=1) + timedelta(days=32)).replace(day=1)
 
 
 def fetch_events():
     events = {}
-    for a, b in _month_ranges():
-        d = json.loads(_get(f"{ESPN}/scoreboard?dates={a}-{b}&limit=100", ttl_h=6) or "{}")
+    for m in _months():
+        d = json.loads(_get(f"{ESPN}/scoreboard?dates={m}&limit=100", ttl_h=6) or "{}")
         for ev in d.get("events", []):
             events[ev["id"]] = ev
     return list(events.values())
