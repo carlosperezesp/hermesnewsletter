@@ -1,24 +1,24 @@
-// Auto-generated 2026-07-23 19:41 UTC
+// Auto-generated 2026-12-23 12:14 UTC
 window.DARTS_DATA = {
-  "UPDATED": "2026-07-23 19:41 UTC",
+  "UPDATED": "2026-12-23 12:14 UTC",
   "SEASON": "PDC 2026",
   "SOURCE": {
-    "name": "Palmarés real (Wikipedia: campeones PDC + BDO)",
-    "note": "Títulos descargados y contados automáticamente; ranking de forma curado."
+    "name": "Wikipedia: campeones PDC + BDO, Order of Merit y fichas de torneos",
+    "note": "Títulos, ranking (dinero oficial) y torneos descargados y calculados automáticamente. Nivel = raíz del dinero relativo al nº1."
   },
   "LAST_TOURNAMENT": {
-    "name": "World Matchplay",
+    "name": "Players Championship Finals",
     "level": "Major televisado",
-    "location": "Blackpool",
-    "endLabel": "19 Jul 2026",
+    "location": "Minehead",
+    "endLabel": "29 Nov 2026",
     "champions": [
       {
-        "id": "luke_humphries",
-        "name": "Luke Humphries",
-        "country": "ENG",
-        "logo": "https://flagcdn.com/24x18/gb-eng.png",
+        "id": "martin_schindler",
+        "name": "Martin Schindler",
+        "country": "GER",
+        "logo": "https://flagcdn.com/24x18/de.png",
         "colors": {
-          "primary": "#CE1124",
+          "primary": "#000000",
           "secondary": "#FFFFFF"
         },
         "discipline": "Individual"
@@ -26,24 +26,15 @@ window.DARTS_DATA = {
     ]
   },
   "NEXT_TOURNAMENT": {
-    "name": "Campeonato del Mundo PDC",
+    "name": "PDC World Darts Championship",
     "level": "Mundial",
-    "location": "Alexandra Palace, Londres",
-    "startLabel": "17 Dec",
+    "location": "London",
+    "startLabel": "11 Dec",
     "endLabel": "03 Jan",
-    "daysToStart": 147,
+    "daysToStart": 0,
+    "inPlay": true,
     "defending": "Luke Littler",
     "favorites": [
-      {
-        "id": "luke_humphries",
-        "name": "Luke Humphries",
-        "country": "ENG",
-        "logo": "https://flagcdn.com/24x18/gb-eng.png",
-        "colors": {
-          "primary": "#CE1124",
-          "secondary": "#FFFFFF"
-        }
-      },
       {
         "id": "luke_littler",
         "name": "Luke Littler",
@@ -55,8 +46,8 @@ window.DARTS_DATA = {
         }
       },
       {
-        "id": "michael_van_gerwen",
-        "name": "Michael van Gerwen",
+        "id": "gian_van_veen",
+        "name": "Gian van Veen",
         "country": "NED",
         "logo": "https://flagcdn.com/24x18/nl.png",
         "colors": {
@@ -75,12 +66,22 @@ window.DARTS_DATA = {
         }
       },
       {
-        "id": "michael_smith",
-        "name": "Michael Smith",
+        "id": "luke_humphries",
+        "name": "Luke Humphries",
         "country": "ENG",
         "logo": "https://flagcdn.com/24x18/gb-eng.png",
         "colors": {
           "primary": "#CE1124",
+          "secondary": "#FFFFFF"
+        }
+      },
+      {
+        "id": "jonny_clayton",
+        "name": "Jonny Clayton",
+        "country": "WAL",
+        "logo": "https://flagcdn.com/24x18/gb-wls.png",
+        "colors": {
+          "primary": "#C8102E",
           "secondary": "#FFFFFF"
         }
       }
@@ -92,21 +93,6 @@ window.DARTS_DATA = {
       "label": "Individual",
       "RANKING": [
         {
-          "id": "luke_humphries",
-          "name": "Luke Humphries",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 1,
-          "age": 31,
-          "activeScore": 100,
-          "legendScore": 6.2,
-          "note": "Nº1 del Order of Merit"
-        },
-        {
           "id": "luke_littler",
           "name": "Luke Littler",
           "country": "ENG",
@@ -115,41 +101,26 @@ window.DARTS_DATA = {
             "primary": "#CE1124",
             "secondary": "#FFFFFF"
           },
-          "rank": 2,
+          "rank": 1,
           "age": 19,
-          "activeScore": 99,
+          "activeScore": 100,
           "legendScore": 12.5,
-          "note": "Bicampeón del mundo siendo adolescente"
+          "note": "Nº1 del Order of Merit · £2,947,500"
         },
         {
-          "id": "michael_van_gerwen",
-          "name": "Michael van Gerwen",
+          "id": "gian_van_veen",
+          "name": "Gian van Veen",
           "country": "NED",
           "logo": "https://flagcdn.com/24x18/nl.png",
           "colors": {
             "primary": "#AE1C28",
             "secondary": "#FFFFFF"
           },
-          "rank": 3,
-          "age": 37,
-          "activeScore": 92,
-          "legendScore": 18.8,
-          "note": "Tricampeón del mundo, aún en la élite"
-        },
-        {
-          "id": "michael_smith",
-          "name": "Michael Smith",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 4,
-          "age": 36,
-          "activeScore": 86,
-          "legendScore": 6.2,
-          "note": "Campeón del mundo 2023"
+          "rank": 2,
+          "age": 24,
+          "activeScore": 62,
+          "legendScore": 0.0,
+          "note": "Nº2 del Order of Merit · £1,131,250"
         },
         {
           "id": "gerwyn_price",
@@ -160,11 +131,86 @@ window.DARTS_DATA = {
             "primary": "#C8102E",
             "secondary": "#FFFFFF"
           },
-          "rank": 5,
+          "rank": 3,
           "age": 41,
-          "activeScore": 84,
+          "activeScore": 59,
           "legendScore": 6.2,
-          "note": "Campeón del mundo 2021"
+          "note": "Nº3 del Order of Merit · £1,034,500"
+        },
+        {
+          "id": "luke_humphries",
+          "name": "Luke Humphries",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 4,
+          "age": 31,
+          "activeScore": 57,
+          "legendScore": 6.2,
+          "note": "Nº4 del Order of Merit · £969,500"
+        },
+        {
+          "id": "jonny_clayton",
+          "name": "Jonny Clayton",
+          "country": "WAL",
+          "logo": "https://flagcdn.com/24x18/gb-wls.png",
+          "colors": {
+            "primary": "#C8102E",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 5,
+          "age": 52,
+          "activeScore": 50,
+          "legendScore": 0.0,
+          "note": "Nº5 del Order of Merit · £746,750"
+        },
+        {
+          "id": "michael_van_gerwen",
+          "name": "Michael van Gerwen",
+          "country": "NED",
+          "logo": "https://flagcdn.com/24x18/nl.png",
+          "colors": {
+            "primary": "#AE1C28",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 6,
+          "age": 37,
+          "activeScore": 48,
+          "legendScore": 18.8,
+          "note": "Nº6 del Order of Merit · £684,500"
+        },
+        {
+          "id": "ross_smith",
+          "name": "Ross Smith",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 7,
+          "age": null,
+          "activeScore": 48,
+          "legendScore": 0.0,
+          "note": "Nº7 del Order of Merit · £682,000"
+        },
+        {
+          "id": "james_wade",
+          "name": "James Wade",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 8,
+          "age": 43,
+          "activeScore": 48,
+          "legendScore": 0.0,
+          "note": "Nº8 del Order of Merit · £678,000"
         },
         {
           "id": "nathan_aspinall",
@@ -175,26 +221,11 @@ window.DARTS_DATA = {
             "primary": "#CE1124",
             "secondary": "#FFFFFF"
           },
-          "rank": 6,
+          "rank": 9,
           "age": 35,
-          "activeScore": 80,
+          "activeScore": 46,
           "legendScore": 0.0,
-          "note": "Ganador de World Matchplay"
-        },
-        {
-          "id": "rob_cross",
-          "name": "Rob Cross",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 7,
-          "age": 36,
-          "activeScore": 79,
-          "legendScore": 6.2,
-          "note": "Campeón del mundo 2018"
+          "note": "Nº9 del Order of Merit · £624,000"
         },
         {
           "id": "stephen_bunting",
@@ -205,11 +236,11 @@ window.DARTS_DATA = {
             "primary": "#CE1124",
             "secondary": "#FFFFFF"
           },
-          "rank": 8,
+          "rank": 10,
           "age": 41,
-          "activeScore": 77,
+          "activeScore": 46,
           "legendScore": 6.2,
-          "note": "Top del Order of Merit"
+          "note": "Nº10 del Order of Merit · £622,750"
         }
       ],
       "LEGENDS": [
@@ -238,11 +269,11 @@ window.DARTS_DATA = {
             "primary": "#AE1C28",
             "secondary": "#FFFFFF"
           },
-          "era": "1998-2019",
+          "era": "en activo",
           "worldTitles": 5,
           "legendScore": 31.2,
           "note": "5 Mundiales. Cinco Mundiales entre BDO y PDC; ídolo de masas.",
-          "active": false,
+          "active": true,
           "rank": 2
         },
         {
@@ -382,11 +413,11 @@ window.DARTS_DATA = {
             "primary": "#005EB8",
             "secondary": "#FFFFFF"
           },
-          "era": "2015-2016",
+          "era": "en activo",
           "worldTitles": 2,
           "legendScore": 12.5,
           "note": "2 Mundiales. 'The Flying Scotsman': dos Mundiales seguidos.",
-          "active": false,
+          "active": true,
           "rank": 11
         },
         {
@@ -398,11 +429,11 @@ window.DARTS_DATA = {
             "primary": "#005EB8",
             "secondary": "#FFFFFF"
           },
-          "era": "2020-2022",
+          "era": "en activo",
           "worldTitles": 2,
           "legendScore": 12.5,
           "note": "2 Mundiales. 'Snakebite': colorido y letal en su mejor momento.",
-          "active": false,
+          "active": true,
           "rank": 12
         },
         {
@@ -452,9 +483,9 @@ window.DARTS_DATA = {
       },
       "rank": 1,
       "age": 19,
-      "activeScore": 99,
+      "activeScore": 100,
       "legendScore": 12.5,
-      "note": "Bicampeón del mundo siendo adolescente"
+      "note": "Nº1 del Order of Merit · £2,947,500"
     }
   ],
   "IMPORTANCE": 7.0

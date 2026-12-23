@@ -24,6 +24,8 @@ CHECKS = {
     "golf":    {"file": "golf_data.js",    "var": "GOLF_DATA",    "field": "UPDATED",     "max_hours": 36},
     "football": {"file": "football_data.js", "var": "FOOTBALL_DATA", "field": "UPDATED",   "max_hours": 36},
     "clubfootball": {"file": "clubfootball_data.js", "var": "CLUBFOOTBALL_DATA", "field": "UPDATED", "max_hours": 36},
+    "snooker": {"file": "snooker_data.js", "var": "SNOOKER_DATA", "field": "UPDATED", "max_hours": 36},
+    "darts":   {"file": "darts_data.js",   "var": "DARTS_DATA",   "field": "UPDATED", "max_hours": 36},
 }
 
 

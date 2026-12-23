@@ -255,7 +255,7 @@ function IndividualSport({ data, label, intro, masthead = "Ranking y leyendas", 
         <NewsletterSection
           kicker={`Próximo ${tourWord} · ${next.level || ""}`}
           title={`${next.name}${next.location ? ` — ${next.location}` : ""}`}
-          sub={`Empieza en ${next.daysToStart} día${next.daysToStart === 1 ? "" : "s"} · ${next.startLabel || ""}–${next.endLabel || ""}${next.defending ? `. Defiende: ${next.defending}` : ""}. Favoritos:`}
+          sub={`${next.inPlay ? "En juego" : `Empieza en ${next.daysToStart} día${next.daysToStart === 1 ? "" : "s"}`} · ${next.startLabel || ""}–${next.endLabel || ""}${next.defending ? `. Defiende: ${next.defending}` : ""}. Favoritos:`}
         >
           <div className="newsletter-list">{(next.favorites || []).map((f, i) => personRow(f, i, "fav"))}</div>
         </NewsletterSection>

@@ -1,24 +1,24 @@
-// Auto-generated 2026-07-23 19:57 UTC
+// Auto-generated 2026-12-23 12:16 UTC
 window.SNOOKER_DATA = {
-  "UPDATED": "2026-07-23 19:57 UTC",
-  "SEASON": "Temporada 2025/26",
+  "UPDATED": "2026-12-23 12:16 UTC",
+  "SEASON": "Temporada 2026/27",
   "SOURCE": {
-    "name": "Palmarés real (Wikipedia: Triple Corona snooker)",
-    "note": "Títulos de Mundial + UK + Masters descargados y contados automáticamente; ranking de forma curado."
+    "name": "Wikipedia: Triple Corona, ranking mundial WPBSA y fichas de torneos",
+    "note": "Títulos, ranking (puntos oficiales) y torneos descargados y calculados automáticamente. Nivel = raíz de los puntos relativos al nº1."
   },
   "LAST_TOURNAMENT": {
-    "name": "Campeonato del Mundo",
+    "name": "UK Championship",
     "level": "Triple Corona",
-    "location": "Crucible, Sheffield",
-    "endLabel": "04 May 2026",
+    "location": "York",
+    "endLabel": "06 Dec 2026",
     "champions": [
       {
-        "id": "zhao_xintong",
-        "name": "Zhao Xintong",
-        "country": "CHN",
-        "logo": "https://flagcdn.com/24x18/cn.png",
+        "id": "judd_trump",
+        "name": "Judd Trump",
+        "country": "ENG",
+        "logo": "https://flagcdn.com/24x18/gb-eng.png",
         "colors": {
-          "primary": "#DE2910",
+          "primary": "#CE1124",
           "secondary": "#FFFFFF"
         },
         "discipline": "Individual"
@@ -26,13 +26,14 @@ window.SNOOKER_DATA = {
     ]
   },
   "NEXT_TOURNAMENT": {
-    "name": "UK Championship",
+    "name": "Masters",
     "level": "Triple Corona",
-    "location": "York",
-    "startLabel": "28 Nov",
-    "endLabel": "06 Dec",
-    "daysToStart": 128,
-    "defending": "Judd Trump",
+    "location": "London",
+    "startLabel": "10 Jan",
+    "endLabel": "17 Jan",
+    "daysToStart": 18,
+    "inPlay": false,
+    "defending": "Kyren Wilson",
     "favorites": [
       {
         "id": "judd_trump",
@@ -45,12 +46,12 @@ window.SNOOKER_DATA = {
         }
       },
       {
-        "id": "ronnie_o_sullivan",
-        "name": "Ronnie O'Sullivan",
-        "country": "ENG",
-        "logo": "https://flagcdn.com/24x18/gb-eng.png",
+        "id": "neil_robertson",
+        "name": "Neil Robertson",
+        "country": "AUS",
+        "logo": "https://flagcdn.com/24x18/au.png",
         "colors": {
-          "primary": "#CE1124",
+          "primary": "#00008B",
           "secondary": "#FFFFFF"
         }
       },
@@ -65,22 +66,22 @@ window.SNOOKER_DATA = {
         }
       },
       {
-        "id": "kyren_wilson",
-        "name": "Kyren Wilson",
-        "country": "ENG",
-        "logo": "https://flagcdn.com/24x18/gb-eng.png",
+        "id": "wu_yize",
+        "name": "Wu Yize",
+        "country": "CHN",
+        "logo": "https://flagcdn.com/24x18/cn.png",
         "colors": {
-          "primary": "#CE1124",
+          "primary": "#DE2910",
           "secondary": "#FFFFFF"
         }
       },
       {
-        "id": "mark_selby",
-        "name": "Mark Selby",
-        "country": "ENG",
-        "logo": "https://flagcdn.com/24x18/gb-eng.png",
+        "id": "john_higgins",
+        "name": "John Higgins",
+        "country": "SCO",
+        "logo": "https://flagcdn.com/24x18/gb-sct.png",
         "colors": {
-          "primary": "#CE1124",
+          "primary": "#005EB8",
           "secondary": "#FFFFFF"
         }
       }
@@ -103,83 +104,8 @@ window.SNOOKER_DATA = {
           "rank": 1,
           "age": 37,
           "activeScore": 100,
-          "legendScore": 19.4,
-          "note": "Nº1 del ranking mundial"
-        },
-        {
-          "id": "kyren_wilson",
-          "name": "Kyren Wilson",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 2,
-          "age": 35,
-          "activeScore": 94,
-          "legendScore": 10.4,
-          "note": "Campeón del mundo 2024"
-        },
-        {
-          "id": "ronnie_o_sullivan",
-          "name": "Ronnie O'Sullivan",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 3,
-          "age": 51,
-          "activeScore": 92,
-          "legendScore": 100.0,
-          "note": "El más grande de todos los tiempos"
-        },
-        {
-          "id": "zhao_xintong",
-          "name": "Zhao Xintong",
-          "country": "CHN",
-          "logo": "https://flagcdn.com/24x18/cn.png",
-          "colors": {
-            "primary": "#DE2910",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 4,
-          "age": 29,
-          "activeScore": 90,
-          "legendScore": 10.4,
-          "note": "Campeón del mundo 2025"
-        },
-        {
-          "id": "mark_williams",
-          "name": "Mark Williams",
-          "country": "WAL",
-          "logo": "https://flagcdn.com/24x18/gb-wls.png",
-          "colors": {
-            "primary": "#C8102E",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 5,
-          "age": 51,
-          "activeScore": 87,
-          "legendScore": 34.3,
-          "note": "Tricampeón del mundo, aún en la élite"
-        },
-        {
-          "id": "john_higgins",
-          "name": "John Higgins",
-          "country": "SCO",
-          "logo": "https://flagcdn.com/24x18/gb-sct.png",
-          "colors": {
-            "primary": "#005EB8",
-            "secondary": "#FFFFFF"
-          },
-          "rank": 6,
-          "age": 51,
-          "activeScore": 84,
-          "legendScore": 44.8,
-          "note": "Cuádruple campeón del mundo"
+          "legendScore": 22.4,
+          "note": "Nº1 del ranking mundial · 1,655,550 puntos"
         },
         {
           "id": "neil_robertson",
@@ -190,11 +116,101 @@ window.SNOOKER_DATA = {
             "primary": "#00008B",
             "secondary": "#FFFFFF"
           },
-          "rank": 7,
+          "rank": 2,
           "age": 44,
-          "activeScore": 82,
+          "activeScore": 86,
           "legendScore": 22.4,
-          "note": "Campeón del mundo 2010"
+          "note": "Nº2 del ranking mundial · 1,210,550 puntos"
+        },
+        {
+          "id": "zhao_xintong",
+          "name": "Zhao Xintong",
+          "country": "CHN",
+          "logo": "https://flagcdn.com/24x18/cn.png",
+          "colors": {
+            "primary": "#DE2910",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 3,
+          "age": 29,
+          "activeScore": 84,
+          "legendScore": 10.4,
+          "note": "Nº3 del ranking mundial · 1,176,550 puntos"
+        },
+        {
+          "id": "wu_yize",
+          "name": "Wu Yize",
+          "country": "CHN",
+          "logo": "https://flagcdn.com/24x18/cn.png",
+          "colors": {
+            "primary": "#DE2910",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 4,
+          "age": 23,
+          "activeScore": 82,
+          "legendScore": 7.5,
+          "note": "Nº4 del ranking mundial · 1,120,900 puntos"
+        },
+        {
+          "id": "john_higgins",
+          "name": "John Higgins",
+          "country": "SCO",
+          "logo": "https://flagcdn.com/24x18/gb-sct.png",
+          "colors": {
+            "primary": "#005EB8",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 5,
+          "age": 51,
+          "activeScore": 76,
+          "legendScore": 44.8,
+          "note": "Nº5 del ranking mundial · 968,350 puntos"
+        },
+        {
+          "id": "shaun_murphy",
+          "name": "Shaun Murphy",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 6,
+          "age": 44,
+          "activeScore": 76,
+          "legendScore": 16.4,
+          "note": "Nº6 del ranking mundial · 956,800 puntos"
+        },
+        {
+          "id": "mark_williams",
+          "name": "Mark Williams",
+          "country": "WAL",
+          "logo": "https://flagcdn.com/24x18/gb-wls.png",
+          "colors": {
+            "primary": "#C8102E",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 7,
+          "age": 51,
+          "activeScore": 74,
+          "legendScore": 34.3,
+          "note": "Nº7 del ranking mundial · 903,400 puntos"
+        },
+        {
+          "id": "kyren_wilson",
+          "name": "Kyren Wilson",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 8,
+          "age": 35,
+          "activeScore": 74,
+          "legendScore": 10.4,
+          "note": "Nº8 del ranking mundial · 897,100 puntos"
         },
         {
           "id": "mark_selby",
@@ -205,11 +221,26 @@ window.SNOOKER_DATA = {
             "primary": "#CE1124",
             "secondary": "#FFFFFF"
           },
-          "rank": 8,
+          "rank": 9,
           "age": 43,
-          "activeScore": 80,
+          "activeScore": 72,
           "legendScore": 47.8,
-          "note": "Cuádruple campeón del mundo"
+          "note": "Nº9 del ranking mundial · 849,350 puntos"
+        },
+        {
+          "id": "barry_hawkins",
+          "name": "Barry Hawkins",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "rank": 10,
+          "age": 47,
+          "activeScore": 64,
+          "legendScore": 0.0,
+          "note": "Nº10 del ranking mundial · 685,350 puntos"
         }
       ],
       "LEGENDS": [
@@ -322,6 +353,24 @@ window.SNOOKER_DATA = {
           "rank": 6
         },
         {
+          "id": "judd_trump",
+          "name": "Judd Trump",
+          "country": "ENG",
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "colors": {
+            "primary": "#CE1124",
+            "secondary": "#FFFFFF"
+          },
+          "era": "en activo",
+          "worldTitles": 1,
+          "ukTitles": 3,
+          "mastersTitles": 2,
+          "legendScore": 22.4,
+          "note": "1 Mundial · 3 UK · 2 Masters. El más completo de su generación; ataque total.",
+          "active": true,
+          "rank": 7
+        },
+        {
           "id": "neil_robertson",
           "name": "Neil Robertson",
           "country": "AUS",
@@ -336,24 +385,6 @@ window.SNOOKER_DATA = {
           "mastersTitles": 2,
           "legendScore": 22.4,
           "note": "1 Mundial · 3 UK · 2 Masters. El mejor jugador no británico de la historia.",
-          "active": true,
-          "rank": 7
-        },
-        {
-          "id": "judd_trump",
-          "name": "Judd Trump",
-          "country": "ENG",
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "colors": {
-            "primary": "#CE1124",
-            "secondary": "#FFFFFF"
-          },
-          "era": "en activo",
-          "worldTitles": 1,
-          "ukTitles": 2,
-          "mastersTitles": 2,
-          "legendScore": 19.4,
-          "note": "1 Mundial · 2 UK · 2 Masters. El más completo de su generación; ataque total.",
           "active": true,
           "rank": 8
         },
@@ -379,7 +410,7 @@ window.SNOOKER_DATA = {
           "id": "cliff_thorburn",
           "name": "Cliff Thorburn",
           "country": "CAN",
-          "logo": "",
+          "logo": "https://flagcdn.com/24x18/ca.png",
           "colors": {
             "primary": "#4A4745",
             "secondary": "#FFFFFF"
@@ -420,13 +451,13 @@ window.SNOOKER_DATA = {
             "primary": "#CE1124",
             "secondary": "#FFFFFF"
           },
-          "era": "—",
+          "era": "en activo",
           "worldTitles": 1,
           "ukTitles": 1,
           "mastersTitles": 2,
           "legendScore": 16.4,
           "note": "1 Mundial · 1 UK · 2 Masters. Campeón del mundo 2005 saliendo de la fase previa.",
-          "active": false,
+          "active": true,
           "rank": 12
         },
         {
@@ -468,6 +499,22 @@ window.SNOOKER_DATA = {
       ]
     }
   ],
-  "PROSPECTS": [],
+  "PROSPECTS": [
+    {
+      "id": "wu_yize",
+      "name": "Wu Yize",
+      "country": "CHN",
+      "logo": "https://flagcdn.com/24x18/cn.png",
+      "colors": {
+        "primary": "#DE2910",
+        "secondary": "#FFFFFF"
+      },
+      "rank": 1,
+      "age": 23,
+      "activeScore": 82,
+      "legendScore": 7.5,
+      "note": "Nº4 del ranking mundial · 1,120,900 puntos"
+    }
+  ],
   "IMPORTANCE": 7.0
 };

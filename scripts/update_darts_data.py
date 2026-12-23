@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
-"""Dardos (PDC): leyendas por palmarés REAL descargado (no a mano) + ranking de forma.
+"""Dardos (PDC): leyendas, ranking y torneos por datos REALES descargados.
 
-El score leyenda sale del recuento AUTOMÁTICO de títulos mundiales (PDC + BDO)
-leído de Wikipedia — todos los que califican, con sus títulos reales, recalculado
-en cada ejecución. Los metadatos descriptivos (país, era, frase) son estables y
-curados; lo que decide el ranking (los títulos) es fehaciente y automático.
+- Leyendas: recuento AUTOMÁTICO de títulos mundiales (PDC + BDO) desde Wikipedia.
+- Ranking de forma: el Order of Merit oficial, parseado de Wikipedia (nombre,
+  país y dinero); el Nivel se deriva del dinero (escala raíz cuadrada, para que
+  la barra no aplaste a todos bajo el nº1). Las edades salen del `bday` de la
+  página de cada jugador (cacheadas).
+- Torneos: las fichas de Wikipedia de los majors de la temporada (fechas,
+  campeón, sede), con último/próximo decidido por la fecha de hoy. Un torneo
+  en juego lleva inPlay=true.
 
-El ranking de forma actual (Nivel) sigue curado: no hay feed abierto del Order of
-Merit; se actualiza aparte.
+Los metadatos descriptivos de las leyendas (era, frase) son estables y curados;
+todo lo que ordena y puntúa es fehaciente y automático.
 """
 from __future__ import annotations
 import json, re, html, time, urllib.request
@@ -19,16 +23,42 @@ OUT = ROOT / "darts_data.js"
 CACHE = ROOT / ".sports_cache"; CACHE.mkdir(exist_ok=True)
 
 CC2 = {"ENG": "gb-eng", "SCO": "gb-sct", "WAL": "gb-wls", "NIR": "gb-nir",
-       "NED": "nl", "AUS": "au", "BEL": "be", "GER": "de", "AUT": "at", "CAN": "ca", "USA": "us"}
+       "NED": "nl", "AUS": "au", "BEL": "be", "GER": "de", "AUT": "at", "CAN": "ca",
+       "USA": "us", "IRL": "ie", "POL": "pl", "LAT": "lv", "LTU": "lt", "JPN": "jp",
+       "PHI": "ph", "CZE": "cz", "POR": "pt", "ESP": "es", "SWE": "se", "DEN": "dk"}
 COLORS = {"ENG": "#CE1124", "SCO": "#005EB8", "WAL": "#C8102E", "NIR": "#009A44",
           "NED": "#AE1C28", "AUS": "#00008B", "BEL": "#000000", "GER": "#000000",
-          "AUT": "#ED2939", "CAN": "#FF0000", "USA": "#B22234"}
-_COUNTRIES = {"England", "Scotland", "Wales", "Northern Ireland", "Republic of Ireland",
-              "Australia", "Canada", "United States", "Belgium", "Germany", "Austria",
-              "Finland", "Sweden", "Poland", "Latvia", "Gibraltar", "Netherlands"}
+          "AUT": "#ED2939", "CAN": "#FF0000", "USA": "#B22234", "IRL": "#169B62"}
+# País (nombre Wikipedia) → cc3, para las banderas del Order of Merit.
+COUNTRY_CC3 = {"England": "ENG", "Scotland": "SCO", "Wales": "WAL", "Northern Ireland": "NIR",
+               "Netherlands": "NED", "Australia": "AUS", "Belgium": "BEL", "Germany": "GER",
+               "Austria": "AUT", "Canada": "CAN", "United States": "USA",
+               "Republic of Ireland": "IRL", "Ireland": "IRL", "Poland": "POL",
+               "Latvia": "LAT", "Lithuania": "LTU", "Japan": "JPN", "Philippines": "PHI",
+               "Czech Republic": "CZE", "Portugal": "POR", "Spain": "ESP",
+               "Sweden": "SWE", "Denmark": "DEN"}
+_COUNTRIES = set(COUNTRY_CC3) | {"Finland", "Gibraltar"}
 
 WORLD_SOURCES = ["https://en.wikipedia.org/wiki/PDC_World_Darts_Championship",
                  "https://en.wikipedia.org/wiki/BDO_World_Darts_Championship"]
+OOM_PAGE = "PDC Order of Merit"
+RANK_SIZE = 10      # tamaño del ranking de forma mostrado
+ACTIVE_POOL = 64    # "en activo" (chapa verde) = estar en el top de esto del OoM
+AGE_CUTOFF = 23     # cantera: los del ranking con esta edad o menos
+
+# Los majors de cada temporada: patrón de título de la ficha de Wikipedia + nivel.
+# El año se rellena solo (año pasado, este y el que viene), así no hay que tocar nada.
+EVENT_FORMS = [
+    ("{y} PDC World Darts Championship", "Mundial"),
+    ("{y} World Matchplay", "Major televisado"),
+    ("{y} World Grand Prix (darts)", "Major televisado"),
+    ("{y} Grand Slam of Darts", "Major televisado"),
+    ("{y} Players Championship Finals", "Major televisado"),
+]
+
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["January", "February", "March", "April", "May", "June",
+     "July", "August", "September", "October", "November", "December"])}
 
 
 def flag(c): x = CC2.get(c, ""); return f"https://flagcdn.com/24x18/{x}.png" if x else ""
@@ -39,8 +69,30 @@ def _base(name, c):
             "colors": {"primary": col, "secondary": "#FFFFFF"}}
 
 
+def _wiki(title: str, ttl_h: float = 12.0) -> str:
+    """HTML de un artículo de Wikipedia, cacheado. '' si no existe (también se cachea)."""
+    key = CACHE / ("wiki_" + _slug(title))
+    if key.exists() and (time.time() - key.stat().st_mtime) / 3600 < ttl_h:
+        return key.read_text()
+    url = "https://en.wikipedia.org/wiki/" + urllib.request.quote(title.replace(" ", "_"))
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Hermes/1.0 (data pipeline)"})
+        text = urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        text = "" if e.code == 404 else (key.read_text() if key.exists() else "")
+        if e.code != 404:
+            print(f"[WARN] wiki {title}: {e}")
+            return text
+    except Exception as e:  # noqa: BLE001
+        print(f"[WARN] wiki {title}: {e}")
+        return key.read_text() if key.exists() else ""
+    key.write_text(text)
+    return text
+
+
+# ── Palmarés mundial (PDC + BDO), igual que siempre ─────────────────────────
+
 def _parse_champions(page_html: str) -> dict:
-    """Cuenta ganadores de la tabla de finales (la que tiene columna 'Runner-up')."""
     from collections import Counter
     counts = Counter()
     for t in re.findall(r"<table[^>]*wikitable[^>]*>.*?</table>", page_html, re.S):
@@ -58,7 +110,6 @@ def _parse_champions(page_html: str) -> dict:
 
 
 def fetch_world_titles(ttl_h: float = 24.0) -> dict:
-    """{jugador: títulos mundiales totales}. Cachea; si el fetch falla, usa caché."""
     cache = CACHE / "darts_world_titles.json"
     if cache.exists() and (time.time() - cache.stat().st_mtime) / 3600 < ttl_h:
         return json.loads(cache.read_text())
@@ -80,7 +131,148 @@ def fetch_world_titles(ttl_h: float = 24.0) -> dict:
     return {}
 
 
-# Metadatos estables (país, era, frase) de los grandes; los TÍTULOS vienen del fetch.
+# ── Order of Merit (ranking de forma oficial) ────────────────────────────────
+
+def fetch_order_of_merit() -> list[dict]:
+    """[{rank, name, country, money}] del Order of Merit de Wikipedia (top 64)."""
+    h = _wiki(OOM_PAGE)
+    out = []
+    for t in re.findall(r"<table[^>]*wikitable[^>]*>.*?</table>", h, re.S):
+        if "Earnings" not in t:
+            continue
+        for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+            cells = re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S)
+            if len(cells) < 4:
+                continue
+            rank_txt = re.sub(r"<[^>]+>", "", cells[0]).strip()
+            if not rank_txt.isdigit():
+                continue
+            titles = [html.unescape(m) for m in re.findall(r'title="([^"]+)"', cells[2])]
+            country = next((COUNTRY_CC3[x] for x in titles if x in COUNTRY_CC3), "")
+            name = next((x for x in titles if x not in COUNTRY_CC3 and not x.startswith("File:")), "")
+            money_m = re.search(r"£\s*([\d,]+)", re.sub(r"<[^>]+>", "", cells[3]))
+            if not name or not money_m:
+                continue
+            out.append({"rank": int(rank_txt), "name": name.split(" (")[0].strip(),
+                        "wiki": name, "country": country,
+                        "money": int(money_m.group(1).replace(",", ""))})
+        if len(out) >= ACTIVE_POOL:
+            break
+    out.sort(key=lambda p: p["rank"])
+    return out[:ACTIVE_POOL]
+
+
+def fetch_age(name: str) -> int | None:
+    """Edad desde el <span class="bday"> de la página del jugador (cache 7 días)."""
+    h = _wiki(name, ttl_h=24 * 7)
+    m = re.search(r'class="bday">(\d{4})-(\d{2})-(\d{2})<', h)
+    if not m:
+        return None
+    y, mo, d = map(int, m.groups())
+    today = date.today()
+    return today.year - y - ((today.month, today.day) < (mo, d))
+
+
+# ── Torneos (fichas de Wikipedia, último/próximo por fecha) ──────────────────
+
+def _parse_dates(txt: str):
+    m = re.search(r"(\d{4}-\d{2}-\d{2}).*?(\d{4}-\d{2}-\d{2})", txt, re.S)
+    if m:
+        return date.fromisoformat(m.group(1)), date.fromisoformat(m.group(2))
+    m = re.search(r"(\d{1,2})\s+([A-Z][a-z]+)\s+(\d{4})\s*[–\-]\s*(\d{1,2})\s+([A-Z][a-z]+)\s+(\d{4})", txt)
+    if m:
+        d1, m1, y1, d2, m2, y2 = m.groups()
+        return date(int(y1), MONTHS[m1], int(d1)), date(int(y2), MONTHS[m2], int(d2))
+    m = re.search(r"(\d{1,2})\s+([A-Z][a-z]+)\s*[–\-]\s*(\d{1,2})\s+([A-Z][a-z]+)\s+(\d{4})", txt)
+    if m:
+        d1, m1, d2, m2, y = m.groups()
+        return date(int(y), MONTHS[m1], int(d1)), date(int(y), MONTHS[m2], int(d2))
+    m = re.search(r"(\d{1,2})\s*[–\-]\s*(\d{1,2})\s+([A-Z][a-z]+)\s+(\d{4})", txt)
+    if m:
+        d1, d2, mo, y = m.groups()
+        return date(int(y), MONTHS[mo], int(d1)), date(int(y), MONTHS[mo], int(d2))
+    return None, None
+
+
+def _row(ib: str, header_re: str) -> str:
+    # El valor puede ir en la misma fila (Dates) o en la fila siguiente
+    # (Champion(s) como infobox-header): capturar hasta el próximo <th>.
+    m = re.search(r">" + header_re + r"</th>(.*?)(?=<th|</table>)", ib, re.S)
+    return m.group(1) if m else ""
+
+
+def _first_person(cell_html: str) -> str:
+    for t in re.findall(r'title="([^"]+)"', cell_html):
+        t = html.unescape(t)
+        if t not in COUNTRY_CC3 and not t.startswith("File:") and len(t) > 3 and not t[0].isdigit():
+            return t.split(" (")[0].strip()
+    return ""
+
+
+def fetch_event(title: str, level: str) -> dict | None:
+    h = _wiki(title)
+    if not h:
+        return None
+    m = re.search(r'<table class="infobox[^"]*".*?</table>', h, re.S)
+    if not m:
+        return None
+    ib = re.sub(r"<style.*?</style>", "", m.group(0), flags=re.S)
+    plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", _row(ib, "Dates?")))
+    start, end = _parse_dates(plain)
+    if not start:
+        return None
+    champ_cell = _row(ib, r"(?:Champion(?:\(s\))?|Winner)")
+    champion = _first_person(champ_cell)
+    cc = ""
+    if champion:
+        mcc = re.search(r"\(\s*([A-Z]{3})\s*\)", re.sub(r"<[^>]+>", " ", champ_cell))
+        cc = mcc.group(1) if mcc else ""
+    defending = _first_person(_row(ib, "Defending champion"))
+    loc = re.sub(r"<[^>]+>", " ", _row(ib, "(?:Location|City)"))
+    loc = re.sub(r"\s+", " ", loc).strip().split(",")[0].strip()
+    # El nombre visible: sin patrocinador (el título del artículo, sin el año delante)
+    name = re.sub(r"^\d{4}(/\d{2})?\s+", "", title).replace(" (darts)", "")
+    return {"name": name, "level": level, "location": loc, "start": start, "end": end,
+            "champion": champion, "champion_cc": cc, "defending": defending, "form": title[5:]}
+
+
+def fetch_events() -> list[dict]:
+    today = date.today()
+    events = []
+    for y in (today.year - 1, today.year, today.year + 1):
+        for form, level in EVENT_FORMS:
+            ev = fetch_event(form.format(y=y), level)
+            if ev:
+                events.append(ev)
+    return events
+
+
+def pick_tournaments(events: list[dict], favorites: list[dict]):
+    today = date.today()
+    finished = [e for e in events if e["champion"] and e["end"] < today]
+    upcoming = [e for e in events if e["end"] >= today]
+    last = max(finished, key=lambda e: e["end"], default=None)
+    nxt = min(upcoming, key=lambda e: e["start"], default=None)
+    LAST = NEXT = None
+    if last:
+        LAST = {"name": last["name"], "level": last["level"], "location": last["location"],
+                "endLabel": last["end"].strftime("%d %b %Y"),
+                "champions": [{**_base(last["champion"], last["champion_cc"]), "discipline": "Individual"}]}
+    if nxt:
+        defending = nxt["defending"]
+        if not defending:
+            prev = [e for e in finished if e["form"] == nxt["form"]]
+            if prev:
+                defending = max(prev, key=lambda e: e["end"])["champion"]
+        NEXT = {"name": nxt["name"], "level": nxt["level"], "location": nxt["location"],
+                "startLabel": nxt["start"].strftime("%d %b"), "endLabel": nxt["end"].strftime("%d %b"),
+                "daysToStart": max(0, (nxt["start"] - today).days),
+                "inPlay": nxt["start"] <= today, "defending": defending,
+                "favorites": [_base(p["name"], p["country"]) for p in favorites[:5]]}
+    return LAST, NEXT
+
+
+# ── Metadatos estables de las leyendas (los TÍTULOS vienen del fetch) ────────
 LEGEND_META = {
     "Phil Taylor": ("ENG", "1990-2018", "'The Power': un dominio que jamás se repetirá."),
     "Raymond van Barneveld": ("NED", "1998-2019", "Cinco Mundiales entre BDO y PDC; ídolo de masas."),
@@ -98,50 +290,31 @@ LEGEND_META = {
     "Luke Littler": ("ENG", "2025-presente", "Fenómeno adolescente que revolucionó el deporte."),
     "Bob Anderson": ("ENG", "1988", "Campeón del mundo BDO en su mejor año."),
     "Ted Hankey": ("ENG", "2000-2009", "'The Count': dos coronas del BDO."),
-    "Scott Waddell": ("ENG", "2007", "Campeón del BDO."),
 }
 
-# Ranking de forma actual (curado; sin feed abierto del Order of Merit).
-# (nombre, cc3, edad, nivel, nota) — la edad es un dato factual, alimenta la cantera.
-CURRENT = [
-    ("Luke Humphries", "ENG", 31, 100, "Nº1 del Order of Merit"),
-    ("Luke Littler", "ENG", 19, 99, "Bicampeón del mundo siendo adolescente"),
-    ("Michael van Gerwen", "NED", 37, 92, "Tricampeón del mundo, aún en la élite"),
-    ("Michael Smith", "ENG", 36, 86, "Campeón del mundo 2023"),
-    ("Gerwyn Price", "WAL", 41, 84, "Campeón del mundo 2021"),
-    ("Nathan Aspinall", "ENG", 35, 80, "Ganador de World Matchplay"),
-    ("Rob Cross", "ENG", 36, 79, "Campeón del mundo 2018"),
-    ("Stephen Bunting", "ENG", 41, 77, "Top del Order of Merit"),
-]
-CURRENT_CC = {name: cc for name, cc, *_ in CURRENT}
-AGE_CUTOFF = 23  # cantera: los del top actual con esta edad o menos
 
-LAST_TOURNAMENT = {"name": "World Matchplay", "level": "Major televisado", "location": "Blackpool",
-                   "end": "2026-07-19", "champions": [("Luke Humphries", "ENG", "Individual")]}
-NEXT_TOURNAMENT = {"name": "Campeonato del Mundo PDC", "level": "Mundial", "location": "Alexandra Palace, Londres",
-                   "start": "2026-12-17", "end": "2027-01-03", "defending": "Luke Littler",
-                   "favorites": [("Luke Humphries", "ENG"), ("Luke Littler", "ENG"),
-                                 ("Michael van Gerwen", "NED"), ("Gerwyn Price", "WAL"), ("Michael Smith", "ENG")]}
-
-
-def build(titles: dict):
+def build(titles: dict, oom: list[dict]):
     max_t = max(titles.values()) if titles else 1
-    active_names = {n for n, *_ in CURRENT}
+    max_money = max((p["money"] for p in oom), default=1)
+    active_names = {p["name"] for p in oom}
+    oom_cc = {p["name"]: p["country"] for p in oom}
 
     ranking = []
-    for i, (name, cc, age, nivel, note) in enumerate(CURRENT):
-        t = titles.get(name, 0)
-        row = _base(name, cc)
-        row.update({"rank": i + 1, "age": age, "activeScore": nivel,
-                    "legendScore": round(t / max_t * 100, 1), "note": note})
+    for p in oom[:RANK_SIZE]:
+        t = titles.get(p["name"], 0)
+        row = _base(p["name"], p["country"])
+        nivel = max(1, round(100 * (p["money"] / max_money) ** 0.5))
+        row.update({"rank": p["rank"], "age": fetch_age(p["wiki"]), "activeScore": nivel,
+                    "legendScore": round(t / max_t * 100, 1),
+                    "note": f"Nº{p['rank']} del Order of Merit · £{p['money']:,}"})
         ranking.append(row)
 
     legends = []
     for name, t in sorted(titles.items(), key=lambda kv: -kv[1]):
-        cc, era, note = LEGEND_META.get(name, (CURRENT_CC.get(name, ""), "—", "Campeón del mundo."))
+        cc, era, note = LEGEND_META.get(name, (oom_cc.get(name, ""), "—", "Campeón del mundo."))
         row = _base(name, cc)
         active = name in active_names
-        row.update({"era": ("en activo" if active and cc == CURRENT_CC.get(name) else era),
+        row.update({"era": "en activo" if active else era,
                     "worldTitles": t, "legendScore": round(t / max_t * 100, 1),
                     "note": f"{t} Mundial{'es' if t != 1 else ''}. {note}", "active": active})
         legends.append(row)
@@ -152,16 +325,11 @@ def build(titles: dict):
 
 
 def build_prospects(disciplines, cutoff=AGE_CUTOFF, limit=6):
-    """Cantera automática: los más jóvenes del ranking (≤cutoff), sin curar."""
-    multi = len(disciplines) > 1
     pool = []
     for d in disciplines:
         for p in d.get("RANKING", []):
             if p.get("age") and p["age"] <= cutoff:
-                q = dict(p)
-                if multi:
-                    q["discipline"] = d["label"]
-                pool.append(q)
+                pool.append(dict(p))
     pool.sort(key=lambda x: (x["age"], -x.get("activeScore", 0)))
     out = pool[:limit]
     for i, p in enumerate(out):
@@ -169,35 +337,31 @@ def build_prospects(disciplines, cutoff=AGE_CUTOFF, limit=6):
     return out
 
 
-def _tour(t, today, kind):
-    out = {"name": t["name"], "level": t["level"], "location": t["location"]}
-    if kind == "last":
-        out["endLabel"] = date.fromisoformat(t["end"]).strftime("%d %b %Y")
-        out["champions"] = [{**_base(n, c), "discipline": disc} for n, c, disc in t["champions"]]
-    else:
-        s, e = date.fromisoformat(t["start"]), date.fromisoformat(t["end"])
-        out.update({"startLabel": s.strftime("%d %b"), "endLabel": e.strftime("%d %b"),
-                    "daysToStart": max(0, (s - today).days), "defending": t["defending"],
-                    "favorites": [_base(n, c) for n, c in t["favorites"]]})
-    return out
-
-
 def main():
-    today = date.today()
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     titles = fetch_world_titles()
-    disciplines = build(titles)
-    payload = {"UPDATED": updated, "SEASON": "PDC 2026",
-               "SOURCE": {"name": "Palmarés real (Wikipedia: campeones PDC + BDO)",
-                          "note": "Títulos descargados y contados automáticamente; ranking de forma curado."},
-               "LAST_TOURNAMENT": _tour(LAST_TOURNAMENT, today, "last"),
-               "NEXT_TOURNAMENT": _tour(NEXT_TOURNAMENT, today, "next"),
+    if not titles:
+        print("[ERROR] sin palmarés mundial"); raise SystemExit(1)
+    oom = fetch_order_of_merit()
+    if len(oom) < RANK_SIZE:
+        print(f"[ERROR] Order of Merit incompleto ({len(oom)})"); raise SystemExit(1)
+    disciplines = build(titles, oom)
+    LAST, NEXT = pick_tournaments(fetch_events(), oom)
+    if not LAST or not NEXT:
+        print("[ERROR] torneos de Wikipedia incompletos"); raise SystemExit(1)
+    season = f"PDC {date.today().year}"
+    payload = {"UPDATED": updated, "SEASON": season,
+               "SOURCE": {"name": "Wikipedia: campeones PDC + BDO, Order of Merit y fichas de torneos",
+                          "note": "Títulos, ranking (dinero oficial) y torneos descargados y calculados automáticamente. Nivel = raíz del dinero relativo al nº1."},
+               "LAST_TOURNAMENT": LAST, "NEXT_TOURNAMENT": NEXT,
                "DISCIPLINES": disciplines, "PROSPECTS": build_prospects(disciplines),
                "IMPORTANCE": 7.0}
     OUT.write_text(f"// Auto-generated {updated}\nwindow.DARTS_DATA = "
                    f"{json.dumps(payload, ensure_ascii=False, indent=2)};\n", encoding="utf-8")
     L = payload["DISCIPLINES"][0]
-    print(f"Wrote {OUT.name} · {len(titles)} campeones · leyenda nº1 {L['LEGENDS'][0]['name']} ({L['LEGENDS'][0]['worldTitles']} Mundiales)")
+    print(f"Wrote {OUT.name} · OoM top{len(L['RANKING'])} · leyenda nº1 {L['LEGENDS'][0]['name']} "
+          f"({L['LEGENDS'][0]['worldTitles']} Mundiales) · último: {LAST['name']} · "
+          f"próximo: {NEXT['name']}{' (EN JUEGO)' if NEXT.get('inPlay') else ''}")
 
 
 if __name__ == "__main__":
