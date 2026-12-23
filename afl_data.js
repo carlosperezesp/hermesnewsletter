@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-22 20:00 UTC
+// Auto-generated 2026-12-23 00:29 UTC
 window.AFL_DATA = {
-  "UPDATED": "2026-12-22 20:00 UTC",
+  "UPDATED": "2026-12-23 00:29 UTC",
   "SEASON": "2026",
   "ROUND": 29,
   "IMPORTANCE": 10.0,
@@ -175,7 +175,7 @@ window.AFL_DATA = {
       "losses": 16,
       "draws": 0,
       "pts": 28,
-      "percentage": 88.0,
+      "percentage": 88.1,
       "primary": "#002B5C",
       "secondary": "#CC2031"
     },

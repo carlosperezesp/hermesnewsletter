@@ -25366,9 +25366,9 @@ window.NHL_DATA = {
       "name": "Jakob Pelletier",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -41721,10 +41721,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-22 20:00 UTC",
+  "LAST_UPDATE": "2026-12-23 00:29 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-22T19:59:30Z"
+    "standingsDateTimeUtc": "2026-12-23T00:28:45Z"
   }
 };

@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-22 20:02 UTC",
+  "UPDATED": "2026-12-23 00:31 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1668,
+    "matches": 1664,
     "archives": [
       {
         "name": "Tests",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 947
+        "matches": 944
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 86
+        "matches": 85
       },
       {
         "name": "PSL",
@@ -1884,24 +1884,6 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
-          "id": "ar-naidoo",
-          "name": "AR Naidoo",
-          "role": "Batter",
-          "country": "Cayman Islands",
-          "teamCode": "CAY",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 67.0,
-          "batting": 67.0,
-          "bowling": 0.4,
-          "overall": 11.2,
-          "runs": 147,
-          "wickets": 0
-        },
-        {
           "id": "rr-pant",
           "name": "RR Pant",
           "role": "Batter",
@@ -1954,6 +1936,24 @@ window.CRICKET_DATA = {
           "overall": 38.7,
           "runs": 93,
           "wickets": 3
+        },
+        {
+          "id": "j-taanyanda",
+          "name": "J Taanyanda",
+          "role": "Batter",
+          "country": "Namibia",
+          "teamCode": "NAM",
+          "colors": {
+            "primary": "#003580",
+            "secondary": "#ffce00"
+          },
+          "logo": "https://flagcdn.com/24x18/na.png",
+          "score": 63.8,
+          "batting": 63.8,
+          "bowling": 0.3,
+          "overall": 9.5,
+          "runs": 165,
+          "wickets": 0
         }
       ],
       "bowling": [
@@ -2396,24 +2396,6 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
-          "id": "ar-naidoo",
-          "name": "AR Naidoo",
-          "role": "Batter",
-          "country": "Cayman Islands",
-          "teamCode": "CAY",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 72.1,
-          "batting": 72.1,
-          "bowling": 0.3,
-          "overall": 10.2,
-          "runs": 147,
-          "wickets": 0
-        },
-        {
           "id": "j-alexander",
           "name": "J Alexander",
           "role": "Batter",
@@ -2501,6 +2483,24 @@ window.CRICKET_DATA = {
           "bowling": 0.3,
           "overall": 9.7,
           "runs": 215,
+          "wickets": 0
+        },
+        {
+          "id": "mushfiqur-rahim",
+          "name": "Mushfiqur Rahim",
+          "role": "Batter",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 62.8,
+          "batting": 62.8,
+          "bowling": 0.5,
+          "overall": 12.3,
+          "runs": 974,
           "wickets": 0
         }
       ],
