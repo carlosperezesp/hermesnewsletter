@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-23 01:30 UTC",
+  "UPDATED": "2026-12-23 12:22 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,6 +71,33 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mitch Marner",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Mitch Marner entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Darryn Peterson",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
       "sport": "cricket",
       "detail": "Cricket",
@@ -96,24 +123,6 @@ window.GLORY_DATA = {
       "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
@@ -179,6 +188,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Jack Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Jack Hughes cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:out:Jayden Daniels",
       "sport": "nfl",
       "detail": "NFL",
@@ -240,7 +258,7 @@ window.GLORY_DATA = {
       "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
-      "Kirill Kaprizov"
+      "Mitch Marner"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -262,9 +280,9 @@ window.GLORY_DATA = {
       "Beckett Sennecke",
       "Stian Solberg",
       "Jackson LaCombe",
+      "Luke Hughes",
       "Connor Bedard",
-      "Zach Benson",
-      "Jack Hughes"
+      "Zach Benson"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -300,7 +318,7 @@ window.GLORY_DATA = {
       "AJ Dybantsa",
       "Alperen Sengun",
       "Deni Avdija",
-      "Jeremiah Fears"
+      "Darryn Peterson"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

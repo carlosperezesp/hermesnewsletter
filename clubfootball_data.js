@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-23 12:07 UTC
+// Auto-generated 2026-12-23 12:21 UTC
 window.CLUBFOOTBALL_DATA = {
-  "UPDATED": "2026-12-23 12:07 UTC",
+  "UPDATED": "2026-12-23 12:21 UTC",
   "SEASON": "UEFA Champions League 2026-27 · Fase liga",
   "FORMULA": "ΔElo = 25 × G × (resultado − esperado) · +65 en casa · G: ×1 / ×1,5 / ×1,75+ por margen",
   "SOURCE": {
@@ -1458,7 +1458,7 @@ window.CLUBFOOTBALL_DATA = {
     },
     {
       "rank": 11,
-      "name": "Ronald Araújo",
+      "name": "Ronald Araujo",
       "team": "Liverpool",
       "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
       "delta": 88.1,
@@ -1548,7 +1548,7 @@ window.CLUBFOOTBALL_DATA = {
     },
     {
       "rank": 21,
-      "name": "Anastasios Douvikas",
+      "name": "Tasos Douvikas",
       "team": "Como",
       "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
       "delta": 74.4,
