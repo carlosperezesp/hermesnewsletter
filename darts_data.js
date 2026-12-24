@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-23 12:14 UTC
+// Auto-generated 2026-12-24 12:30 UTC
 window.DARTS_DATA = {
-  "UPDATED": "2026-12-23 12:14 UTC",
+  "UPDATED": "2026-12-24 12:30 UTC",
   "SEASON": "PDC 2026",
   "SOURCE": {
     "name": "Wikipedia: campeones PDC + BDO, Order of Merit y fichas de torneos",
@@ -192,7 +192,7 @@ window.DARTS_DATA = {
             "secondary": "#FFFFFF"
           },
           "rank": 7,
-          "age": null,
+          "age": 37,
           "activeScore": 48,
           "legendScore": 0.0,
           "note": "Nº7 del Order of Merit · £682,000"

@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-24 01:37 UTC",
+  "UPDATED": "2026-12-24 12:30 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,6 +71,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-24"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mitch Marner",
       "sport": "nhl",
       "detail": "NHL",
@@ -89,15 +107,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-23"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Darryn Peterson",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Darryn Peterson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-23"
-    },
-    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
       "sport": "cricket",
       "detail": "Cricket",
@@ -112,15 +121,6 @@ window.GLORY_DATA = {
       "detail": "NHL",
       "anchor": "nhl-jovenes-promesas",
       "text": "Zach Benson entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-21"
     },
@@ -285,14 +285,14 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Victor Wembanyama",
-      "Karl-Anthony Towns"
+      "Jaylen Brown"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
       "Los Angeles Lakers",
       "San Antonio Spurs",
-      "Oklahoma City Thunder",
       "Denver Nuggets",
+      "Oklahoma City Thunder",
       "Minnesota Timberwolves",
       "Golden State Warriors",
       "New York Knicks",
@@ -309,7 +309,7 @@ window.GLORY_DATA = {
       "AJ Dybantsa",
       "Alperen Sengun",
       "Deni Avdija",
-      "Darryn Peterson"
+      "Jeremiah Fears"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",
