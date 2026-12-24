@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-23 19:43 UTC",
+  "UPDATED": "2026-12-24 00:26 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -177,15 +177,6 @@ window.GLORY_DATA = {
       "text": "Artemi Panarin entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mohammad Abbas",
-      "sport": "cricket",
-      "detail": "Cricket",
-      "anchor": "cricket-road-to-glory",
-      "text": "Mohammad Abbas entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-09"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Jack Hughes",

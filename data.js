@@ -884,6 +884,41 @@ window.NHL_DATA = {
       "prevRank": 5
     },
     {
+      "id": 8478460,
+      "first": "Zach",
+      "last": "Werenski",
+      "name": "Zach Werenski",
+      "pos": "D",
+      "teamCode": "CBJ",
+      "age": 29,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#002654",
+        "secondary": "#ce1126"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
+      "score": 85,
+      "stats": {
+        "gp": 36,
+        "g": 9,
+        "a": 25,
+        "p": 34,
+        "pm": 17,
+        "toi": 27.4,
+        "shots": 119
+      },
+      "trajectory": [
+        43,
+        46,
+        48,
+        50,
+        85
+      ],
+      "legendScore": 54.0,
+      "prevRank": 8
+    },
+    {
       "id": 8478864,
       "first": "Kirill",
       "last": "Kaprizov",
@@ -952,41 +987,6 @@ window.NHL_DATA = {
       ],
       "legendScore": 44.0,
       "prevRank": 7
-    },
-    {
-      "id": 8478460,
-      "first": "Zach",
-      "last": "Werenski",
-      "name": "Zach Werenski",
-      "pos": "D",
-      "teamCode": "CBJ",
-      "age": 29,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#002654",
-        "secondary": "#ce1126"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-      "score": 84,
-      "stats": {
-        "gp": 36,
-        "g": 9,
-        "a": 24,
-        "p": 33,
-        "pm": 17,
-        "toi": 27.4,
-        "shots": 119
-      },
-      "trajectory": [
-        43,
-        46,
-        48,
-        50,
-        84
-      ],
-      "legendScore": 53.8,
-      "prevRank": 8
     },
     {
       "id": 8474600,
@@ -39007,7 +39007,7 @@ window.NHL_DATA = {
       "birthCountry": "USA",
       "birthDate": "1997-07-19",
       "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png",
-      "currentScore": 84,
+      "currentScore": 85,
       "legendScore": null,
       "colors": {
         "primary": "#002654",
@@ -39152,10 +39152,10 @@ window.NHL_DATA = {
           "teamName": "Columbus Blue Jackets",
           "gp": 36,
           "g": 9,
-          "a": 24,
-          "p": 33,
+          "a": 25,
+          "p": 34,
           "pm": 17,
-          "score": 60
+          "score": 61
         }
       ],
       "bestSeason": {
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-23 19:41 UTC",
+  "LAST_UPDATE": "2026-12-24 00:22 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-23T19:40:45Z"
+    "standingsDateTimeUtc": "2026-12-24T00:21:30Z"
   }
 };
