@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 34.4
       },
       "legendScore": 64.3,
-      "prevRank": 6
+      "prevRank": 5
     },
     {
       "id": 4065648,
@@ -758,7 +758,7 @@ window.NBA_DATA = {
         "min": 35.3
       },
       "legendScore": 63.7,
-      "prevRank": 7
+      "prevRank": 6
     },
     {
       "id": 4433134,
@@ -784,7 +784,7 @@ window.NBA_DATA = {
         "min": 35.0
       },
       "legendScore": 55.7,
-      "prevRank": 5
+      "prevRank": 7
     },
     {
       "id": 3112335,
@@ -7096,7 +7096,7 @@ window.NBA_DATA = {
       "last": "Richard",
       "pos": "G",
       "teamCode": "GS",
-      "age": 23,
+      "age": 24,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png",
       "colors": {
         "primary": "#1d428a",
@@ -7112,7 +7112,7 @@ window.NBA_DATA = {
         "blk": 0.2,
         "min": 18.1
       },
-      "legendScore": 30.2
+      "legendScore": 31.2
     },
     {
       "id": 3213,
@@ -9047,7 +9047,7 @@ window.NBA_DATA = {
         "gap": 34.2,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9113,7 +9113,7 @@ window.NBA_DATA = {
           "primary": "#0e2240",
           "secondary": "#fec524"
         },
-        "prevRank": 5
+        "prevRank": 4
       },
       {
         "teamCode": "OKC",
@@ -9129,7 +9129,7 @@ window.NBA_DATA = {
           "primary": "#007ac1",
           "secondary": "#ef3b24"
         },
-        "prevRank": 4
+        "prevRank": 5
       },
       {
         "teamCode": "MIN",
@@ -9381,7 +9381,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 31.9,
         "note": "Promising young talent — long road ahead",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-24 12:28 UTC",
+  "LAST_UPDATE": "2026-12-24 14:06 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
