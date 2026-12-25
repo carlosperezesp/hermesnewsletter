@@ -394,6 +394,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "HOU",
+      "city": "Houston Texans",
+      "shortName": "Houston",
+      "commonName": "Texans",
+      "conf": "AFC",
+      "div": "AFC South",
+      "gp": 15,
+      "w": 6,
+      "l": 9,
+      "t": 0,
+      "winPct": 0.4,
+      "pf": 341,
+      "pa": 309,
+      "pd": 32,
+      "seed": 9,
+      "score": 34,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "colors": {
+        "primary": "#03202f",
+        "secondary": "#a71930"
+      }
+    },
+    {
       "code": "WSH",
       "city": "Washington Commanders",
       "shortName": "Washington",
@@ -414,29 +437,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#5a1414",
         "secondary": "#ffb612"
-      }
-    },
-    {
-      "code": "HOU",
-      "city": "Houston Texans",
-      "shortName": "Houston",
-      "commonName": "Texans",
-      "conf": "AFC",
-      "div": "AFC South",
-      "gp": 14,
-      "w": 5,
-      "l": 9,
-      "t": 0,
-      "winPct": 0.357,
-      "pf": 324,
-      "pa": 296,
-      "pd": 28,
-      "seed": 9,
-      "score": 30,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-      "colors": {
-        "primary": "#03202f",
-        "secondary": "#a71930"
       }
     },
     {
@@ -630,16 +630,16 @@ window.NFL_DATA = {
       "commonName": "Eagles",
       "conf": "NFC",
       "div": "NFC East",
-      "gp": 14,
+      "gp": 15,
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "winPct": 0.286,
-      "pf": 261,
-      "pa": 366,
-      "pd": -105,
+      "winPct": 0.267,
+      "pf": 274,
+      "pa": 383,
+      "pd": -109,
       "seed": 16,
-      "score": 17,
+      "score": 16,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "colors": {
         "primary": "#004c54",
@@ -819,6 +819,32 @@ window.NFL_DATA = {
       "prevRank": 3
     },
     {
+      "id": 4432577,
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "teamCode": "HOU",
+      "age": 25,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
+      "colors": {
+        "primary": "#03202f",
+        "secondary": "#a71930"
+      },
+      "score": 95,
+      "stats": {
+        "type": "passing",
+        "cmp": 348,
+        "att": 551,
+        "pct": 63.2,
+        "yds": 3843,
+        "ypa": 7.0,
+        "td": 29,
+        "int": 8,
+        "rushYds": 218,
+        "rushTd": 1
+      },
+      "prevRank": 5
+    },
+    {
       "id": 4036378,
       "name": "Jordan Love",
       "pos": "QB",
@@ -843,32 +869,6 @@ window.NFL_DATA = {
         "rushTd": 1
       },
       "prevRank": 4
-    },
-    {
-      "id": 4432577,
-      "name": "C.J. Stroud",
-      "pos": "QB",
-      "teamCode": "HOU",
-      "age": 25,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
-      "colors": {
-        "primary": "#03202f",
-        "secondary": "#a71930"
-      },
-      "score": 91,
-      "stats": {
-        "type": "passing",
-        "cmp": 332,
-        "att": 523,
-        "pct": 63.5,
-        "yds": 3729,
-        "ypa": 7.1,
-        "td": 27,
-        "int": 8,
-        "rushYds": 203,
-        "rushTd": 1
-      },
-      "prevRank": 5
     },
     {
       "id": 2577417,
@@ -1851,6 +1851,31 @@ window.NFL_DATA = {
       }
     },
     {
+      "id": 4685201,
+      "name": "Tanner McKee",
+      "pos": "QB",
+      "teamCode": "PHI",
+      "age": 26,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
+      "colors": {
+        "primary": "#004c54",
+        "secondary": "#a5acaf"
+      },
+      "score": 41,
+      "stats": {
+        "type": "passing",
+        "cmp": 95,
+        "att": 154,
+        "pct": 61.7,
+        "yds": 823,
+        "ypa": 5.3,
+        "td": 2,
+        "int": 3,
+        "rushYds": 51,
+        "rushTd": 1
+      }
+    },
+    {
       "id": 4428512,
       "name": "Kedon Slovis",
       "pos": "QB",
@@ -1873,31 +1898,6 @@ window.NFL_DATA = {
         "int": 3,
         "rushYds": 19,
         "rushTd": 0
-      }
-    },
-    {
-      "id": 4685201,
-      "name": "Tanner McKee",
-      "pos": "QB",
-      "teamCode": "PHI",
-      "age": 26,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685201.png",
-      "colors": {
-        "primary": "#004c54",
-        "secondary": "#a5acaf"
-      },
-      "score": 40,
-      "stats": {
-        "type": "passing",
-        "cmp": 81,
-        "att": 128,
-        "pct": 63.3,
-        "yds": 704,
-        "ypa": 5.5,
-        "td": 2,
-        "int": 3,
-        "rushYds": 46,
-        "rushTd": 1
       }
     },
     {
@@ -2279,11 +2279,11 @@ window.NFL_DATA = {
           "secondary": "#a71930"
         },
         "age": 25,
-        "careerScore": 66.2,
+        "careerScore": 68.9,
         "threshold": 90.0,
-        "gap": 23.8,
+        "gap": 21.1,
         "rings": 0,
-        "note": "Largo camino: años elite y títulos por delante",
+        "note": "2–3 años de pico + varios anillos",
         "prevRank": 10
       }
     ],
@@ -2315,10 +2315,10 @@ window.NFL_DATA = {
           "secondary": "#a71930"
         },
         "age": 25,
-        "currentScore": 91,
-        "projectedScore": 80.4,
+        "currentScore": 95,
+        "projectedScore": 83.1,
         "threshold": 90.0,
-        "gap": 9.6,
+        "gap": 6.9,
         "note": "De los mejores de su generación",
         "prevRank": 2
       },
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-25 01:28 UTC",
+  "LAST_UPDATE": "2026-12-25 12:14 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

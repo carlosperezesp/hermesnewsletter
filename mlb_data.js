@@ -3391,7 +3391,7 @@ window.MLB_DATA = {
       "last": "Contreras",
       "pos": "C",
       "teamCode": "MIL",
-      "age": 28,
+      "age": 29,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/39895.png",
       "colors": {
         "primary": "#ffc52f",
@@ -3407,7 +3407,7 @@ window.MLB_DATA = {
         "sb": 1,
         "ops": 0.758
       },
-      "legendScore": 38.0,
+      "legendScore": 38.9,
       "currentScore": 59,
       "battingScore": 59,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-25 01:28 UTC",
+  "LAST_UPDATE": "2026-12-25 12:14 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
