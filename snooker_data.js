@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-25 19:02 UTC
+// Auto-generated 2026-12-25 19:29 UTC
 window.SNOOKER_DATA = {
-  "UPDATED": "2026-12-25 19:02 UTC",
+  "UPDATED": "2026-12-25 19:29 UTC",
   "SEASON": "Temporada 2026/27",
   "SOURCE": {
     "name": "Wikipedia: Triple Corona, ranking mundial WPBSA y fichas de torneos",
