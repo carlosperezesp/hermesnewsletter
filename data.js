@@ -2803,7 +2803,7 @@ window.NHL_DATA = {
       "name": "Leo Carlsson",
       "pos": "C",
       "teamCode": "ANA",
-      "age": 21,
+      "age": 22,
       "country": "Sweden",
       "birthCountry": "SWE",
       "colors": {
@@ -2828,7 +2828,7 @@ window.NHL_DATA = {
         51,
         71
       ],
-      "legendScore": 58.7
+      "legendScore": 57.9
     },
     {
       "id": 8483431,
@@ -23885,7 +23885,7 @@ window.NHL_DATA = {
       "name": "Sam Colangelo",
       "pos": "RW",
       "teamCode": "ANA",
-      "age": 24,
+      "age": 25,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-25 23:59 UTC",
+  "LAST_UPDATE": "2026-12-26 01:22 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-25T23:59:15Z"
+    "standingsDateTimeUtc": "2026-12-26T01:22:15Z"
   }
 };
