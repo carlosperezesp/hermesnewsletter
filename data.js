@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-26 01:22 UTC",
+  "LAST_UPDATE": "2026-12-26 11:41 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-26T01:22:15Z"
+    "standingsDateTimeUtc": "2026-12-26T11:40:45Z"
   }
 };

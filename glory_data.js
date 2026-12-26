@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-26 01:26 UTC",
+  "UPDATED": "2026-12-26 11:44 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,13 +71,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
       "sport": "nba",
       "detail": "NBA",
       "anchor": "nba-road-to-glory",
-      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
+      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
       "weight": 84,
-      "firstSeen": "2026-12-24"
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
@@ -267,7 +267,7 @@ window.GLORY_DATA = {
       "Jayson Tatum",
       "Anthony Davis",
       "Victor Wembanyama",
-      "Jaylen Brown"
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -286,8 +286,8 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Darius Acuff Jr.",
       "Scottie Barnes",
-      "Dylan Harper",
       "Franz Wagner",
+      "Dylan Harper",
       "AJ Dybantsa",
       "Alperen Sengun",
       "Deni Avdija",
@@ -334,9 +334,9 @@ window.GLORY_DATA = {
       "Dak Prescott",
       "Jared Goff",
       "Kirk Cousins",
+      "Jordan Love",
       "Matthew Stafford",
       "Brock Purdy",
-      "Jordan Love",
       "Bryce Young",
       "Geno Smith",
       "C.J. Stroud"
