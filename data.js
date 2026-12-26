@@ -29425,9 +29425,9 @@ window.NHL_DATA = {
       "name": "Tyrel Bauer",
       "pos": "D",
       "teamCode": "WPG",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#041e42",
         "secondary": "#7b303e"
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-25 19:26 UTC",
+  "LAST_UPDATE": "2026-12-25 23:59 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-25T19:26:15Z"
+    "standingsDateTimeUtc": "2026-12-25T23:59:15Z"
   }
 };

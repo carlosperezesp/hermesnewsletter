@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-25 19:29 UTC",
+  "UPDATED": "2026-12-26 00:02 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -159,15 +159,6 @@ window.GLORY_DATA = {
       "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Kevin Durant",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Kevin Durant entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Jack Hughes",
