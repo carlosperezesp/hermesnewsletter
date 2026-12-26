@@ -9047,7 +9047,7 @@ window.NBA_DATA = {
         "gap": 34.3,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9296,7 +9296,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.3,
         "note": "Elite current form — needs sustained peak + rings",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 5037871,
@@ -9313,7 +9313,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 29.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 5142718,
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-26 11:41 UTC",
+  "LAST_UPDATE": "2026-12-26 13:28 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

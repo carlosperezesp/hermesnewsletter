@@ -842,7 +842,7 @@ window.NFL_DATA = {
         "rushYds": 81,
         "rushTd": 1
       },
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 4432577,
@@ -868,7 +868,7 @@ window.NFL_DATA = {
         "rushYds": 218,
         "rushTd": 1
       },
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 2577417,
@@ -998,7 +998,7 @@ window.NFL_DATA = {
         "rushYds": 524,
         "rushTd": 5
       },
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 15864,
@@ -2199,7 +2199,7 @@ window.NFL_DATA = {
         "gap": 16.7,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 7
+        "prevRank": 5
       },
       {
         "id": 12483,
@@ -2216,7 +2216,7 @@ window.NFL_DATA = {
         "gap": 17.6,
         "rings": 1,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 4361741,
@@ -2233,7 +2233,7 @@ window.NFL_DATA = {
         "gap": 18.5,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 6
+        "prevRank": 7
       },
       {
         "id": 4685720,
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-26 11:41 UTC",
+  "LAST_UPDATE": "2026-12-26 13:28 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
