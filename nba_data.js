@@ -168,14 +168,14 @@ window.NBA_DATA = {
       "shortName": "Atlanta",
       "commonName": "Hawks",
       "conf": "E",
-      "gp": 29,
+      "gp": 30,
       "w": 18,
-      "l": 11,
-      "winPct": 0.621,
-      "gf": 3313,
-      "ga": 3232,
-      "gd": 81,
-      "score": 56,
+      "l": 12,
+      "winPct": 0.6,
+      "gf": 3420,
+      "ga": 3343,
+      "gd": 77,
+      "score": 54,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "colors": {
         "primary": "#e03a3e",
@@ -248,14 +248,14 @@ window.NBA_DATA = {
       "shortName": "Portland",
       "commonName": "Trail Blazers",
       "conf": "W",
-      "gp": 30,
+      "gp": 31,
       "w": 17,
-      "l": 13,
-      "winPct": 0.567,
-      "gf": 3386,
-      "ga": 3311,
-      "gd": 75,
-      "score": 51,
+      "l": 14,
+      "winPct": 0.548,
+      "gf": 3499,
+      "ga": 3434,
+      "gd": 65,
+      "score": 49,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "colors": {
         "primary": "#e03a3e",
@@ -448,18 +448,38 @@ window.NBA_DATA = {
       "shortName": "Charlotte",
       "commonName": "Hornets",
       "conf": "E",
-      "gp": 29,
-      "w": 11,
+      "gp": 30,
+      "w": 12,
       "l": 18,
-      "winPct": 0.379,
-      "gf": 3039,
-      "ga": 3151,
-      "gd": -112,
-      "score": 24,
+      "winPct": 0.4,
+      "gf": 3150,
+      "ga": 3258,
+      "gd": -108,
+      "score": 26,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
       "colors": {
         "primary": "#1d1160",
         "secondary": "#00788c"
+      }
+    },
+    {
+      "code": "WSH",
+      "city": "Washington Wizards",
+      "shortName": "Washington",
+      "commonName": "Wizards",
+      "conf": "E",
+      "gp": 32,
+      "w": 12,
+      "l": 20,
+      "winPct": 0.375,
+      "gf": 3499,
+      "ga": 3680,
+      "gd": -181,
+      "score": 21,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "colors": {
+        "primary": "#002b5e",
+        "secondary": "#e31837"
       }
     },
     {
@@ -480,26 +500,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#000000",
         "secondary": "#ffffff"
-      }
-    },
-    {
-      "code": "WSH",
-      "city": "Washington Wizards",
-      "shortName": "Washington",
-      "commonName": "Wizards",
-      "conf": "E",
-      "gp": 31,
-      "w": 11,
-      "l": 20,
-      "winPct": 0.355,
-      "gf": 3376,
-      "ga": 3567,
-      "gd": -191,
-      "score": 18,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-      "colors": {
-        "primary": "#002b5e",
-        "secondary": "#e31837"
       }
     },
     {
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-26 18:18 UTC",
+  "LAST_UPDATE": "2026-12-26 23:40 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
