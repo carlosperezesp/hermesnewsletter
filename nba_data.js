@@ -680,7 +680,7 @@ window.NBA_DATA = {
         "min": 35.3
       },
       "legendScore": 51.8,
-      "prevRank": 4
+      "prevRank": 3
     },
     {
       "id": 3032977,
@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 31.8
       },
       "legendScore": 68.8,
-      "prevRank": 3
+      "prevRank": 4
     },
     {
       "id": 4278073,
@@ -9351,7 +9351,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-27 11:48 UTC",
+  "LAST_UPDATE": "2026-12-27 13:39 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

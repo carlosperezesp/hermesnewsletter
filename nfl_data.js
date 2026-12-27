@@ -2165,7 +2165,7 @@ window.NFL_DATA = {
         "gap": 17.4,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 4
+        "prevRank": 3
       },
       {
         "id": 3046779,
@@ -2182,7 +2182,7 @@ window.NFL_DATA = {
         "gap": 17.9,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 3
+        "prevRank": 4
       },
       {
         "id": 12483,
@@ -2199,7 +2199,7 @@ window.NFL_DATA = {
         "gap": 19.7,
         "rings": 1,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 4036378,
@@ -2216,7 +2216,7 @@ window.NFL_DATA = {
         "gap": 20.1,
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 4361741,
@@ -2250,7 +2250,7 @@ window.NFL_DATA = {
         "gap": 22.8,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 4685720,
@@ -2267,7 +2267,7 @@ window.NFL_DATA = {
         "gap": 23.1,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 8
+        "prevRank": 9
       },
       {
         "id": 3918298,
@@ -2284,7 +2284,7 @@ window.NFL_DATA = {
         "gap": 24.4,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": null
+        "prevRank": 10
       }
     ],
     "youngProspects": [
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-27 11:48 UTC",
+  "LAST_UPDATE": "2026-12-27 13:39 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

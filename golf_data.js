@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-27 11:49 UTC
+// Auto-generated 2026-12-27 13:40 UTC
 window.GOLF_DATA = {
-  "UPDATED": "2026-12-27 11:49 UTC",
+  "UPDATED": "2026-12-27 13:40 UTC",
   "SEASON": 2026,
   "CURRENT_MAJOR": {
     "name": "The Open Championship",
