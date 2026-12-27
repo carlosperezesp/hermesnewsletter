@@ -68,14 +68,14 @@ window.NBA_DATA = {
       "shortName": "Houston",
       "commonName": "Rockets",
       "conf": "W",
-      "gp": 30,
+      "gp": 31,
       "w": 22,
-      "l": 8,
-      "winPct": 0.733,
-      "gf": 3547,
-      "ga": 3271,
-      "gd": 276,
-      "score": 77,
+      "l": 9,
+      "winPct": 0.71,
+      "gf": 3649,
+      "ga": 3390,
+      "gd": 259,
+      "score": 73,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "colors": {
         "primary": "#ce1141",
@@ -203,6 +203,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "OKC",
+      "city": "Oklahoma City Thunder",
+      "shortName": "Oklahoma City",
+      "commonName": "Thunder",
+      "conf": "W",
+      "gp": 32,
+      "w": 18,
+      "l": 14,
+      "winPct": 0.562,
+      "gf": 3630,
+      "ga": 3534,
+      "gd": 96,
+      "score": 52,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "colors": {
+        "primary": "#007ac1",
+        "secondary": "#ef3b24"
+      }
+    },
+    {
       "code": "ATL",
       "city": "Atlanta Hawks",
       "shortName": "Atlanta",
@@ -220,26 +240,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#e03a3e",
         "secondary": "#c1d32f"
-      }
-    },
-    {
-      "code": "OKC",
-      "city": "Oklahoma City Thunder",
-      "shortName": "Oklahoma City",
-      "commonName": "Thunder",
-      "conf": "W",
-      "gp": 31,
-      "w": 17,
-      "l": 14,
-      "winPct": 0.548,
-      "gf": 3511,
-      "ga": 3432,
-      "gd": 79,
-      "score": 50,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-      "colors": {
-        "primary": "#007ac1",
-        "secondary": "#ef3b24"
       }
     },
     {
@@ -9025,6 +9025,22 @@ window.NBA_DATA = {
         "prevRank": 3
       },
       {
+        "teamCode": "OKC",
+        "city": "Oklahoma City Thunder",
+        "era": "2023–present",
+        "rings": 1,
+        "dynastyScore": 50.6,
+        "threshold": 89.4,
+        "gap": 38.8,
+        "note": "2025 Champions · SGA Finals MVP · dynasty begins",
+        "needs": "2–3 more titles + another dominant era needed",
+        "colors": {
+          "primary": "#007ac1",
+          "secondary": "#ef3b24"
+        },
+        "prevRank": 5
+      },
+      {
         "teamCode": "DEN",
         "city": "Denver Nuggets",
         "era": "2019–present",
@@ -9039,22 +9055,6 @@ window.NBA_DATA = {
           "secondary": "#fec524"
         },
         "prevRank": 4
-      },
-      {
-        "teamCode": "OKC",
-        "city": "Oklahoma City Thunder",
-        "era": "2023–present",
-        "rings": 1,
-        "dynastyScore": 49.5,
-        "threshold": 89.4,
-        "gap": 39.9,
-        "note": "2025 Champions · SGA Finals MVP · dynasty begins",
-        "needs": "2–3 more titles + another dominant era needed",
-        "colors": {
-          "primary": "#007ac1",
-          "secondary": "#ef3b24"
-        },
-        "prevRank": 5
       },
       {
         "teamCode": "MIN",
@@ -9351,7 +9351,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-27 18:34 UTC",
+  "LAST_UPDATE": "2026-12-27 23:54 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
