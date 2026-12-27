@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-27 01:00 UTC",
+  "UPDATED": "2026-12-27 11:51 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
@@ -71,6 +71,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Matthew Tkachuk",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Matthew Tkachuk entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.players:in:Josh Allen",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-road-to-glory",
+      "text": "Josh Allen entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
       "sport": "nba",
       "detail": "NBA",
@@ -87,15 +105,6 @@ window.GLORY_DATA = {
       "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Mitch Marner",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Mitch Marner entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-23"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
@@ -159,6 +168,15 @@ window.GLORY_DATA = {
       "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.players:out:C.J. Stroud",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-road-to-glory",
+      "text": "C.J. Stroud cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Jack Hughes",
@@ -231,7 +249,7 @@ window.GLORY_DATA = {
       "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
-      "Mitch Marner"
+      "Matthew Tkachuk"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -253,9 +271,9 @@ window.GLORY_DATA = {
       "Beckett Sennecke",
       "Stian Solberg",
       "Jackson LaCombe",
-      "Luke Hughes",
+      "Zach Benson",
       "Connor Bedard",
-      "Zach Benson"
+      "Luke Hughes"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -332,14 +350,14 @@ window.GLORY_DATA = {
     "nfl:ROAD_TO_GLORY.players": [
       "Joe Burrow",
       "Dak Prescott",
-      "Jared Goff",
       "Kirk Cousins",
-      "Jordan Love",
+      "Jared Goff",
       "Matthew Stafford",
+      "Jordan Love",
       "Brock Purdy",
-      "Bryce Young",
       "Geno Smith",
-      "C.J. Stroud"
+      "Bryce Young",
+      "Josh Allen"
     ],
     "nfl:ROAD_TO_GLORY.youngProspects": [
       "Bryce Young",
