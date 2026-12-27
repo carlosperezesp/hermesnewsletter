@@ -6391,9 +6391,9 @@ window.NHL_DATA = {
       "name": "Aleksei Kolosov",
       "pos": "G",
       "teamCode": "PHI",
-      "age": 24,
-      "country": "Belarus",
-      "birthCountry": "BLR",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#f74902",
         "secondary": "#111111"
@@ -41038,13 +41038,13 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "OTT",
-          "lo": "MTL",
+          "lo": "TBL",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "FLA",
-          "lo": "TBL",
+          "lo": "MTL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41088,13 +41088,13 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "NSH",
+          "lo": "DAL",
           "winner": null,
           "seriesScore": "0-0"
         },
         {
           "hi": "COL",
-          "lo": "DAL",
+          "lo": "NSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -42043,10 +42043,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-27 13:39 UTC",
+  "LAST_UPDATE": "2026-12-27 18:13 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-27T13:39:30Z"
+    "standingsDateTimeUtc": "2026-12-27T18:13:00Z"
   }
 };
