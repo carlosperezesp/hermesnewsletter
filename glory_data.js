@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-27 18:16 UTC",
+  "UPDATED": "2026-12-27 18:36 UTC",
   "EVENTS": [
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
