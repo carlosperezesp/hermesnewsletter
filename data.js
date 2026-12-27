@@ -2673,7 +2673,7 @@ window.NHL_DATA = {
       "name": "Devon Levi",
       "pos": "G",
       "teamCode": "EDM",
-      "age": 24,
+      "age": 25,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -14701,7 +14701,7 @@ window.NHL_DATA = {
       "name": "Jonathan Marchessault",
       "pos": "RW",
       "teamCode": "NSH",
-      "age": 35,
+      "age": 36,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -31141,7 +31141,7 @@ window.NHL_DATA = {
       "name": "Matthew Seminoff",
       "pos": "RW",
       "teamCode": "DAL",
-      "age": 22,
+      "age": 23,
       "country": "United States",
       "birthCountry": "USA",
       "colors": {
@@ -41817,10 +41817,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-26 23:40 UTC",
+  "LAST_UPDATE": "2026-12-27 00:56 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-26T23:40:00Z"
+    "standingsDateTimeUtc": "2026-12-27T00:56:15Z"
   }
 };

@@ -363,6 +363,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "IND",
+      "city": "Indiana Pacers",
+      "shortName": "Indiana",
+      "commonName": "Pacers",
+      "conf": "E",
+      "gp": 31,
+      "w": 14,
+      "l": 17,
+      "winPct": 0.452,
+      "gf": 3531,
+      "ga": 3495,
+      "gd": 36,
+      "score": 39,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "colors": {
+        "primary": "#002d62",
+        "secondary": "#fdbb30"
+      }
+    },
+    {
       "code": "CLE",
       "city": "Cleveland Cavaliers",
       "shortName": "Cleveland",
@@ -379,26 +399,6 @@ window.NBA_DATA = {
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "colors": {
         "primary": "#860038",
-        "secondary": "#fdbb30"
-      }
-    },
-    {
-      "code": "IND",
-      "city": "Indiana Pacers",
-      "shortName": "Indiana",
-      "commonName": "Pacers",
-      "conf": "E",
-      "gp": 30,
-      "w": 13,
-      "l": 17,
-      "winPct": 0.433,
-      "gf": 3413,
-      "ga": 3381,
-      "gd": 32,
-      "score": 37,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "colors": {
-        "primary": "#002d62",
         "secondary": "#fdbb30"
       }
     },
@@ -508,13 +508,13 @@ window.NBA_DATA = {
       "shortName": "Utah",
       "commonName": "Jazz",
       "conf": "W",
-      "gp": 31,
+      "gp": 32,
       "w": 8,
-      "l": 23,
-      "winPct": 0.258,
-      "gf": 3452,
-      "ga": 3637,
-      "gd": -185,
+      "l": 24,
+      "winPct": 0.25,
+      "gf": 3566,
+      "ga": 3755,
+      "gd": -189,
       "score": 10,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "colors": {
@@ -9184,9 +9184,9 @@ window.NBA_DATA = {
         "city": "Indiana Pacers",
         "era": "2024–present",
         "rings": 0,
-        "dynastyScore": 30.4,
+        "dynastyScore": 31.5,
         "threshold": 89.4,
-        "gap": 59.0,
+        "gap": 57.9,
         "note": "2025 NBA Finals · Haliburton era",
         "needs": "Needs at least one title + sustained dominance",
         "colors": {
@@ -9426,7 +9426,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-26 23:40 UTC",
+  "LAST_UPDATE": "2026-12-27 00:56 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

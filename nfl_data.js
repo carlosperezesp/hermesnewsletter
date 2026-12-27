@@ -164,6 +164,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "CIN",
+      "city": "Cincinnati Bengals",
+      "shortName": "Cincinnati",
+      "commonName": "Bengals",
+      "conf": "AFC",
+      "div": "AFC North",
+      "gp": 15,
+      "w": 10,
+      "l": 5,
+      "t": 0,
+      "winPct": 0.667,
+      "pf": 418,
+      "pa": 339,
+      "pd": 79,
+      "seed": 4,
+      "score": 58,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "colors": {
+        "primary": "#fb4f14",
+        "secondary": "#000000"
+      }
+    },
+    {
       "code": "MIN",
       "city": "Minnesota Vikings",
       "shortName": "Minnesota",
@@ -207,29 +230,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#e31837",
         "secondary": "#ffb612"
-      }
-    },
-    {
-      "code": "CIN",
-      "city": "Cincinnati Bengals",
-      "shortName": "Cincinnati",
-      "commonName": "Bengals",
-      "conf": "AFC",
-      "div": "AFC North",
-      "gp": 14,
-      "w": 9,
-      "l": 5,
-      "t": 0,
-      "winPct": 0.643,
-      "pf": 377,
-      "pa": 316,
-      "pd": 61,
-      "seed": 4,
-      "score": 55,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-      "colors": {
-        "primary": "#fb4f14",
-        "secondary": "#000000"
       }
     },
     {
@@ -555,29 +555,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "IND",
-      "city": "Indianapolis Colts",
-      "shortName": "Indianapolis",
-      "commonName": "Colts",
-      "conf": "AFC",
-      "div": "AFC South",
-      "gp": 14,
-      "w": 4,
-      "l": 10,
-      "t": 0,
-      "winPct": 0.286,
-      "pf": 282,
-      "pa": 351,
-      "pd": -69,
-      "seed": 13,
-      "score": 19,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-      "colors": {
-        "primary": "#002c5f",
-        "secondary": "#a2aaad"
-      }
-    },
-    {
       "code": "NO",
       "city": "New Orleans Saints",
       "shortName": "New Orleans",
@@ -598,6 +575,29 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#d3bc8d",
         "secondary": "#101820"
+      }
+    },
+    {
+      "code": "IND",
+      "city": "Indianapolis Colts",
+      "shortName": "Indianapolis",
+      "commonName": "Colts",
+      "conf": "AFC",
+      "div": "AFC South",
+      "gp": 15,
+      "w": 4,
+      "l": 11,
+      "t": 0,
+      "winPct": 0.267,
+      "pf": 305,
+      "pa": 392,
+      "pd": -87,
+      "seed": 13,
+      "score": 17,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+      "colors": {
+        "primary": "#002c5f",
+        "secondary": "#a2aaad"
       }
     },
     {
@@ -2405,7 +2405,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-26 23:40 UTC",
+  "LAST_UPDATE": "2026-12-27 00:56 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
