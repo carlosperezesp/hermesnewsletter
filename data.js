@@ -951,7 +951,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 57.7,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 8485366,
@@ -986,7 +986,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 43.7,
-      "prevRank": 7
+      "prevRank": 8
     },
     {
       "id": 8477492,
@@ -1021,7 +1021,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 71.9,
-      "prevRank": 12
+      "prevRank": 9
     },
     {
       "id": 8474600,
@@ -1056,7 +1056,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 59.1,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 8483457,
@@ -10307,9 +10307,9 @@ window.NHL_DATA = {
       "name": "Joshua Kotai",
       "pos": "G",
       "teamCode": "NYI",
-      "age": 23,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#00539b",
         "secondary": "#f47d30"
@@ -28597,9 +28597,9 @@ window.NHL_DATA = {
       "name": "Rieger Lorenz",
       "pos": "LW",
       "teamCode": "MIN",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -30709,9 +30709,9 @@ window.NHL_DATA = {
       "name": "Nathan Walker",
       "pos": "LW",
       "teamCode": "STL",
-      "age": 32,
-      "country": "GBR",
-      "birthCountry": "GBR",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002f87",
         "secondary": "#fcb514"
@@ -41623,7 +41623,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 3
+        "prevRank": 2
       },
       {
         "id": 8484801,
@@ -41641,7 +41641,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 27.9,
         "note": "Among the best players of their generation",
-        "prevRank": 2
+        "prevRank": 3
       },
       {
         "id": 8483457,
@@ -41677,7 +41677,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 31.8,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 6
+        "prevRank": 5
       },
       {
         "id": 8484762,
@@ -41695,7 +41695,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 32.4,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
+        "prevRank": 6
       },
       {
         "id": 8481605,
@@ -41731,7 +41731,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.0,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": null
+        "prevRank": 8
       },
       {
         "id": 8484144,
@@ -41767,7 +41767,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 8
+        "prevRank": 10
       }
     ]
   },
@@ -41816,10 +41816,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-28 14:17 UTC",
+  "LAST_UPDATE": "2026-12-28 16:58 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-28T14:17:15Z"
+    "standingsDateTimeUtc": "2026-12-28T16:58:15Z"
   }
 };

@@ -790,7 +790,7 @@ window.NFL_DATA = {
         "rushYds": 76,
         "rushTd": 0
       },
-      "prevRank": 3
+      "prevRank": 2
     },
     {
       "id": 4361741,
@@ -816,7 +816,7 @@ window.NFL_DATA = {
         "rushYds": 279,
         "rushTd": 1
       },
-      "prevRank": 2
+      "prevRank": 3
     },
     {
       "id": 2577417,
@@ -842,7 +842,7 @@ window.NFL_DATA = {
         "rushYds": 210,
         "rushTd": 1
       },
-      "prevRank": 6
+      "prevRank": 4
     },
     {
       "id": 4036378,
@@ -868,7 +868,7 @@ window.NFL_DATA = {
         "rushYds": 81,
         "rushTd": 1
       },
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 4432577,
@@ -894,7 +894,7 @@ window.NFL_DATA = {
         "rushYds": 218,
         "rushTd": 1
       },
-      "prevRank": 5
+      "prevRank": 6
     },
     {
       "id": 3046779,
@@ -946,7 +946,7 @@ window.NFL_DATA = {
         "rushYds": 171,
         "rushTd": 0
       },
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "id": 14880,
@@ -972,7 +972,7 @@ window.NFL_DATA = {
         "rushYds": 23,
         "rushTd": 0
       },
-      "prevRank": 8
+      "prevRank": 9
     },
     {
       "id": 3918298,
@@ -2430,7 +2430,7 @@ window.NFL_DATA = {
         "threshold": 90.0,
         "gap": 32.9,
         "note": "Joven con pedigrí — salto a elite pendiente",
-        "prevRank": null
+        "prevRank": 7
       },
       {
         "id": 4432762,
@@ -2447,7 +2447,7 @@ window.NFL_DATA = {
         "threshold": 90.0,
         "gap": 33.8,
         "note": "Joven con pedigrí — salto a elite pendiente",
-        "prevRank": null
+        "prevRank": 8
       }
     ]
   },
@@ -2464,7 +2464,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-28 14:17 UTC",
+  "LAST_UPDATE": "2026-12-28 16:58 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
