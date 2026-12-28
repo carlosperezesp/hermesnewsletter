@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-28 01:25 UTC",
+  "UPDATED": "2026-12-28 14:20 UTC",
   "EVENTS": [
+    {
+      "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
+      "sport": "nascar",
+      "detail": "NASCAR",
+      "text": "Ryan Blaney ganó en Homestead-Miami Speedway",
+      "weight": 100,
+      "firstSeen": "2026-12-28"
+    },
     {
       "id": "f1:win:Etihad Airways Abu Dhabi Grand Prix:Max Verstappen",
       "sport": "f1",
@@ -63,6 +71,33 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-14"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Cutter Gauthier entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:Fernando Mendoza",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-jovenes-promesas",
+      "text": "Fernando Mendoza entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:Shedeur Sanders",
+      "sport": "nfl",
+      "detail": "NFL",
+      "anchor": "nfl-jovenes-promesas",
+      "text": "Shedeur Sanders entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Matthew Tkachuk",
       "sport": "nhl",
       "detail": "NHL",
@@ -97,15 +132,6 @@ window.GLORY_DATA = {
       "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-jovenes-promesas",
-      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-23"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
@@ -257,15 +283,15 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Matthew Schaefer",
-      "Macklin Celebrini",
       "Cole Hutson",
+      "Macklin Celebrini",
       "Lane Hutson",
-      "Beckett Sennecke",
       "Stian Solberg",
+      "Beckett Sennecke",
       "Jackson LaCombe",
-      "Zach Benson",
+      "Cutter Gauthier",
       "Connor Bedard",
-      "Luke Hughes"
+      "Zach Benson"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -283,8 +309,8 @@ window.GLORY_DATA = {
       "Boston Celtics",
       "Los Angeles Lakers",
       "San Antonio Spurs",
-      "Oklahoma City Thunder",
       "Denver Nuggets",
+      "Oklahoma City Thunder",
       "Minnesota Timberwolves",
       "Golden State Warriors",
       "New York Knicks",
@@ -298,8 +324,8 @@ window.GLORY_DATA = {
       "Scottie Barnes",
       "Franz Wagner",
       "Dylan Harper",
-      "AJ Dybantsa",
       "Alperen Sengun",
+      "AJ Dybantsa",
       "Deni Avdija",
       "Jeremiah Fears"
     ],
@@ -357,7 +383,9 @@ window.GLORY_DATA = {
       "Cam Ward",
       "Caleb Williams",
       "Drake Maye",
-      "J.J. McCarthy"
+      "J.J. McCarthy",
+      "Fernando Mendoza",
+      "Shedeur Sanders"
     ],
     "tennis:ATP": [
       "Jannik Sinner",

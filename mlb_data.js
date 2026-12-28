@@ -1044,7 +1044,7 @@ window.MLB_DATA = {
       "last": "Cease",
       "pos": "SP",
       "teamCode": "TOR",
-      "age": 30,
+      "age": 31,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/34943.png",
       "colors": {
         "primary": "#134a8e",
@@ -1060,7 +1060,7 @@ window.MLB_DATA = {
         "so": 239,
         "whip": 1.1
       },
-      "legendScore": 50.1,
+      "legendScore": 50.9,
       "currentScore": 78,
       "battingScore": null,
       "pitchingScore": 78,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-28 01:22 UTC",
+  "LAST_UPDATE": "2026-12-28 14:17 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
