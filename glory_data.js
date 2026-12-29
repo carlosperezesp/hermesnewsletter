@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-29 03:00 UTC",
+  "UPDATED": "2026-12-29 03:50 UTC",
   "EVENTS": [
+    {
+      "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
+      "sport": "motogp",
+      "detail": "MotoGP",
+      "text": "Marco Bezzecchi ganó el Valencian motorcycle Grand Prix",
+      "weight": 100,
+      "firstSeen": "2026-12-29"
+    },
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
       "sport": "nascar",
@@ -45,6 +53,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Kirill Kaprizov entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
       "sport": "nhl",
       "detail": "NHL",
@@ -70,15 +87,6 @@ window.GLORY_DATA = {
       "text": "Shedeur Sanders entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Matthew Tkachuk",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Matthew Tkachuk entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-27"
     },
     {
       "id": "rank:nfl:ROAD_TO_GLORY.players:in:Josh Allen",
@@ -232,7 +240,7 @@ window.GLORY_DATA = {
       "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
-      "Matthew Tkachuk"
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -248,8 +256,8 @@ window.GLORY_DATA = {
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Matthew Schaefer",
-      "Cole Hutson",
       "Macklin Celebrini",
+      "Cole Hutson",
       "Lane Hutson",
       "Beckett Sennecke",
       "Jackson LaCombe",

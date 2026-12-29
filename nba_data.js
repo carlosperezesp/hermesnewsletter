@@ -23,6 +23,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "BOS",
+      "city": "Boston Celtics",
+      "shortName": "Boston",
+      "commonName": "Celtics",
+      "conf": "E",
+      "gp": 32,
+      "w": 24,
+      "l": 8,
+      "winPct": 0.75,
+      "gf": 3673,
+      "ga": 3340,
+      "gd": 333,
+      "score": 80,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "colors": {
+        "primary": "#007a33",
+        "secondary": "#ba9653"
+      }
+    },
+    {
       "code": "LAL",
       "city": "Los Angeles Lakers",
       "shortName": "Los Angeles",
@@ -40,26 +60,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#552583",
         "secondary": "#fdb927"
-      }
-    },
-    {
-      "code": "BOS",
-      "city": "Boston Celtics",
-      "shortName": "Boston",
-      "commonName": "Celtics",
-      "conf": "E",
-      "gp": 31,
-      "w": 23,
-      "l": 8,
-      "winPct": 0.742,
-      "gf": 3539,
-      "ga": 3220,
-      "gd": 319,
-      "score": 79,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "colors": {
-        "primary": "#007a33",
-        "secondary": "#ba9653"
       }
     },
     {
@@ -348,14 +348,14 @@ window.NBA_DATA = {
       "shortName": "Cleveland",
       "commonName": "Cavaliers",
       "conf": "E",
-      "gp": 32,
+      "gp": 33,
       "w": 15,
-      "l": 17,
-      "winPct": 0.469,
-      "gf": 3698,
-      "ga": 3726,
-      "gd": -28,
-      "score": 37,
+      "l": 18,
+      "winPct": 0.455,
+      "gf": 3818,
+      "ga": 3860,
+      "gd": -42,
+      "score": 35,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "colors": {
         "primary": "#860038",
@@ -403,6 +403,26 @@ window.NBA_DATA = {
       }
     },
     {
+      "code": "TOR",
+      "city": "Toronto Raptors",
+      "shortName": "Toronto",
+      "commonName": "Raptors",
+      "conf": "E",
+      "gp": 32,
+      "w": 13,
+      "l": 19,
+      "winPct": 0.406,
+      "gf": 3531,
+      "ga": 3561,
+      "gd": -30,
+      "score": 32,
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "colors": {
+        "primary": "#ce1141",
+        "secondary": "#000000"
+      }
+    },
+    {
       "code": "CHI",
       "city": "Chicago Bulls",
       "shortName": "Chicago",
@@ -440,26 +460,6 @@ window.NBA_DATA = {
       "colors": {
         "primary": "#1d1160",
         "secondary": "#00788c"
-      }
-    },
-    {
-      "code": "TOR",
-      "city": "Toronto Raptors",
-      "shortName": "Toronto",
-      "commonName": "Raptors",
-      "conf": "E",
-      "gp": 31,
-      "w": 12,
-      "l": 19,
-      "winPct": 0.387,
-      "gf": 3423,
-      "ga": 3466,
-      "gd": -43,
-      "score": 29,
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "colors": {
-        "primary": "#ce1141",
-        "secondary": "#000000"
       }
     },
     {
@@ -528,14 +528,14 @@ window.NBA_DATA = {
       "shortName": "New Orleans",
       "commonName": "Pelicans",
       "conf": "W",
-      "gp": 33,
+      "gp": 34,
       "w": 8,
-      "l": 25,
-      "winPct": 0.242,
-      "gf": 3705,
-      "ga": 3909,
-      "gd": -204,
-      "score": 9,
+      "l": 26,
+      "winPct": 0.235,
+      "gf": 3800,
+      "ga": 4017,
+      "gd": -217,
+      "score": 8,
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "colors": {
         "primary": "#0c2340",
@@ -8906,9 +8906,9 @@ window.NBA_DATA = {
         "city": "Boston Celtics",
         "era": "2022–present",
         "rings": 1,
-        "dynastyScore": 65.5,
+        "dynastyScore": 66.0,
         "threshold": 89.4,
-        "gap": 23.9,
+        "gap": 23.4,
         "note": "2024 Champions · Tatum/Brown core",
         "needs": "1–2 more titles + sustained regular-season excellence",
         "colors": {
@@ -9276,7 +9276,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-29 02:57 UTC",
+  "LAST_UPDATE": "2026-12-29 03:46 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
