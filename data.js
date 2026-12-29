@@ -3,47 +3,47 @@
 window.NHL_DATA = {
   "TEAMS": [
     {
-      "code": "EDM",
-      "city": "Edmonton Oilers",
-      "shortName": "Edmonton",
-      "commonName": "Oilers",
-      "conf": "W",
-      "div": "Pacific",
-      "gp": 40,
-      "w": 28,
-      "l": 8,
-      "ot": 4,
-      "pts": 60,
-      "gf": 145,
-      "ga": 108,
-      "gd": 37,
-      "score": 69,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#ff4c00"
-      }
-    },
-    {
       "code": "CAR",
       "city": "Carolina Hurricanes",
       "shortName": "Carolina",
       "commonName": "Hurricanes",
       "conf": "E",
       "div": "Metro",
-      "gp": 37,
-      "w": 28,
+      "gp": 38,
+      "w": 29,
       "l": 6,
       "ot": 3,
-      "pts": 59,
-      "gf": 151,
-      "ga": 79,
-      "gd": 72,
-      "score": 75,
+      "pts": 61,
+      "gf": 157,
+      "ga": 81,
+      "gd": 76,
+      "score": 76,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
       "colors": {
         "primary": "#cc0000",
         "secondary": "#111111"
+      }
+    },
+    {
+      "code": "EDM",
+      "city": "Edmonton Oilers",
+      "shortName": "Edmonton",
+      "commonName": "Oilers",
+      "conf": "W",
+      "div": "Pacific",
+      "gp": 41,
+      "w": 28,
+      "l": 9,
+      "ot": 4,
+      "pts": 60,
+      "gf": 147,
+      "ga": 112,
+      "gd": 35,
+      "score": 68,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#ff4c00"
       }
     },
     {
@@ -88,6 +88,28 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#ce1126",
         "secondary": "#111111"
+      }
+    },
+    {
+      "code": "FLA",
+      "city": "Florida Panthers",
+      "shortName": "Florida",
+      "commonName": "Panthers",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 39,
+      "w": 23,
+      "l": 11,
+      "ot": 5,
+      "pts": 51,
+      "gf": 131,
+      "ga": 112,
+      "gd": 19,
+      "score": 61,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+      "colors": {
+        "primary": "#041e42",
+        "secondary": "#c8102e"
       }
     },
     {
@@ -157,42 +179,20 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "FLA",
-      "city": "Florida Panthers",
-      "shortName": "Florida",
-      "commonName": "Panthers",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 38,
-      "w": 22,
-      "l": 11,
-      "ot": 5,
-      "pts": 49,
-      "gf": 128,
-      "ga": 110,
-      "gd": 18,
-      "score": 61,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#c8102e"
-      }
-    },
-    {
       "code": "NSH",
       "city": "Nashville Predators",
       "shortName": "Nashville",
       "commonName": "Predators",
       "conf": "W",
       "div": "Central",
-      "gp": 38,
+      "gp": 39,
       "w": 20,
       "l": 10,
-      "ot": 8,
-      "pts": 48,
-      "gf": 123,
-      "ga": 112,
-      "gd": 11,
+      "ot": 9,
+      "pts": 49,
+      "gf": 125,
+      "ga": 115,
+      "gd": 10,
       "score": 58,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
       "colors": {
@@ -267,28 +267,6 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "BUF",
-      "city": "Buffalo Sabres",
-      "shortName": "Buffalo",
-      "commonName": "Sabres",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 38,
-      "w": 20,
-      "l": 13,
-      "ot": 5,
-      "pts": 45,
-      "gf": 126,
-      "ga": 122,
-      "gd": 4,
-      "score": 57,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-      "colors": {
-        "primary": "#003087",
-        "secondary": "#ffb81c"
-      }
-    },
-    {
       "code": "NYI",
       "city": "New York Islanders",
       "shortName": "NY Islanders",
@@ -311,21 +289,43 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "BUF",
+      "city": "Buffalo Sabres",
+      "shortName": "Buffalo",
+      "commonName": "Sabres",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 39,
+      "w": 20,
+      "l": 14,
+      "ot": 5,
+      "pts": 45,
+      "gf": 128,
+      "ga": 128,
+      "gd": 0,
+      "score": 55,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+      "colors": {
+        "primary": "#003087",
+        "secondary": "#ffb81c"
+      }
+    },
+    {
       "code": "TBL",
       "city": "Tampa Bay Lightning",
       "shortName": "Tampa Bay",
       "commonName": "Lightning",
       "conf": "E",
       "div": "Atlantic",
-      "gp": 38,
+      "gp": 39,
       "w": 20,
-      "l": 13,
+      "l": 14,
       "ot": 5,
       "pts": 45,
-      "gf": 116,
-      "ga": 115,
-      "gd": 1,
-      "score": 56,
+      "gf": 118,
+      "ga": 121,
+      "gd": -3,
+      "score": 55,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
       "colors": {
         "primary": "#002868",
@@ -339,15 +339,15 @@ window.NHL_DATA = {
       "commonName": "Jets",
       "conf": "W",
       "div": "Central",
-      "gp": 40,
+      "gp": 41,
       "w": 20,
-      "l": 15,
+      "l": 16,
       "ot": 5,
       "pts": 45,
       "gf": 124,
-      "ga": 125,
-      "gd": -1,
-      "score": 55,
+      "ga": 130,
+      "gd": -6,
+      "score": 54,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "colors": {
         "primary": "#041e42",
@@ -374,6 +374,28 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#69b3e7",
         "secondary": "#010101"
+      }
+    },
+    {
+      "code": "SJS",
+      "city": "San Jose Sharks",
+      "shortName": "San Jose",
+      "commonName": "Sharks",
+      "conf": "W",
+      "div": "Pacific",
+      "gp": 42,
+      "w": 21,
+      "l": 18,
+      "ot": 3,
+      "pts": 45,
+      "gf": 126,
+      "ga": 151,
+      "gd": -25,
+      "score": 49,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+      "colors": {
+        "primary": "#006d75",
+        "secondary": "#ea7200"
       }
     },
     {
@@ -421,25 +443,25 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "SJS",
-      "city": "San Jose Sharks",
-      "shortName": "San Jose",
-      "commonName": "Sharks",
-      "conf": "W",
-      "div": "Pacific",
-      "gp": 41,
-      "w": 20,
-      "l": 18,
-      "ot": 3,
-      "pts": 43,
-      "gf": 121,
-      "ga": 151,
-      "gd": -30,
-      "score": 48,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+      "code": "WSH",
+      "city": "Washington Capitals",
+      "shortName": "Washington",
+      "commonName": "Capitals",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 36,
+      "w": 21,
+      "l": 15,
+      "ot": 0,
+      "pts": 42,
+      "gf": 131,
+      "ga": 118,
+      "gd": 13,
+      "score": 58,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
       "colors": {
-        "primary": "#006d75",
-        "secondary": "#ea7200"
+        "primary": "#041e42",
+        "secondary": "#c8102e"
       }
     },
     {
@@ -462,28 +484,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#f47a38",
         "secondary": "#b9975b"
-      }
-    },
-    {
-      "code": "WSH",
-      "city": "Washington Capitals",
-      "shortName": "Washington",
-      "commonName": "Capitals",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 35,
-      "w": 20,
-      "l": 15,
-      "ot": 0,
-      "pts": 40,
-      "gf": 127,
-      "ga": 116,
-      "gd": 11,
-      "score": 57,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-      "colors": {
-        "primary": "#041e42",
-        "secondary": "#c8102e"
       }
     },
     {
@@ -575,6 +575,28 @@ window.NHL_DATA = {
       }
     },
     {
+      "code": "DET",
+      "city": "Detroit Red Wings",
+      "shortName": "Detroit",
+      "commonName": "Red Wings",
+      "conf": "E",
+      "div": "Atlantic",
+      "gp": 39,
+      "w": 15,
+      "l": 19,
+      "ot": 5,
+      "pts": 35,
+      "gf": 108,
+      "ga": 120,
+      "gd": -12,
+      "score": 47,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#ffffff"
+      }
+    },
+    {
       "code": "CGY",
       "city": "Calgary Flames",
       "shortName": "Calgary",
@@ -594,28 +616,6 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#c8102e",
         "secondary": "#f1be48"
-      }
-    },
-    {
-      "code": "DET",
-      "city": "Detroit Red Wings",
-      "shortName": "Detroit",
-      "commonName": "Red Wings",
-      "conf": "E",
-      "div": "Atlantic",
-      "gp": 38,
-      "w": 14,
-      "l": 19,
-      "ot": 5,
-      "pts": 33,
-      "gf": 102,
-      "ga": 118,
-      "gd": -16,
-      "score": 46,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#ffffff"
       }
     },
     {
@@ -2471,7 +2471,7 @@ window.NHL_DATA = {
       "name": "Stian Solberg",
       "pos": "D",
       "teamCode": "ANA",
-      "age": 20,
+      "age": 21,
       "country": "Norway",
       "birthCountry": "NOR",
       "colors": {
@@ -24239,72 +24239,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8477971,
-      "first": "Andreas",
-      "last": "Englund",
-      "name": "Andreas Englund",
-      "pos": "D",
-      "teamCode": "CGY",
-      "age": 30,
-      "country": "Sweden",
-      "birthCountry": "SWE",
-      "colors": {
-        "primary": "#c8102e",
-        "secondary": "#f1be48"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8477971.png",
-      "score": 45,
-      "stats": {
-        "gp": 3,
-        "g": 0,
-        "a": 0,
-        "p": 0,
-        "pm": -3,
-        "toi": 15.2,
-        "shots": 3
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        45
-      ]
-    },
-    {
-      "id": 8477971,
-      "first": "Andreas",
-      "last": "Englund",
-      "name": "Andreas Englund",
-      "pos": "D",
-      "teamCode": "DET",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
-      "colors": {
-        "primary": "#ce1126",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477971.png",
-      "score": 45,
-      "stats": {
-        "gp": 24,
-        "g": 1,
-        "a": 1,
-        "p": 2,
-        "pm": 1,
-        "toi": 14.1,
-        "shots": 10
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        45
-      ]
-    },
-    {
       "id": 8483395,
       "first": "Arshdeep",
       "last": "Bains",
@@ -26052,6 +25986,72 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8477971,
+      "first": "Andreas",
+      "last": "Englund",
+      "name": "Andreas Englund",
+      "pos": "D",
+      "teamCode": "DET",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
+      "colors": {
+        "primary": "#ce1126",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477971.png",
+      "score": 43,
+      "stats": {
+        "gp": 24,
+        "g": 1,
+        "a": 1,
+        "p": 2,
+        "pm": 1,
+        "toi": 14.1,
+        "shots": 10
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        43
+      ]
+    },
+    {
+      "id": 8477971,
+      "first": "Andreas",
+      "last": "Englund",
+      "name": "Andreas Englund",
+      "pos": "D",
+      "teamCode": "CGY",
+      "age": 30,
+      "country": "Sweden",
+      "birthCountry": "SWE",
+      "colors": {
+        "primary": "#c8102e",
+        "secondary": "#f1be48"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8477971.png",
+      "score": 43,
+      "stats": {
+        "gp": 3,
+        "g": 0,
+        "a": 0,
+        "p": 0,
+        "pm": -3,
+        "toi": 15.2,
+        "shots": 3
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        43
+      ]
+    },
+    {
       "id": 8483808,
       "first": "Andrei",
       "last": "Kuzmenko",
@@ -27675,7 +27675,7 @@ window.NHL_DATA = {
       "name": "Tyson Kozak",
       "pos": "C",
       "teamCode": "BUF",
-      "age": 23,
+      "age": 24,
       "country": "Canada",
       "birthCountry": "CAN",
       "colors": {
@@ -41496,9 +41496,9 @@ window.NHL_DATA = {
         "city": "Carolina Hurricanes",
         "era": "2019–present",
         "cups": 0,
-        "dynastyScore": 53.2,
+        "dynastyScore": 53.8,
         "threshold": 89.7,
-        "gap": 36.5,
+        "gap": 35.9,
         "note": "6 straight playoff runs · no Cup yet",
         "needs": "Needs at least one Cup + years of dominance",
         "colors": {
@@ -41512,9 +41512,9 @@ window.NHL_DATA = {
         "city": "Edmonton Oilers",
         "era": "2021–present",
         "cups": 0,
-        "dynastyScore": 50.0,
+        "dynastyScore": 49.4,
         "threshold": 89.7,
-        "gap": 39.7,
+        "gap": 40.3,
         "note": "McDavid era · 2024 & 2025 Stanley Cup Finals",
         "needs": "Needs at least one Cup + years of dominance",
         "colors": {
@@ -41662,24 +41662,6 @@ window.NHL_DATA = {
         "prevRank": 4
       },
       {
-        "id": 8484859,
-        "name": "Stian Solberg",
-        "pos": "D",
-        "teamCode": "ANA",
-        "country": "Norway",
-        "colors": {
-          "primary": "#f47a38",
-          "secondary": "#b9975b"
-        },
-        "age": 20,
-        "currentScore": 72,
-        "projectedScore": 61.3,
-        "threshold": 93.1,
-        "gap": 31.8,
-        "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 5
-      },
-      {
         "id": 8484762,
         "name": "Beckett Sennecke",
         "pos": "RW",
@@ -41768,6 +41750,24 @@ window.NHL_DATA = {
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
         "prevRank": 10
+      },
+      {
+        "id": 8484859,
+        "name": "Stian Solberg",
+        "pos": "D",
+        "teamCode": "ANA",
+        "country": "Norway",
+        "colors": {
+          "primary": "#f47a38",
+          "secondary": "#b9975b"
+        },
+        "age": 21,
+        "currentScore": 72,
+        "projectedScore": 59.3,
+        "threshold": 93.1,
+        "gap": 33.8,
+        "note": "Strong pedigree — leap to elite level needed",
+        "prevRank": 5
       }
     ]
   },
@@ -41816,10 +41816,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-28 23:29 UTC",
+  "LAST_UPDATE": "2026-12-29 02:57 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-28T23:29:15Z"
+    "standingsDateTimeUtc": "2026-12-29T02:57:30Z"
   }
 };

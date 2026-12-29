@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-28 23:31 UTC",
+  "UPDATED": "2026-12-29 03:00 UTC",
   "EVENTS": [
     {
       "id": "nascar:win:NASCAR Cup Series at Miami:Ryan Blaney",
@@ -27,14 +27,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
-      "sport": "motogp",
-      "detail": "MotoGP",
-      "text": "Marco Bezzecchi ganó el Valencian motorcycle Grand Prix",
-      "weight": 100,
-      "firstSeen": "2026-12-14"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
       "sport": "nhl",
       "detail": "NHL",
@@ -51,24 +43,6 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.players:new1:Joe Burrow",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-road-to-glory",
-      "text": "Joe Burrow es nuevo nº1 · Road to Glory",
-      "weight": 92,
-      "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.teams:new1:Boston Celtics",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-dinastias",
-      "text": "Boston Celtics es nuevo nº1 · dinastías",
-      "weight": 92,
-      "firstSeen": "2026-12-14"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Cutter Gauthier",
@@ -179,15 +153,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-14"
-    },
-    {
       "id": "rank:nfl:ROAD_TO_GLORY.players:out:C.J. Stroud",
       "sport": "nfl",
       "detail": "NFL",
@@ -286,12 +251,12 @@ window.GLORY_DATA = {
       "Cole Hutson",
       "Macklin Celebrini",
       "Lane Hutson",
-      "Stian Solberg",
       "Beckett Sennecke",
       "Jackson LaCombe",
       "Cutter Gauthier",
       "Connor Bedard",
-      "Zach Benson"
+      "Zach Benson",
+      "Stian Solberg"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
