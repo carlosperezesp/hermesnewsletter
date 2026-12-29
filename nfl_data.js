@@ -72,6 +72,29 @@ window.NFL_DATA = {
       }
     },
     {
+      "code": "DET",
+      "city": "Detroit Lions",
+      "shortName": "Detroit",
+      "commonName": "Lions",
+      "conf": "NFC",
+      "div": "NFC North",
+      "gp": 15,
+      "w": 12,
+      "l": 3,
+      "t": 0,
+      "winPct": 0.8,
+      "pf": 418,
+      "pa": 329,
+      "pd": 89,
+      "seed": 5,
+      "score": 69,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "colors": {
+        "primary": "#0076b6",
+        "secondary": "#b0b7bc"
+      }
+    },
+    {
       "code": "JAX",
       "city": "Jacksonville Jaguars",
       "shortName": "Jacksonville",
@@ -92,29 +115,6 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#006778",
         "secondary": "#9f792c"
-      }
-    },
-    {
-      "code": "DET",
-      "city": "Detroit Lions",
-      "shortName": "Detroit",
-      "commonName": "Lions",
-      "conf": "NFC",
-      "div": "NFC North",
-      "gp": 14,
-      "w": 11,
-      "l": 3,
-      "t": 0,
-      "winPct": 0.786,
-      "pf": 401,
-      "pa": 319,
-      "pd": 82,
-      "seed": 5,
-      "score": 68,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "colors": {
-        "primary": "#0076b6",
-        "secondary": "#b0b7bc"
       }
     },
     {
@@ -247,7 +247,7 @@ window.NFL_DATA = {
       "pf": 422,
       "pa": 380,
       "pd": 42,
-      "seed": 4,
+      "seed": 3,
       "score": 50,
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
       "colors": {
@@ -325,29 +325,6 @@ window.NFL_DATA = {
       }
     },
     {
-      "code": "NYG",
-      "city": "New York Giants",
-      "shortName": "New York",
-      "commonName": "Giants",
-      "conf": "NFC",
-      "div": "NFC East",
-      "gp": 14,
-      "w": 8,
-      "l": 5,
-      "t": 1,
-      "winPct": 0.607,
-      "pf": 314,
-      "pa": 328,
-      "pd": -14,
-      "seed": 3,
-      "score": 48,
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "colors": {
-        "primary": "#0b2265",
-        "secondary": "#a71930"
-      }
-    },
-    {
       "code": "CLE",
       "city": "Cleveland Browns",
       "shortName": "Cleveland",
@@ -368,6 +345,29 @@ window.NFL_DATA = {
       "colors": {
         "primary": "#311d00",
         "secondary": "#ff3c00"
+      }
+    },
+    {
+      "code": "NYG",
+      "city": "New York Giants",
+      "shortName": "New York",
+      "commonName": "Giants",
+      "conf": "NFC",
+      "div": "NFC East",
+      "gp": 15,
+      "w": 8,
+      "l": 6,
+      "t": 1,
+      "winPct": 0.567,
+      "pf": 324,
+      "pa": 345,
+      "pd": -21,
+      "seed": 4,
+      "score": 44,
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "colors": {
+        "primary": "#0b2265",
+        "secondary": "#a71930"
       }
     },
     {
@@ -907,15 +907,15 @@ window.NFL_DATA = {
         "primary": "#0076b6",
         "secondary": "#b0b7bc"
       },
-      "score": 87,
+      "score": 90,
       "stats": {
         "type": "passing",
-        "cmp": 312,
-        "att": 456,
-        "pct": 68.4,
-        "yds": 3740,
+        "cmp": 336,
+        "att": 488,
+        "pct": 68.9,
+        "yds": 4015,
         "ypa": 8.2,
-        "td": 24,
+        "td": 25,
         "int": 5,
         "rushYds": 58,
         "rushTd": 0
@@ -1386,17 +1386,17 @@ window.NFL_DATA = {
         "primary": "#0b2265",
         "secondary": "#a71930"
       },
-      "score": 54,
+      "score": 56,
       "stats": {
         "type": "passing",
-        "cmp": 144,
-        "att": 246,
-        "pct": 58.5,
-        "yds": 1893,
-        "ypa": 7.7,
-        "td": 8,
+        "cmp": 160,
+        "att": 275,
+        "pct": 58.2,
+        "yds": 2075,
+        "ypa": 7.5,
+        "td": 9,
         "int": 6,
-        "rushYds": 149,
+        "rushYds": 154,
         "rushTd": 3
       }
     },
@@ -2176,6 +2176,23 @@ window.NFL_DATA = {
         "prevRank": 2
       },
       {
+        "id": 3046779,
+        "name": "Jared Goff",
+        "pos": "QB",
+        "teamCode": "DET",
+        "colors": {
+          "primary": "#0076b6",
+          "secondary": "#b0b7bc"
+        },
+        "age": 32,
+        "careerScore": 74.1,
+        "threshold": 90.0,
+        "gap": 15.9,
+        "rings": 0,
+        "note": "2–3 años de pico + varios anillos",
+        "prevRank": 4
+      },
+      {
         "id": 14880,
         "name": "Kirk Cousins",
         "pos": "QB",
@@ -2191,23 +2208,6 @@ window.NFL_DATA = {
         "rings": 0,
         "note": "2–3 años de pico + varios anillos",
         "prevRank": 3
-      },
-      {
-        "id": 3046779,
-        "name": "Jared Goff",
-        "pos": "QB",
-        "teamCode": "DET",
-        "colors": {
-          "primary": "#0076b6",
-          "secondary": "#b0b7bc"
-        },
-        "age": 32,
-        "careerScore": 72.1,
-        "threshold": 90.0,
-        "gap": 17.9,
-        "rings": 0,
-        "note": "2–3 años de pico + varios anillos",
-        "prevRank": 4
       },
       {
         "id": 12483,
@@ -2408,10 +2408,10 @@ window.NFL_DATA = {
           "secondary": "#a71930"
         },
         "age": 23,
-        "currentScore": 54,
-        "projectedScore": 59.9,
+        "currentScore": 56,
+        "projectedScore": 61.2,
         "threshold": 90.0,
-        "gap": 30.1,
+        "gap": 28.8,
         "note": "Joven con pedigrí — salto a elite pendiente",
         "prevRank": 6
       },
@@ -2464,7 +2464,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-29 03:47 UTC",
+  "LAST_UPDATE": "2026-12-29 13:32 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

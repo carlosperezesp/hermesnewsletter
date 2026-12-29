@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-29 03:50 UTC",
+  "UPDATED": "2026-12-29 13:35 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -282,8 +282,8 @@ window.GLORY_DATA = {
       "Boston Celtics",
       "Los Angeles Lakers",
       "San Antonio Spurs",
-      "Denver Nuggets",
       "Oklahoma City Thunder",
+      "Denver Nuggets",
       "Minnesota Timberwolves",
       "Golden State Warriors",
       "New York Knicks",
@@ -341,8 +341,8 @@ window.GLORY_DATA = {
     "nfl:ROAD_TO_GLORY.players": [
       "Joe Burrow",
       "Dak Prescott",
-      "Kirk Cousins",
       "Jared Goff",
+      "Kirk Cousins",
       "Matthew Stafford",
       "Jordan Love",
       "Brock Purdy",
