@@ -7147,9 +7147,9 @@ window.NHL_DATA = {
       "name": "Domenic DiVincentiis",
       "pos": "G",
       "teamCode": "WPG",
-      "age": 22,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#041e42",
         "secondary": "#7b303e"
@@ -25660,9 +25660,9 @@ window.NHL_DATA = {
       "name": "Rieger Lorenz",
       "pos": "LW",
       "teamCode": "MIN",
-      "age": 22,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -41867,10 +41867,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-29 13:31 UTC",
+  "LAST_UPDATE": "2026-12-29 15:14 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-29T13:31:30Z"
+    "standingsDateTimeUtc": "2026-12-29T15:13:45Z"
   }
 };
