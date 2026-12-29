@@ -4960,7 +4960,7 @@ window.NHL_DATA = {
         "p": 17,
         "pm": 26,
         "toi": 20.7,
-        "shots": 79
+        "shots": 80
       },
       "trajectory": [
         40,
@@ -6120,6 +6120,37 @@ window.NHL_DATA = {
       ]
     },
     {
+      "id": 8476883,
+      "first": "Andrei",
+      "last": "Vasilevskiy",
+      "name": "Andrei Vasilevskiy",
+      "pos": "G",
+      "teamCode": "TBL",
+      "age": 32,
+      "country": "Russia",
+      "birthCountry": "RUS",
+      "colors": {
+        "primary": "#002868",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
+      "score": 61,
+      "stats": {
+        "gp": 28,
+        "w": 13,
+        "svpct": 0.897,
+        "gaa": 2.57,
+        "so": 0
+      },
+      "trajectory": [
+        50,
+        54,
+        57,
+        60,
+        61
+      ]
+    },
+    {
       "id": 8484800,
       "first": "Berkly",
       "last": "Catton",
@@ -6971,37 +7002,6 @@ window.NHL_DATA = {
         "w": 1,
         "svpct": 0.958,
         "gaa": 1.0,
-        "so": 0
-      },
-      "trajectory": [
-        50,
-        54,
-        57,
-        60,
-        60
-      ]
-    },
-    {
-      "id": 8476883,
-      "first": "Andrei",
-      "last": "Vasilevskiy",
-      "name": "Andrei Vasilevskiy",
-      "pos": "G",
-      "teamCode": "TBL",
-      "age": 32,
-      "country": "Russia",
-      "birthCountry": "RUS",
-      "colors": {
-        "primary": "#002868",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
-      "score": 60,
-      "stats": {
-        "gp": 28,
-        "w": 13,
-        "svpct": 0.896,
-        "gaa": 2.57,
         "so": 0
       },
       "trajectory": [
@@ -11172,7 +11172,7 @@ window.NHL_DATA = {
         "p": 7,
         "pm": 16,
         "toi": 18.2,
-        "shots": 7
+        "shots": 8
       },
       "trajectory": [
         38,
@@ -15873,7 +15873,7 @@ window.NHL_DATA = {
         "p": 15,
         "pm": 1,
         "toi": 13.9,
-        "shots": 55
+        "shots": 54
       },
       "trajectory": [
         40,
@@ -17325,7 +17325,7 @@ window.NHL_DATA = {
         "p": 16,
         "pm": 15,
         "toi": 11.9,
-        "shots": 51
+        "shots": 52
       },
       "trajectory": [
         40,
@@ -24441,9 +24441,9 @@ window.NHL_DATA = {
       "name": "Dominic James",
       "pos": "C",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -24870,9 +24870,9 @@ window.NHL_DATA = {
       "name": "Adam Engstrom",
       "pos": "D",
       "teamCode": "MTL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 23,
+      "country": "Sweden",
+      "birthCountry": "SWE",
       "colors": {
         "primary": "#af1e2d",
         "secondary": "#192168"
@@ -24969,9 +24969,9 @@ window.NHL_DATA = {
       "name": "Brennan Othmann",
       "pos": "LW",
       "teamCode": "CGY",
-      "age": 23,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c8102e",
         "secondary": "#f1be48"
@@ -25167,9 +25167,9 @@ window.NHL_DATA = {
       "name": "Jakob Pelletier",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 25,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -26419,9 +26419,9 @@ window.NHL_DATA = {
       "name": "Florian Xhekaj",
       "pos": "LW",
       "teamCode": "MTL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#af1e2d",
         "secondary": "#192168"
@@ -30806,9 +30806,9 @@ window.NHL_DATA = {
       "name": "Nick Abruzzese",
       "pos": "C",
       "teamCode": "TBL",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 27,
+      "country": "United States",
+      "birthCountry": "USA",
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -41867,10 +41867,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-29 15:14 UTC",
+  "LAST_UPDATE": "2026-12-29 20:28 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-29T15:13:45Z"
+    "standingsDateTimeUtc": "2026-12-29T20:27:30Z"
   }
 };

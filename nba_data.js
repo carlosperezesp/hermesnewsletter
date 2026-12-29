@@ -5394,7 +5394,7 @@ window.NBA_DATA = {
       "name": "Draymond Green",
       "first": "Draymond",
       "last": "Green",
-      "pos": "F",
+      "pos": "PF",
       "teamCode": "GS",
       "age": 36,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
@@ -9251,7 +9251,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-29 15:14 UTC",
+  "LAST_UPDATE": "2026-12-29 20:28 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
