@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-29 20:58 UTC",
+  "UPDATED": "2026-12-30 01:23 UTC",
   "EVENTS": [
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
@@ -27,14 +27,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-20"
     },
     {
-      "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
-      "sport": "indycar",
-      "detail": "IndyCar",
-      "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
-      "weight": 100,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
       "sport": "nhl",
       "detail": "NHL",
@@ -51,6 +43,15 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mehedi Hasan Miraz",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "Mehedi Hasan Miraz entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Kirill Kaprizov",
@@ -152,13 +153,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Deni Avdija",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Deni Avdija entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-15"
+      "id": "rank:cricket:ROAD_TO_GLORY.players:out:Mohammad Abbas",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "Mohammad Abbas cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "rank:nfl:ROAD_TO_GLORY.players:out:C.J. Stroud",
@@ -195,15 +196,6 @@ window.GLORY_DATA = {
       "text": "Cade Cunningham cae del top-10 · jóvenes promesas",
       "weight": 74,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cameron Boozer",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Cameron Boozer cae del top-10 · jóvenes promesas",
-      "weight": 74,
-      "firstSeen": "2026-12-15"
     }
   ],
   "REPORTS": [],
@@ -582,14 +574,14 @@ window.GLORY_DATA = {
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",
-      "M Jansen",
       "JC Archer",
+      "M Jansen",
       "JJ Bumrah",
       "JC Tongue",
       "SR Harmer",
+      "Mehedi Hasan Miraz",
       "Taijul Islam",
       "SM Boland",
-      "Mohammad Abbas",
       "OE Robinson"
     ],
     "athletics:allTime:100m_m": [

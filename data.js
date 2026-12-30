@@ -5400,7 +5400,7 @@ window.NHL_DATA = {
       "name": "Igor Shesterkin",
       "pos": "G",
       "teamCode": "NYR",
-      "age": 30,
+      "age": 31,
       "country": "Russia",
       "birthCountry": "RUS",
       "colors": {
@@ -41867,10 +41867,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-29 20:56 UTC",
+  "LAST_UPDATE": "2026-12-30 01:20 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-29T20:56:15Z"
+    "standingsDateTimeUtc": "2026-12-30T01:19:45Z"
   }
 };

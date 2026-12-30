@@ -1,21 +1,47 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2026-12-29 20:57 UTC",
-  "LAST_MATCH": "2026-11-24",
+  "UPDATED": "2026-12-30 01:21 UTC",
+  "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",
     "file": "data_sources/rugby_mens_data.csv",
     "incremental": "ESPN scorepanel by national team/year",
     "historicalThrough": "2023-12-03",
-    "incrementalMatches": 348,
+    "incrementalMatches": 390,
     "teams": 162,
-    "matches": 10043,
-    "through": "2026-11-24"
+    "matches": 10085,
+    "through": "2026-11-29"
   },
   "IMPORTANCE": 3.5,
   "CALENDAR": {
     "recent": [],
-    "upcoming": []
+    "upcoming": [
+      {
+        "date": "2026-12-15",
+        "status": "scheduled",
+        "competition": "Autumn Nations Series",
+        "home": {
+          "name": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#00843d"
+          }
+        },
+        "away": {
+          "name": "Fiji",
+          "teamCode": "FIJ",
+          "colors": {
+            "primary": "#6ecff6",
+            "secondary": "#111111"
+          }
+        },
+        "homeScore": null,
+        "awayScore": null,
+        "venue": "",
+        "city": ""
+      }
+    ]
   },
   "ELO_MODEL": {
     "base": 1500.0,
@@ -34,230 +60,230 @@ window.RUGBY_DATA = {
       "name": "South Africa",
       "teamCode": "RSA",
       "country": "South Africa",
-      "elo": 2689.1,
-      "eloRaw": 2689.1,
-      "lastMatch": "2026-09-27",
-      "inactiveDays": 58,
-      "peakElo": 2722.9,
+      "elo": 2637.3,
+      "eloRaw": 2637.3,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
+      "peakElo": 2739.8,
       "peakDate": "2026-09-12",
       "worldCups": 4,
       "record": {
-        "w": 360,
-        "l": 180,
+        "w": 364,
+        "l": 183,
         "d": 25
       },
       "colors": {
         "primary": "#007a4d",
         "secondary": "#ffb612"
       },
-      "note": "360V-180D-25E · último 2026-09-27 · raw 2689"
+      "note": "364V-183D-25E · último 2026-11-29 · raw 2637"
     },
     {
       "rank": 2,
       "name": "New Zealand",
       "teamCode": "NZL",
       "country": "New Zealand",
-      "elo": 2616.2,
-      "eloRaw": 2616.2,
-      "lastMatch": "2026-10-17",
-      "inactiveDays": 38,
+      "elo": 2601.0,
+      "eloRaw": 2601.0,
+      "lastMatch": "2026-11-28",
+      "inactiveDays": 1,
       "peakElo": 2749.6,
       "peakDate": "2016-10-22",
       "worldCups": 3,
       "record": {
-        "w": 554,
-        "l": 144,
+        "w": 559,
+        "l": 146,
         "d": 26
       },
       "colors": {
         "primary": "#111111",
         "secondary": "#d8d8d8"
       },
-      "note": "554V-144D-26E · último 2026-10-17 · raw 2616"
+      "note": "559V-146D-26E · último 2026-11-28 · raw 2601"
     },
     {
       "rank": 3,
       "name": "Ireland",
       "teamCode": "IRE",
       "country": "Ireland",
-      "elo": 2556.2,
-      "eloRaw": 2556.2,
-      "lastMatch": "2026-03-14",
-      "inactiveDays": 255,
+      "elo": 2584.0,
+      "eloRaw": 2584.0,
+      "lastMatch": "2026-11-27",
+      "inactiveDays": 2,
       "peakElo": 2684.1,
       "peakDate": "2023-10-07",
       "worldCups": 0,
       "record": {
-        "w": 377,
-        "l": 347,
+        "w": 383,
+        "l": 348,
         "d": 64
       },
       "colors": {
         "primary": "#169b62",
         "secondary": "#ff883e"
       },
-      "note": "377V-347D-64E · último 2026-03-14 · raw 2556"
+      "note": "383V-348D-64E · último 2026-11-27 · raw 2584"
     },
     {
       "rank": 4,
       "name": "France",
       "teamCode": "FRA",
       "country": "France",
-      "elo": 2511.6,
-      "eloRaw": 2511.6,
-      "lastMatch": "2026-03-14",
-      "inactiveDays": 255,
+      "elo": 2583.7,
+      "eloRaw": 2583.7,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
       "peakElo": 2587.1,
       "peakDate": "2025-03-15",
       "worldCups": 0,
       "record": {
-        "w": 572,
-        "l": 344,
+        "w": 578,
+        "l": 345,
         "d": 38
       },
       "colors": {
         "primary": "#1d4f91",
         "secondary": "#d80f2a"
       },
-      "note": "572V-344D-38E · último 2026-03-14 · raw 2512"
+      "note": "578V-345D-38E · último 2026-11-29 · raw 2584"
     },
     {
       "rank": 5,
       "name": "England",
       "teamCode": "ENG",
       "country": "England",
-      "elo": 2382.2,
-      "eloRaw": 2382.2,
-      "lastMatch": "2026-03-14",
-      "inactiveDays": 255,
+      "elo": 2455.0,
+      "eloRaw": 2455.0,
+      "lastMatch": "2026-11-28",
+      "inactiveDays": 1,
       "peakElo": 2568.0,
       "peakDate": "2019-10-26",
       "worldCups": 1,
       "record": {
-        "w": 455,
-        "l": 308,
+        "w": 460,
+        "l": 310,
         "d": 82
       },
       "colors": {
         "primary": "#ffffff",
         "secondary": "#cf142b"
       },
-      "note": "455V-308D-82E · último 2026-03-14 · raw 2382"
+      "note": "460V-310D-82E · último 2026-11-28 · raw 2455"
     },
     {
       "rank": 6,
       "name": "Scotland",
       "teamCode": "SCO",
       "country": "Scotland",
-      "elo": 2331.2,
-      "eloRaw": 2331.2,
-      "lastMatch": "2026-03-14",
-      "inactiveDays": 255,
-      "peakElo": 2365.2,
-      "peakDate": "2025-02-01",
+      "elo": 2339.6,
+      "eloRaw": 2339.6,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
+      "peakElo": 2384.1,
+      "peakDate": "2026-07-18",
       "worldCups": 0,
       "record": {
-        "w": 344,
-        "l": 393,
+        "w": 348,
+        "l": 396,
         "d": 63
       },
       "colors": {
         "primary": "#005eb8",
         "secondary": "#ffffff"
       },
-      "note": "344V-393D-63E · último 2026-03-14 · raw 2331"
+      "note": "348V-396D-63E · último 2026-11-29 · raw 2340"
     },
     {
       "rank": 7,
       "name": "Argentina",
       "teamCode": "ARG",
       "country": "Argentina",
-      "elo": 2295.7,
-      "eloRaw": 2295.7,
-      "lastMatch": "2026-09-05",
-      "inactiveDays": 80,
+      "elo": 2293.8,
+      "eloRaw": 2293.8,
+      "lastMatch": "2026-11-29",
+      "inactiveDays": 0,
       "peakElo": 2354.6,
       "peakDate": "2025-11-16",
       "worldCups": 0,
       "record": {
-        "w": 258,
-        "l": 230,
+        "w": 261,
+        "l": 234,
         "d": 14
       },
       "colors": {
         "primary": "#75aadb",
         "secondary": "#f6b40e"
       },
-      "note": "258V-230D-14E · último 2026-09-05 · raw 2296"
+      "note": "261V-234D-14E · último 2026-11-29 · raw 2294"
     },
     {
       "rank": 8,
       "name": "Australia",
       "teamCode": "AUS",
       "country": "Australia",
-      "elo": 2285.6,
-      "eloRaw": 2285.6,
-      "lastMatch": "2026-10-17",
-      "inactiveDays": 38,
+      "elo": 2269.2,
+      "eloRaw": 2269.2,
+      "lastMatch": "2026-11-27",
+      "inactiveDays": 2,
       "peakElo": 2471.1,
       "peakDate": "2015-10-25",
       "worldCups": 2,
       "record": {
-        "w": 352,
-        "l": 336,
+        "w": 354,
+        "l": 341,
         "d": 21
       },
       "colors": {
         "primary": "#ffcd00",
         "secondary": "#00843d"
       },
-      "note": "352V-336D-21E · último 2026-10-17 · raw 2286"
+      "note": "354V-341D-21E · último 2026-11-27 · raw 2269"
     },
     {
       "rank": 9,
       "name": "Fiji",
       "teamCode": "FIJ",
       "country": "Fiji",
-      "elo": 2244.2,
-      "eloRaw": 2244.2,
-      "lastMatch": "2026-10-24",
-      "inactiveDays": 31,
+      "elo": 2157.1,
+      "eloRaw": 2157.1,
+      "lastMatch": "2026-11-27",
+      "inactiveDays": 2,
       "peakElo": 2249.9,
       "peakDate": "2025-09-21",
       "worldCups": 0,
       "record": {
-        "w": 184,
-        "l": 164,
+        "w": 185,
+        "l": 170,
         "d": 11
       },
       "colors": {
         "primary": "#6ecff6",
         "secondary": "#111111"
       },
-      "note": "184V-164D-11E · último 2026-10-24 · raw 2244"
+      "note": "185V-170D-11E · último 2026-11-27 · raw 2157"
     },
     {
       "rank": 10,
-      "name": "Italy",
-      "teamCode": "ITA",
-      "country": "Italy",
-      "elo": 2138.4,
-      "eloRaw": 2138.4,
-      "lastMatch": "2026-03-14",
-      "inactiveDays": 255,
-      "peakElo": 2181.6,
-      "peakDate": "2026-03-07",
+      "name": "Wales",
+      "teamCode": "WAL",
+      "country": "Wales",
+      "elo": 2150.9,
+      "eloRaw": 2150.9,
+      "lastMatch": "2026-11-28",
+      "inactiveDays": 1,
+      "peakElo": 2470.8,
+      "peakDate": "2019-03-16",
       "worldCups": 0,
       "record": {
-        "w": 215,
-        "l": 334,
-        "d": 15
+        "w": 418,
+        "l": 362,
+        "d": 49
       },
       "colors": {
-        "primary": "#0066b3",
-        "secondary": "#009246"
+        "primary": "#c8102e",
+        "secondary": "#ffffff"
       },
-      "note": "215V-334D-15E · último 2026-03-14 · raw 2138"
+      "note": "418V-362D-49E · último 2026-11-28 · raw 2151"
     }
   ],
   "ROAD_TO_GLORY": {

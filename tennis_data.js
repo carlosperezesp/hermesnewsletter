@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-29 20:58 UTC
+// Auto-generated 2026-12-30 01:23 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-29 20:58 UTC",
+  "UPDATED": "2026-12-30 01:23 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -58,7 +58,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 25.9,
       "prevListRank": 2,
-      "prevActiveScore": 96.9
+      "prevActiveScore": 90.9
     },
     {
       "id": "100644",
@@ -1040,7 +1040,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 37,
-      "prevActiveScore": 69.9
+      "prevActiveScore": 63.9
     },
     {
       "id": "209260",
@@ -2834,7 +2834,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
       "prevListRank": 101,
-      "prevActiveScore": 52.8
+      "prevActiveScore": 49.4
     },
     {
       "id": "207686",
@@ -2976,7 +2976,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 106,
-      "prevActiveScore": 62.1
+      "prevActiveScore": 48.7
     },
     {
       "id": "126128",
@@ -3090,7 +3090,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
       "prevListRank": 110,
-      "prevActiveScore": 50.8
+      "prevActiveScore": 47.4
     },
     {
       "id": "207681",
@@ -3176,7 +3176,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 113,
-      "prevActiveScore": 59.7
+      "prevActiveScore": 46.3
     },
     {
       "id": "208021",
@@ -3486,7 +3486,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 124,
-      "prevActiveScore": 52.0
+      "prevActiveScore": 42.0
     },
     {
       "id": "124116",
@@ -3628,7 +3628,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 129,
-      "prevActiveScore": 53.8
+      "prevActiveScore": 38.8
     },
     {
       "id": "210748",
@@ -3686,7 +3686,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 131,
-      "prevActiveScore": 52.9
+      "prevActiveScore": 37.9
     },
     {
       "id": "208852",
@@ -3716,7 +3716,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 132,
-      "prevActiveScore": 47.5
+      "prevActiveScore": 37.5
     },
     {
       "id": "202261",
@@ -3746,7 +3746,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 133,
-      "prevActiveScore": 43.2
+      "prevActiveScore": 37.2
     },
     {
       "id": "205734",
@@ -3776,7 +3776,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
-      "prevActiveScore": 51.8
+      "prevActiveScore": 36.8
     },
     {
       "id": "207352",
@@ -3806,7 +3806,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 135,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "200436",
@@ -3836,7 +3836,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 136,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "206889",
@@ -3866,7 +3866,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 137,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "123828",
@@ -3896,7 +3896,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 138,
-      "prevActiveScore": 45.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "208013",
@@ -3926,7 +3926,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 139,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "124079",
@@ -3956,7 +3956,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 140,
-      "prevActiveScore": 41.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "127339",
@@ -3986,7 +3986,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 141,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "208859",
@@ -4016,7 +4016,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "200647",
@@ -4046,7 +4046,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 143,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "200711",
@@ -4076,7 +4076,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 144,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "209262",
@@ -4106,7 +4106,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 145,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "208278",
@@ -4136,7 +4136,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 146,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "208361",
@@ -4166,7 +4166,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 147,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "210536",
@@ -4196,7 +4196,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 148,
-      "prevActiveScore": 48.4
+      "prevActiveScore": 35.0
     },
     {
       "id": "212063",
@@ -4226,7 +4226,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 149,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "210464",
@@ -4256,7 +4256,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 150,
-      "prevActiveScore": 48.4
+      "prevActiveScore": 35.0
     }
   ],
   "WTA": [
@@ -5492,7 +5492,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 44,
-      "prevActiveScore": 67.5
+      "prevActiveScore": 63.8
     },
     {
       "id": "220750",
@@ -6166,7 +6166,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 68,
-      "prevActiveScore": 61.0
+      "prevActiveScore": 57.3
     },
     {
       "id": "238184",
@@ -6868,7 +6868,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 93,
-      "prevActiveScore": 66.1
+      "prevActiveScore": 51.1
     },
     {
       "id": "222601",
@@ -6982,7 +6982,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 97,
-      "prevActiveScore": 55.9
+      "prevActiveScore": 49.9
     },
     {
       "id": "215453",
@@ -7096,7 +7096,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 101,
-      "prevActiveScore": 64.2
+      "prevActiveScore": 49.2
     },
     {
       "id": "203514",
@@ -7126,7 +7126,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 102,
-      "prevActiveScore": 59.0
+      "prevActiveScore": 49.0
     },
     {
       "id": "247669",
@@ -7156,7 +7156,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 103,
-      "prevActiveScore": 55.0
+      "prevActiveScore": 49.0
     },
     {
       "id": "210622",
@@ -7186,7 +7186,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 104,
-      "prevActiveScore": 63.8
+      "prevActiveScore": 48.8
     },
     {
       "id": "215020",
@@ -7356,7 +7356,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 110,
-      "prevActiveScore": 50.5
+      "prevActiveScore": 46.8
     },
     {
       "id": "243420",
@@ -7414,7 +7414,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 112,
-      "prevActiveScore": 52.5
+      "prevActiveScore": 46.5
     },
     {
       "id": "221039",
@@ -7472,7 +7472,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 114,
-      "prevActiveScore": 51.2
+      "prevActiveScore": 45.2
     },
     {
       "id": "263644",
@@ -7530,7 +7530,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 116,
-      "prevActiveScore": 54.4
+      "prevActiveScore": 44.4
     },
     {
       "id": "215899",
@@ -7728,7 +7728,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 123,
-      "prevActiveScore": 46.0
+      "prevActiveScore": 42.3
     },
     {
       "id": "221406",
@@ -7758,7 +7758,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 124,
-      "prevActiveScore": 45.7
+      "prevActiveScore": 42.0
     },
     {
       "id": "215936",
@@ -7816,7 +7816,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 126,
-      "prevActiveScore": 56.0
+      "prevActiveScore": 41.0
     },
     {
       "id": "214593",
@@ -7874,7 +7874,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 128,
-      "prevActiveScore": 55.5
+      "prevActiveScore": 40.5
     },
     {
       "id": "260664",
@@ -7904,7 +7904,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 129,
-      "prevActiveScore": 55.3
+      "prevActiveScore": 40.3
     },
     {
       "id": "220416",
@@ -7990,7 +7990,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 132,
-      "prevActiveScore": 48.6
+      "prevActiveScore": 38.6
     },
     {
       "id": "220662",
@@ -8004,7 +8004,7 @@ window.TENNIS_DATA = {
       "secondary": "#FFFFFF",
       "activeScore": 37.6,
       "legendScore": 12.3,
-      "age": 26,
+      "age": 27,
       "surface": {
         "hard": 0.167,
         "clay": null,
@@ -8048,7 +8048,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
-      "prevActiveScore": 52.4
+      "prevActiveScore": 37.4
     },
     {
       "id": "215037",
@@ -8078,7 +8078,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 135,
-      "prevActiveScore": 47.1
+      "prevActiveScore": 37.1
     },
     {
       "id": "215571",
@@ -8108,7 +8108,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 136,
-      "prevActiveScore": 46.7
+      "prevActiveScore": 36.7
     },
     {
       "id": "220466",
@@ -8138,7 +8138,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 137,
-      "prevActiveScore": 51.4
+      "prevActiveScore": 36.4
     },
     {
       "id": "220742",
@@ -8168,7 +8168,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 138,
-      "prevActiveScore": 51.2
+      "prevActiveScore": 36.2
     },
     {
       "id": "210886",
@@ -8254,7 +8254,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 141,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "221236",
@@ -8284,7 +8284,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
-      "prevActiveScore": 45.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "221307",
@@ -8314,7 +8314,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 143,
-      "prevActiveScore": 45.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "211814",
@@ -8372,7 +8372,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 145,
-      "prevActiveScore": 41.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "236955",
@@ -8402,7 +8402,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 146,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "223168",
@@ -8432,7 +8432,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 147,
-      "prevActiveScore": 45.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "215042",
@@ -8462,7 +8462,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 148,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "222559",
@@ -8492,7 +8492,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 149,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     },
     {
       "id": "214461",
@@ -8522,7 +8522,7 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 150,
-      "prevActiveScore": 50.0
+      "prevActiveScore": 35.0
     }
   ],
   "ATP_CHANGES": {
@@ -9112,6 +9112,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         100.0
+      ],
+      [
+        "20261230",
+        100.0
       ]
     ],
     "207989": [
@@ -9145,6 +9149,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        90.9
+      ],
+      [
+        "20261230",
         90.9
       ]
     ],
@@ -9180,6 +9188,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         86.9
+      ],
+      [
+        "20261230",
+        86.9
       ]
     ],
     "104925": [
@@ -9213,6 +9225,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        86.2
+      ],
+      [
+        "20261230",
         86.2
       ]
     ],
@@ -9248,6 +9264,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         83.5
+      ],
+      [
+        "20261230",
+        83.5
       ]
     ],
     "126205": [
@@ -9281,6 +9301,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        79.6
+      ],
+      [
+        "20261230",
         79.6
       ]
     ],
@@ -9316,6 +9340,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         79.5
+      ],
+      [
+        "20261230",
+        79.5
       ]
     ],
     "212588": [
@@ -9349,6 +9377,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        78.2
+      ],
+      [
+        "20261230",
         78.2
       ]
     ],
@@ -9384,6 +9416,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         77.9
+      ],
+      [
+        "20261230",
+        77.9
       ]
     ],
     "207518": [
@@ -9417,6 +9453,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        76.8
+      ],
+      [
+        "20261230",
         76.8
       ]
     ],
@@ -9452,6 +9492,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         75.2
+      ],
+      [
+        "20261230",
+        75.2
       ]
     ],
     "200282": [
@@ -9485,6 +9529,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        75.0
+      ],
+      [
+        "20261230",
         75.0
       ]
     ],
@@ -9520,6 +9568,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         74.9
+      ],
+      [
+        "20261230",
+        74.9
       ]
     ],
     "208103": [
@@ -9553,6 +9605,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        74.7
+      ],
+      [
+        "20261230",
         74.7
       ]
     ],
@@ -9588,6 +9644,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         74.4
+      ],
+      [
+        "20261230",
+        74.4
       ]
     ],
     "126203": [
@@ -9621,6 +9681,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        74.3
+      ],
+      [
+        "20261230",
         74.3
       ]
     ],
@@ -9656,6 +9720,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         74.2
+      ],
+      [
+        "20261230",
+        74.2
       ]
     ],
     "122330": [
@@ -9689,6 +9757,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        72.9
+      ],
+      [
+        "20261230",
         72.9
       ]
     ],
@@ -9724,6 +9796,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         72.8
+      ],
+      [
+        "20261230",
+        72.8
       ]
     ],
     "126094": [
@@ -9757,6 +9833,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        72.7
+      ],
+      [
+        "20261230",
         72.7
       ]
     ],
@@ -9792,6 +9872,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         72.6
+      ],
+      [
+        "20261230",
+        72.6
       ]
     ],
     "200473": [
@@ -9825,6 +9909,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        72.5
+      ],
+      [
+        "20261230",
         72.5
       ]
     ],
@@ -9860,6 +9948,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         71.8
+      ],
+      [
+        "20261230",
+        71.8
       ]
     ],
     "210696": [
@@ -9893,6 +9985,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        71.5
+      ],
+      [
+        "20261230",
         71.5
       ]
     ],
@@ -9928,6 +10024,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         69.7
+      ],
+      [
+        "20261230",
+        69.7
       ]
     ],
     "111575": [
@@ -9961,6 +10061,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        68.2
+      ],
+      [
+        "20261230",
         68.2
       ]
     ],
@@ -9996,6 +10100,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         67.1
+      ],
+      [
+        "20261230",
+        67.1
       ]
     ],
     "209860": [
@@ -10029,6 +10137,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        66.7
+      ],
+      [
+        "20261230",
         66.7
       ]
     ],
@@ -10064,6 +10176,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         65.5
+      ],
+      [
+        "20261230",
+        65.5
       ]
     ],
     "128034": [
@@ -10097,6 +10213,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        65.4
+      ],
+      [
+        "20261230",
         65.4
       ]
     ],
@@ -10132,6 +10252,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         65.0
+      ],
+      [
+        "20261230",
+        65.0
       ]
     ],
     "126774": [
@@ -10165,6 +10289,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        64.9
+      ],
+      [
+        "20261230",
         64.9
       ]
     ],
@@ -10200,6 +10328,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         64.6
+      ],
+      [
+        "20261230",
+        64.6
       ]
     ],
     "202058": [
@@ -10233,6 +10365,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        64.6
+      ],
+      [
+        "20261230",
         64.6
       ]
     ],
@@ -10268,6 +10404,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         64.4
+      ],
+      [
+        "20261230",
+        64.4
       ]
     ],
     "207830": [
@@ -10301,6 +10441,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        64.3
+      ],
+      [
+        "20261230",
         64.3
       ]
     ],
@@ -10336,6 +10480,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         63.9
+      ],
+      [
+        "20261230",
+        63.9
       ]
     ],
     "209260": [
@@ -10369,6 +10517,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        63.8
+      ],
+      [
+        "20261230",
         63.8
       ]
     ],
@@ -10404,6 +10556,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         63.5
+      ],
+      [
+        "20261230",
+        63.5
       ]
     ],
     "144869": [
@@ -10437,6 +10593,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        63.1
+      ],
+      [
+        "20261230",
         63.1
       ]
     ],
@@ -10472,6 +10632,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         62.8
+      ],
+      [
+        "20261230",
+        62.8
       ]
     ],
     "208286": [
@@ -10505,6 +10669,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        62.7
+      ],
+      [
+        "20261230",
         62.7
       ]
     ],
@@ -10540,6 +10708,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         62.6
+      ],
+      [
+        "20261230",
+        62.6
       ]
     ],
     "122298": [
@@ -10573,6 +10745,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        61.6
+      ],
+      [
+        "20261230",
         61.6
       ]
     ],
@@ -10608,6 +10784,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         61.6
+      ],
+      [
+        "20261230",
+        61.6
       ]
     ],
     "210084": [
@@ -10641,6 +10821,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        61.0
+      ],
+      [
+        "20261230",
         61.0
       ]
     ],
@@ -10676,6 +10860,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         60.5
+      ],
+      [
+        "20261230",
+        60.5
       ]
     ],
     "209226": [
@@ -10709,6 +10897,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        60.2
+      ],
+      [
+        "20261230",
         60.2
       ]
     ],
@@ -10744,6 +10936,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         60.0
+      ],
+      [
+        "20261230",
+        60.0
       ]
     ],
     "209920": [
@@ -10777,6 +10973,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        59.9
+      ],
+      [
+        "20261230",
         59.9
       ]
     ],
@@ -10812,6 +11012,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         59.9
+      ],
+      [
+        "20261230",
+        59.9
       ]
     ],
     "144719": [
@@ -10845,6 +11049,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        59.0
+      ],
+      [
+        "20261230",
         59.0
       ]
     ],
@@ -10880,6 +11088,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         58.6
+      ],
+      [
+        "20261230",
+        58.6
       ]
     ],
     "200267": [
@@ -10913,6 +11125,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        58.5
+      ],
+      [
+        "20261230",
         58.5
       ]
     ],
@@ -10948,6 +11164,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         58.3
+      ],
+      [
+        "20261230",
+        58.3
       ]
     ],
     "120770": [
@@ -10981,6 +11201,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.7
+      ],
+      [
+        "20261230",
         57.7
       ]
     ],
@@ -11016,6 +11240,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.7
+      ],
+      [
+        "20261230",
+        57.7
       ]
     ],
     "200240": [
@@ -11049,6 +11277,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.2
+      ],
+      [
+        "20261230",
         57.2
       ]
     ],
@@ -11084,6 +11316,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.1
+      ],
+      [
+        "20261230",
+        57.1
       ]
     ],
     "202104": [
@@ -11117,6 +11353,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.1
+      ],
+      [
+        "20261230",
         57.1
       ]
     ],
@@ -11152,6 +11392,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         56.8
+      ],
+      [
+        "20261230",
+        56.8
       ]
     ],
     "133430": [
@@ -11185,6 +11429,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        56.5
+      ],
+      [
+        "20261230",
         56.5
       ]
     ],
@@ -11220,6 +11468,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         56.3
+      ],
+      [
+        "20261230",
+        56.3
       ]
     ],
     "210262": [
@@ -11253,6 +11505,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        55.4
+      ],
+      [
+        "20261230",
         55.4
       ]
     ],
@@ -11288,6 +11544,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         55.1
+      ],
+      [
+        "20261230",
+        55.1
       ]
     ],
     "126504": [
@@ -11321,6 +11581,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        54.9
+      ],
+      [
+        "20261230",
         54.9
       ]
     ],
@@ -11356,6 +11620,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         54.8
+      ],
+      [
+        "20261230",
+        54.8
       ]
     ],
     "200116": [
@@ -11389,6 +11657,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        54.7
+      ],
+      [
+        "20261230",
         54.7
       ]
     ],
@@ -11424,6 +11696,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         54.2
+      ],
+      [
+        "20261230",
+        54.2
       ]
     ],
     "211776": [
@@ -11457,6 +11733,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        54.1
+      ],
+      [
+        "20261230",
         54.1
       ]
     ],
@@ -11492,6 +11772,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         53.8
+      ],
+      [
+        "20261230",
+        53.8
       ]
     ],
     "111794": [
@@ -11525,6 +11809,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        53.6
+      ],
+      [
+        "20261230",
         53.6
       ]
     ],
@@ -11560,6 +11848,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         53.5
+      ],
+      [
+        "20261230",
+        53.5
       ]
     ],
     "202385": [
@@ -11593,6 +11885,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        53.5
+      ],
+      [
+        "20261230",
         53.5
       ]
     ],
@@ -11628,6 +11924,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         53.3
+      ],
+      [
+        "20261230",
+        53.3
       ]
     ],
     "105227": [
@@ -11661,6 +11961,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        53.2
+      ],
+      [
+        "20261230",
         53.2
       ]
     ],
@@ -11696,6 +12000,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         53.0
+      ],
+      [
+        "20261230",
+        53.0
       ]
     ],
     "105916": [
@@ -11729,6 +12037,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.6
+      ],
+      [
+        "20261230",
         52.6
       ]
     ],
@@ -11764,6 +12076,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.5
+      ],
+      [
+        "20261230",
+        52.5
       ]
     ],
     "126952": [
@@ -11797,6 +12113,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.5
+      ],
+      [
+        "20261230",
         52.5
       ]
     ],
@@ -11832,6 +12152,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.4
+      ],
+      [
+        "20261230",
+        52.4
       ]
     ],
     "208597": [
@@ -11865,6 +12189,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.4
+      ],
+      [
+        "20261230",
         52.4
       ]
     ],
@@ -11900,6 +12228,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.4
+      ],
+      [
+        "20261230",
+        52.4
       ]
     ],
     "208233": [
@@ -11933,6 +12265,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.1
+      ],
+      [
+        "20261230",
         52.1
       ]
     ],
@@ -11968,6 +12304,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.6
+      ],
+      [
+        "20261230",
+        51.6
       ]
     ],
     "126127": [
@@ -12001,6 +12341,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.3
+      ],
+      [
+        "20261230",
         51.3
       ]
     ],
@@ -12036,6 +12380,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.1
+      ],
+      [
+        "20261230",
+        51.1
       ]
     ],
     "209147": [
@@ -12069,6 +12417,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.0
+      ],
+      [
+        "20261230",
         51.0
       ]
     ],
@@ -12104,6 +12456,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         50.8
+      ],
+      [
+        "20261230",
+        50.8
       ]
     ],
     "208024": [
@@ -12137,6 +12493,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.8
+      ],
+      [
+        "20261230",
         50.8
       ]
     ],
@@ -12172,6 +12532,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         50.7
+      ],
+      [
+        "20261230",
+        50.7
       ]
     ],
     "106218": [
@@ -12205,6 +12569,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.6
+      ],
+      [
+        "20261230",
         50.6
       ]
     ],
@@ -12240,6 +12608,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         50.6
+      ],
+      [
+        "20261230",
+        50.6
       ]
     ],
     "207411": [
@@ -12273,6 +12645,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.4
+      ],
+      [
+        "20261230",
         50.4
       ]
     ],
@@ -12308,6 +12684,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         50.2
+      ],
+      [
+        "20261230",
+        50.2
       ]
     ],
     "207494": [
@@ -12341,6 +12721,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.0
+      ],
+      [
+        "20261230",
         50.0
       ]
     ],
@@ -12376,6 +12760,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.8
+      ],
+      [
+        "20261230",
+        49.8
       ]
     ],
     "132283": [
@@ -12409,6 +12797,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.8
+      ],
+      [
+        "20261230",
         49.8
       ]
     ],
@@ -12444,6 +12836,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.7
+      ],
+      [
+        "20261230",
+        49.7
       ]
     ],
     "206499": [
@@ -12477,6 +12873,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.6
+      ],
+      [
+        "20261230",
         49.6
       ]
     ],
@@ -12512,6 +12912,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.4
+      ],
+      [
+        "20261230",
+        49.4
       ]
     ],
     "207686": [
@@ -12545,6 +12949,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.2
+      ],
+      [
+        "20261230",
         49.2
       ]
     ],
@@ -12580,6 +12988,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.0
+      ],
+      [
+        "20261230",
+        49.0
       ]
     ],
     "105477": [
@@ -12613,6 +13025,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.0
+      ],
+      [
+        "20261230",
         49.0
       ]
     ],
@@ -12648,6 +13064,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         48.7
+      ],
+      [
+        "20261230",
+        48.7
       ]
     ],
     "200624": [
@@ -12681,6 +13101,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        48.7
+      ],
+      [
+        "20261230",
         48.7
       ]
     ],
@@ -12716,6 +13140,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         48.6
+      ],
+      [
+        "20261230",
+        48.6
       ]
     ],
     "210319": [
@@ -12749,6 +13177,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        47.5
+      ],
+      [
+        "20261230",
         47.5
       ]
     ],
@@ -12784,6 +13216,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         47.5
+      ],
+      [
+        "20261230",
+        47.5
       ]
     ],
     "102093": [
@@ -12817,6 +13253,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        47.4
+      ],
+      [
+        "20261230",
         47.4
       ]
     ],
@@ -12852,6 +13292,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         47.0
+      ],
+      [
+        "20261230",
+        47.0
       ]
     ],
     "207182": [
@@ -12885,6 +13329,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        46.6
+      ],
+      [
+        "20261230",
         46.6
       ]
     ],
@@ -12920,6 +13368,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         46.3
+      ],
+      [
+        "20261230",
+        46.3
       ]
     ],
     "208021": [
@@ -12953,6 +13405,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        46.3
+      ],
+      [
+        "20261230",
         46.3
       ]
     ],
@@ -12988,6 +13444,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         45.9
+      ],
+      [
+        "20261230",
+        45.9
       ]
     ],
     "106000": [
@@ -13021,6 +13481,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        45.8
+      ],
+      [
+        "20261230",
         45.8
       ]
     ],
@@ -13056,6 +13520,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         45.6
+      ],
+      [
+        "20261230",
+        45.6
       ]
     ],
     "208659": [
@@ -13089,6 +13557,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        45.5
+      ],
+      [
+        "20261230",
         45.5
       ]
     ],
@@ -13124,6 +13596,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         45.1
+      ],
+      [
+        "20261230",
+        45.1
       ]
     ],
     "200514": [
@@ -13157,6 +13633,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        44.5
+      ],
+      [
+        "20261230",
         44.5
       ]
     ],
@@ -13192,6 +13672,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         44.0
+      ],
+      [
+        "20261230",
+        44.0
       ]
     ],
     "111513": [
@@ -13225,6 +13709,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        42.3
+      ],
+      [
+        "20261230",
         42.3
       ]
     ],
@@ -13260,6 +13748,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         42.3
+      ],
+      [
+        "20261230",
+        42.3
       ]
     ],
     "210012": [
@@ -13293,6 +13785,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        42.0
+      ],
+      [
+        "20261230",
         42.0
       ]
     ],
@@ -13328,6 +13824,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         40.6
+      ],
+      [
+        "20261230",
+        40.6
       ]
     ],
     "208316": [
@@ -13361,6 +13861,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        39.3
+      ],
+      [
+        "20261230",
         39.3
       ]
     ],
@@ -13396,6 +13900,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         38.9
+      ],
+      [
+        "20261230",
+        38.9
       ]
     ],
     "106198": [
@@ -13429,6 +13937,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        38.8
+      ],
+      [
+        "20261230",
         38.8
       ]
     ],
@@ -13464,6 +13976,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         38.8
+      ],
+      [
+        "20261230",
+        38.8
       ]
     ],
     "210748": [
@@ -13497,6 +14013,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        38.6
+      ],
+      [
+        "20261230",
         38.6
       ]
     ],
@@ -13532,6 +14052,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         37.9
+      ],
+      [
+        "20261230",
+        37.9
       ]
     ],
     "208852": [
@@ -13565,6 +14089,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        37.5
+      ],
+      [
+        "20261230",
         37.5
       ]
     ],
@@ -13600,6 +14128,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         37.2
+      ],
+      [
+        "20261230",
+        37.2
       ]
     ],
     "205734": [
@@ -13633,6 +14165,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        36.8
+      ],
+      [
+        "20261230",
         36.8
       ]
     ],
@@ -13668,6 +14204,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "200436": [
@@ -13701,6 +14241,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -13736,6 +14280,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "123828": [
@@ -13769,6 +14317,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -13804,6 +14356,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "124079": [
@@ -13837,6 +14393,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -13872,6 +14432,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "208859": [
@@ -13905,6 +14469,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -13940,6 +14508,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "200711": [
@@ -13973,6 +14545,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -14008,6 +14584,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "208278": [
@@ -14041,6 +14621,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -14076,6 +14660,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "210536": [
@@ -14109,6 +14697,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -14144,6 +14736,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "210464": [
@@ -14177,6 +14773,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ]
@@ -14214,6 +14814,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         100.0
+      ],
+      [
+        "20261230",
+        100.0
       ]
     ],
     "214981": [
@@ -14247,6 +14851,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        93.4
+      ],
+      [
+        "20261230",
         93.4
       ]
     ],
@@ -14282,6 +14890,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         92.4
+      ],
+      [
+        "20261230",
+        92.4
       ]
     ],
     "221103": [
@@ -14315,6 +14927,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        91.3
+      ],
+      [
+        "20261230",
         91.3
       ]
     ],
@@ -14350,6 +14966,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         90.6
+      ],
+      [
+        "20261230",
+        90.6
       ]
     ],
     "216146": [
@@ -14383,6 +15003,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        90.6
+      ],
+      [
+        "20261230",
         90.6
       ]
     ],
@@ -14418,6 +15042,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         90.5
+      ],
+      [
+        "20261230",
+        90.5
       ]
     ],
     "202468": [
@@ -14451,6 +15079,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        90.0
+      ],
+      [
+        "20261230",
         90.0
       ]
     ],
@@ -14486,6 +15118,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         85.8
+      ],
+      [
+        "20261230",
+        85.8
       ]
     ],
     "201514": [
@@ -14519,6 +15155,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        85.8
+      ],
+      [
+        "20261230",
         85.8
       ]
     ],
@@ -14554,6 +15194,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         84.1
+      ],
+      [
+        "20261230",
+        84.1
       ]
     ],
     "202505": [
@@ -14587,6 +15231,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        83.4
+      ],
+      [
+        "20261230",
         83.4
       ]
     ],
@@ -14622,6 +15270,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         83.4
+      ],
+      [
+        "20261230",
+        83.4
       ]
     ],
     "216081": [
@@ -14655,6 +15307,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        81.7
+      ],
+      [
+        "20261230",
         81.7
       ]
     ],
@@ -14690,6 +15346,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         81.1
+      ],
+      [
+        "20261230",
+        81.1
       ]
     ],
     "215713": [
@@ -14723,6 +15383,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        79.6
+      ],
+      [
+        "20261230",
         79.6
       ]
     ],
@@ -14758,6 +15422,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         79.4
+      ],
+      [
+        "20261230",
+        79.4
       ]
     ],
     "222328": [
@@ -14791,6 +15459,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        78.7
+      ],
+      [
+        "20261230",
         78.7
       ]
     ],
@@ -14826,6 +15498,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         77.5
+      ],
+      [
+        "20261230",
+        77.5
       ]
     ],
     "221012": [
@@ -14859,6 +15535,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        76.6
+      ],
+      [
+        "20261230",
         76.6
       ]
     ],
@@ -14894,6 +15574,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         76.3
+      ],
+      [
+        "20261230",
+        76.3
       ]
     ],
     "260300": [
@@ -14927,6 +15611,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        76.3
+      ],
+      [
+        "20261230",
         76.3
       ]
     ],
@@ -14962,6 +15650,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         75.6
+      ],
+      [
+        "20261230",
+        75.6
       ]
     ],
     "201662": [
@@ -14995,6 +15687,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        75.6
+      ],
+      [
+        "20261230",
         75.6
       ]
     ],
@@ -15030,6 +15726,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         72.1
+      ],
+      [
+        "20261230",
+        72.1
       ]
     ],
     "211533": [
@@ -15063,6 +15763,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        71.9
+      ],
+      [
+        "20261230",
         71.9
       ]
     ],
@@ -15098,6 +15802,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         71.2
+      ],
+      [
+        "20261230",
+        71.2
       ]
     ],
     "215613": [
@@ -15131,6 +15839,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        71.1
+      ],
+      [
+        "20261230",
         71.1
       ]
     ],
@@ -15166,6 +15878,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         69.6
+      ],
+      [
+        "20261230",
+        69.6
       ]
     ],
     "206252": [
@@ -15199,6 +15915,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        69.6
+      ],
+      [
+        "20261230",
         69.6
       ]
     ],
@@ -15234,6 +15954,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         69.3
+      ],
+      [
+        "20261230",
+        69.3
       ]
     ],
     "220367": [
@@ -15267,6 +15991,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        69.2
+      ],
+      [
+        "20261230",
         69.2
       ]
     ],
@@ -15302,6 +16030,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         68.5
+      ],
+      [
+        "20261230",
+        68.5
       ]
     ],
     "206420": [
@@ -15335,6 +16067,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        67.4
+      ],
+      [
+        "20261230",
         67.4
       ]
     ],
@@ -15370,6 +16106,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         67.1
+      ],
+      [
+        "20261230",
+        67.1
       ]
     ],
     "215983": [
@@ -15403,6 +16143,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        66.6
+      ],
+      [
+        "20261230",
         66.6
       ]
     ],
@@ -15438,6 +16182,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         65.9
+      ],
+      [
+        "20261230",
+        65.9
       ]
     ],
     "223360": [
@@ -15471,6 +16219,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        65.9
+      ],
+      [
+        "20261230",
         65.9
       ]
     ],
@@ -15506,6 +16258,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         65.8
+      ],
+      [
+        "20261230",
+        65.8
       ]
     ],
     "202663": [
@@ -15539,6 +16295,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        65.0
+      ],
+      [
+        "20261230",
         65.0
       ]
     ],
@@ -15574,6 +16334,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         64.7
+      ],
+      [
+        "20261230",
+        64.7
       ]
     ],
     "239383": [
@@ -15607,6 +16371,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        64.1
+      ],
+      [
+        "20261230",
         64.1
       ]
     ],
@@ -15642,6 +16410,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         63.8
+      ],
+      [
+        "20261230",
+        63.8
       ]
     ],
     "266671": [
@@ -15675,6 +16447,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        63.8
+      ],
+      [
+        "20261230",
         63.8
       ]
     ],
@@ -15710,6 +16486,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         62.8
+      ],
+      [
+        "20261230",
+        62.8
       ]
     ],
     "220704": [
@@ -15743,6 +16523,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        62.6
+      ],
+      [
+        "20261230",
         62.6
       ]
     ],
@@ -15778,6 +16562,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         62.5
+      ],
+      [
+        "20261230",
+        62.5
       ]
     ],
     "211701": [
@@ -15811,6 +16599,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        62.2
+      ],
+      [
+        "20261230",
         62.2
       ]
     ],
@@ -15846,6 +16638,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         61.5
+      ],
+      [
+        "20261230",
+        61.5
       ]
     ],
     "220714": [
@@ -15879,6 +16675,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        61.4
+      ],
+      [
+        "20261230",
         61.4
       ]
     ],
@@ -15914,6 +16714,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         61.1
+      ],
+      [
+        "20261230",
+        61.1
       ]
     ],
     "260172": [
@@ -15947,6 +16751,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        60.7
+      ],
+      [
+        "20261230",
         60.7
       ]
     ],
@@ -15982,6 +16790,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         60.7
+      ],
+      [
+        "20261230",
+        60.7
       ]
     ],
     "216083": [
@@ -16015,6 +16827,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        60.4
+      ],
+      [
+        "20261230",
         60.4
       ]
     ],
@@ -16050,6 +16866,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         60.4
+      ],
+      [
+        "20261230",
+        60.4
       ]
     ],
     "220520": [
@@ -16083,6 +16903,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        60.3
+      ],
+      [
+        "20261230",
         60.3
       ]
     ],
@@ -16118,6 +16942,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         60.0
+      ],
+      [
+        "20261230",
+        60.0
       ]
     ],
     "230319": [
@@ -16151,6 +16979,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        59.9
+      ],
+      [
+        "20261230",
         59.9
       ]
     ],
@@ -16186,6 +17018,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         59.9
+      ],
+      [
+        "20261230",
+        59.9
       ]
     ],
     "211337": [
@@ -16219,6 +17055,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        59.6
+      ],
+      [
+        "20261230",
         59.6
       ]
     ],
@@ -16254,6 +17094,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         59.3
+      ],
+      [
+        "20261230",
+        59.3
       ]
     ],
     "221883": [
@@ -16287,6 +17131,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        58.7
+      ],
+      [
+        "20261230",
         58.7
       ]
     ],
@@ -16322,6 +17170,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         58.6
+      ],
+      [
+        "20261230",
+        58.6
       ]
     ],
     "233741": [
@@ -16355,6 +17207,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.9
+      ],
+      [
+        "20261230",
         57.9
       ]
     ],
@@ -16390,6 +17246,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.8
+      ],
+      [
+        "20261230",
+        57.8
       ]
     ],
     "214040": [
@@ -16423,6 +17283,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.5
+      ],
+      [
+        "20261230",
         57.5
       ]
     ],
@@ -16458,6 +17322,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.4
+      ],
+      [
+        "20261230",
+        57.4
       ]
     ],
     "211651": [
@@ -16491,6 +17359,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.3
+      ],
+      [
+        "20261230",
         57.3
       ]
     ],
@@ -16526,6 +17398,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.2
+      ],
+      [
+        "20261230",
+        57.2
       ]
     ],
     "219917": [
@@ -16559,6 +17435,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        57.1
+      ],
+      [
+        "20261230",
         57.1
       ]
     ],
@@ -16594,6 +17474,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         57.1
+      ],
+      [
+        "20261230",
+        57.1
       ]
     ],
     "222045": [
@@ -16627,6 +17511,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        56.5
+      ],
+      [
+        "20261230",
         56.5
       ]
     ],
@@ -16662,6 +17550,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         56.0
+      ],
+      [
+        "20261230",
+        56.0
       ]
     ],
     "211684": [
@@ -16695,6 +17587,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        55.8
+      ],
+      [
+        "20261230",
         55.8
       ]
     ],
@@ -16730,6 +17626,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         55.8
+      ],
+      [
+        "20261230",
+        55.8
       ]
     ],
     "221333": [
@@ -16763,6 +17663,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        55.4
+      ],
+      [
+        "20261230",
         55.4
       ]
     ],
@@ -16798,6 +17702,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         55.3
+      ],
+      [
+        "20261230",
+        55.3
       ]
     ],
     "201709": [
@@ -16831,6 +17739,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        54.8
+      ],
+      [
+        "20261230",
         54.8
       ]
     ],
@@ -16866,6 +17778,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         53.8
+      ],
+      [
+        "20261230",
+        53.8
       ]
     ],
     "203530": [
@@ -16899,6 +17815,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        53.2
+      ],
+      [
+        "20261230",
         53.2
       ]
     ],
@@ -16934,6 +17854,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.8
+      ],
+      [
+        "20261230",
+        52.8
       ]
     ],
     "215872": [
@@ -16967,6 +17891,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.7
+      ],
+      [
+        "20261230",
         52.7
       ]
     ],
@@ -17002,6 +17930,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.7
+      ],
+      [
+        "20261230",
+        52.7
       ]
     ],
     "221354": [
@@ -17035,6 +17967,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        52.5
+      ],
+      [
+        "20261230",
         52.5
       ]
     ],
@@ -17070,6 +18006,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         52.4
+      ],
+      [
+        "20261230",
+        52.4
       ]
     ],
     "269714": [
@@ -17103,6 +18043,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.9
+      ],
+      [
+        "20261230",
         51.9
       ]
     ],
@@ -17138,6 +18082,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.9
+      ],
+      [
+        "20261230",
+        51.9
       ]
     ],
     "267020": [
@@ -17171,6 +18119,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.9
+      ],
+      [
+        "20261230",
         51.9
       ]
     ],
@@ -17206,6 +18158,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.9
+      ],
+      [
+        "20261230",
+        51.9
       ]
     ],
     "221803": [
@@ -17239,6 +18195,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.9
+      ],
+      [
+        "20261230",
         51.9
       ]
     ],
@@ -17274,6 +18234,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.8
+      ],
+      [
+        "20261230",
+        51.8
       ]
     ],
     "215910": [
@@ -17307,6 +18271,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        51.3
+      ],
+      [
+        "20261230",
         51.3
       ]
     ],
@@ -17342,6 +18310,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         51.1
+      ],
+      [
+        "20261230",
+        51.1
       ]
     ],
     "222601": [
@@ -17375,6 +18347,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.7
+      ],
+      [
+        "20261230",
         50.7
       ]
     ],
@@ -17410,6 +18386,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         50.6
+      ],
+      [
+        "20261230",
+        50.6
       ]
     ],
     "238075": [
@@ -17443,6 +18423,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        50.1
+      ],
+      [
+        "20261230",
         50.1
       ]
     ],
@@ -17478,6 +18462,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.9
+      ],
+      [
+        "20261230",
+        49.9
       ]
     ],
     "215453": [
@@ -17511,6 +18499,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.8
+      ],
+      [
+        "20261230",
         49.8
       ]
     ],
@@ -17546,6 +18538,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.7
+      ],
+      [
+        "20261230",
+        49.7
       ]
     ],
     "220554": [
@@ -17579,6 +18575,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.3
+      ],
+      [
+        "20261230",
         49.3
       ]
     ],
@@ -17614,6 +18614,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.2
+      ],
+      [
+        "20261230",
+        49.2
       ]
     ],
     "203514": [
@@ -17647,6 +18651,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        49.0
+      ],
+      [
+        "20261230",
         49.0
       ]
     ],
@@ -17682,6 +18690,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         49.0
+      ],
+      [
+        "20261230",
+        49.0
       ]
     ],
     "210622": [
@@ -17715,6 +18727,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        48.8
+      ],
+      [
+        "20261230",
         48.8
       ]
     ],
@@ -17750,6 +18766,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         48.5
+      ],
+      [
+        "20261230",
+        48.5
       ]
     ],
     "213887": [
@@ -17783,6 +18803,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        48.2
+      ],
+      [
+        "20261230",
         48.2
       ]
     ],
@@ -17818,6 +18842,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         47.2
+      ],
+      [
+        "20261230",
+        47.2
       ]
     ],
     "220465": [
@@ -17851,6 +18879,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        47.1
+      ],
+      [
+        "20261230",
         47.1
       ]
     ],
@@ -17886,6 +18918,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         47.0
+      ],
+      [
+        "20261230",
+        47.0
       ]
     ],
     "221905": [
@@ -17919,6 +18955,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        46.8
+      ],
+      [
+        "20261230",
         46.8
       ]
     ],
@@ -17954,6 +18994,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         46.7
+      ],
+      [
+        "20261230",
+        46.7
       ]
     ],
     "205925": [
@@ -17987,6 +19031,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        46.5
+      ],
+      [
+        "20261230",
         46.5
       ]
     ],
@@ -18022,6 +19070,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         45.8
+      ],
+      [
+        "20261230",
+        45.8
       ]
     ],
     "221237": [
@@ -18055,6 +19107,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        45.2
+      ],
+      [
+        "20261230",
         45.2
       ]
     ],
@@ -18090,6 +19146,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         45.1
+      ],
+      [
+        "20261230",
+        45.1
       ]
     ],
     "220699": [
@@ -18123,6 +19183,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        44.4
+      ],
+      [
+        "20261230",
         44.4
       ]
     ],
@@ -18158,6 +19222,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         44.2
+      ],
+      [
+        "20261230",
+        44.2
       ]
     ],
     "220435": [
@@ -18191,6 +19259,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        44.0
+      ],
+      [
+        "20261230",
         44.0
       ]
     ],
@@ -18226,6 +19298,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         43.5
+      ],
+      [
+        "20261230",
+        43.5
       ]
     ],
     "211539": [
@@ -18259,6 +19335,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        42.9
+      ],
+      [
+        "20261230",
         42.9
       ]
     ],
@@ -18294,6 +19374,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         42.9
+      ],
+      [
+        "20261230",
+        42.9
       ]
     ],
     "221257": [
@@ -18327,6 +19411,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        42.8
+      ],
+      [
+        "20261230",
         42.8
       ]
     ],
@@ -18362,6 +19450,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         42.3
+      ],
+      [
+        "20261230",
+        42.3
       ]
     ],
     "221406": [
@@ -18395,6 +19487,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        42.0
+      ],
+      [
+        "20261230",
         42.0
       ]
     ],
@@ -18430,6 +19526,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         41.6
+      ],
+      [
+        "20261230",
+        41.6
       ]
     ],
     "216566": [
@@ -18463,6 +19563,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        41.0
+      ],
+      [
+        "20261230",
         41.0
       ]
     ],
@@ -18498,6 +19602,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         40.6
+      ],
+      [
+        "20261230",
+        40.6
       ]
     ],
     "222290": [
@@ -18531,6 +19639,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        40.5
+      ],
+      [
+        "20261230",
         40.5
       ]
     ],
@@ -18566,6 +19678,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         40.3
+      ],
+      [
+        "20261230",
+        40.3
       ]
     ],
     "220416": [
@@ -18599,6 +19715,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        39.9
+      ],
+      [
+        "20261230",
         39.9
       ]
     ],
@@ -18634,6 +19754,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         39.5
+      ],
+      [
+        "20261230",
+        39.5
       ]
     ],
     "221985": [
@@ -18667,6 +19791,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        38.6
+      ],
+      [
+        "20261230",
         38.6
       ]
     ],
@@ -18702,6 +19830,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         37.6
+      ],
+      [
+        "20261230",
+        37.6
       ]
     ],
     "266376": [
@@ -18735,6 +19867,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        37.4
+      ],
+      [
+        "20261230",
         37.4
       ]
     ],
@@ -18770,6 +19906,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         37.1
+      ],
+      [
+        "20261230",
+        37.1
       ]
     ],
     "215571": [
@@ -18803,6 +19943,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        36.7
+      ],
+      [
+        "20261230",
         36.7
       ]
     ],
@@ -18838,6 +19982,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         36.4
+      ],
+      [
+        "20261230",
+        36.4
       ]
     ],
     "220742": [
@@ -18871,6 +20019,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        36.2
+      ],
+      [
+        "20261230",
         36.2
       ]
     ],
@@ -18906,6 +20058,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.7
+      ],
+      [
+        "20261230",
+        35.7
       ]
     ],
     "201585": [
@@ -18939,6 +20095,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.3
+      ],
+      [
+        "20261230",
         35.3
       ]
     ],
@@ -18974,6 +20134,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "221236": [
@@ -19007,6 +20171,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -19042,6 +20210,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "211814": [
@@ -19075,6 +20247,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -19110,6 +20286,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "236955": [
@@ -19143,6 +20323,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -19178,6 +20362,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "215042": [
@@ -19211,6 +20399,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ],
@@ -19246,6 +20438,10 @@ window.TENNIS_DATA = {
       [
         "20261229",
         35.0
+      ],
+      [
+        "20261230",
+        35.0
       ]
     ],
     "214461": [
@@ -19279,6 +20475,10 @@ window.TENNIS_DATA = {
       ],
       [
         "20261229",
+        35.0
+      ],
+      [
+        "20261230",
         35.0
       ]
     ]
