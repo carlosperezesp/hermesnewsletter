@@ -2419,7 +2419,7 @@ window.NHL_DATA = {
         "p": 44,
         "pm": 11,
         "toi": 21.1,
-        "shots": 89
+        "shots": 90
       },
       "trajectory": [
         45,
@@ -7496,7 +7496,7 @@ window.NHL_DATA = {
         "p": 23,
         "pm": 9,
         "toi": 14.2,
-        "shots": 63
+        "shots": 64
       },
       "trajectory": [
         41,
@@ -17209,9 +17209,9 @@ window.NHL_DATA = {
       "name": "Carter Yakemchuk",
       "pos": "D",
       "teamCode": "OTT",
-      "age": 21,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c52032",
         "secondary": "#c2912c"
@@ -17233,8 +17233,7 @@ window.NHL_DATA = {
         43,
         45,
         51
-      ],
-      "legendScore": 47.5
+      ]
     },
     {
       "id": 8482705,
@@ -26661,7 +26660,7 @@ window.NHL_DATA = {
         "p": 4,
         "pm": -3,
         "toi": 11.8,
-        "shots": 27
+        "shots": 26
       },
       "trajectory": [
         38,
@@ -28278,7 +28277,7 @@ window.NHL_DATA = {
         "p": 2,
         "pm": -2,
         "toi": 11.6,
-        "shots": 23
+        "shots": 24
       },
       "trajectory": [
         37,
@@ -40907,7 +40906,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "EDM",
-          "lo": "STL",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41850,10 +41849,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-30 14:32 UTC",
+  "LAST_UPDATE": "2026-12-30 19:53 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-30T14:32:15Z"
+    "standingsDateTimeUtc": "2026-12-30T19:53:15Z"
   }
 };
