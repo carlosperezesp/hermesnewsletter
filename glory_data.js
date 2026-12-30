@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-30 01:59 UTC",
+  "UPDATED": "2026-12-30 12:53 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -35,6 +35,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-20"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:new1:Cooper Flagg",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Cooper Flagg es nuevo nº1 · jóvenes promesas",
+      "weight": 92,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:new1:Matthew Schaefer",
       "sport": "nhl",
       "detail": "NHL",
@@ -51,6 +60,24 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Luke Hughes entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Cameron Boozer",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Cameron Boozer entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:Mehedi Hasan Miraz",
@@ -116,15 +143,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-26"
     },
     {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
       "sport": "cricket",
       "detail": "Cricket",
@@ -159,6 +177,15 @@ window.GLORY_DATA = {
       "text": "SM Boland entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Stian Solberg",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-jovenes-promesas",
+      "text": "Stian Solberg cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:Mohammad Abbas",
@@ -261,10 +288,10 @@ window.GLORY_DATA = {
       "Lane Hutson",
       "Beckett Sennecke",
       "Jackson LaCombe",
-      "Cutter Gauthier",
       "Connor Bedard",
       "Zach Benson",
-      "Stian Solberg"
+      "Cutter Gauthier",
+      "Luke Hughes"
     ],
     "nba:ROAD_TO_GLORY.players": [
       "LeBron James",
@@ -275,8 +302,8 @@ window.GLORY_DATA = {
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
-      "Victor Wembanyama",
-      "Karl-Anthony Towns"
+      "Karl-Anthony Towns",
+      "Victor Wembanyama"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -291,8 +318,8 @@ window.GLORY_DATA = {
       "Milwaukee Bucks"
     ],
     "nba:ROAD_TO_GLORY.youngProspects": [
-      "Victor Wembanyama",
       "Cooper Flagg",
+      "Victor Wembanyama",
       "Darius Acuff Jr.",
       "Scottie Barnes",
       "Franz Wagner",
@@ -300,7 +327,7 @@ window.GLORY_DATA = {
       "Alperen Sengun",
       "AJ Dybantsa",
       "Deni Avdija",
-      "Jeremiah Fears"
+      "Cameron Boozer"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

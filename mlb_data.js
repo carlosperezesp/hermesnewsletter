@@ -2761,7 +2761,7 @@ window.MLB_DATA = {
       "last": "Rodriguez",
       "pos": "CF",
       "teamCode": "SEA",
-      "age": 25,
+      "age": 26,
       "headshot": "https://a.espncdn.com/i/headshots/mlb/players/full/41044.png",
       "colors": {
         "primary": "#0c2c56",
@@ -2777,7 +2777,7 @@ window.MLB_DATA = {
         "sb": 22,
         "ops": 0.708
       },
-      "legendScore": 37.7,
+      "legendScore": 38.6,
       "currentScore": 63,
       "battingScore": 63,
       "pitchingScore": null,
@@ -6997,7 +6997,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2026",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2026-12-30 01:57 UTC",
+  "LAST_UPDATE": "2026-12-30 12:51 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
