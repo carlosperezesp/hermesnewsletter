@@ -706,7 +706,7 @@ window.NBA_DATA = {
         "min": 34.5
       },
       "legendScore": 64.8,
-      "prevRank": 5
+      "prevRank": 4
     },
     {
       "id": 3032977,
@@ -732,7 +732,7 @@ window.NBA_DATA = {
         "min": 32.0
       },
       "legendScore": 68.3,
-      "prevRank": 4
+      "prevRank": 5
     },
     {
       "id": 4065648,
@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 35.6
       },
       "legendScore": 53.5,
-      "prevRank": 10
+      "prevRank": 9
     },
     {
       "id": 3936299,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 35.8
       },
       "legendScore": 57.5,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 4871144,
@@ -8880,7 +8880,7 @@ window.NBA_DATA = {
         "gap": 34.3,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 10
+        "prevRank": 9
       },
       {
         "id": 5104157,
@@ -8897,7 +8897,7 @@ window.NBA_DATA = {
         "gap": 34.4,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9078,7 +9078,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 18.4,
         "note": "Historic young season — all-time ceiling is possible",
-        "prevRank": 2
+        "prevRank": 1
       },
       {
         "id": 5104157,
@@ -9095,7 +9095,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 19.1,
         "note": "Among the best players of their generation",
-        "prevRank": 1
+        "prevRank": 2
       },
       {
         "id": 5142620,
@@ -9231,7 +9231,7 @@ window.NBA_DATA = {
         "threshold": 92.1,
         "gap": 31.3,
         "note": "Promising young talent — long road ahead",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -9276,7 +9276,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-30 12:51 UTC",
+  "LAST_UPDATE": "2026-12-30 14:32 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

@@ -916,7 +916,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 57.7,
-      "prevRank": 7
+      "prevRank": 6
     },
     {
       "id": 8485366,
@@ -951,7 +951,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 43.7,
-      "prevRank": 8
+      "prevRank": 7
     },
     {
       "id": 8477492,
@@ -986,7 +986,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 71.9,
-      "prevRank": 9
+      "prevRank": 8
     },
     {
       "id": 8478460,
@@ -1021,7 +1021,7 @@ window.NHL_DATA = {
         83
       ],
       "legendScore": 53.6,
-      "prevRank": 6
+      "prevRank": 9
     },
     {
       "id": 8483457,
@@ -1056,7 +1056,7 @@ window.NHL_DATA = {
         82
       ],
       "legendScore": 45.5,
-      "prevRank": 11
+      "prevRank": 10
     },
     {
       "id": 8476999,
@@ -41747,7 +41747,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 8484145,
@@ -41765,7 +41765,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.2,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8483445,
@@ -41783,7 +41783,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.6,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": 7
+        "prevRank": 9
       },
       {
         "id": 8482684,
@@ -41801,7 +41801,7 @@ window.NHL_DATA = {
         "threshold": 93.1,
         "gap": 33.9,
         "note": "Strong pedigree — leap to elite level needed",
-        "prevRank": null
+        "prevRank": 10
       }
     ]
   },
@@ -41850,10 +41850,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-30 12:51 UTC",
+  "LAST_UPDATE": "2026-12-30 14:32 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-30T12:50:45Z"
+    "standingsDateTimeUtc": "2026-12-30T14:32:15Z"
   }
 };
