@@ -1,7 +1,15 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-30 01:23 UTC",
+  "UPDATED": "2026-12-30 01:59 UTC",
   "EVENTS": [
+    {
+      "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
+      "sport": "indycar",
+      "detail": "IndyCar",
+      "text": "Scott McLaughlin ganó en Grand Prix of Monterey",
+      "weight": 100,
+      "firstSeen": "2026-12-30"
+    },
     {
       "id": "motogp:win:Valencian motorcycle Grand Prix:Marco Bezzecchi",
       "sport": "motogp",
