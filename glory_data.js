@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-30 20:28 UTC",
+  "UPDATED": "2026-12-31 01:06 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -60,6 +60,24 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:S Joseph",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "S Joseph entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "rank:cricket:ROAD_TO_GLORY.players:in:K Rabada",
+      "sport": "cricket",
+      "detail": "Cricket",
+      "anchor": "cricket-road-to-glory",
+      "text": "K Rabada entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:in:Luke Hughes",
@@ -170,13 +188,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "rank:cricket:ROAD_TO_GLORY.players:in:SM Boland",
+      "id": "rank:cricket:ROAD_TO_GLORY.players:out:JJ Bumrah",
       "sport": "cricket",
       "detail": "Cricket",
       "anchor": "cricket-road-to-glory",
-      "text": "SM Boland entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
+      "text": "JJ Bumrah cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "rank:nhl:ROAD_TO_GLORY.youngProspects:out:Stian Solberg",
@@ -611,12 +629,12 @@ window.GLORY_DATA = {
       "MA Starc",
       "JC Archer",
       "M Jansen",
-      "JJ Bumrah",
       "JC Tongue",
+      "S Joseph",
       "SR Harmer",
       "Mehedi Hasan Miraz",
+      "K Rabada",
       "Taijul Islam",
-      "SM Boland",
       "OE Robinson"
     ],
     "athletics:allTime:100m_m": [
