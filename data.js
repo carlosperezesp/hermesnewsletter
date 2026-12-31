@@ -836,7 +836,7 @@ window.NHL_DATA = {
         "p": 74,
         "pm": 33,
         "toi": 22.5,
-        "shots": 152
+        "shots": 153
       },
       "trajectory": [
         50,
@@ -2282,7 +2282,7 @@ window.NHL_DATA = {
       "stats": {
         "gp": 25,
         "w": 20,
-        "svpct": 0.909,
+        "svpct": 0.91,
         "gaa": 2.43,
         "so": 2
       },
@@ -7832,9 +7832,9 @@ window.NHL_DATA = {
       "name": "Carter George",
       "pos": "G",
       "teamCode": "LAK",
-      "age": 20,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#111111",
         "secondary": "#a2aaad"
@@ -18741,7 +18741,7 @@ window.NHL_DATA = {
         "p": 5,
         "pm": -5,
         "toi": 17.8,
-        "shots": 26
+        "shots": 27
       },
       "trajectory": [
         38,
@@ -21860,9 +21860,9 @@ window.NHL_DATA = {
       "name": "Alexander Holtz",
       "pos": "RW",
       "teamCode": "VGK",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 24,
+      "country": "Sweden",
+      "birthCountry": "SWE",
       "colors": {
         "primary": "#b4975a",
         "secondary": "#333f48"
@@ -22322,9 +22322,9 @@ window.NHL_DATA = {
       "name": "Jonas Rondbjerg",
       "pos": "RW",
       "teamCode": "VGK",
-      "age": 27,
-      "country": "Denmark",
-      "birthCountry": "DNK",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#b4975a",
         "secondary": "#333f48"
@@ -25981,9 +25981,9 @@ window.NHL_DATA = {
       "name": "Rieger Lorenz",
       "pos": "LW",
       "teamCode": "MIN",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 22,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#154734",
         "secondary": "#a6192e"
@@ -30863,9 +30863,9 @@ window.NHL_DATA = {
       "name": "Nick Abruzzese",
       "pos": "C",
       "teamCode": "TBL",
-      "age": 27,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -40742,7 +40742,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "NJD",
-          "lo": "NYI",
+          "lo": "NYR",
           "winner": null,
           "seriesScore": "0-0"
         }
@@ -41729,10 +41729,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-31 14:44 UTC",
+  "LAST_UPDATE": "2026-12-31 20:12 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2026-12-31T14:44:00Z"
+    "standingsDateTimeUtc": "2026-12-31T20:12:00Z"
   }
 };
