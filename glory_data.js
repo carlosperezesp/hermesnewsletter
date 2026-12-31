@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-31 01:50 UTC",
+  "UPDATED": "2026-12-31 13:09 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -60,6 +60,15 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:S Joseph",
@@ -188,6 +197,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:out:Victor Wembanyama",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Victor Wembanyama cae del top-10 · Road to Glory",
+      "weight": 74,
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:JJ Bumrah",
       "sport": "cricket",
       "detail": "Cricket",
@@ -305,9 +323,9 @@ window.GLORY_DATA = {
       "Cole Hutson",
       "Lane Hutson",
       "Beckett Sennecke",
-      "Jackson LaCombe",
-      "Connor Bedard",
       "Zach Benson",
+      "Connor Bedard",
+      "Jackson LaCombe",
       "Cutter Gauthier",
       "Luke Hughes"
     ],
@@ -320,8 +338,8 @@ window.GLORY_DATA = {
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
-      "Karl-Anthony Towns",
-      "Victor Wembanyama"
+      "Jaylen Brown",
+      "Karl-Anthony Towns"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",

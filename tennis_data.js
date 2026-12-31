@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-31 01:50 UTC
+// Auto-generated 2026-12-31 13:09 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2026-12-31 01:50 UTC",
+  "UPDATED": "2026-12-31 13:09 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -28,6 +28,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 16.0,
       "prevListRank": 1,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 100.0
     },
     {
@@ -58,6 +64,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 25.9,
       "prevListRank": 2,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 90.9
     },
     {
@@ -86,6 +98,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.4,
       "prevListRank": 3,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 86.9
     },
     {
@@ -114,6 +132,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 100.0,
       "prevListRank": 4,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 86.2
     },
     {
@@ -142,6 +166,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 5,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 83.5
     },
     {
@@ -170,6 +200,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 6,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 79.6
     },
     {
@@ -198,6 +234,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 7,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 79.5
     },
     {
@@ -226,6 +268,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 8,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 78.2
     },
     {
@@ -254,6 +302,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.4,
       "prevListRank": 9,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 77.9
     },
     {
@@ -282,6 +336,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 10,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 76.8
     },
     {
@@ -310,6 +370,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 11,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 75.2
     },
     {
@@ -338,6 +404,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 12,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 75.0
     },
     {
@@ -366,6 +438,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 13,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 74.9
     },
     {
@@ -394,6 +472,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 14,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 74.7
     },
     {
@@ -422,6 +506,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 15,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 74.4
     },
     {
@@ -450,6 +540,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 16,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 74.3
     },
     {
@@ -478,6 +574,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 17,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 74.2
     },
     {
@@ -506,6 +608,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 18,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.9
     },
     {
@@ -534,6 +642,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 19,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.8
     },
     {
@@ -562,6 +676,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 20,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.7
     },
     {
@@ -590,6 +710,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 21,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.6
     },
     {
@@ -618,6 +744,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 22,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.5
     },
     {
@@ -646,6 +778,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 23,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 71.8
     },
     {
@@ -674,6 +812,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 24,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 71.5
     },
     {
@@ -702,6 +846,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 25,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 69.7
     },
     {
@@ -730,6 +880,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 26,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 68.2
     },
     {
@@ -758,6 +914,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 27,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 67.1
     },
     {
@@ -786,6 +948,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 28,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 66.7
     },
     {
@@ -814,6 +982,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 29,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.5
     },
     {
@@ -842,6 +1016,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 30,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.4
     },
     {
@@ -870,6 +1050,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 31,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.0
     },
     {
@@ -898,6 +1084,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 32,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.9
     },
     {
@@ -926,6 +1118,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 33,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.6
     },
     {
@@ -954,6 +1152,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 34,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.6
     },
     {
@@ -982,6 +1186,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 35,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.4
     },
     {
@@ -1010,6 +1220,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 36,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.3
     },
     {
@@ -1040,6 +1256,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 37,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.9
     },
     {
@@ -1068,6 +1290,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 38,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.8
     },
     {
@@ -1096,6 +1324,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 39,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.5
     },
     {
@@ -1124,6 +1358,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 40,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.1
     },
     {
@@ -1152,6 +1392,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 41,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.8
     },
     {
@@ -1180,6 +1426,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 42,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.7
     },
     {
@@ -1208,6 +1460,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 43,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.6
     },
     {
@@ -1236,6 +1494,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 44,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.6
     },
     {
@@ -1264,6 +1528,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 45,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.6
     },
     {
@@ -1292,6 +1562,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 46,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.0
     },
     {
@@ -1320,6 +1596,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 47,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.5
     },
     {
@@ -1348,6 +1630,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 48,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.2
     },
     {
@@ -1376,6 +1664,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 49,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.0
     },
     {
@@ -1404,6 +1698,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 50,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.9
     },
     {
@@ -1432,6 +1732,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 51,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.9
     },
     {
@@ -1460,6 +1766,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 52,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.0
     },
     {
@@ -1488,6 +1800,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 53,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 58.6
     },
     {
@@ -1516,6 +1834,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 54,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 58.5
     },
     {
@@ -1544,6 +1868,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 55,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 58.3
     },
     {
@@ -1572,6 +1902,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 56,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.7
     },
     {
@@ -1600,6 +1936,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 57,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.7
     },
     {
@@ -1628,6 +1970,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 58,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.2
     },
     {
@@ -1656,6 +2004,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 59,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.1
     },
     {
@@ -1684,6 +2038,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 60,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.1
     },
     {
@@ -1712,6 +2072,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 61,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 56.8
     },
     {
@@ -1740,6 +2106,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 62,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 56.5
     },
     {
@@ -1768,6 +2140,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 63,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 56.3
     },
     {
@@ -1796,6 +2174,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 64,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.4
     },
     {
@@ -1824,6 +2208,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 65,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.1
     },
     {
@@ -1852,6 +2242,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 66,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.9
     },
     {
@@ -1880,6 +2276,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 67,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.8
     },
     {
@@ -1908,6 +2310,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 68,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.7
     },
     {
@@ -1936,6 +2344,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 69,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.2
     },
     {
@@ -1964,6 +2378,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 70,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.1
     },
     {
@@ -1992,6 +2412,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 71,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.8
     },
     {
@@ -2020,6 +2446,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 72,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.6
     },
     {
@@ -2048,6 +2480,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 73,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.5
     },
     {
@@ -2076,6 +2514,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 74,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.5
     },
     {
@@ -2104,6 +2548,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 75,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.3
     },
     {
@@ -2132,6 +2582,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.4,
       "prevListRank": 76,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.2
     },
     {
@@ -2160,6 +2616,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 77,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.0
     },
     {
@@ -2188,6 +2650,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 78,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.6
     },
     {
@@ -2216,6 +2684,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 79,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.5
     },
     {
@@ -2244,6 +2718,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 80,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.5
     },
     {
@@ -2272,6 +2752,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 81,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.4
     },
     {
@@ -2300,6 +2786,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 82,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.4
     },
     {
@@ -2328,6 +2820,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 83,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.4
     },
     {
@@ -2356,6 +2854,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 84,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.1
     },
     {
@@ -2384,6 +2888,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 85,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.6
     },
     {
@@ -2412,6 +2922,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 86,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.3
     },
     {
@@ -2440,6 +2956,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 87,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.1
     },
     {
@@ -2468,6 +2990,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 88,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.0
     },
     {
@@ -2496,6 +3024,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 89,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.8
     },
     {
@@ -2524,6 +3058,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 90,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.8
     },
     {
@@ -2552,6 +3092,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 91,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.7
     },
     {
@@ -2580,6 +3126,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 92,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.6
     },
     {
@@ -2608,6 +3160,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 93,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.6
     },
     {
@@ -2636,6 +3194,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 94,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.4
     },
     {
@@ -2664,6 +3228,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 95,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.2
     },
     {
@@ -2692,6 +3262,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 96,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.0
     },
     {
@@ -2720,6 +3296,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 97,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.8
     },
     {
@@ -2748,6 +3330,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 98,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.8
     },
     {
@@ -2776,6 +3364,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 99,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.7
     },
     {
@@ -2804,6 +3398,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 100,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.6
     },
     {
@@ -2834,6 +3434,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
       "prevListRank": 101,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.4
     },
     {
@@ -2862,6 +3468,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 102,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.2
     },
     {
@@ -2890,6 +3502,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 103,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.0
     },
     {
@@ -2918,6 +3536,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 104,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.0
     },
     {
@@ -2946,6 +3570,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 105,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.7
     },
     {
@@ -2976,6 +3606,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 106,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.7
     },
     {
@@ -3004,6 +3640,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 107,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.6
     },
     {
@@ -3032,6 +3674,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 108,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.5
     },
     {
@@ -3060,6 +3708,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 109,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.5
     },
     {
@@ -3090,6 +3744,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.4,
       "leyendaScore": 0.0,
       "prevListRank": 110,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.4
     },
     {
@@ -3118,6 +3778,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 111,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.0
     },
     {
@@ -3146,6 +3812,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 112,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.6
     },
     {
@@ -3176,6 +3848,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 113,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.3
     },
     {
@@ -3204,6 +3882,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 114,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.3
     },
     {
@@ -3232,6 +3916,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 115,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.9
     },
     {
@@ -3260,6 +3950,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 116,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.8
     },
     {
@@ -3288,6 +3984,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 117,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.6
     },
     {
@@ -3316,6 +4018,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 118,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.5
     },
     {
@@ -3344,6 +4052,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 119,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.1
     },
     {
@@ -3372,6 +4086,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 120,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 44.5
     },
     {
@@ -3400,6 +4120,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 121,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 44.0
     },
     {
@@ -3428,6 +4154,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 122,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.3
     },
     {
@@ -3456,6 +4188,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 123,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.3
     },
     {
@@ -3486,6 +4224,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 124,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.0
     },
     {
@@ -3514,6 +4258,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 125,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 40.6
     },
     {
@@ -3542,6 +4292,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 126,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 39.3
     },
     {
@@ -3570,6 +4326,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 127,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 38.9
     },
     {
@@ -3598,6 +4360,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 128,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 38.8
     },
     {
@@ -3628,6 +4396,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 129,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 38.8
     },
     {
@@ -3656,6 +4430,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 130,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 38.6
     },
     {
@@ -3686,6 +4466,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 131,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.9
     },
     {
@@ -3716,6 +4502,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 132,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.5
     },
     {
@@ -3746,6 +4538,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 133,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.2
     },
     {
@@ -3776,6 +4574,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 36.8
     },
     {
@@ -3806,6 +4610,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 135,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3836,6 +4646,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 136,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3866,6 +4682,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 137,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3896,6 +4718,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 138,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3926,6 +4754,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 139,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3956,6 +4790,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 140,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -3986,6 +4826,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 141,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4016,6 +4862,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4046,6 +4898,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 143,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4076,6 +4934,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 144,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4106,6 +4970,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 145,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4136,6 +5006,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 146,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4166,6 +5042,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 147,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4196,6 +5078,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 148,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4226,6 +5114,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 149,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -4256,6 +5150,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 13.4,
       "leyendaScore": 0.0,
       "prevListRank": 150,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     }
   ],
@@ -4286,6 +5186,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 22.2,
       "prevListRank": 1,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 100.0
     },
     {
@@ -4314,6 +5220,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 2,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 93.4
     },
     {
@@ -4342,6 +5254,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 3,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 92.4
     },
     {
@@ -4370,6 +5288,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 4,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 91.3
     },
     {
@@ -4398,6 +5322,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 5,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 90.6
     },
     {
@@ -4426,6 +5356,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 6,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 90.6
     },
     {
@@ -4454,6 +5390,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 30.5,
       "prevListRank": 7,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 90.5
     },
     {
@@ -4482,6 +5424,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 8,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 90.0
     },
     {
@@ -4510,6 +5458,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 9,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 85.8
     },
     {
@@ -4538,6 +5492,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 10,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 85.8
     },
     {
@@ -4566,6 +5526,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 11,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 84.1
     },
     {
@@ -4594,6 +5560,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 12,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 83.4
     },
     {
@@ -4622,6 +5594,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 13,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 83.4
     },
     {
@@ -4650,6 +5628,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 14,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 81.7
     },
     {
@@ -4678,6 +5662,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 15,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 81.1
     },
     {
@@ -4706,6 +5696,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 16,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 79.6
     },
     {
@@ -4734,6 +5730,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 14.8,
       "prevListRank": 17,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 79.4
     },
     {
@@ -4762,6 +5764,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 18,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 78.7
     },
     {
@@ -4790,6 +5798,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 19,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 77.5
     },
     {
@@ -4818,6 +5832,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 20,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 76.6
     },
     {
@@ -4846,6 +5866,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 21,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 76.3
     },
     {
@@ -4874,6 +5900,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 22,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 76.3
     },
     {
@@ -4902,6 +5934,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 23,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 75.6
     },
     {
@@ -4930,6 +5968,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 24,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 75.6
     },
     {
@@ -4958,6 +6002,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 25,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 72.1
     },
     {
@@ -4986,6 +6036,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 26,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 71.9
     },
     {
@@ -5014,6 +6070,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 27,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 71.2
     },
     {
@@ -5042,6 +6104,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 28,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 71.1
     },
     {
@@ -5070,6 +6138,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 29,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 69.6
     },
     {
@@ -5098,6 +6172,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 7.4,
       "prevListRank": 30,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 69.6
     },
     {
@@ -5126,6 +6206,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 31,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 69.3
     },
     {
@@ -5154,6 +6240,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 32,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 69.2
     },
     {
@@ -5182,6 +6274,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 33,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 68.5
     },
     {
@@ -5210,6 +6308,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 34,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 67.4
     },
     {
@@ -5238,6 +6342,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 35,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 67.1
     },
     {
@@ -5266,6 +6376,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 36,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 66.6
     },
     {
@@ -5294,6 +6410,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 37,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.9
     },
     {
@@ -5322,6 +6444,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 38,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.9
     },
     {
@@ -5350,6 +6478,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 39,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.8
     },
     {
@@ -5378,6 +6512,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 40,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 65.0
     },
     {
@@ -5406,6 +6546,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 41,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.7
     },
     {
@@ -5434,6 +6580,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 42,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 64.1
     },
     {
@@ -5462,6 +6614,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 43,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.8
     },
     {
@@ -5492,6 +6650,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 44,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 63.8
     },
     {
@@ -5520,6 +6684,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 45,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.8
     },
     {
@@ -5548,6 +6718,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 46,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.6
     },
     {
@@ -5576,6 +6752,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 47,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.5
     },
     {
@@ -5604,6 +6786,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 48,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 62.2
     },
     {
@@ -5632,6 +6820,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 49,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.5
     },
     {
@@ -5660,6 +6854,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 50,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.4
     },
     {
@@ -5688,6 +6888,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 51,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 61.1
     },
     {
@@ -5716,6 +6922,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 52,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.7
     },
     {
@@ -5744,6 +6956,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 53,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.7
     },
     {
@@ -5772,6 +6990,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 54,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.4
     },
     {
@@ -5800,6 +7024,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 55,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.4
     },
     {
@@ -5828,6 +7058,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 56,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.3
     },
     {
@@ -5856,6 +7092,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 57,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 60.0
     },
     {
@@ -5884,6 +7126,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 58,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.9
     },
     {
@@ -5912,6 +7160,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 59,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.9
     },
     {
@@ -5940,6 +7194,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 60,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.6
     },
     {
@@ -5968,6 +7228,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 61,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 59.3
     },
     {
@@ -5996,6 +7262,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 62,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 58.7
     },
     {
@@ -6024,6 +7296,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 63,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 58.6
     },
     {
@@ -6052,6 +7330,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 64,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.9
     },
     {
@@ -6080,6 +7364,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 65,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.8
     },
     {
@@ -6108,6 +7398,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 66,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.5
     },
     {
@@ -6136,6 +7432,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 67,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.4
     },
     {
@@ -6166,6 +7468,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 68,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.3
     },
     {
@@ -6194,6 +7502,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 69,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.2
     },
     {
@@ -6222,6 +7536,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 70,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.1
     },
     {
@@ -6250,6 +7570,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 71,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 57.1
     },
     {
@@ -6278,6 +7604,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 72,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 56.5
     },
     {
@@ -6306,6 +7638,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 73,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 56.0
     },
     {
@@ -6334,6 +7672,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 74,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.8
     },
     {
@@ -6362,6 +7706,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 75,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.8
     },
     {
@@ -6390,6 +7740,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 76,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.4
     },
     {
@@ -6418,6 +7774,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 77,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 55.3
     },
     {
@@ -6446,6 +7808,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 78,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 54.8
     },
     {
@@ -6474,6 +7842,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 79,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.8
     },
     {
@@ -6502,6 +7876,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 80,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 53.2
     },
     {
@@ -6530,6 +7910,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 81,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.8
     },
     {
@@ -6558,6 +7944,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 82,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.7
     },
     {
@@ -6586,6 +7978,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 83,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.7
     },
     {
@@ -6614,6 +8012,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 84,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.5
     },
     {
@@ -6642,6 +8046,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 85,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 52.4
     },
     {
@@ -6670,6 +8080,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 86,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.9
     },
     {
@@ -6698,6 +8114,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 87,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.9
     },
     {
@@ -6726,6 +8148,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 88,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.9
     },
     {
@@ -6754,6 +8182,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 89,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.9
     },
     {
@@ -6782,6 +8216,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 90,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.9
     },
     {
@@ -6810,6 +8250,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 91,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.8
     },
     {
@@ -6838,6 +8284,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 92,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.3
     },
     {
@@ -6868,6 +8320,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 93,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 51.1
     },
     {
@@ -6896,6 +8354,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 94,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.7
     },
     {
@@ -6924,6 +8388,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 95,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.6
     },
     {
@@ -6952,6 +8422,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 96,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 50.1
     },
     {
@@ -6982,6 +8458,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 97,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.9
     },
     {
@@ -7010,6 +8492,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 98,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.8
     },
     {
@@ -7038,6 +8526,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 99,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.7
     },
     {
@@ -7066,6 +8560,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 100,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.3
     },
     {
@@ -7096,6 +8596,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 101,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.2
     },
     {
@@ -7126,6 +8632,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 102,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.0
     },
     {
@@ -7156,6 +8668,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 103,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 49.0
     },
     {
@@ -7186,6 +8704,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 104,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.8
     },
     {
@@ -7214,6 +8738,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 105,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.5
     },
     {
@@ -7242,6 +8772,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 106,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 48.2
     },
     {
@@ -7270,6 +8806,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 107,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.2
     },
     {
@@ -7298,6 +8840,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 108,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.1
     },
     {
@@ -7326,6 +8874,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 109,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 47.0
     },
     {
@@ -7356,6 +8910,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 110,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.8
     },
     {
@@ -7384,6 +8944,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 111,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.7
     },
     {
@@ -7414,6 +8980,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 112,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 46.5
     },
     {
@@ -7442,6 +9014,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 113,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.8
     },
     {
@@ -7472,6 +9050,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 114,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.2
     },
     {
@@ -7500,6 +9084,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 115,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 45.1
     },
     {
@@ -7530,6 +9120,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 116,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 44.4
     },
     {
@@ -7558,6 +9154,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 117,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 44.2
     },
     {
@@ -7586,6 +9188,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 118,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 44.0
     },
     {
@@ -7614,6 +9222,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 119,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 43.5
     },
     {
@@ -7642,6 +9256,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 120,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.9
     },
     {
@@ -7670,6 +9290,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 121,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.9
     },
     {
@@ -7698,6 +9324,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 122,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.8
     },
     {
@@ -7728,6 +9360,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 123,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.3
     },
     {
@@ -7758,6 +9396,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 3.7,
       "leyendaScore": 0.0,
       "prevListRank": 124,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 42.0
     },
     {
@@ -7786,6 +9430,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 125,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 41.6
     },
     {
@@ -7816,6 +9466,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 126,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 41.0
     },
     {
@@ -7844,6 +9500,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 127,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 40.6
     },
     {
@@ -7874,6 +9536,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 128,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 40.5
     },
     {
@@ -7904,6 +9572,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 129,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 40.3
     },
     {
@@ -7932,6 +9606,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 130,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 39.9
     },
     {
@@ -7960,6 +9640,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 131,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 39.5
     },
     {
@@ -7990,6 +9676,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 132,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 38.6
     },
     {
@@ -8018,6 +9710,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 133,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.6
     },
     {
@@ -8048,6 +9746,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 134,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.4
     },
     {
@@ -8078,6 +9782,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 135,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 37.1
     },
     {
@@ -8108,6 +9818,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 136,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 36.7
     },
     {
@@ -8138,6 +9854,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 137,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 36.4
     },
     {
@@ -8168,6 +9890,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 138,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 36.2
     },
     {
@@ -8196,6 +9924,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 139,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.7
     },
     {
@@ -8224,6 +9958,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 3.7,
       "prevListRank": 140,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.3
     },
     {
@@ -8254,6 +9994,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 141,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8284,6 +10030,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 142,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8314,6 +10066,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 143,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8342,6 +10100,12 @@ window.TENNIS_DATA = {
       },
       "leyendaScore": 0.0,
       "prevListRank": 144,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8372,6 +10136,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 6.0,
       "leyendaScore": 0.0,
       "prevListRank": 145,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8402,6 +10172,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 146,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8432,6 +10208,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 10.0,
       "leyendaScore": 0.0,
       "prevListRank": 147,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8462,6 +10244,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 148,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8492,6 +10280,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 149,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     },
     {
@@ -8522,6 +10316,12 @@ window.TENNIS_DATA = {
       "inactivePenalty": 15.0,
       "leyendaScore": 0.0,
       "prevListRank": 150,
+      "tournamentStatus": {
+        "tournament": "Brisbane International presented by ANZ",
+        "state": "out",
+        "round": "",
+        "reason": "No compite en Brisbane International presented by ANZ"
+      },
       "prevActiveScore": 35.0
     }
   ],
@@ -9077,8 +10877,40 @@ window.TENNIS_DATA = {
   "ATP_TODAY": [],
   "WTA_RECENT": [],
   "WTA_TODAY": [],
-  "ATP_TOURNAMENT": {},
-  "WTA_TOURNAMENT": {},
+  "ATP_TOURNAMENT": {
+    "name": "Brisbane International presented by ANZ",
+    "level": "ATP 250",
+    "surface": "",
+    "tour": "ATP",
+    "events": [
+      {
+        "name": "Brisbane International presented by ANZ",
+        "level": "ATP 250",
+        "surface": ""
+      }
+    ],
+    "alive": [],
+    "out": [],
+    "aliveCount": 0,
+    "matchesSeen": 0
+  },
+  "WTA_TOURNAMENT": {
+    "name": "Brisbane International presented by ANZ",
+    "level": "WTA 250",
+    "surface": "",
+    "tour": "WTA",
+    "events": [
+      {
+        "name": "Brisbane International presented by ANZ",
+        "level": "WTA 250",
+        "surface": ""
+      }
+    ],
+    "alive": [],
+    "out": [],
+    "aliveCount": 0,
+    "matchesSeen": 0
+  },
   "ATP_SCORE_LOG": {
     "206173": [
       [
