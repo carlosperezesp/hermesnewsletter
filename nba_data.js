@@ -836,7 +836,7 @@ window.NBA_DATA = {
         "min": 34.5
       },
       "legendScore": 61.5,
-      "prevRank": 12
+      "prevRank": 9
     },
     {
       "id": 4566434,
@@ -862,7 +862,7 @@ window.NBA_DATA = {
         "min": 35.6
       },
       "legendScore": 53.5,
-      "prevRank": 9
+      "prevRank": 10
     },
     {
       "id": 3936299,
@@ -8980,7 +8980,7 @@ window.NBA_DATA = {
         "gap": 34.2,
         "rings": 1,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": null
+        "prevRank": 9
       },
       {
         "id": 3136195,
@@ -8997,7 +8997,7 @@ window.NBA_DATA = {
         "gap": 34.3,
         "rings": 0,
         "note": "Multiple elite seasons + several titles needed",
-        "prevRank": 9
+        "prevRank": 10
       }
     ],
     "teams": [
@@ -9376,7 +9376,7 @@ window.NBA_DATA = {
   "SEASON": "2026-27",
   "STATS_SCOPE": "regular season",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2026-12-31 13:06 UTC",
+  "LAST_UPDATE": "2026-12-31 14:44 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"
