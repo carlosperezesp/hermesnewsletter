@@ -10091,9 +10091,9 @@ window.NHL_DATA = {
       "name": "Eric Comrie",
       "pos": "G",
       "teamCode": "SJS",
-      "age": 31,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#006d75",
         "secondary": "#ea7200"
@@ -26710,9 +26710,9 @@ window.NHL_DATA = {
       "name": "John Gibson",
       "pos": "G",
       "teamCode": "DET",
-      "age": 33,
-      "country": "United States",
-      "birthCountry": "USA",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#ce1126",
         "secondary": "#ffffff"
@@ -27467,9 +27467,9 @@ window.NHL_DATA = {
       "name": "Jakob Pelletier",
       "pos": "LW",
       "teamCode": "TBL",
-      "age": 25,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#002868",
         "secondary": "#ffffff"
@@ -27995,9 +27995,9 @@ window.NHL_DATA = {
       "name": "Brayden Pachal",
       "pos": "D",
       "teamCode": "CGY",
-      "age": 27,
-      "country": "Canada",
-      "birthCountry": "CAN",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
       "colors": {
         "primary": "#c8102e",
         "secondary": "#f1be48"
@@ -30800,9 +30800,9 @@ window.NHL_DATA = {
       "name": "Joshua Brown",
       "pos": "D",
       "teamCode": "EDM",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
+      "age": 32,
+      "country": "Canada",
+      "birthCountry": "CAN",
       "colors": {
         "primary": "#041e42",
         "secondary": "#ff4c00"
@@ -40760,7 +40760,7 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "OTT",
-          "lo": "TBL",
+          "lo": "WSH",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40810,7 +40810,7 @@ window.NHL_DATA = {
       "r1": [
         {
           "hi": "MIN",
-          "lo": "DAL",
+          "lo": "UTA",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -40822,7 +40822,7 @@ window.NHL_DATA = {
         },
         {
           "hi": "EDM",
-          "lo": "UTA",
+          "lo": "STL",
           "winner": null,
           "seriesScore": "0-0"
         },
@@ -41765,10 +41765,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2027-01-01 15:10 UTC",
+  "LAST_UPDATE": "2027-01-01 20:28 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2027-01-01T15:09:45Z"
+    "standingsDateTimeUtc": "2027-01-01T20:28:30Z"
   }
 };
