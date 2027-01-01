@@ -2258,7 +2258,7 @@ window.NFL_DATA = {
         "gap": 24.2,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 4361741,
@@ -2275,7 +2275,7 @@ window.NFL_DATA = {
         "gap": 24.7,
         "rings": 0,
         "note": "Largo camino: años elite y títulos por delante",
-        "prevRank": 7
+        "prevRank": 8
       },
       {
         "id": 4685720,
@@ -2430,7 +2430,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2027-01-01 13:40 UTC",
+  "LAST_UPDATE": "2027-01-01 15:10 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"

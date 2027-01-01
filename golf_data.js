@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-01 13:40 UTC
+// Auto-generated 2027-01-01 15:10 UTC
 window.GOLF_DATA = {
-  "UPDATED": "2027-01-01 13:40 UTC",
+  "UPDATED": "2027-01-01 15:10 UTC",
   "SEASON": 2027,
   "CURRENT_MAJOR": {
     "name": "The Open Championship",
@@ -178,7 +178,25 @@ window.GOLF_DATA = {
       }
     ]
   },
-  "NEXT_BIG": {},
+  "NEXT_BIG": {
+    "name": "The Sentry",
+    "tier": "Signature",
+    "venue": null,
+    "location": null,
+    "start": "2027-01-27",
+    "end": "2027-01-30",
+    "startLabel": "27 Jan",
+    "endLabel": "30 Jan",
+    "daysToStart": 26,
+    "defending": null,
+    "favorites": [
+      "Scottie Scheffler",
+      "Matt Fitzpatrick",
+      "Wyndham Clark",
+      "Cameron Young",
+      "Si Woo Kim"
+    ]
+  },
   "CURRENT": [
     {
       "id": "scottie_scheffler",
