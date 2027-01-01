@@ -1,6 +1,6 @@
-// Auto-generated 2026-12-31 20:40 UTC
+// Auto-generated 2027-01-01 01:24 UTC
 window.CYCLING_DATA = {
-  "UPDATED": "2026-12-31 20:40 UTC",
+  "UPDATED": "2027-01-01 01:24 UTC",
   "LEGENDS": [
     {
       "id": "eddy_merckx",
@@ -12,7 +12,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 100.0,
       "active": false,
-      "age": 81,
+      "age": 82,
       "stats": {
         "tour": 5,
         "giro": 5,
@@ -33,7 +33,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 67.2,
       "active": false,
-      "age": 72,
+      "age": 73,
       "stats": {
         "tour": 5,
         "giro": 3,
@@ -54,7 +54,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 64.2,
       "active": true,
-      "age": 28,
+      "age": 29,
       "stats": {
         "tour": 5,
         "giro": 1,
@@ -75,7 +75,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 52.2,
       "active": false,
-      "age": 107,
+      "age": 108,
       "stats": {
         "tour": 2,
         "giro": 5,
@@ -96,7 +96,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 46.8,
       "active": false,
-      "age": 92,
+      "age": 93,
       "stats": {
         "tour": 5,
         "giro": 2,
@@ -117,7 +117,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 40.8,
       "active": false,
-      "age": 62,
+      "age": 63,
       "stats": {
         "tour": 5,
         "giro": 2,
@@ -138,7 +138,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 36.3,
       "active": false,
-      "age": 41,
+      "age": 42,
       "stats": {
         "tour": 4,
         "giro": 1,
@@ -159,7 +159,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 33.3,
       "active": false,
-      "age": 84,
+      "age": 85,
       "stats": {
         "tour": 1,
         "giro": 3,
@@ -180,7 +180,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 32.8,
       "active": false,
-      "age": 44,
+      "age": 45,
       "stats": {
         "tour": 2,
         "giro": 2,
@@ -201,7 +201,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 28.9,
       "active": false,
-      "age": 66,
+      "age": 67,
       "stats": {
         "tour": 2,
         "giro": 2,
@@ -222,7 +222,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 25.9,
       "active": false,
-      "age": 45,
+      "age": 46,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -243,7 +243,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 24.9,
       "active": false,
-      "age": 42,
+      "age": 43,
       "stats": {
         "tour": 1,
         "giro": 2,
@@ -264,7 +264,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 23.9,
       "active": false,
-      "age": 65,
+      "age": 66,
       "stats": {
         "tour": 3,
         "giro": 0,
@@ -285,7 +285,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 22.4,
       "active": true,
-      "age": 37,
+      "age": 38,
       "stats": {
         "tour": 0,
         "giro": 1,
@@ -306,7 +306,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 20.4,
       "active": true,
-      "age": 30,
+      "age": 31,
       "stats": {
         "tour": 2,
         "giro": 1,
@@ -327,7 +327,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 19.9,
       "active": false,
-      "age": 36,
+      "age": 37,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -348,7 +348,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 15.9,
       "active": false,
-      "age": 79,
+      "age": 80,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -369,7 +369,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 13.9,
       "active": false,
-      "age": 70,
+      "age": 71,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -390,7 +390,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 13.9,
       "active": true,
-      "age": 26,
+      "age": 27,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -411,7 +411,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 10.4,
       "active": true,
-      "age": 29,
+      "age": 30,
       "stats": {
         "tour": 1,
         "giro": 1,
@@ -434,7 +434,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 64.2,
       "active": true,
-      "age": 28,
+      "age": 29,
       "stats": {
         "tour": 5,
         "giro": 1,
@@ -456,7 +456,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 22.4,
       "active": true,
-      "age": 37,
+      "age": 38,
       "stats": {
         "tour": 0,
         "giro": 1,
@@ -478,7 +478,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 20.4,
       "active": true,
-      "age": 30,
+      "age": 31,
       "stats": {
         "tour": 2,
         "giro": 1,
@@ -500,7 +500,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 17.9,
       "active": true,
-      "age": 31,
+      "age": 32,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -522,7 +522,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 13.9,
       "active": true,
-      "age": 26,
+      "age": 27,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -544,7 +544,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 10.4,
       "active": true,
-      "age": 29,
+      "age": 30,
       "stats": {
         "tour": 1,
         "giro": 1,
@@ -566,7 +566,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 6.0,
       "active": true,
-      "age": 34,
+      "age": 35,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -588,7 +588,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 4.5,
       "active": true,
-      "age": 33,
+      "age": 34,
       "stats": {
         "tour": 0,
         "giro": 1,
@@ -610,7 +610,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 4.5,
       "active": true,
-      "age": 30,
+      "age": 31,
       "stats": {
         "tour": 0,
         "giro": 1,
@@ -632,7 +632,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 4.0,
       "active": true,
-      "age": 32,
+      "age": 33,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -656,7 +656,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 2.0,
       "active": true,
-      "age": 20,
+      "age": 21,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -665,7 +665,7 @@ window.CYCLING_DATA = {
         "worlds": 0,
         "birth": 2006
       },
-      "note": "1 monumento a los 20"
+      "note": "1 monumento a los 21"
     },
     {
       "id": "isaac_del_toro",
@@ -677,7 +677,7 @@ window.CYCLING_DATA = {
       "secondary": "#FFFFFF",
       "legendScore": 0.0,
       "active": true,
-      "age": 23,
+      "age": 24,
       "stats": {
         "tour": 0,
         "giro": 0,
@@ -686,7 +686,7 @@ window.CYCLING_DATA = {
         "worlds": 0,
         "birth": 2003
       },
-      "note": "2 victorias de relieve en 2026 a los 23"
+      "note": "2 victorias de relieve en 2026 a los 24"
     }
   ],
   "CURRENT_RACE": {

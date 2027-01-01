@@ -1,7 +1,7 @@
-// Auto-generated 2026-12-31 20:42 UTC
+// Auto-generated 2027-01-01 01:25 UTC
 window.DARTS_DATA = {
-  "UPDATED": "2026-12-31 20:42 UTC",
-  "SEASON": "PDC 2026",
+  "UPDATED": "2027-01-01 01:25 UTC",
+  "SEASON": "PDC 2027",
   "SOURCE": {
     "name": "Wikipedia: campeones PDC + BDO, Order of Merit y fichas de torneos",
     "note": "Títulos, ranking (dinero oficial) y torneos descargados y calculados automáticamente. Nivel = raíz del dinero relativo al nº1."

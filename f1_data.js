@@ -1,7 +1,7 @@
-// Auto-generated 2026-12-31 20:40 UTC
+// Auto-generated 2027-01-01 01:24 UTC
 window.F1_DATA = {
-  "UPDATED": "2026-12-31 20:40 UTC",
-  "SEASON": "2026",
+  "UPDATED": "2027-01-01 01:24 UTC",
+  "SEASON": "2027",
   "ROUND": 22,
   "TOTAL_ROUNDS": 25,
   "MAX_SEASON_PTS": 625,
@@ -30,7 +30,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 1,
-      "age": 20
+      "age": 21
     },
     {
       "position": 2,
@@ -55,7 +55,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 2,
-      "age": 29
+      "age": 30
     },
     {
       "position": 3,
@@ -80,7 +80,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 3,
-      "age": 28
+      "age": 29
     },
     {
       "position": 4,
@@ -105,7 +105,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 4,
-      "age": 27
+      "age": 28
     },
     {
       "position": 5,
@@ -130,7 +130,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 5,
-      "age": 41
+      "age": 42
     },
     {
       "position": 6,
@@ -155,7 +155,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 6,
-      "age": 29
+      "age": 30
     },
     {
       "position": 7,
@@ -180,7 +180,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 7,
-      "age": 25
+      "age": 26
     },
     {
       "position": 8,
@@ -205,7 +205,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 8,
-      "age": 22
+      "age": 23
     },
     {
       "position": 9,
@@ -230,7 +230,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 9,
-      "age": 24
+      "age": 25
     },
     {
       "position": 10,
@@ -255,7 +255,7 @@ window.F1_DATA = {
         "wins": 0
       },
       "prevRank": 10,
-      "age": 30
+      "age": 31
     }
   ],
   "PROSPECTS": [
@@ -272,24 +272,8 @@ window.F1_DATA = {
       "team": "",
       "score": 70.7,
       "position": 1,
-      "age": 20,
-      "note": "Líder del campeonato a los 20"
-    },
-    {
-      "name": "Oscar Piastri",
-      "country": "AUS",
-      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-      "primary": "#FF8700",
-      "secondary": "#000000",
-      "colors": {
-        "primary": "#FF8700",
-        "secondary": "#000000"
-      },
-      "team": "",
-      "score": 32.0,
-      "position": 7,
-      "age": 25,
-      "note": "Irrumpe a los 25 (P7)"
+      "age": 21,
+      "note": "Líder del campeonato a los 21"
     },
     {
       "name": "Isack Hadjar",
@@ -304,8 +288,8 @@ window.F1_DATA = {
       "team": "",
       "score": 20.8,
       "position": 8,
-      "age": 22,
-      "note": "Irrumpe a los 22 (P8)"
+      "age": 23,
+      "note": "Irrumpe a los 23 (P8)"
     },
     {
       "name": "Liam Lawson",
@@ -320,8 +304,8 @@ window.F1_DATA = {
       "team": "",
       "score": 14.6,
       "position": 9,
-      "age": 24,
-      "note": "Irrumpe a los 24 (P9)"
+      "age": 25,
+      "note": "Irrumpe a los 25 (P9)"
     },
     {
       "name": "Franco Colapinto",
@@ -336,8 +320,8 @@ window.F1_DATA = {
       "team": "",
       "score": 5.6,
       "position": 12,
-      "age": 23,
-      "note": "Irrumpe a los 23 (P12)"
+      "age": 24,
+      "note": "Irrumpe a los 24 (P12)"
     },
     {
       "name": "Oliver Bearman",
@@ -352,8 +336,24 @@ window.F1_DATA = {
       "team": "",
       "score": 3.8,
       "position": 13,
-      "age": 21,
-      "note": "Irrumpe a los 21 (P13)"
+      "age": 22,
+      "note": "Irrumpe a los 22 (P13)"
+    },
+    {
+      "name": "Gabriel Bortoleto",
+      "country": "BRA",
+      "logo": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+      "primary": "#555555",
+      "secondary": "#FFFFFF",
+      "colors": {
+        "primary": "#555555",
+        "secondary": "#FFFFFF"
+      },
+      "team": "",
+      "score": 2.4,
+      "position": 14,
+      "age": 23,
+      "note": "Irrumpe a los 23 (P14)"
     }
   ],
   "LEGEND_CHASE": [
@@ -560,36 +560,7 @@ window.F1_DATA = {
     "label": "UAE",
     "includesSprint": false
   },
-  "LAST_RACE": {
-    "name": "Etihad Airways Abu Dhabi Grand Prix",
-    "date": "2026-12-04",
-    "circuit": "Yas Marina Circuit",
-    "round": 0,
-    "state": "post",
-    "podium": [
-      {
-        "position": 1,
-        "name": "Max Verstappen",
-        "team": "red_bull",
-        "time": "",
-        "primary": "#3671C6"
-      },
-      {
-        "position": 2,
-        "name": "Charles Leclerc",
-        "team": "ferrari",
-        "time": "",
-        "primary": "#E8002D"
-      },
-      {
-        "position": 3,
-        "name": "Lewis Hamilton",
-        "team": "ferrari",
-        "time": "",
-        "primary": "#E8002D"
-      }
-    ]
-  },
+  "LAST_RACE": null,
   "LAST_SPRINT": null,
   "LEGENDS": [
     {

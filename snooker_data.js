@@ -1,7 +1,7 @@
-// Auto-generated 2026-12-31 20:42 UTC
+// Auto-generated 2027-01-01 01:25 UTC
 window.SNOOKER_DATA = {
-  "UPDATED": "2026-12-31 20:42 UTC",
-  "SEASON": "Temporada 2026/27",
+  "UPDATED": "2027-01-01 01:25 UTC",
+  "SEASON": "Temporada 2027/28",
   "SOURCE": {
     "name": "Wikipedia: Triple Corona, ranking mundial WPBSA y fichas de torneos",
     "note": "Títulos, ranking (puntos oficiales) y torneos descargados y calculados automáticamente. Nivel = raíz de los puntos relativos al nº1."
@@ -31,7 +31,7 @@ window.SNOOKER_DATA = {
     "location": "London",
     "startLabel": "10 Jan",
     "endLabel": "17 Jan",
-    "daysToStart": 10,
+    "daysToStart": 9,
     "inPlay": false,
     "defending": "Kyren Wilson",
     "favorites": [

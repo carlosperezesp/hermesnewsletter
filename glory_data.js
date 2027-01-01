@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2026-12-31 20:42 UTC",
+  "UPDATED": "2027-01-01 01:26 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -35,6 +35,15 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-20"
     },
     {
+      "id": "rank:afl:LADDER:new1:Adelaide",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Adelaide es nuevo nº1 · clasificación",
+      "weight": 92,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "rank:nba:ROAD_TO_GLORY.youngProspects:new1:Cooper Flagg",
       "sport": "nba",
       "detail": "NBA",
@@ -60,6 +69,60 @@ window.GLORY_DATA = {
       "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
       "weight": 92,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Sebastian Aho",
+      "sport": "nhl",
+      "detail": "NHL",
+      "anchor": "nhl-road-to-glory",
+      "text": "Sebastian Aho entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:sumo:BANZUKE:in:Wakamotoharu",
+      "sport": "sumo",
+      "detail": "Sumo",
+      "anchor": "sumo-banzuke",
+      "text": "Wakamotoharu entra en el top-10 · banzuke",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:sumo:BANZUKE:in:Fujiryoga",
+      "sport": "sumo",
+      "detail": "Sumo",
+      "anchor": "sumo-banzuke",
+      "text": "Fujiryoga entra en el top-10 · banzuke",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:in:Essendon",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Essendon entra en el top-10 · clasificación",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:in:Gold Coast",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Gold Coast entra en el top-10 · clasificación",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:in:Greater Western Sydney",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Greater Western Sydney entra en el top-10 · clasificación",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
@@ -188,13 +251,49 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-21"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
-      "sport": "nhl",
-      "detail": "NHL",
-      "anchor": "nhl-road-to-glory",
-      "text": "Erik Karlsson entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-19"
+      "id": "rank:sumo:BANZUKE:out:Churanoumi",
+      "sport": "sumo",
+      "detail": "Sumo",
+      "anchor": "sumo-banzuke",
+      "text": "Churanoumi cae del top-10 · banzuke",
+      "weight": 74,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:sumo:BANZUKE:out:Yoshinofuji",
+      "sport": "sumo",
+      "detail": "Sumo",
+      "anchor": "sumo-banzuke",
+      "text": "Yoshinofuji cae del top-10 · banzuke",
+      "weight": 74,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:out:Sydney",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Sydney cae del top-10 · clasificación",
+      "weight": 74,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:out:Melbourne",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Melbourne cae del top-10 · clasificación",
+      "weight": 74,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:afl:LADDER:out:Western Bulldogs",
+      "sport": "afl",
+      "detail": "AFL",
+      "anchor": "afl-clasificacion",
+      "text": "Western Bulldogs cae del top-10 · clasificación",
+      "weight": 74,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:out:Victor Wembanyama",
@@ -258,15 +357,6 @@ window.GLORY_DATA = {
       "text": "Jayden Daniels cae del top-10 · jóvenes promesas",
       "weight": 74,
       "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Cade Cunningham",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-jovenes-promesas",
-      "text": "Cade Cunningham cae del top-10 · jóvenes promesas",
-      "weight": 74,
-      "firstSeen": "2026-12-17"
     }
   ],
   "REPORTS": [],
@@ -300,10 +390,10 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "Artemi Panarin",
       "Mikko Rantanen",
-      "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
-      "Kirill Kaprizov"
+      "Kirill Kaprizov",
+      "Sebastian Aho"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -425,27 +515,27 @@ window.GLORY_DATA = {
     ],
     "tennis:ATP": [
       "Jannik Sinner",
-      "Carlos Alcaraz",
       "Alexander Zverev",
-      "Novak Djokovic",
+      "Carlos Alcaraz",
       "Arthur Fils",
+      "Novak Djokovic",
       "Tommy Paul",
+      "Daniil Medvedev",
       "Casper Ruud",
       "Rafael Jodar",
-      "Daniil Medvedev",
-      "Lorenzo Musetti"
+      "Ben Shelton"
     ],
     "tennis:WTA": [
       "Aryna Sabalenka",
       "Elena Rybakina",
       "Mirra Andreeva",
-      "Coco Gauff",
       "Elina Svitolina",
-      "Marta Kostyuk",
-      "Iga Swiatek",
       "Jessica Pegula",
+      "Marta Kostyuk",
+      "Coco Gauff",
       "Karolina Muchova",
-      "Sorana Cirstea"
+      "Sorana Cirstea",
+      "Maja Chwalinska"
     ],
     "tennis:ATP_LEGENDS": [
       "Novak Djokovic",
@@ -502,14 +592,14 @@ window.GLORY_DATA = {
     "sumo:BANZUKE": [
       "Onosato",
       "Hoshoryu",
-      "Aonishiki",
-      "Kotozakura",
       "Kirishima",
-      "Fujinokawa",
+      "Kotozakura",
+      "Aonishiki",
       "Atamifuji",
-      "Churanoumi",
-      "Yoshinofuji",
-      "Asanoyama"
+      "Asanoyama",
+      "Fujinokawa",
+      "Wakamotoharu",
+      "Fujiryoga"
     ],
     "nascar:DRIVERS": [
       "Tyler Reddick",
@@ -632,16 +722,16 @@ window.GLORY_DATA = {
       "Gene Sarazen"
     ],
     "afl:LADDER": [
-      "Fremantle",
-      "Sydney",
-      "Brisbane Lions",
-      "Hawthorn",
-      "Geelong",
       "Adelaide",
-      "Melbourne",
-      "Western Bulldogs",
+      "Brisbane Lions",
+      "Carlton",
       "Collingwood",
-      "Carlton"
+      "Essendon",
+      "Fremantle",
+      "Geelong",
+      "Gold Coast",
+      "Greater Western Sydney",
+      "Hawthorn"
     ],
     "cricket:ROAD_TO_GLORY.players": [
       "MA Starc",

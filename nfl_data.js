@@ -1905,7 +1905,7 @@ window.NFL_DATA = {
       "name": "Carson Wentz",
       "pos": "QB",
       "teamCode": "MIN",
-      "age": 33,
+      "age": 34,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573079.png",
       "colors": {
         "primary": "#4f2683",
@@ -2464,7 +2464,7 @@ window.NFL_DATA = {
   "SEASON": "2026",
   "SEASON_STATUS": "regular",
   "IMPORTANCE": 8.0,
-  "LAST_UPDATE": "2026-12-31 20:40 UTC",
+  "LAST_UPDATE": "2027-01-01 01:23 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "site.api.espn.com"
