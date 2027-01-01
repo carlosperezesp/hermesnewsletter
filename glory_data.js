@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2027-01-01 02:00 UTC",
+  "UPDATED": "2027-01-01 13:43 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -71,11 +71,29 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Sebastian Aho",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
-      "text": "Sebastian Aho entra en el top-10 · Road to Glory",
+      "text": "Erik Karlsson entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Devin Booker",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Devin Booker entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2027-01-01"
     },
@@ -123,15 +141,6 @@ window.GLORY_DATA = {
       "text": "Greater Western Sydney entra en el top-10 · clasificación",
       "weight": 84,
       "firstSeen": "2027-01-01"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-31"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:S Joseph",
@@ -197,24 +206,6 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:Fernando Mendoza",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-jovenes-promesas",
-      "text": "Fernando Mendoza entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:in:Shedeur Sanders",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-jovenes-promesas",
-      "text": "Shedeur Sanders entra en el top-10 · jóvenes promesas",
-      "weight": 84,
-      "firstSeen": "2026-12-28"
-    },
-    {
       "id": "rank:nfl:ROAD_TO_GLORY.players:in:Josh Allen",
       "sport": "nfl",
       "detail": "NFL",
@@ -222,15 +213,6 @@ window.GLORY_DATA = {
       "text": "Josh Allen entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Karl-Anthony Towns",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Karl-Anthony Towns entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2026-12-26"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:in:OE Robinson",
@@ -294,15 +276,6 @@ window.GLORY_DATA = {
       "text": "Western Bulldogs cae del top-10 · clasificación",
       "weight": 74,
       "firstSeen": "2027-01-01"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:out:Victor Wembanyama",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Victor Wembanyama cae del top-10 · Road to Glory",
-      "weight": 74,
-      "firstSeen": "2026-12-31"
     },
     {
       "id": "rank:cricket:ROAD_TO_GLORY.players:out:JJ Bumrah",
@@ -390,10 +363,10 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "Artemi Panarin",
       "Mikko Rantanen",
+      "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
-      "Kirill Kaprizov",
-      "Sebastian Aho"
+      "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [
       "Vegas Golden Knights",
@@ -404,8 +377,8 @@ window.GLORY_DATA = {
       "Edmonton Oilers",
       "Minnesota Wild",
       "Dallas Stars",
-      "Boston Bruins",
-      "New York Rangers"
+      "New York Rangers",
+      "Boston Bruins"
     ],
     "nhl:ROAD_TO_GLORY.youngProspects": [
       "Matthew Schaefer",
@@ -428,8 +401,8 @@ window.GLORY_DATA = {
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
-      "Jaylen Brown",
-      "Karl-Anthony Towns"
+      "Victor Wembanyama",
+      "Devin Booker"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -498,8 +471,8 @@ window.GLORY_DATA = {
       "Kirk Cousins",
       "Matthew Stafford",
       "Jordan Love",
-      "Brock Purdy",
       "Geno Smith",
+      "Brock Purdy",
       "Bryce Young",
       "Josh Allen"
     ],
@@ -509,9 +482,7 @@ window.GLORY_DATA = {
       "Cam Ward",
       "Caleb Williams",
       "Drake Maye",
-      "J.J. McCarthy",
-      "Fernando Mendoza",
-      "Shedeur Sanders"
+      "J.J. McCarthy"
     ],
     "tennis:ATP": [
       "Jannik Sinner",
