@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-01 20:30 UTC
+// Auto-generated 2027-01-01 21:02 UTC
 window.DARTS_DATA = {
-  "UPDATED": "2027-01-01 20:30 UTC",
+  "UPDATED": "2027-01-01 21:02 UTC",
   "SEASON": "PDC 2027",
   "SOURCE": {
     "name": "Wikipedia: campeones PDC + BDO, Order of Merit y fichas de torneos",
