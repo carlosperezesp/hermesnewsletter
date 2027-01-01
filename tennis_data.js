@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-01 01:26 UTC
+// Auto-generated 2027-01-01 02:00 UTC
 window.TENNIS_DATA = {
-  "UPDATED": "2027-01-01 01:26 UTC",
+  "UPDATED": "2027-01-01 02:00 UTC",
   "ATP": [
     {
       "id": "206173",
@@ -64,9 +64,9 @@ window.TENNIS_DATA = {
       "prevListRank": 2,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 86.9
     },
@@ -678,9 +678,9 @@ window.TENNIS_DATA = {
       "prevListRank": 20,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 74.3
     },
@@ -984,9 +984,9 @@ window.TENNIS_DATA = {
       "prevListRank": 29,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 66.7
     },
@@ -1290,9 +1290,9 @@ window.TENNIS_DATA = {
       "prevListRank": 38,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 63.5
     },
@@ -1530,9 +1530,9 @@ window.TENNIS_DATA = {
       "prevListRank": 45,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 55.4
     },
@@ -1836,9 +1836,9 @@ window.TENNIS_DATA = {
       "prevListRank": 54,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 60.2
     },
@@ -3608,9 +3608,9 @@ window.TENNIS_DATA = {
       "prevListRank": 106,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 51.1
     },
@@ -6058,9 +6058,9 @@ window.TENNIS_DATA = {
       "prevListRank": 27,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 69.3
     },
@@ -6228,9 +6228,9 @@ window.TENNIS_DATA = {
       "prevListRank": 32,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 65.9
     },
@@ -6296,9 +6296,9 @@ window.TENNIS_DATA = {
       "prevListRank": 34,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 65.8
     },
@@ -6330,9 +6330,9 @@ window.TENNIS_DATA = {
       "prevListRank": 35,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 66.6
     },
@@ -6364,9 +6364,9 @@ window.TENNIS_DATA = {
       "prevListRank": 36,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 59.9
     },
@@ -6398,9 +6398,9 @@ window.TENNIS_DATA = {
       "prevListRank": 37,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 71.2
     },
@@ -6568,9 +6568,9 @@ window.TENNIS_DATA = {
       "prevListRank": 42,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 64.1
     },
@@ -6602,9 +6602,9 @@ window.TENNIS_DATA = {
       "prevListRank": 43,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 57.5
     },
@@ -6806,9 +6806,9 @@ window.TENNIS_DATA = {
       "prevListRank": 49,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 61.1
     },
@@ -7078,9 +7078,9 @@ window.TENNIS_DATA = {
       "prevListRank": 57,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 55.3
     },
@@ -7214,9 +7214,9 @@ window.TENNIS_DATA = {
       "prevListRank": 61,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 55.8
     },
@@ -7248,9 +7248,9 @@ window.TENNIS_DATA = {
       "prevListRank": 62,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 57.4
     },
@@ -7282,9 +7282,9 @@ window.TENNIS_DATA = {
       "prevListRank": 63,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 57.1
     },
@@ -7418,9 +7418,9 @@ window.TENNIS_DATA = {
       "prevListRank": 67,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 55.8
     },
@@ -7452,9 +7452,9 @@ window.TENNIS_DATA = {
       "prevListRank": 68,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 63.8
     },
@@ -7554,9 +7554,9 @@ window.TENNIS_DATA = {
       "prevListRank": 71,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 58.6
     },
@@ -7828,9 +7828,9 @@ window.TENNIS_DATA = {
       "prevListRank": 79,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 67.4
     },
@@ -8408,9 +8408,9 @@ window.TENNIS_DATA = {
       "prevListRank": 96,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 52.7
     },
@@ -9164,9 +9164,9 @@ window.TENNIS_DATA = {
       "prevListRank": 118,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 52.8
     },
@@ -9440,9 +9440,9 @@ window.TENNIS_DATA = {
       "prevListRank": 126,
       "tournamentStatus": {
         "tournament": "Brisbane International presented by ANZ",
-        "state": "out",
-        "round": "",
-        "reason": "No compite en Brisbane International presented by ANZ"
+        "state": "alive",
+        "round": "R128",
+        "reason": ""
       },
       "prevActiveScore": 45.1
     },
@@ -10859,10 +10859,19 @@ window.TENNIS_DATA = {
         "surface": ""
       }
     ],
-    "alive": [],
+    "alive": [
+      "Adolfo Daniel Vallejo",
+      "Alexander Zverev",
+      "Alexei Popyrin",
+      "Diego Dedura",
+      "Ignacio Buse",
+      "Jaime Faria",
+      "Taylor Fritz",
+      "Ugo Humbert"
+    ],
     "out": [],
-    "aliveCount": 0,
-    "matchesSeen": 0
+    "aliveCount": 8,
+    "matchesSeen": 4
   },
   "WTA_TOURNAMENT": {
     "name": "Brisbane International presented by ANZ",
@@ -10876,10 +10885,31 @@ window.TENNIS_DATA = {
         "surface": ""
       }
     ],
-    "alive": [],
+    "alive": [
+      "Alycia Parks",
+      "Anhelina Kalinina",
+      "Ann Li",
+      "Ashlyn Krueger",
+      "Cristina Bucsa",
+      "Daria Kasatkina",
+      "Ekaterina Alexandrova",
+      "Elena-Gabriela Ruse",
+      "Emerson Jones",
+      "Jasmine Paolini",
+      "Kamilla Rakhimova",
+      "Katie Boulter",
+      "Kimberly Birrell",
+      "Liudmila Samsonova",
+      "Magdalena Frech",
+      "Nikola Bartunkova",
+      "Peyton Stearns",
+      "Sara Bejlek",
+      "Tatjana Maria",
+      "Zeynep Sonmez"
+    ],
     "out": [],
-    "aliveCount": 0,
-    "matchesSeen": 0
+    "aliveCount": 20,
+    "matchesSeen": 10
   },
   "ATP_SCORE_LOG": {
     "206173": [

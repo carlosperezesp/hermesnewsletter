@@ -1,15 +1,15 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2026-12-31 20:42 UTC",
+  "UPDATED": "2027-01-01 01:59 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1647,
+    "matches": 1664,
     "archives": [
       {
         "name": "Tests",
-        "matches": 73
+        "matches": 75
       },
       {
         "name": "ODIs",
@@ -17,7 +17,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "T20Is",
-        "matches": 936
+        "matches": 943
       },
       {
         "name": "IPL",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 78
+        "matches": 86
       },
       {
         "name": "PSL",
@@ -65,18 +65,18 @@ window.CRICKET_DATA = {
           "bowling": 100.0
         },
         "odi": {
-          "overall": 88.2,
+          "overall": 84.7,
           "batting": 16.3,
           "bowling": 100.0
         },
         "t20": {
-          "overall": 93.6,
+          "overall": 90.4,
           "batting": 17.3,
           "bowling": 100.0
         },
         "franchise": {
-          "overall": 81.8,
-          "batting": 13.9,
+          "overall": 81.5,
+          "batting": 15.2,
           "bowling": 100.0
         }
       },
@@ -110,18 +110,18 @@ window.CRICKET_DATA = {
           "bowling": 76.4
         },
         "odi": {
-          "overall": 84.3,
+          "overall": 80.9,
           "batting": 18.9,
           "bowling": 78.7
         },
         "t20": {
-          "overall": 88.6,
+          "overall": 85.5,
           "batting": 19.7,
           "bowling": 78.6
         },
         "franchise": {
-          "overall": 81.5,
-          "batting": 21.2,
+          "overall": 81.6,
+          "batting": 23.4,
           "bowling": 65.1
         }
       },
@@ -155,19 +155,64 @@ window.CRICKET_DATA = {
           "bowling": 80.9
         },
         "odi": {
-          "overall": 55.1,
+          "overall": 52.9,
           "batting": 7.9,
           "bowling": 80.4
         },
         "t20": {
-          "overall": 58.9,
+          "overall": 56.9,
           "batting": 8.2,
           "bowling": 83.5
         },
         "franchise": {
           "overall": 54.1,
-          "batting": 8.8,
+          "batting": 9.7,
           "bowling": 69.1
+        }
+      },
+      "country": "England",
+      "teamCode": "ENG",
+      "colors": {
+        "primary": "#c8102e",
+        "secondary": "#ffffff"
+      },
+      "logo": "https://flagcdn.com/24x18/gb-eng.png"
+    },
+    {
+      "id": "jc-archer",
+      "name": "JC Archer",
+      "role": "Bowler",
+      "score": 77.3,
+      "legendScore": 63.9,
+      "stats": {
+        "test": 64.1,
+        "odi": 70.6,
+        "t20": 87.4,
+        "franchise": 95.1,
+        "runs": 510,
+        "wickets": 129,
+        "matches": 71
+      },
+      "formatScores": {
+        "test": {
+          "overall": 71.5,
+          "batting": 16.9,
+          "bowling": 59.4
+        },
+        "odi": {
+          "overall": 69.0,
+          "batting": 15.9,
+          "bowling": 68.1
+        },
+        "t20": {
+          "overall": 79.4,
+          "batting": 15.3,
+          "bowling": 87.2
+        },
+        "franchise": {
+          "overall": 82.9,
+          "batting": 16.7,
+          "bowling": 94.3
         }
       },
       "country": "England",
@@ -200,18 +245,18 @@ window.CRICKET_DATA = {
           "bowling": 72.5
         },
         "odi": {
-          "overall": 73.3,
+          "overall": 70.4,
           "batting": 15.1,
           "bowling": 74.6
         },
         "t20": {
-          "overall": 77.7,
+          "overall": 75.0,
           "batting": 16.0,
           "bowling": 74.5
         },
         "franchise": {
-          "overall": 71.5,
-          "batting": 17.2,
+          "overall": 71.6,
+          "batting": 19.0,
           "bowling": 61.7
         }
       },
@@ -224,85 +269,85 @@ window.CRICKET_DATA = {
       "logo": "https://flagcdn.com/24x18/bd.png"
     },
     {
-      "id": "jc-archer",
-      "name": "JC Archer",
+      "id": "m-jansen",
+      "name": "M Jansen",
       "role": "Bowler",
-      "score": 72.9,
-      "legendScore": 61.4,
+      "score": 72.6,
+      "legendScore": 60.7,
       "stats": {
-        "test": 59.3,
-        "odi": 65.9,
-        "t20": 83.0,
-        "franchise": 91.5,
-        "runs": 470,
-        "wickets": 124,
-        "matches": 70
+        "test": 68.3,
+        "odi": 71.6,
+        "t20": 76.0,
+        "franchise": 77.3,
+        "runs": 996,
+        "wickets": 97,
+        "matches": 63
       },
       "formatScores": {
         "test": {
-          "overall": 66.1,
-          "batting": 15.6,
-          "bowling": 55.0
+          "overall": 95.8,
+          "batting": 33.1,
+          "bowling": 54.5
         },
         "odi": {
-          "overall": 67.0,
-          "batting": 14.8,
-          "bowling": 63.5
+          "overall": 100.0,
+          "batting": 39.4,
+          "bowling": 57.7
         },
         "t20": {
-          "overall": 77.7,
-          "batting": 14.4,
-          "bowling": 82.7
+          "overall": 100.0,
+          "batting": 32.0,
+          "bowling": 66.2
         },
         "franchise": {
-          "overall": 79.8,
-          "batting": 14.6,
-          "bowling": 90.7
+          "overall": 93.4,
+          "batting": 27.9,
+          "bowling": 71.5
         }
       },
-      "country": "England",
-      "teamCode": "ENG",
+      "country": "South Africa",
+      "teamCode": "SA",
       "colors": {
-        "primary": "#c8102e",
-        "secondary": "#ffffff"
+        "primary": "#007a4d",
+        "secondary": "#ffb81c"
       },
-      "logo": "https://flagcdn.com/24x18/gb-eng.png"
+      "logo": "https://flagcdn.com/24x18/za.png"
     },
     {
       "id": "oe-robinson",
       "name": "OE Robinson",
       "role": "All-rounder",
       "score": 71.9,
-      "legendScore": 48.5,
+      "legendScore": 49.3,
       "stats": {
         "test": 71.6,
-        "odi": 74.0,
+        "odi": 73.9,
         "t20": 74.5,
-        "franchise": 63.8,
-        "runs": 155,
-        "wickets": 33,
-        "matches": 5
+        "franchise": 63.7,
+        "runs": 182,
+        "wickets": 37,
+        "matches": 6
       },
       "formatScores": {
         "test": {
-          "overall": 86.5,
-          "batting": 22.8,
-          "bowling": 64.4
+          "overall": 84.7,
+          "batting": 21.7,
+          "bowling": 64.9
         },
         "odi": {
-          "overall": 94.2,
-          "batting": 28.1,
-          "bowling": 66.2
+          "overall": 88.6,
+          "batting": 26.7,
+          "bowling": 66.9
         },
         "t20": {
-          "overall": 100.0,
-          "batting": 29.8,
-          "bowling": 66.2
+          "overall": 94.6,
+          "batting": 28.4,
+          "bowling": 66.8
         },
         "franchise": {
-          "overall": 92.1,
-          "batting": 32.1,
-          "bowling": 54.9
+          "overall": 90.2,
+          "batting": 33.6,
+          "bowling": 55.4
         }
       },
       "country": "England",
@@ -314,40 +359,40 @@ window.CRICKET_DATA = {
       "logo": "https://flagcdn.com/24x18/gb-eng.png"
     },
     {
-      "id": "m-jansen",
-      "name": "M Jansen",
+      "id": "k-rabada",
+      "name": "K Rabada",
       "role": "Bowler",
-      "score": 71.3,
-      "legendScore": 59.9,
+      "score": 71.2,
+      "legendScore": 58.2,
       "stats": {
-        "test": 66.9,
-        "odi": 70.1,
-        "t20": 74.5,
-        "franchise": 76.2,
-        "runs": 890,
-        "wickets": 96,
-        "matches": 62
+        "test": 71.0,
+        "odi": 73.4,
+        "t20": 66.1,
+        "franchise": 72.7,
+        "runs": 290,
+        "wickets": 91,
+        "matches": 44
       },
       "formatScores": {
         "test": {
-          "overall": 91.0,
-          "batting": 29.5,
-          "bowling": 55.1
+          "overall": 76.9,
+          "batting": 17.4,
+          "bowling": 66.7
         },
         "odi": {
-          "overall": 100.0,
-          "batting": 36.3,
-          "bowling": 57.7
+          "overall": 80.6,
+          "batting": 21.5,
+          "bowling": 68.7
         },
         "t20": {
-          "overall": 99.6,
-          "batting": 29.8,
-          "bowling": 65.7
+          "overall": 70.0,
+          "batting": 16.4,
+          "bowling": 63.3
         },
         "franchise": {
-          "overall": 90.4,
-          "batting": 24.0,
-          "bowling": 70.8
+          "overall": 73.7,
+          "batting": 17.7,
+          "bowling": 70.2
         }
       },
       "country": "South Africa",
@@ -380,18 +425,18 @@ window.CRICKET_DATA = {
           "bowling": 55.8
         },
         "odi": {
-          "overall": 81.5,
+          "overall": 78.2,
           "batting": 22.3,
           "bowling": 62.4
         },
         "t20": {
-          "overall": 85.7,
+          "overall": 82.7,
           "batting": 22.9,
           "bowling": 63.2
         },
         "franchise": {
           "overall": 80.0,
-          "batting": 22.8,
+          "batting": 25.1,
           "bowling": 58.3
         }
       },
@@ -425,18 +470,18 @@ window.CRICKET_DATA = {
           "bowling": 57.0
         },
         "odi": {
-          "overall": 71.0,
+          "overall": 68.2,
           "batting": 20.0,
           "bowling": 52.8
         },
         "t20": {
-          "overall": 81.6,
+          "overall": 78.8,
           "batting": 18.6,
           "bowling": 70.7
         },
         "franchise": {
-          "overall": 76.3,
-          "batting": 17.6,
+          "overall": 76.4,
+          "batting": 19.4,
           "bowling": 68.8
         }
       },
@@ -447,51 +492,6 @@ window.CRICKET_DATA = {
         "secondary": "#f6c344"
       },
       "logo": ""
-    },
-    {
-      "id": "k-rabada",
-      "name": "K Rabada",
-      "role": "Bowler",
-      "score": 65.8,
-      "legendScore": 55.1,
-      "stats": {
-        "test": 65.7,
-        "odi": 67.9,
-        "t20": 60.2,
-        "franchise": 68.0,
-        "runs": 278,
-        "wickets": 84,
-        "matches": 43
-      },
-      "formatScores": {
-        "test": {
-          "overall": 76.3,
-          "batting": 19.1,
-          "bowling": 59.9
-        },
-        "odi": {
-          "overall": 83.4,
-          "batting": 23.6,
-          "bowling": 61.7
-        },
-        "t20": {
-          "overall": 70.2,
-          "batting": 17.2,
-          "bowling": 56.5
-        },
-        "franchise": {
-          "overall": 72.4,
-          "batting": 16.8,
-          "bowling": 64.9
-        }
-      },
-      "country": "South Africa",
-      "teamCode": "SA",
-      "colors": {
-        "primary": "#007a4d",
-        "secondary": "#ffb81c"
-      },
-      "logo": "https://flagcdn.com/24x18/za.png"
     }
   ],
   "FORMAT_KINGS": {
@@ -526,12 +526,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 91.0,
-          "batting": 29.5,
-          "bowling": 55.1,
-          "overall": 91.0,
-          "runs": 890,
-          "wickets": 96
+          "score": 95.8,
+          "batting": 33.1,
+          "bowling": 54.5,
+          "overall": 95.8,
+          "runs": 996,
+          "wickets": 97
         },
         {
           "id": "pwa-mulder",
@@ -544,12 +544,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 90.4,
-          "batting": 48.4,
-          "bowling": 33.2,
-          "overall": 90.4,
-          "runs": 1247,
-          "wickets": 40
+          "score": 89.7,
+          "batting": 47.2,
+          "bowling": 33.5,
+          "overall": 89.7,
+          "runs": 1301,
+          "wickets": 41
         },
         {
           "id": "s-muthusamy",
@@ -584,26 +584,8 @@ window.CRICKET_DATA = {
           "batting": 28.8,
           "bowling": 53.1,
           "overall": 88.2,
-          "runs": 607,
-          "wickets": 42
-        },
-        {
-          "id": "oe-robinson",
-          "name": "OE Robinson",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 86.5,
-          "batting": 22.8,
-          "bowling": 64.4,
-          "overall": 86.5,
-          "runs": 155,
-          "wickets": 33
+          "runs": 691,
+          "wickets": 45
         },
         {
           "id": "ma-starc",
@@ -622,6 +604,24 @@ window.CRICKET_DATA = {
           "overall": 85.6,
           "runs": 403,
           "wickets": 130
+        },
+        {
+          "id": "oe-robinson",
+          "name": "OE Robinson",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 84.7,
+          "batting": 21.7,
+          "bowling": 64.9,
+          "overall": 84.7,
+          "runs": 182,
+          "wickets": 37
         },
         {
           "id": "mehedi-hasan-miraz",
@@ -734,24 +734,6 @@ window.CRICKET_DATA = {
           "wickets": 0
         },
         {
-          "id": "mj-ackerman",
-          "name": "MJ Ackerman",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 74.6,
-          "batting": 74.6,
-          "bowling": 0.4,
-          "overall": 12.3,
-          "runs": 596,
-          "wickets": 0
-        },
-        {
           "id": "towhid-hridoy",
           "name": "Towhid Hridoy",
           "role": "Batter",
@@ -788,21 +770,21 @@ window.CRICKET_DATA = {
           "wickets": 2
         },
         {
-          "id": "j-clayton",
-          "name": "J Clayton",
+          "id": "mj-ackerman",
+          "name": "MJ Ackerman",
           "role": "Batter",
-          "country": "Australia",
-          "teamCode": "AUS",
+          "country": "South Africa",
+          "teamCode": "SA",
           "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
           },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 65.0,
-          "batting": 65.0,
-          "bowling": 0.2,
-          "overall": 8.1,
-          "runs": 223,
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 65.7,
+          "batting": 65.7,
+          "bowling": 0.4,
+          "overall": 11.6,
+          "runs": 633,
           "wickets": 0
         },
         {
@@ -824,21 +806,21 @@ window.CRICKET_DATA = {
           "wickets": 7
         },
         {
-          "id": "hm-nicholls",
-          "name": "HM Nicholls",
+          "id": "p-nissanka",
+          "name": "P Nissanka",
           "role": "Batter",
-          "country": "New Zealand",
-          "teamCode": "NZ",
+          "country": "Sri Lanka",
+          "teamCode": "SL",
           "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
+            "primary": "#0033a0",
+            "secondary": "#ffb612"
           },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 64.2,
-          "batting": 64.2,
-          "bowling": 0.5,
-          "overall": 12.8,
-          "runs": 1044,
+          "logo": "https://flagcdn.com/24x18/lk.png",
+          "score": 60.0,
+          "batting": 60.0,
+          "bowling": 0.3,
+          "overall": 9.6,
+          "runs": 2376,
           "wickets": 0
         },
         {
@@ -852,11 +834,29 @@ window.CRICKET_DATA = {
             "secondary": "#d8d8d8"
           },
           "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 61.2,
-          "batting": 61.2,
+          "score": 59.6,
+          "batting": 59.6,
+          "bowling": 0.6,
+          "overall": 13.5,
+          "runs": 2655,
+          "wickets": 0
+        },
+        {
+          "id": "hm-nicholls",
+          "name": "HM Nicholls",
+          "role": "Batter",
+          "country": "New Zealand",
+          "teamCode": "NZ",
+          "colors": {
+            "primary": "#111111",
+            "secondary": "#d8d8d8"
+          },
+          "logo": "https://flagcdn.com/24x18/nz.png",
+          "score": 58.2,
+          "batting": 58.2,
           "bowling": 0.5,
-          "overall": 12.5,
-          "runs": 2589,
+          "overall": 12.2,
+          "runs": 1050,
           "wickets": 0
         }
       ],
@@ -934,6 +934,24 @@ window.CRICKET_DATA = {
           "wickets": 59
         },
         {
+          "id": "k-rabada",
+          "name": "K Rabada",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 66.7,
+          "batting": 17.4,
+          "bowling": 66.7,
+          "overall": 76.9,
+          "runs": 290,
+          "wickets": 91
+        },
+        {
           "id": "nauman-ali",
           "name": "Nauman Ali",
           "role": "Bowler",
@@ -952,24 +970,6 @@ window.CRICKET_DATA = {
           "wickets": 34
         },
         {
-          "id": "sm-boland",
-          "name": "SM Boland",
-          "role": "Bowler",
-          "country": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
-          },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 65.5,
-          "batting": 9.0,
-          "bowling": 65.5,
-          "overall": 54.8,
-          "runs": 107,
-          "wickets": 48
-        },
-        {
           "id": "oe-robinson",
           "name": "OE Robinson",
           "role": "All-rounder",
@@ -980,12 +980,30 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 64.4,
-          "batting": 22.8,
-          "bowling": 64.4,
-          "overall": 86.5,
-          "runs": 155,
-          "wickets": 33
+          "score": 64.9,
+          "batting": 21.7,
+          "bowling": 64.9,
+          "overall": 84.7,
+          "runs": 182,
+          "wickets": 37
+        },
+        {
+          "id": "sm-boland",
+          "name": "SM Boland",
+          "role": "Bowler",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 64.3,
+          "batting": 8.6,
+          "bowling": 64.3,
+          "overall": 53.1,
+          "runs": 112,
+          "wickets": 49
         },
         {
           "id": "ja-warrican",
@@ -1022,24 +1040,6 @@ window.CRICKET_DATA = {
           "overall": 61.8,
           "runs": 122,
           "wickets": 42
-        },
-        {
-          "id": "k-rabada",
-          "name": "K Rabada",
-          "role": "Bowler",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 59.9,
-          "batting": 19.1,
-          "bowling": 59.9,
-          "overall": 76.3,
-          "runs": 278,
-          "wickets": 84
         }
       ]
     },
@@ -1057,11 +1057,11 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/za.png",
           "score": 100.0,
-          "batting": 36.3,
+          "batting": 39.4,
           "bowling": 57.7,
           "overall": 100.0,
-          "runs": 890,
-          "wickets": 96
+          "runs": 996,
+          "wickets": 97
         },
         {
           "id": "ba-stokes",
@@ -1074,12 +1074,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 96.3,
+          "score": 92.4,
           "batting": 35.5,
           "bowling": 54.7,
-          "overall": 96.3,
-          "runs": 607,
-          "wickets": 42
+          "overall": 92.4,
+          "runs": 691,
+          "wickets": 45
         },
         {
           "id": "oe-robinson",
@@ -1092,12 +1092,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 94.2,
-          "batting": 28.1,
-          "bowling": 66.2,
-          "overall": 94.2,
-          "runs": 155,
-          "wickets": 33
+          "score": 88.6,
+          "batting": 26.7,
+          "bowling": 66.9,
+          "overall": 88.6,
+          "runs": 182,
+          "wickets": 37
         },
         {
           "id": "pwa-mulder",
@@ -1110,12 +1110,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 90.9,
-          "batting": 49.2,
-          "bowling": 35.2,
-          "overall": 90.9,
-          "runs": 1247,
-          "wickets": 40
+          "score": 87.4,
+          "batting": 48.6,
+          "bowling": 35.7,
+          "overall": 87.4,
+          "runs": 1301,
+          "wickets": 41
         },
         {
           "id": "ra-jadeja",
@@ -1128,10 +1128,10 @@ window.CRICKET_DATA = {
             "secondary": "#ff9933"
           },
           "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 88.9,
+          "score": 85.4,
           "batting": 41.0,
           "bowling": 40.4,
-          "overall": 88.9,
+          "overall": 85.4,
           "runs": 1526,
           "wickets": 58
         },
@@ -1146,10 +1146,10 @@ window.CRICKET_DATA = {
             "secondary": "#006341"
           },
           "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 88.2,
+          "score": 84.7,
           "batting": 16.3,
           "bowling": 100.0,
-          "overall": 88.2,
+          "overall": 84.7,
           "runs": 403,
           "wickets": 130
         },
@@ -1164,10 +1164,10 @@ window.CRICKET_DATA = {
             "secondary": "#ff883e"
           },
           "logo": "https://flagcdn.com/24x18/ie.png",
-          "score": 86.5,
+          "score": 83.1,
           "batting": 69.4,
           "bowling": 22.6,
-          "overall": 86.5,
+          "overall": 83.1,
           "runs": 267,
           "wickets": 21
         },
@@ -1182,10 +1182,10 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 85.3,
+          "score": 81.9,
           "batting": 45.1,
           "bowling": 33.8,
-          "overall": 85.3,
+          "overall": 81.9,
           "runs": 50,
           "wickets": 5
         },
@@ -1200,10 +1200,10 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 84.3,
+          "score": 80.9,
           "batting": 18.9,
           "bowling": 78.7,
-          "overall": 84.3,
+          "overall": 80.9,
           "runs": 193,
           "wickets": 56
         },
@@ -1218,12 +1218,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 83.4,
-          "batting": 23.6,
-          "bowling": 61.7,
-          "overall": 83.4,
-          "runs": 278,
-          "wickets": 84
+          "score": 80.6,
+          "batting": 21.5,
+          "bowling": 68.7,
+          "overall": 80.6,
+          "runs": 290,
+          "wickets": 91
         }
       ],
       "batting": [
@@ -1241,7 +1241,555 @@ window.CRICKET_DATA = {
           "score": 100.0,
           "batting": 100.0,
           "bowling": 0.3,
-          "overall": 12.0,
+          "overall": 11.5,
+          "runs": 1199,
+          "wickets": 0
+        },
+        {
+          "id": "ko-wickham",
+          "name": "KO Wickham",
+          "role": "Batter",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 99.6,
+          "batting": 99.6,
+          "bowling": 0.1,
+          "overall": 6.6,
+          "runs": 278,
+          "wickets": 0
+        },
+        {
+          "id": "mohammad-naim",
+          "name": "Mohammad Naim",
+          "role": "Batter",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 91.1,
+          "batting": 91.1,
+          "bowling": 0.1,
+          "overall": 6.3,
+          "runs": 147,
+          "wickets": 0
+        },
+        {
+          "id": "mj-ackerman",
+          "name": "MJ Ackerman",
+          "role": "Batter",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 80.9,
+          "batting": 80.9,
+          "bowling": 0.4,
+          "overall": 11.9,
+          "runs": 633,
+          "wickets": 0
+        },
+        {
+          "id": "gs-dinusha",
+          "name": "GS Dinusha",
+          "role": "All-rounder",
+          "country": "Sri Lanka",
+          "teamCode": "SL",
+          "colors": {
+            "primary": "#0033a0",
+            "secondary": "#ffb612"
+          },
+          "logo": "https://flagcdn.com/24x18/lk.png",
+          "score": 79.4,
+          "batting": 79.4,
+          "bowling": 11.3,
+          "overall": 62.8,
+          "runs": 701,
+          "wickets": 7
+        },
+        {
+          "id": "c-esterhuizen",
+          "name": "C Esterhuizen",
+          "role": "Batter",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 70.7,
+          "batting": 70.7,
+          "bowling": 0.3,
+          "overall": 9.7,
+          "runs": 582,
+          "wickets": 0
+        },
+        {
+          "id": "mr-adair",
+          "name": "MR Adair",
+          "role": "Bowler",
+          "country": "Ireland",
+          "teamCode": "IRE",
+          "colors": {
+            "primary": "#169b62",
+            "secondary": "#ff883e"
+          },
+          "logo": "https://flagcdn.com/24x18/ie.png",
+          "score": 69.4,
+          "batting": 69.4,
+          "bowling": 22.6,
+          "overall": 83.1,
+          "runs": 267,
+          "wickets": 21
+        },
+        {
+          "id": "da-miller",
+          "name": "DA Miller",
+          "role": "Batter",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 69.2,
+          "batting": 69.2,
+          "bowling": 0.2,
+          "overall": 7.8,
+          "runs": 708,
+          "wickets": 0
+        },
+        {
+          "id": "rr-pant",
+          "name": "RR Pant",
+          "role": "Batter",
+          "country": "India",
+          "teamCode": "IND",
+          "colors": {
+            "primary": "#1c4fa1",
+            "secondary": "#ff9933"
+          },
+          "logo": "https://flagcdn.com/24x18/in.png",
+          "score": 66.9,
+          "batting": 66.9,
+          "bowling": 0.5,
+          "overall": 12.1,
+          "runs": 1530,
+          "wickets": 0
+        },
+        {
+          "id": "am-tribe",
+          "name": "AM Tribe",
+          "role": "Batter",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 66.7,
+          "batting": 66.7,
+          "bowling": 0.1,
+          "overall": 5.4,
+          "runs": 101,
+          "wickets": 0
+        }
+      ],
+      "bowling": [
+        {
+          "id": "ma-starc",
+          "name": "MA Starc",
+          "role": "Bowler",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 100.0,
+          "batting": 16.3,
+          "bowling": 100.0,
+          "overall": 84.7,
+          "runs": 403,
+          "wickets": 130
+        },
+        {
+          "id": "jc-tongue",
+          "name": "JC Tongue",
+          "role": "Bowler",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 80.4,
+          "batting": 7.9,
+          "bowling": 80.4,
+          "overall": 52.9,
+          "runs": 114,
+          "wickets": 79
+        },
+        {
+          "id": "sr-harmer",
+          "name": "SR Harmer",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 78.7,
+          "batting": 18.9,
+          "bowling": 78.7,
+          "overall": 80.9,
+          "runs": 193,
+          "wickets": 56
+        },
+        {
+          "id": "taijul-islam",
+          "name": "Taijul Islam",
+          "role": "Bowler",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
+          "colors": {
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
+          },
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 74.6,
+          "batting": 15.1,
+          "bowling": 74.6,
+          "overall": 70.4,
+          "runs": 214,
+          "wickets": 59
+        },
+        {
+          "id": "am-fernando",
+          "name": "AM Fernando",
+          "role": "Bowler",
+          "country": "Sri Lanka",
+          "teamCode": "SL",
+          "colors": {
+            "primary": "#0033a0",
+            "secondary": "#ffb612"
+          },
+          "logo": "https://flagcdn.com/24x18/lk.png",
+          "score": 73.5,
+          "batting": 4.2,
+          "bowling": 73.5,
+          "overall": 36.8,
+          "runs": 43,
+          "wickets": 74
+        },
+        {
+          "id": "jnt-seales",
+          "name": "JNT Seales",
+          "role": "Bowler",
+          "country": "West Indies",
+          "teamCode": "WI",
+          "colors": {
+            "primary": "#7a263a",
+            "secondary": "#f6c344"
+          },
+          "logo": "",
+          "score": 69.1,
+          "batting": 8.9,
+          "bowling": 69.1,
+          "overall": 52.0,
+          "runs": 188,
+          "wickets": 89
+        },
+        {
+          "id": "k-rabada",
+          "name": "K Rabada",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 68.7,
+          "batting": 21.5,
+          "bowling": 68.7,
+          "overall": 80.6,
+          "runs": 290,
+          "wickets": 91
+        },
+        {
+          "id": "jc-archer",
+          "name": "JC Archer",
+          "role": "Bowler",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 68.1,
+          "batting": 15.9,
+          "bowling": 68.1,
+          "overall": 69.0,
+          "runs": 510,
+          "wickets": 129
+        },
+        {
+          "id": "nauman-ali",
+          "name": "Nauman Ali",
+          "role": "Bowler",
+          "country": "Pakistan",
+          "teamCode": "PAK",
+          "colors": {
+            "primary": "#115740",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/pk.png",
+          "score": 68.0,
+          "batting": 7.1,
+          "bowling": 68.0,
+          "overall": 46.1,
+          "runs": 38,
+          "wickets": 34
+        },
+        {
+          "id": "oe-robinson",
+          "name": "OE Robinson",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 66.9,
+          "batting": 26.7,
+          "bowling": 66.9,
+          "overall": 88.6,
+          "runs": 182,
+          "wickets": 37
+        }
+      ]
+    },
+    "t20": {
+      "overall": [
+        {
+          "id": "m-jansen",
+          "name": "M Jansen",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 100.0,
+          "batting": 32.0,
+          "bowling": 66.2,
+          "overall": 100.0,
+          "runs": 996,
+          "wickets": 97
+        },
+        {
+          "id": "ba-stokes",
+          "name": "BA Stokes",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 96.4,
+          "batting": 36.2,
+          "bowling": 54.4,
+          "overall": 96.4,
+          "runs": 691,
+          "wickets": 45
+        },
+        {
+          "id": "oe-robinson",
+          "name": "OE Robinson",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 94.6,
+          "batting": 28.4,
+          "bowling": 66.8,
+          "overall": 94.6,
+          "runs": 182,
+          "wickets": 37
+        },
+        {
+          "id": "virandeep-singh",
+          "name": "Virandeep Singh",
+          "role": "All-rounder",
+          "country": "Malaysia",
+          "teamCode": "MAL",
+          "colors": {
+            "primary": "#555555",
+            "secondary": "#dddddd"
+          },
+          "logo": "",
+          "score": 92.8,
+          "batting": 33.9,
+          "bowling": 53.8,
+          "overall": 92.8,
+          "runs": 866,
+          "wickets": 56
+        },
+        {
+          "id": "ma-starc",
+          "name": "MA Starc",
+          "role": "Bowler",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 90.4,
+          "batting": 17.3,
+          "bowling": 100.0,
+          "overall": 90.4,
+          "runs": 403,
+          "wickets": 130
+        },
+        {
+          "id": "pwa-mulder",
+          "name": "PWA Mulder",
+          "role": "All-rounder",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 89.7,
+          "batting": 43.8,
+          "bowling": 38.9,
+          "overall": 89.7,
+          "runs": 1301,
+          "wickets": 41
+        },
+        {
+          "id": "ra-jadeja",
+          "name": "RA Jadeja",
+          "role": "All-rounder",
+          "country": "India",
+          "teamCode": "IND",
+          "colors": {
+            "primary": "#1c4fa1",
+            "secondary": "#ff9933"
+          },
+          "logo": "https://flagcdn.com/24x18/in.png",
+          "score": 88.8,
+          "batting": 41.8,
+          "bowling": 40.0,
+          "overall": 88.8,
+          "runs": 1526,
+          "wickets": 58
+        },
+        {
+          "id": "sr-harmer",
+          "name": "SR Harmer",
+          "role": "Bowler",
+          "country": "South Africa",
+          "teamCode": "SA",
+          "colors": {
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
+          },
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 85.5,
+          "batting": 19.7,
+          "bowling": 78.6,
+          "overall": 85.5,
+          "runs": 193,
+          "wickets": 56
+        },
+        {
+          "id": "md-fisher",
+          "name": "MD Fisher",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 85.3,
+          "batting": 46.0,
+          "bowling": 33.5,
+          "overall": 85.3,
+          "runs": 50,
+          "wickets": 5
+        },
+        {
+          "id": "aap-atkinson",
+          "name": "AAP Atkinson",
+          "role": "Bowler",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 83.6,
+          "batting": 23.6,
+          "bowling": 62.8,
+          "overall": 83.6,
+          "runs": 519,
+          "wickets": 60
+        }
+      ],
+      "batting": [
+        {
+          "id": "d-padikkal",
+          "name": "D Padikkal",
+          "role": "Batter",
+          "country": "India",
+          "teamCode": "IND",
+          "colors": {
+            "primary": "#1c4fa1",
+            "secondary": "#ff9933"
+          },
+          "logo": "https://flagcdn.com/24x18/in.png",
+          "score": 100.0,
+          "batting": 100.0,
+          "bowling": 0.3,
+          "overall": 11.9,
           "runs": 1199,
           "wickets": 0
         },
@@ -1264,572 +1812,6 @@ window.CRICKET_DATA = {
           "wickets": 0
         },
         {
-          "id": "mj-ackerman",
-          "name": "MJ Ackerman",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 91.9,
-          "batting": 91.9,
-          "bowling": 0.4,
-          "overall": 13.2,
-          "runs": 596,
-          "wickets": 0
-        },
-        {
-          "id": "mohammad-naim",
-          "name": "Mohammad Naim",
-          "role": "Batter",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 91.1,
-          "batting": 91.1,
-          "bowling": 0.1,
-          "overall": 6.6,
-          "runs": 147,
-          "wickets": 0
-        },
-        {
-          "id": "j-clayton",
-          "name": "J Clayton",
-          "role": "Batter",
-          "country": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
-          },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 80.1,
-          "batting": 80.1,
-          "bowling": 0.2,
-          "overall": 8.7,
-          "runs": 223,
-          "wickets": 0
-        },
-        {
-          "id": "gs-dinusha",
-          "name": "GS Dinusha",
-          "role": "All-rounder",
-          "country": "Sri Lanka",
-          "teamCode": "SL",
-          "colors": {
-            "primary": "#0033a0",
-            "secondary": "#ffb612"
-          },
-          "logo": "https://flagcdn.com/24x18/lk.png",
-          "score": 79.4,
-          "batting": 79.4,
-          "bowling": 11.3,
-          "overall": 65.4,
-          "runs": 701,
-          "wickets": 7
-        },
-        {
-          "id": "c-esterhuizen",
-          "name": "C Esterhuizen",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 70.7,
-          "batting": 70.7,
-          "bowling": 0.3,
-          "overall": 10.1,
-          "runs": 582,
-          "wickets": 0
-        },
-        {
-          "id": "mr-adair",
-          "name": "MR Adair",
-          "role": "Bowler",
-          "country": "Ireland",
-          "teamCode": "IRE",
-          "colors": {
-            "primary": "#169b62",
-            "secondary": "#ff883e"
-          },
-          "logo": "https://flagcdn.com/24x18/ie.png",
-          "score": 69.4,
-          "batting": 69.4,
-          "bowling": 22.6,
-          "overall": 86.5,
-          "runs": 267,
-          "wickets": 21
-        },
-        {
-          "id": "da-miller",
-          "name": "DA Miller",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 69.2,
-          "batting": 69.2,
-          "bowling": 0.2,
-          "overall": 8.1,
-          "runs": 708,
-          "wickets": 0
-        },
-        {
-          "id": "rr-pant",
-          "name": "RR Pant",
-          "role": "Batter",
-          "country": "India",
-          "teamCode": "IND",
-          "colors": {
-            "primary": "#1c4fa1",
-            "secondary": "#ff9933"
-          },
-          "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 66.9,
-          "batting": 66.9,
-          "bowling": 0.5,
-          "overall": 12.6,
-          "runs": 1530,
-          "wickets": 0
-        }
-      ],
-      "bowling": [
-        {
-          "id": "ma-starc",
-          "name": "MA Starc",
-          "role": "Bowler",
-          "country": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
-          },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 100.0,
-          "batting": 16.3,
-          "bowling": 100.0,
-          "overall": 88.2,
-          "runs": 403,
-          "wickets": 130
-        },
-        {
-          "id": "jc-tongue",
-          "name": "JC Tongue",
-          "role": "Bowler",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 80.4,
-          "batting": 7.9,
-          "bowling": 80.4,
-          "overall": 55.1,
-          "runs": 114,
-          "wickets": 79
-        },
-        {
-          "id": "sr-harmer",
-          "name": "SR Harmer",
-          "role": "Bowler",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 78.7,
-          "batting": 18.9,
-          "bowling": 78.7,
-          "overall": 84.3,
-          "runs": 193,
-          "wickets": 56
-        },
-        {
-          "id": "taijul-islam",
-          "name": "Taijul Islam",
-          "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 74.6,
-          "batting": 15.1,
-          "bowling": 74.6,
-          "overall": 73.3,
-          "runs": 214,
-          "wickets": 59
-        },
-        {
-          "id": "am-fernando",
-          "name": "AM Fernando",
-          "role": "Bowler",
-          "country": "Sri Lanka",
-          "teamCode": "SL",
-          "colors": {
-            "primary": "#0033a0",
-            "secondary": "#ffb612"
-          },
-          "logo": "https://flagcdn.com/24x18/lk.png",
-          "score": 73.5,
-          "batting": 4.2,
-          "bowling": 73.5,
-          "overall": 38.4,
-          "runs": 43,
-          "wickets": 74
-        },
-        {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 69.1,
-          "batting": 8.9,
-          "bowling": 69.1,
-          "overall": 54.2,
-          "runs": 188,
-          "wickets": 89
-        },
-        {
-          "id": "nauman-ali",
-          "name": "Nauman Ali",
-          "role": "Bowler",
-          "country": "Pakistan",
-          "teamCode": "PAK",
-          "colors": {
-            "primary": "#115740",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/pk.png",
-          "score": 68.0,
-          "batting": 7.1,
-          "bowling": 68.0,
-          "overall": 48.0,
-          "runs": 38,
-          "wickets": 34
-        },
-        {
-          "id": "sm-boland",
-          "name": "SM Boland",
-          "role": "Bowler",
-          "country": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
-          },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 67.4,
-          "batting": 11.0,
-          "bowling": 67.4,
-          "overall": 59.5,
-          "runs": 107,
-          "wickets": 48
-        },
-        {
-          "id": "oe-robinson",
-          "name": "OE Robinson",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 66.2,
-          "batting": 28.1,
-          "bowling": 66.2,
-          "overall": 94.2,
-          "runs": 155,
-          "wickets": 33
-        },
-        {
-          "id": "ja-warrican",
-          "name": "JA Warrican",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 64.6,
-          "batting": 14.7,
-          "bowling": 64.6,
-          "overall": 67.3,
-          "runs": 153,
-          "wickets": 50
-        }
-      ]
-    },
-    "t20": {
-      "overall": [
-        {
-          "id": "oe-robinson",
-          "name": "OE Robinson",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 100.0,
-          "batting": 29.8,
-          "bowling": 66.2,
-          "overall": 100.0,
-          "runs": 155,
-          "wickets": 33
-        },
-        {
-          "id": "ba-stokes",
-          "name": "BA Stokes",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 99.9,
-          "batting": 36.2,
-          "bowling": 54.4,
-          "overall": 99.9,
-          "runs": 607,
-          "wickets": 42
-        },
-        {
-          "id": "m-jansen",
-          "name": "M Jansen",
-          "role": "Bowler",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 99.6,
-          "batting": 29.8,
-          "bowling": 65.7,
-          "overall": 99.6,
-          "runs": 890,
-          "wickets": 96
-        },
-        {
-          "id": "virandeep-singh",
-          "name": "Virandeep Singh",
-          "role": "All-rounder",
-          "country": "Malaysia",
-          "teamCode": "MAL",
-          "colors": {
-            "primary": "#555555",
-            "secondary": "#dddddd"
-          },
-          "logo": "",
-          "score": 96.2,
-          "batting": 33.9,
-          "bowling": 53.8,
-          "overall": 96.2,
-          "runs": 866,
-          "wickets": 56
-        },
-        {
-          "id": "ma-starc",
-          "name": "MA Starc",
-          "role": "Bowler",
-          "country": "Australia",
-          "teamCode": "AUS",
-          "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
-          },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 93.6,
-          "batting": 17.3,
-          "bowling": 100.0,
-          "overall": 93.6,
-          "runs": 403,
-          "wickets": 130
-        },
-        {
-          "id": "pwa-mulder",
-          "name": "PWA Mulder",
-          "role": "All-rounder",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 92.4,
-          "batting": 44.0,
-          "bowling": 38.3,
-          "overall": 92.4,
-          "runs": 1247,
-          "wickets": 40
-        },
-        {
-          "id": "ra-jadeja",
-          "name": "RA Jadeja",
-          "role": "All-rounder",
-          "country": "India",
-          "teamCode": "IND",
-          "colors": {
-            "primary": "#1c4fa1",
-            "secondary": "#ff9933"
-          },
-          "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 92.1,
-          "batting": 41.8,
-          "bowling": 40.0,
-          "overall": 92.1,
-          "runs": 1526,
-          "wickets": 58
-        },
-        {
-          "id": "sr-harmer",
-          "name": "SR Harmer",
-          "role": "Bowler",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 88.6,
-          "batting": 19.7,
-          "bowling": 78.6,
-          "overall": 88.6,
-          "runs": 193,
-          "wickets": 56
-        },
-        {
-          "id": "md-fisher",
-          "name": "MD Fisher",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 88.4,
-          "batting": 46.0,
-          "bowling": 33.5,
-          "overall": 88.4,
-          "runs": 50,
-          "wickets": 5
-        },
-        {
-          "id": "mehedi-hasan-miraz",
-          "name": "Mehedi Hasan Miraz",
-          "role": "Bowler",
-          "country": "Bangladesh",
-          "teamCode": "BAN",
-          "colors": {
-            "primary": "#006a4e",
-            "secondary": "#f42a41"
-          },
-          "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 85.7,
-          "batting": 22.9,
-          "bowling": 63.2,
-          "overall": 85.7,
-          "runs": 783,
-          "wickets": 74
-        }
-      ],
-      "batting": [
-        {
-          "id": "d-padikkal",
-          "name": "D Padikkal",
-          "role": "Batter",
-          "country": "India",
-          "teamCode": "IND",
-          "colors": {
-            "primary": "#1c4fa1",
-            "secondary": "#ff9933"
-          },
-          "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 100.0,
-          "batting": 100.0,
-          "bowling": 0.3,
-          "overall": 12.3,
-          "runs": 1199,
-          "wickets": 0
-        },
-        {
-          "id": "ko-wickham",
-          "name": "KO Wickham",
-          "role": "Batter",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 99.6,
-          "batting": 99.6,
-          "bowling": 0.1,
-          "overall": 7.1,
-          "runs": 278,
-          "wickets": 0
-        },
-        {
-          "id": "mj-ackerman",
-          "name": "MJ Ackerman",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 92.9,
-          "batting": 92.9,
-          "bowling": 0.4,
-          "overall": 13.7,
-          "runs": 596,
-          "wickets": 0
-        },
-        {
           "id": "cm-carroll",
           "name": "CM Carroll",
           "role": "Batter",
@@ -1843,26 +1825,26 @@ window.CRICKET_DATA = {
           "score": 84.5,
           "batting": 84.5,
           "bowling": 0.9,
-          "overall": 19.6,
+          "overall": 18.9,
           "runs": 395,
           "wickets": 2
         },
         {
-          "id": "j-clayton",
-          "name": "J Clayton",
+          "id": "mj-ackerman",
+          "name": "MJ Ackerman",
           "role": "Batter",
-          "country": "Australia",
-          "teamCode": "AUS",
+          "country": "South Africa",
+          "teamCode": "SA",
           "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
           },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 80.0,
-          "batting": 80.0,
-          "bowling": 0.2,
-          "overall": 9.0,
-          "runs": 223,
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 82.1,
+          "batting": 82.1,
+          "bowling": 0.4,
+          "overall": 12.5,
+          "runs": 633,
           "wickets": 0
         },
         {
@@ -1879,7 +1861,7 @@ window.CRICKET_DATA = {
           "score": 79.7,
           "batting": 79.7,
           "bowling": 10.7,
-          "overall": 65.7,
+          "overall": 63.4,
           "runs": 701,
           "wickets": 7
         },
@@ -1897,7 +1879,7 @@ window.CRICKET_DATA = {
           "score": 67.8,
           "batting": 67.8,
           "bowling": 0.5,
-          "overall": 13.1,
+          "overall": 12.7,
           "runs": 1530,
           "wickets": 0
         },
@@ -1915,7 +1897,7 @@ window.CRICKET_DATA = {
           "score": 65.3,
           "batting": 65.3,
           "bowling": 3.4,
-          "overall": 33.5,
+          "overall": 32.4,
           "runs": 293,
           "wickets": 3
         },
@@ -1933,7 +1915,7 @@ window.CRICKET_DATA = {
           "score": 64.8,
           "batting": 64.8,
           "bowling": 4.9,
-          "overall": 40.1,
+          "overall": 38.7,
           "runs": 93,
           "wickets": 3
         },
@@ -1951,8 +1933,26 @@ window.CRICKET_DATA = {
           "score": 63.8,
           "batting": 63.8,
           "bowling": 0.3,
-          "overall": 9.8,
+          "overall": 9.5,
           "runs": 165,
+          "wickets": 0
+        },
+        {
+          "id": "j-clayton",
+          "name": "J Clayton",
+          "role": "Batter",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 62.4,
+          "batting": 62.4,
+          "bowling": 0.3,
+          "overall": 9.4,
+          "runs": 258,
           "wickets": 0
         }
       ],
@@ -1971,9 +1971,27 @@ window.CRICKET_DATA = {
           "score": 100.0,
           "batting": 17.3,
           "bowling": 100.0,
-          "overall": 93.6,
+          "overall": 90.4,
           "runs": 403,
           "wickets": 130
+        },
+        {
+          "id": "jc-archer",
+          "name": "JC Archer",
+          "role": "Bowler",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 87.2,
+          "batting": 15.3,
+          "bowling": 87.2,
+          "overall": 79.4,
+          "runs": 510,
+          "wickets": 129
         },
         {
           "id": "jc-tongue",
@@ -1989,27 +2007,9 @@ window.CRICKET_DATA = {
           "score": 83.5,
           "batting": 8.2,
           "bowling": 83.5,
-          "overall": 58.9,
+          "overall": 56.9,
           "runs": 114,
           "wickets": 79
-        },
-        {
-          "id": "jc-archer",
-          "name": "JC Archer",
-          "role": "Bowler",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 82.7,
-          "batting": 14.4,
-          "bowling": 82.7,
-          "overall": 77.7,
-          "runs": 470,
-          "wickets": 124
         },
         {
           "id": "sr-harmer",
@@ -2025,7 +2025,7 @@ window.CRICKET_DATA = {
           "score": 78.6,
           "batting": 19.7,
           "bowling": 78.6,
-          "overall": 88.6,
+          "overall": 85.5,
           "runs": 193,
           "wickets": 56
         },
@@ -2043,7 +2043,7 @@ window.CRICKET_DATA = {
           "score": 78.2,
           "batting": 14.3,
           "bowling": 78.2,
-          "overall": 75.3,
+          "overall": 72.7,
           "runs": 227,
           "wickets": 94
         },
@@ -2061,7 +2061,7 @@ window.CRICKET_DATA = {
           "score": 77.0,
           "batting": 7.5,
           "bowling": 77.0,
-          "overall": 54.1,
+          "overall": 52.2,
           "runs": 58,
           "wickets": 83
         },
@@ -2079,7 +2079,7 @@ window.CRICKET_DATA = {
           "score": 74.5,
           "batting": 16.0,
           "bowling": 74.5,
-          "overall": 77.7,
+          "overall": 75.0,
           "runs": 214,
           "wickets": 59
         },
@@ -2097,9 +2097,27 @@ window.CRICKET_DATA = {
           "score": 74.4,
           "batting": 6.6,
           "bowling": 74.4,
-          "overall": 49.9,
+          "overall": 48.1,
           "runs": 80,
           "wickets": 101
+        },
+        {
+          "id": "mj-henry",
+          "name": "MJ Henry",
+          "role": "Bowler",
+          "country": "New Zealand",
+          "teamCode": "NZ",
+          "colors": {
+            "primary": "#111111",
+            "secondary": "#d8d8d8"
+          },
+          "logo": "https://flagcdn.com/24x18/nz.png",
+          "score": 74.2,
+          "batting": 7.1,
+          "bowling": 74.2,
+          "overall": 49.9,
+          "runs": 81,
+          "wickets": 79
         },
         {
           "id": "am-fernando",
@@ -2115,27 +2133,9 @@ window.CRICKET_DATA = {
           "score": 73.1,
           "batting": 5.0,
           "bowling": 73.1,
-          "overall": 43.0,
+          "overall": 41.5,
           "runs": 43,
           "wickets": 74
-        },
-        {
-          "id": "jnt-seales",
-          "name": "JNT Seales",
-          "role": "Bowler",
-          "country": "West Indies",
-          "teamCode": "WI",
-          "colors": {
-            "primary": "#7a263a",
-            "secondary": "#f6c344"
-          },
-          "logo": "",
-          "score": 71.7,
-          "batting": 9.1,
-          "bowling": 71.7,
-          "overall": 57.5,
-          "runs": 188,
-          "wickets": 89
         }
       ]
     },
@@ -2153,29 +2153,11 @@ window.CRICKET_DATA = {
           },
           "logo": "",
           "score": 100.0,
-          "batting": 23.7,
+          "batting": 26.1,
           "bowling": 87.7,
           "overall": 100.0,
           "runs": 1073,
           "wickets": 124
-        },
-        {
-          "id": "oe-robinson",
-          "name": "OE Robinson",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 92.1,
-          "batting": 32.1,
-          "bowling": 54.9,
-          "overall": 92.1,
-          "runs": 155,
-          "wickets": 33
         },
         {
           "id": "m-jansen",
@@ -2188,12 +2170,30 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 90.4,
-          "batting": 24.0,
-          "bowling": 70.8,
-          "overall": 90.4,
-          "runs": 890,
-          "wickets": 96
+          "score": 93.4,
+          "batting": 27.9,
+          "bowling": 71.5,
+          "overall": 93.4,
+          "runs": 996,
+          "wickets": 97
+        },
+        {
+          "id": "oe-robinson",
+          "name": "OE Robinson",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 90.2,
+          "batting": 33.6,
+          "bowling": 55.4,
+          "overall": 90.2,
+          "runs": 182,
+          "wickets": 37
         },
         {
           "id": "ra-jadeja",
@@ -2207,11 +2207,29 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/in.png",
           "score": 90.1,
-          "batting": 38.6,
+          "batting": 42.5,
           "bowling": 43.7,
           "overall": 90.1,
           "runs": 1526,
           "wickets": 58
+        },
+        {
+          "id": "ba-stokes",
+          "name": "BA Stokes",
+          "role": "All-rounder",
+          "country": "England",
+          "teamCode": "ENG",
+          "colors": {
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 89.4,
+          "batting": 42.0,
+          "bowling": 43.6,
+          "overall": 89.4,
+          "runs": 691,
+          "wickets": 45
         },
         {
           "id": "virandeep-singh",
@@ -2225,29 +2243,11 @@ window.CRICKET_DATA = {
           },
           "logo": "",
           "score": 88.4,
-          "batting": 36.4,
+          "batting": 40.1,
           "bowling": 44.6,
           "overall": 88.4,
           "runs": 866,
           "wickets": 56
-        },
-        {
-          "id": "ba-stokes",
-          "name": "BA Stokes",
-          "role": "All-rounder",
-          "country": "England",
-          "teamCode": "ENG",
-          "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 87.8,
-          "batting": 37.6,
-          "bowling": 42.6,
-          "overall": 87.8,
-          "runs": 607,
-          "wickets": 42
         },
         {
           "id": "c-bosch",
@@ -2261,7 +2261,7 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/za.png",
           "score": 87.6,
-          "batting": 24.5,
+          "batting": 27.0,
           "bowling": 65.1,
           "overall": 87.6,
           "runs": 745,
@@ -2278,10 +2278,10 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/pk.png",
-          "score": 85.5,
-          "batting": 32.1,
+          "score": 85.3,
+          "batting": 35.2,
           "bowling": 47.3,
-          "overall": 85.5,
+          "overall": 85.3,
           "runs": 1014,
           "wickets": 64
         },
@@ -2297,50 +2297,32 @@ window.CRICKET_DATA = {
           },
           "logo": "",
           "score": 84.8,
-          "batting": 27.3,
+          "batting": 30.1,
           "bowling": 54.7,
           "overall": 84.8,
           "runs": 1683,
           "wickets": 76
         },
         {
-          "id": "ma-starc",
-          "name": "MA Starc",
+          "id": "jc-archer",
+          "name": "JC Archer",
           "role": "Bowler",
-          "country": "Australia",
-          "teamCode": "AUS",
+          "country": "England",
+          "teamCode": "ENG",
           "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
+            "primary": "#c8102e",
+            "secondary": "#ffffff"
           },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 81.8,
-          "batting": 13.9,
-          "bowling": 100.0,
-          "overall": 81.8,
-          "runs": 403,
-          "wickets": 130
+          "logo": "https://flagcdn.com/24x18/gb-eng.png",
+          "score": 82.9,
+          "batting": 16.7,
+          "bowling": 94.3,
+          "overall": 82.9,
+          "runs": 510,
+          "wickets": 129
         }
       ],
       "batting": [
-        {
-          "id": "mj-ackerman",
-          "name": "MJ Ackerman",
-          "role": "Batter",
-          "country": "South Africa",
-          "teamCode": "SA",
-          "colors": {
-            "primary": "#007a4d",
-            "secondary": "#ffb81c"
-          },
-          "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 100.0,
-          "batting": 100.0,
-          "bowling": 0.3,
-          "overall": 12.0,
-          "runs": 596,
-          "wickets": 0
-        },
         {
           "id": "cm-carroll",
           "name": "CM Carroll",
@@ -2352,29 +2334,29 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 90.9,
-          "batting": 90.9,
+          "score": 100.0,
+          "batting": 100.0,
           "bowling": 0.7,
           "overall": 17.5,
           "runs": 395,
           "wickets": 2
         },
         {
-          "id": "j-clayton",
-          "name": "J Clayton",
+          "id": "mj-ackerman",
+          "name": "MJ Ackerman",
           "role": "Batter",
-          "country": "Australia",
-          "teamCode": "AUS",
+          "country": "South Africa",
+          "teamCode": "SA",
           "colors": {
-            "primary": "#ffcd00",
-            "secondary": "#006341"
+            "primary": "#007a4d",
+            "secondary": "#ffb81c"
           },
-          "logo": "https://flagcdn.com/24x18/au.png",
-          "score": 86.1,
-          "batting": 86.1,
-          "bowling": 0.2,
-          "overall": 9.1,
-          "runs": 223,
+          "logo": "https://flagcdn.com/24x18/za.png",
+          "score": 97.1,
+          "batting": 97.1,
+          "bowling": 0.3,
+          "overall": 11.3,
+          "runs": 633,
           "wickets": 0
         },
         {
@@ -2388,8 +2370,8 @@ window.CRICKET_DATA = {
             "secondary": "#ffb612"
           },
           "logo": "https://flagcdn.com/24x18/lk.png",
-          "score": 85.8,
-          "batting": 85.8,
+          "score": 94.3,
+          "batting": 94.3,
           "bowling": 8.9,
           "overall": 60.6,
           "runs": 701,
@@ -2406,8 +2388,8 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 70.3,
-          "batting": 70.3,
+          "score": 77.3,
+          "batting": 77.3,
           "bowling": 2.8,
           "overall": 30.8,
           "runs": 293,
@@ -2424,8 +2406,8 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 69.7,
-          "batting": 69.7,
+          "score": 76.7,
+          "batting": 76.7,
           "bowling": 4.1,
           "overall": 37.1,
           "runs": 93,
@@ -2442,11 +2424,29 @@ window.CRICKET_DATA = {
             "secondary": "#ffce00"
           },
           "logo": "https://flagcdn.com/24x18/na.png",
-          "score": 68.6,
-          "batting": 68.6,
+          "score": 75.4,
+          "batting": 75.4,
           "bowling": 0.2,
           "overall": 8.1,
           "runs": 165,
+          "wickets": 0
+        },
+        {
+          "id": "j-clayton",
+          "name": "J Clayton",
+          "role": "Batter",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 73.8,
+          "batting": 73.8,
+          "bowling": 0.2,
+          "overall": 8.0,
+          "runs": 258,
           "wickets": 0
         },
         {
@@ -2460,10 +2460,10 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 66.6,
-          "batting": 66.6,
+          "score": 73.2,
+          "batting": 73.2,
           "bowling": 10.2,
-          "overall": 57.2,
+          "overall": 57.1,
           "runs": 531,
           "wickets": 10
         },
@@ -2478,8 +2478,8 @@ window.CRICKET_DATA = {
             "secondary": "#dddddd"
           },
           "logo": "",
-          "score": 65.3,
-          "batting": 65.3,
+          "score": 71.8,
+          "batting": 71.8,
           "bowling": 0.3,
           "overall": 9.7,
           "runs": 215,
@@ -2496,8 +2496,8 @@ window.CRICKET_DATA = {
             "secondary": "#f42a41"
           },
           "logo": "https://flagcdn.com/24x18/bd.png",
-          "score": 62.8,
-          "batting": 62.8,
+          "score": 69.1,
+          "batting": 69.1,
           "bowling": 0.5,
           "overall": 12.3,
           "runs": 974,
@@ -2517,9 +2517,9 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/au.png",
           "score": 100.0,
-          "batting": 13.9,
+          "batting": 15.2,
           "bowling": 100.0,
-          "overall": 81.8,
+          "overall": 81.5,
           "runs": 403,
           "wickets": 130
         },
@@ -2534,12 +2534,30 @@ window.CRICKET_DATA = {
             "secondary": "#ffffff"
           },
           "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 90.7,
-          "batting": 14.6,
-          "bowling": 90.7,
-          "overall": 79.8,
-          "runs": 470,
-          "wickets": 124
+          "score": 94.3,
+          "batting": 16.7,
+          "bowling": 94.3,
+          "overall": 82.9,
+          "runs": 510,
+          "wickets": 129
+        },
+        {
+          "id": "haris-rauf",
+          "name": "Haris Rauf",
+          "role": "Bowler",
+          "country": "Pakistan",
+          "teamCode": "PAK",
+          "colors": {
+            "primary": "#115740",
+            "secondary": "#ffffff"
+          },
+          "logo": "https://flagcdn.com/24x18/pk.png",
+          "score": 89.8,
+          "batting": 9.2,
+          "bowling": 89.8,
+          "overall": 60.1,
+          "runs": 120,
+          "wickets": 125
         },
         {
           "id": "jo-holder",
@@ -2553,29 +2571,11 @@ window.CRICKET_DATA = {
           },
           "logo": "",
           "score": 87.7,
-          "batting": 23.7,
+          "batting": 26.1,
           "bowling": 87.7,
           "overall": 100.0,
           "runs": 1073,
           "wickets": 124
-        },
-        {
-          "id": "haris-rauf",
-          "name": "Haris Rauf",
-          "role": "Bowler",
-          "country": "Pakistan",
-          "teamCode": "PAK",
-          "colors": {
-            "primary": "#115740",
-            "secondary": "#ffffff"
-          },
-          "logo": "https://flagcdn.com/24x18/pk.png",
-          "score": 86.4,
-          "batting": 8.4,
-          "bowling": 86.4,
-          "overall": 59.1,
-          "runs": 120,
-          "wickets": 120
         },
         {
           "id": "shaheen-shah-afridi",
@@ -2589,9 +2589,9 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/pk.png",
           "score": 77.9,
-          "batting": 13.5,
+          "batting": 14.9,
           "bowling": 77.9,
-          "overall": 71.1,
+          "overall": 71.2,
           "runs": 357,
           "wickets": 107
         },
@@ -2607,7 +2607,7 @@ window.CRICKET_DATA = {
           },
           "logo": "https://flagcdn.com/24x18/in.png",
           "score": 74.3,
-          "batting": 6.9,
+          "batting": 7.6,
           "bowling": 74.3,
           "overall": 49.7,
           "runs": 80,
@@ -2624,12 +2624,12 @@ window.CRICKET_DATA = {
             "secondary": "#ff9933"
           },
           "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 73.0,
-          "batting": 9.4,
-          "bowling": 73.0,
-          "overall": 57.5,
-          "runs": 98,
-          "wickets": 103
+          "score": 74.3,
+          "batting": 10.4,
+          "bowling": 74.3,
+          "overall": 58.1,
+          "runs": 100,
+          "wickets": 105
         },
         {
           "id": "mohammed-siraj",
@@ -2642,12 +2642,30 @@ window.CRICKET_DATA = {
             "secondary": "#ff9933"
           },
           "logo": "https://flagcdn.com/24x18/in.png",
-          "score": 71.9,
-          "batting": 5.8,
-          "bowling": 71.9,
-          "overall": 44.8,
+          "score": 73.2,
+          "batting": 6.3,
+          "bowling": 73.2,
+          "overall": 44.9,
           "runs": 70,
-          "wickets": 96
+          "wickets": 98
+        },
+        {
+          "id": "jr-hazlewood",
+          "name": "JR Hazlewood",
+          "role": "Bowler",
+          "country": "Australia",
+          "teamCode": "AUS",
+          "colors": {
+            "primary": "#ffcd00",
+            "secondary": "#006341"
+          },
+          "logo": "https://flagcdn.com/24x18/au.png",
+          "score": 71.9,
+          "batting": 8.0,
+          "bowling": 71.9,
+          "overall": 50.1,
+          "runs": 85,
+          "wickets": 95
         },
         {
           "id": "m-jansen",
@@ -2660,30 +2678,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb81c"
           },
           "logo": "https://flagcdn.com/24x18/za.png",
-          "score": 70.8,
-          "batting": 24.0,
-          "bowling": 70.8,
-          "overall": 90.4,
-          "runs": 890,
-          "wickets": 96
-        },
-        {
-          "id": "ja-duffy",
-          "name": "JA Duffy",
-          "role": "Bowler",
-          "country": "New Zealand",
-          "teamCode": "NZ",
-          "colors": {
-            "primary": "#111111",
-            "secondary": "#d8d8d8"
-          },
-          "logo": "https://flagcdn.com/24x18/nz.png",
-          "score": 70.5,
-          "batting": 15.0,
-          "bowling": 70.5,
-          "overall": 71.3,
-          "runs": 227,
-          "wickets": 94
+          "score": 71.5,
+          "batting": 27.9,
+          "bowling": 71.5,
+          "overall": 93.4,
+          "runs": 996,
+          "wickets": 97
         }
       ]
     }
@@ -3333,18 +3333,18 @@ window.CRICKET_DATA = {
             "bowling": 100.0
           },
           "odi": {
-            "overall": 88.2,
+            "overall": 84.7,
             "batting": 16.3,
             "bowling": 100.0
           },
           "t20": {
-            "overall": 93.6,
+            "overall": 90.4,
             "batting": 17.3,
             "bowling": 100.0
           },
           "franchise": {
-            "overall": 81.8,
-            "batting": 13.9,
+            "overall": 81.5,
+            "batting": 15.2,
             "bowling": 100.0
           }
         },
@@ -3360,37 +3360,37 @@ window.CRICKET_DATA = {
         "id": "jc-archer",
         "name": "JC Archer",
         "role": "Bowler",
-        "score": 72.9,
-        "legendScore": 61.4,
+        "score": 77.3,
+        "legendScore": 63.9,
         "stats": {
-          "test": 59.3,
-          "odi": 65.9,
-          "t20": 83.0,
-          "franchise": 91.5,
-          "runs": 470,
-          "wickets": 124,
-          "matches": 70
+          "test": 64.1,
+          "odi": 70.6,
+          "t20": 87.4,
+          "franchise": 95.1,
+          "runs": 510,
+          "wickets": 129,
+          "matches": 71
         },
         "formatScores": {
           "test": {
-            "overall": 66.1,
-            "batting": 15.6,
-            "bowling": 55.0
+            "overall": 71.5,
+            "batting": 16.9,
+            "bowling": 59.4
           },
           "odi": {
-            "overall": 67.0,
-            "batting": 14.8,
-            "bowling": 63.5
+            "overall": 69.0,
+            "batting": 15.9,
+            "bowling": 68.1
           },
           "t20": {
-            "overall": 77.7,
-            "batting": 14.4,
-            "bowling": 82.7
+            "overall": 79.4,
+            "batting": 15.3,
+            "bowling": 87.2
           },
           "franchise": {
-            "overall": 79.8,
-            "batting": 14.6,
-            "bowling": 90.7
+            "overall": 82.9,
+            "batting": 16.7,
+            "bowling": 94.3
           }
         },
         "country": "England",
@@ -3405,37 +3405,37 @@ window.CRICKET_DATA = {
         "id": "m-jansen",
         "name": "M Jansen",
         "role": "Bowler",
-        "score": 71.3,
-        "legendScore": 59.9,
+        "score": 72.6,
+        "legendScore": 60.7,
         "stats": {
-          "test": 66.9,
-          "odi": 70.1,
-          "t20": 74.5,
-          "franchise": 76.2,
-          "runs": 890,
-          "wickets": 96,
-          "matches": 62
+          "test": 68.3,
+          "odi": 71.6,
+          "t20": 76.0,
+          "franchise": 77.3,
+          "runs": 996,
+          "wickets": 97,
+          "matches": 63
         },
         "formatScores": {
           "test": {
-            "overall": 91.0,
-            "batting": 29.5,
-            "bowling": 55.1
+            "overall": 95.8,
+            "batting": 33.1,
+            "bowling": 54.5
           },
           "odi": {
             "overall": 100.0,
-            "batting": 36.3,
+            "batting": 39.4,
             "bowling": 57.7
           },
           "t20": {
-            "overall": 99.6,
-            "batting": 29.8,
-            "bowling": 65.7
+            "overall": 100.0,
+            "batting": 32.0,
+            "bowling": 66.2
           },
           "franchise": {
-            "overall": 90.4,
-            "batting": 24.0,
-            "bowling": 70.8
+            "overall": 93.4,
+            "batting": 27.9,
+            "bowling": 71.5
           }
         },
         "country": "South Africa",
@@ -3468,18 +3468,18 @@ window.CRICKET_DATA = {
             "bowling": 80.9
           },
           "odi": {
-            "overall": 55.1,
+            "overall": 52.9,
             "batting": 7.9,
             "bowling": 80.4
           },
           "t20": {
-            "overall": 58.9,
+            "overall": 56.9,
             "batting": 8.2,
             "bowling": 83.5
           },
           "franchise": {
             "overall": 54.1,
-            "batting": 8.8,
+            "batting": 9.7,
             "bowling": 69.1
           }
         },
@@ -3490,6 +3490,51 @@ window.CRICKET_DATA = {
           "secondary": "#ffffff"
         },
         "logo": "https://flagcdn.com/24x18/gb-eng.png"
+      },
+      {
+        "id": "k-rabada",
+        "name": "K Rabada",
+        "role": "Bowler",
+        "score": 71.2,
+        "legendScore": 58.2,
+        "stats": {
+          "test": 71.0,
+          "odi": 73.4,
+          "t20": 66.1,
+          "franchise": 72.7,
+          "runs": 290,
+          "wickets": 91,
+          "matches": 44
+        },
+        "formatScores": {
+          "test": {
+            "overall": 76.9,
+            "batting": 17.4,
+            "bowling": 66.7
+          },
+          "odi": {
+            "overall": 80.6,
+            "batting": 21.5,
+            "bowling": 68.7
+          },
+          "t20": {
+            "overall": 70.0,
+            "batting": 16.4,
+            "bowling": 63.3
+          },
+          "franchise": {
+            "overall": 73.7,
+            "batting": 17.7,
+            "bowling": 70.2
+          }
+        },
+        "country": "South Africa",
+        "teamCode": "SA",
+        "colors": {
+          "primary": "#007a4d",
+          "secondary": "#ffb81c"
+        },
+        "logo": "https://flagcdn.com/24x18/za.png"
       },
       {
         "id": "s-joseph",
@@ -3513,18 +3558,18 @@ window.CRICKET_DATA = {
             "bowling": 57.0
           },
           "odi": {
-            "overall": 71.0,
+            "overall": 68.2,
             "batting": 20.0,
             "bowling": 52.8
           },
           "t20": {
-            "overall": 81.6,
+            "overall": 78.8,
             "batting": 18.6,
             "bowling": 70.7
           },
           "franchise": {
-            "overall": 76.3,
-            "batting": 17.6,
+            "overall": 76.4,
+            "batting": 19.4,
             "bowling": 68.8
           }
         },
@@ -3558,18 +3603,18 @@ window.CRICKET_DATA = {
             "bowling": 76.4
           },
           "odi": {
-            "overall": 84.3,
+            "overall": 80.9,
             "batting": 18.9,
             "bowling": 78.7
           },
           "t20": {
-            "overall": 88.6,
+            "overall": 85.5,
             "batting": 19.7,
             "bowling": 78.6
           },
           "franchise": {
-            "overall": 81.5,
-            "batting": 21.2,
+            "overall": 81.6,
+            "batting": 23.4,
             "bowling": 65.1
           }
         },
@@ -3603,18 +3648,18 @@ window.CRICKET_DATA = {
             "bowling": 55.8
           },
           "odi": {
-            "overall": 81.5,
+            "overall": 78.2,
             "batting": 22.3,
             "bowling": 62.4
           },
           "t20": {
-            "overall": 85.7,
+            "overall": 82.7,
             "batting": 22.9,
             "bowling": 63.2
           },
           "franchise": {
             "overall": 80.0,
-            "batting": 22.8,
+            "batting": 25.1,
             "bowling": 58.3
           }
         },
@@ -3625,51 +3670,6 @@ window.CRICKET_DATA = {
           "secondary": "#f42a41"
         },
         "logo": "https://flagcdn.com/24x18/bd.png"
-      },
-      {
-        "id": "k-rabada",
-        "name": "K Rabada",
-        "role": "Bowler",
-        "score": 65.8,
-        "legendScore": 55.1,
-        "stats": {
-          "test": 65.7,
-          "odi": 67.9,
-          "t20": 60.2,
-          "franchise": 68.0,
-          "runs": 278,
-          "wickets": 84,
-          "matches": 43
-        },
-        "formatScores": {
-          "test": {
-            "overall": 76.3,
-            "batting": 19.1,
-            "bowling": 59.9
-          },
-          "odi": {
-            "overall": 83.4,
-            "batting": 23.6,
-            "bowling": 61.7
-          },
-          "t20": {
-            "overall": 70.2,
-            "batting": 17.2,
-            "bowling": 56.5
-          },
-          "franchise": {
-            "overall": 72.4,
-            "batting": 16.8,
-            "bowling": 64.9
-          }
-        },
-        "country": "South Africa",
-        "teamCode": "SA",
-        "colors": {
-          "primary": "#007a4d",
-          "secondary": "#ffb81c"
-        },
-        "logo": "https://flagcdn.com/24x18/za.png"
       },
       {
         "id": "taijul-islam",
@@ -3693,18 +3693,18 @@ window.CRICKET_DATA = {
             "bowling": 72.5
           },
           "odi": {
-            "overall": 73.3,
+            "overall": 70.4,
             "batting": 15.1,
             "bowling": 74.6
           },
           "t20": {
-            "overall": 77.7,
+            "overall": 75.0,
             "batting": 16.0,
             "bowling": 74.5
           },
           "franchise": {
-            "overall": 71.5,
-            "batting": 17.2,
+            "overall": 71.6,
+            "batting": 19.0,
             "bowling": 61.7
           }
         },
@@ -3721,36 +3721,36 @@ window.CRICKET_DATA = {
         "name": "OE Robinson",
         "role": "All-rounder",
         "score": 71.9,
-        "legendScore": 48.5,
+        "legendScore": 49.3,
         "stats": {
           "test": 71.6,
-          "odi": 74.0,
+          "odi": 73.9,
           "t20": 74.5,
-          "franchise": 63.8,
-          "runs": 155,
-          "wickets": 33,
-          "matches": 5
+          "franchise": 63.7,
+          "runs": 182,
+          "wickets": 37,
+          "matches": 6
         },
         "formatScores": {
           "test": {
-            "overall": 86.5,
-            "batting": 22.8,
-            "bowling": 64.4
+            "overall": 84.7,
+            "batting": 21.7,
+            "bowling": 64.9
           },
           "odi": {
-            "overall": 94.2,
-            "batting": 28.1,
-            "bowling": 66.2
+            "overall": 88.6,
+            "batting": 26.7,
+            "bowling": 66.9
           },
           "t20": {
-            "overall": 100.0,
-            "batting": 29.8,
-            "bowling": 66.2
+            "overall": 94.6,
+            "batting": 28.4,
+            "bowling": 66.8
           },
           "franchise": {
-            "overall": 92.1,
-            "batting": 32.1,
-            "bowling": 54.9
+            "overall": 90.2,
+            "batting": 33.6,
+            "bowling": 55.4
           }
         },
         "country": "England",

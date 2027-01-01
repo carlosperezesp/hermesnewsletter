@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-01 01:24 UTC
+// Auto-generated 2027-01-01 01:57 UTC
 window.AFL_DATA = {
-  "UPDATED": "2027-01-01 01:24 UTC",
+  "UPDATED": "2027-01-01 01:57 UTC",
   "SEASON": "2027",
   "ROUND": 0,
   "IMPORTANCE": 7.0,
@@ -16,7 +16,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#002B5C",
       "secondary": "#CC2031",
-      "prevRank": 6
+      "prevRank": 1
     },
     {
       "rank": 2,
@@ -28,7 +28,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#7B1A4B",
       "secondary": "#F6AE00",
-      "prevRank": 3
+      "prevRank": 2
     },
     {
       "rank": 3,
@@ -40,7 +40,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#0E1E2D",
       "secondary": "#FFFFFF",
-      "prevRank": 10
+      "prevRank": 3
     },
     {
       "rank": 4,
@@ -52,7 +52,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#000000",
       "secondary": "#FFFFFF",
-      "prevRank": 9
+      "prevRank": 4
     },
     {
       "rank": 5,
@@ -64,7 +64,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#CC2031",
       "secondary": "#000000",
-      "prevRank": 18
+      "prevRank": 5
     },
     {
       "rank": 6,
@@ -76,7 +76,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#2A0D54",
       "secondary": "#FFFFFF",
-      "prevRank": 1
+      "prevRank": 6
     },
     {
       "rank": 7,
@@ -88,7 +88,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#002A54",
       "secondary": "#FFFFFF",
-      "prevRank": 5
+      "prevRank": 7
     },
     {
       "rank": 8,
@@ -100,7 +100,7 @@ window.AFL_DATA = {
       "percentage": 0.0,
       "primary": "#C5002F",
       "secondary": "#F1B500",
-      "prevRank": 13
+      "prevRank": 8
     },
     {
       "rank": 9,
