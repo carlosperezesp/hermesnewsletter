@@ -1154,7 +1154,7 @@ window.MLB_DATA = {
   },
   "SEASON": "2027",
   "IMPORTANCE": 3.0,
-  "LAST_UPDATE": "2027-01-02 02:02 UTC",
+  "LAST_UPDATE": "2027-01-02 12:14 UTC",
   "SOURCE": {
     "name": "ESPN API",
     "baseUrl": "sports.core.api.espn.com"

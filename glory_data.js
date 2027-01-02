@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2027-01-02 02:04 UTC",
+  "UPDATED": "2027-01-02 12:17 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -62,6 +62,24 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "rank:nba:ROAD_TO_GLORY.players:in:Jaylen Brown",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-road-to-glory",
+      "text": "Jaylen Brown entra en el top-10 · Road to Glory",
+      "weight": 84,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:in:Jeremiah Fears",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Jeremiah Fears entra en el top-10 · jóvenes promesas",
+      "weight": 84,
+      "firstSeen": "2027-01-02"
+    },
+    {
       "id": "rank:nhl:ROAD_TO_GLORY.players:in:Matthew Tkachuk",
       "sport": "nhl",
       "detail": "NHL",
@@ -69,15 +87,6 @@ window.GLORY_DATA = {
       "text": "Matthew Tkachuk entra en el top-10 · Road to Glory",
       "weight": 84,
       "firstSeen": "2027-01-02"
-    },
-    {
-      "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
-      "sport": "nba",
-      "detail": "NBA",
-      "anchor": "nba-road-to-glory",
-      "text": "Victor Wembanyama entra en el top-10 · Road to Glory",
-      "weight": 84,
-      "firstSeen": "2027-01-01"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Devin Booker",
@@ -222,6 +231,15 @@ window.GLORY_DATA = {
       "text": "Zach Benson entra en el top-10 · jóvenes promesas",
       "weight": 84,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "rank:nba:ROAD_TO_GLORY.youngProspects:out:Scottie Barnes",
+      "sport": "nba",
+      "detail": "NBA",
+      "anchor": "nba-jovenes-promesas",
+      "text": "Scottie Barnes cae del top-10 · jóvenes promesas",
+      "weight": 74,
+      "firstSeen": "2027-01-02"
     },
     {
       "id": "rank:sumo:BANZUKE:out:Churanoumi",
@@ -392,8 +410,8 @@ window.GLORY_DATA = {
       "Shai Gilgeous-Alexander",
       "Jayson Tatum",
       "Anthony Davis",
-      "Victor Wembanyama",
-      "Devin Booker"
+      "Devin Booker",
+      "Jaylen Brown"
     ],
     "nba:ROAD_TO_GLORY.teams": [
       "Boston Celtics",
@@ -411,13 +429,13 @@ window.GLORY_DATA = {
       "Cooper Flagg",
       "Victor Wembanyama",
       "Darius Acuff Jr.",
-      "Scottie Barnes",
       "Franz Wagner",
       "Dylan Harper",
       "Alperen Sengun",
       "AJ Dybantsa",
       "Deni Avdija",
-      "Cameron Boozer"
+      "Cameron Boozer",
+      "Jeremiah Fears"
     ],
     "mlb:ROAD_TO_GLORY.players": [
       "Shohei Ohtani",

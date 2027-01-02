@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-02 02:03 UTC
+// Auto-generated 2027-01-02 12:16 UTC
 window.CLUBFOOTBALL_DATA = {
-  "UPDATED": "2027-01-02 02:03 UTC",
+  "UPDATED": "2027-01-02 12:16 UTC",
   "SEASON": "UEFA Champions League 2026-27 · Fase liga",
   "FORMULA": "ΔElo = 25 × G × (resultado − esperado) · +65 en casa · G: ×1 / ×1,5 / ×1,75+ por margen",
   "SOURCE": {
