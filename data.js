@@ -53,15 +53,15 @@ window.NHL_DATA = {
       "commonName": "Wild",
       "conf": "W",
       "div": "Central",
-      "gp": 41,
-      "w": 25,
+      "gp": 42,
+      "w": 26,
       "l": 9,
       "ot": 7,
-      "pts": 57,
-      "gf": 141,
-      "ga": 113,
-      "gd": 28,
-      "score": 65,
+      "pts": 59,
+      "gf": 146,
+      "ga": 115,
+      "gd": 31,
+      "score": 66,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
       "colors": {
         "primary": "#154734",
@@ -619,28 +619,6 @@ window.NHL_DATA = {
       }
     },
     {
-      "code": "PIT",
-      "city": "Pittsburgh Penguins",
-      "shortName": "Pittsburgh",
-      "commonName": "Penguins",
-      "conf": "E",
-      "div": "Metro",
-      "gp": 40,
-      "w": 15,
-      "l": 22,
-      "ot": 3,
-      "pts": 33,
-      "gf": 124,
-      "ga": 148,
-      "gd": -24,
-      "score": 43,
-      "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#cfc493"
-      }
-    },
-    {
       "code": "TOR",
       "city": "Toronto Maple Leafs",
       "shortName": "Toronto",
@@ -660,6 +638,28 @@ window.NHL_DATA = {
       "colors": {
         "primary": "#00205b",
         "secondary": "#ffffff"
+      }
+    },
+    {
+      "code": "PIT",
+      "city": "Pittsburgh Penguins",
+      "shortName": "Pittsburgh",
+      "commonName": "Penguins",
+      "conf": "E",
+      "div": "Metro",
+      "gp": 41,
+      "w": 15,
+      "l": 23,
+      "ot": 3,
+      "pts": 33,
+      "gf": 126,
+      "ga": 153,
+      "gd": -27,
+      "score": 43,
+      "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#cfc493"
       }
     },
     {
@@ -1428,6 +1428,74 @@ window.NHL_DATA = {
         77
       ],
       "legendScore": 41.4
+    },
+    {
+      "id": 8483565,
+      "first": "Nick",
+      "last": "Blankenburg",
+      "name": "Nick Blankenburg",
+      "pos": "D",
+      "teamCode": "TOR",
+      "age": null,
+      "country": "",
+      "birthCountry": null,
+      "colors": {
+        "primary": "#00205b",
+        "secondary": "#ffffff"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8483565.png",
+      "score": 77,
+      "stats": {
+        "gp": 8,
+        "g": 1,
+        "a": 0,
+        "p": 1,
+        "pm": -2,
+        "toi": 13.2,
+        "shots": 6
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        77
+      ],
+      "legendScore": 36.1
+    },
+    {
+      "id": 8483565,
+      "first": "Nick",
+      "last": "Blankenburg",
+      "name": "Nick Blankenburg",
+      "pos": "D",
+      "teamCode": "PIT",
+      "age": 28,
+      "country": "United States",
+      "birthCountry": "USA",
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#cfc493"
+      },
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png",
+      "score": 77,
+      "stats": {
+        "gp": 2,
+        "g": 1,
+        "a": 1,
+        "p": 2,
+        "pm": -1,
+        "toi": 16.7,
+        "shots": 4
+      },
+      "trajectory": [
+        37,
+        40,
+        42,
+        44,
+        77
+      ],
+      "legendScore": 36.1
     },
     {
       "id": 8481611,
@@ -23669,72 +23737,6 @@ window.NHL_DATA = {
       ]
     },
     {
-      "id": 8483565,
-      "first": "Nick",
-      "last": "Blankenburg",
-      "name": "Nick Blankenburg",
-      "pos": "D",
-      "teamCode": "PIT",
-      "age": 28,
-      "country": "United States",
-      "birthCountry": "USA",
-      "colors": {
-        "primary": "#111111",
-        "secondary": "#cfc493"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png",
-      "score": 46,
-      "stats": {
-        "gp": 2,
-        "g": 1,
-        "a": 1,
-        "p": 2,
-        "pm": -1,
-        "toi": 16.7,
-        "shots": 4
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        46
-      ]
-    },
-    {
-      "id": 8483565,
-      "first": "Nick",
-      "last": "Blankenburg",
-      "name": "Nick Blankenburg",
-      "pos": "D",
-      "teamCode": "TOR",
-      "age": null,
-      "country": "",
-      "birthCountry": null,
-      "colors": {
-        "primary": "#00205b",
-        "secondary": "#ffffff"
-      },
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8483565.png",
-      "score": 46,
-      "stats": {
-        "gp": 8,
-        "g": 1,
-        "a": 0,
-        "p": 1,
-        "pm": -2,
-        "toi": 13.2,
-        "shots": 6
-      },
-      "trajectory": [
-        37,
-        40,
-        42,
-        44,
-        46
-      ]
-    },
-    {
       "id": 8484185,
       "first": "Nick",
       "last": "Lardis",
@@ -39452,6 +39454,104 @@ window.NHL_DATA = {
       }
     },
     {
+      "id": 8483565,
+      "name": "Nick Blankenburg",
+      "pos": "D",
+      "active": true,
+      "teamCode": "PIT",
+      "country": "United States",
+      "birthCountry": "USA",
+      "birthDate": "1998-05-12",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8483565.png",
+      "currentScore": 77,
+      "legendScore": null,
+      "colors": {
+        "primary": "#111111",
+        "secondary": "#cfc493"
+      },
+      "seasons": [
+        {
+          "season": "2022-23",
+          "seasonId": 20222023,
+          "age": 24,
+          "team": "Blue Jackets",
+          "teamName": "Columbus Blue Jackets",
+          "gp": 36,
+          "g": 4,
+          "a": 10,
+          "p": 14,
+          "pm": -16,
+          "score": 43
+        },
+        {
+          "season": "2023-24",
+          "seasonId": 20232024,
+          "age": 25,
+          "team": "Blue Jackets",
+          "teamName": "Columbus Blue Jackets",
+          "gp": 12,
+          "g": 1,
+          "a": 0,
+          "p": 1,
+          "pm": 1,
+          "score": 37
+        },
+        {
+          "season": "2024-25",
+          "seasonId": 20242025,
+          "age": 26,
+          "team": "Predators",
+          "teamName": "Nashville Predators",
+          "gp": 60,
+          "g": 4,
+          "a": 12,
+          "p": 16,
+          "pm": -2,
+          "score": 42
+        },
+        {
+          "season": "2025-26",
+          "seasonId": 20252026,
+          "age": 27,
+          "team": "Predators",
+          "teamName": "Nashville Predators",
+          "gp": 49,
+          "g": 6,
+          "a": 15,
+          "p": 21,
+          "pm": -11,
+          "score": 44
+        },
+        {
+          "season": "2025-26",
+          "seasonId": 20252026,
+          "age": 27,
+          "team": "Avalanche",
+          "teamName": "Colorado Avalanche",
+          "gp": 12,
+          "g": 2,
+          "a": 1,
+          "p": 3,
+          "pm": 1,
+          "score": 41
+        }
+      ],
+      "bestSeason": {
+        "season": "2025-26",
+        "seasonId": 20252026,
+        "age": 27,
+        "team": "Predators",
+        "teamName": "Nashville Predators",
+        "gp": 49,
+        "g": 6,
+        "a": 15,
+        "p": 21,
+        "pm": -11,
+        "score": 44
+      },
+      "age22Season": null
+    },
+    {
       "id": 8457063,
       "name": "Nicklas Lidstrom",
       "pos": "D",
@@ -41225,7 +41325,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 16,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 8
+        "prevRank": 7
       },
       {
         "id": 8480069,
@@ -41244,7 +41344,7 @@ window.NHL_DATA = {
         "cups": 1,
         "seasons": 8,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": 9
+        "prevRank": 8
       },
       {
         "id": 8479314,
@@ -41263,7 +41363,7 @@ window.NHL_DATA = {
         "cups": 0,
         "seasons": 11,
         "note": "Multiple elite seasons + several Cups needed",
-        "prevRank": null
+        "prevRank": 9
       },
       {
         "id": 8478864,
@@ -41387,9 +41487,9 @@ window.NHL_DATA = {
         "city": "Minnesota Wild",
         "era": "2020–present",
         "cups": 0,
-        "dynastyScore": 47.8,
+        "dynastyScore": 48.3,
         "threshold": 89.7,
-        "gap": 41.9,
+        "gap": 41.4,
         "note": "5 straight playoffs · Kaprizov era",
         "needs": "Needs at least one Cup + years of dominance",
         "colors": {
@@ -41675,10 +41775,10 @@ window.NHL_DATA = {
   },
   "SEASON": "2026-27",
   "IMPORTANCE": 6.0,
-  "LAST_UPDATE": "2027-01-02 01:13 UTC",
+  "LAST_UPDATE": "2027-01-02 02:02 UTC",
   "SOURCE": {
     "name": "NHL API",
     "baseUrl": "https://api-web.nhle.com/v1",
-    "standingsDateTimeUtc": "2027-01-02T01:12:45Z"
+    "standingsDateTimeUtc": "2027-01-02T02:02:00Z"
   }
 };

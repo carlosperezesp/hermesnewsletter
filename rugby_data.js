@@ -1,6 +1,6 @@
 window.RUGBY_DATA = {
   "SEASON": "1871-present",
-  "UPDATED": "2027-01-02 01:13 UTC",
+  "UPDATED": "2027-01-02 02:03 UTC",
   "LAST_MATCH": "2026-11-29",
   "SOURCE": {
     "name": "Men's international rugby results from 1871-2023 + ESPN rugby results",

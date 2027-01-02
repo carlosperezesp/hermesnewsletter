@@ -1,11 +1,11 @@
 // Cricket Tracker - generated from Cricsheet completed scorecards + Hermes scoring.
 // Run `python3 scripts/update_cricket_data.py` to refresh.
 window.CRICKET_DATA = {
-  "UPDATED": "2027-01-01 21:01 UTC",
+  "UPDATED": "2027-01-02 02:04 UTC",
   "IMPORTANCE": 5.8,
   "SOURCE": {
     "mode": "Cricsheet completed scorecards + Hermes scoring",
-    "matches": 1666,
+    "matches": 1663,
     "archives": [
       {
         "name": "Tests",
@@ -13,7 +13,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "ODIs",
-        "matches": 198
+        "matches": 197
       },
       {
         "name": "T20Is",
@@ -25,7 +25,7 @@ window.CRICKET_DATA = {
       },
       {
         "name": "BBL",
-        "matches": 88
+        "matches": 86
       },
       {
         "name": "PSL",
@@ -407,16 +407,16 @@ window.CRICKET_DATA = {
       "id": "mehedi-hasan-miraz",
       "name": "Mehedi Hasan Miraz",
       "role": "Bowler",
-      "score": 66.5,
-      "legendScore": 55.1,
+      "score": 66.9,
+      "legendScore": 55.2,
       "stats": {
         "test": 64.2,
-        "odi": 68.3,
-        "t20": 69.0,
-        "franchise": 64.0,
+        "odi": 68.9,
+        "t20": 69.6,
+        "franchise": 64.4,
         "runs": 783,
         "wickets": 74,
-        "matches": 40
+        "matches": 39
       },
       "formatScores": {
         "test": {
@@ -425,19 +425,19 @@ window.CRICKET_DATA = {
           "bowling": 55.8
         },
         "odi": {
-          "overall": 78.2,
-          "batting": 22.3,
-          "bowling": 62.4
+          "overall": 79.5,
+          "batting": 22.9,
+          "bowling": 62.8
         },
         "t20": {
-          "overall": 82.7,
-          "batting": 22.9,
-          "bowling": 63.2
+          "overall": 83.9,
+          "batting": 23.5,
+          "bowling": 63.5
         },
         "franchise": {
-          "overall": 80.0,
-          "batting": 25.1,
-          "bowling": 58.3
+          "overall": 80.9,
+          "batting": 25.6,
+          "bowling": 58.5
         }
       },
       "country": "Bangladesh",
@@ -748,7 +748,7 @@ window.CRICKET_DATA = {
           "batting": 72.0,
           "bowling": 1.5,
           "overall": 23.4,
-          "runs": 1979,
+          "runs": 1978,
           "wickets": 1
         },
         {
@@ -1492,12 +1492,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb612"
           },
           "logo": "https://flagcdn.com/24x18/lk.png",
-          "score": 73.5,
+          "score": 73.0,
           "batting": 4.2,
-          "bowling": 73.5,
-          "overall": 36.8,
-          "runs": 43,
-          "wickets": 74
+          "bowling": 73.0,
+          "overall": 36.7,
+          "runs": 42,
+          "wickets": 73
         },
         {
           "id": "jnt-seales",
@@ -1756,22 +1756,22 @@ window.CRICKET_DATA = {
           "wickets": 5
         },
         {
-          "id": "aap-atkinson",
-          "name": "AAP Atkinson",
+          "id": "mehedi-hasan-miraz",
+          "name": "Mehedi Hasan Miraz",
           "role": "Bowler",
-          "country": "England",
-          "teamCode": "ENG",
+          "country": "Bangladesh",
+          "teamCode": "BAN",
           "colors": {
-            "primary": "#c8102e",
-            "secondary": "#ffffff"
+            "primary": "#006a4e",
+            "secondary": "#f42a41"
           },
-          "logo": "https://flagcdn.com/24x18/gb-eng.png",
-          "score": 83.6,
-          "batting": 23.6,
-          "bowling": 62.8,
-          "overall": 83.6,
-          "runs": 519,
-          "wickets": 60
+          "logo": "https://flagcdn.com/24x18/bd.png",
+          "score": 83.9,
+          "batting": 23.5,
+          "bowling": 63.5,
+          "overall": 83.9,
+          "runs": 783,
+          "wickets": 74
         }
       ],
       "batting": [
@@ -2130,12 +2130,12 @@ window.CRICKET_DATA = {
             "secondary": "#ffb612"
           },
           "logo": "https://flagcdn.com/24x18/lk.png",
-          "score": 73.1,
-          "batting": 5.0,
-          "bowling": 73.1,
-          "overall": 41.5,
-          "runs": 43,
-          "wickets": 74
+          "score": 72.6,
+          "batting": 4.9,
+          "bowling": 72.6,
+          "overall": 41.0,
+          "runs": 42,
+          "wickets": 73
         }
       ]
     },
@@ -3630,16 +3630,16 @@ window.CRICKET_DATA = {
         "id": "mehedi-hasan-miraz",
         "name": "Mehedi Hasan Miraz",
         "role": "Bowler",
-        "score": 66.5,
-        "legendScore": 55.1,
+        "score": 66.9,
+        "legendScore": 55.2,
         "stats": {
           "test": 64.2,
-          "odi": 68.3,
-          "t20": 69.0,
-          "franchise": 64.0,
+          "odi": 68.9,
+          "t20": 69.6,
+          "franchise": 64.4,
           "runs": 783,
           "wickets": 74,
-          "matches": 40
+          "matches": 39
         },
         "formatScores": {
           "test": {
@@ -3648,19 +3648,19 @@ window.CRICKET_DATA = {
             "bowling": 55.8
           },
           "odi": {
-            "overall": 78.2,
-            "batting": 22.3,
-            "bowling": 62.4
+            "overall": 79.5,
+            "batting": 22.9,
+            "bowling": 62.8
           },
           "t20": {
-            "overall": 82.7,
-            "batting": 22.9,
-            "bowling": 63.2
+            "overall": 83.9,
+            "batting": 23.5,
+            "bowling": 63.5
           },
           "franchise": {
-            "overall": 80.0,
-            "batting": 25.1,
-            "bowling": 58.3
+            "overall": 80.9,
+            "batting": 25.6,
+            "bowling": 58.5
           }
         },
         "country": "Bangladesh",
