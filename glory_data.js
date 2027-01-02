@@ -1,6 +1,6 @@
 // Auto-generated Glory log — hechos de gloria e informes de cierre.
 window.GLORY_DATA = {
-  "UPDATED": "2027-01-01 21:02 UTC",
+  "UPDATED": "2027-01-02 01:15 UTC",
   "EVENTS": [
     {
       "id": "indycar:win:Grand Prix of Monterey:Scott McLaughlin",
@@ -62,22 +62,13 @@ window.GLORY_DATA = {
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "rank:nfl:ROAD_TO_GLORY.youngProspects:new1:Bryce Young",
-      "sport": "nfl",
-      "detail": "NFL",
-      "anchor": "nfl-jovenes-promesas",
-      "text": "Bryce Young es nuevo nº1 · jóvenes promesas",
-      "weight": 92,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Erik Karlsson",
+      "id": "rank:nhl:ROAD_TO_GLORY.players:in:Matthew Tkachuk",
       "sport": "nhl",
       "detail": "NHL",
       "anchor": "nhl-road-to-glory",
-      "text": "Erik Karlsson entra en el top-10 · Road to Glory",
+      "text": "Matthew Tkachuk entra en el top-10 · Road to Glory",
       "weight": 84,
-      "firstSeen": "2027-01-01"
+      "firstSeen": "2027-01-02"
     },
     {
       "id": "rank:nba:ROAD_TO_GLORY.players:in:Victor Wembanyama",
@@ -363,9 +354,9 @@ window.GLORY_DATA = {
       "Leon Draisaitl",
       "Artemi Panarin",
       "Mikko Rantanen",
-      "Erik Karlsson",
       "Roman Josi",
       "Cale Makar",
+      "Matthew Tkachuk",
       "Kirill Kaprizov"
     ],
     "nhl:ROAD_TO_GLORY.teams": [

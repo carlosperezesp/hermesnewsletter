@@ -1,6 +1,6 @@
-// Auto-generated 2027-01-01 21:00 UTC
+// Auto-generated 2027-01-02 01:13 UTC
 window.GOLF_DATA = {
-  "UPDATED": "2027-01-01 21:00 UTC",
+  "UPDATED": "2027-01-02 01:13 UTC",
   "SEASON": 2027,
   "CURRENT_MAJOR": {
     "name": "The Open Championship",
@@ -187,7 +187,7 @@ window.GOLF_DATA = {
     "end": "2027-01-30",
     "startLabel": "27 Jan",
     "endLabel": "30 Jan",
-    "daysToStart": 26,
+    "daysToStart": 25,
     "defending": null,
     "favorites": [
       "Scottie Scheffler",
